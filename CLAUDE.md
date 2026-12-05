@@ -1,0 +1,197 @@
+# Quiz TV – gra imprezowa w stylu Buzz!
+
+Ten plik to specyfikacja projektu dla Claude Code. Czytaj go na początku każdej sesji.
+
+## Cel
+
+Gra quizowa dla 1–8 graczy (14+), w stylu Buzz! z PS3.
+- **Telewizor** (przeglądarka TV Bro na Google TV, TCL) pokazuje pytania, czas, wyniki i komentarze prowadzącego.
+- **Telefony graczy** są przyciskami: każdy wchodzi na stronę, wpisuje imię i odpowiada 4 kolorowymi przyciskami.
+- Ma być **zabawnie i z rywalizacją**, bez animowanych postaci. Muzykę w tle gracze puszczają sami ze Spotify, a gra ma tylko krótkie efekty dźwiękowe.
+- Wszystkie odpowiedzi muszą być **pewne i sprawdzone w źródłach**.
+
+Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
+
+## Infrastruktura
+
+- Serwer: Oracle Cloud (OCI), Ubuntu, nginx + certbot, DNS przez Cloudflare (domena `tomg.com.pl`).
+- Inne aplikacje na serwerze: todo (port 3000), szlak (port 8010). **Nie ruszać ich konfiguracji.**
+- Quiz: subdomena `quiz.tomg.com.pl`, aplikacja Node na porcie **3100**, nginx jako reverse proxy **z obsługą WebSocket**:
+  ```
+  location / {
+      proxy_pass http://127.0.0.1:3100;
+      proxy_http_version 1.1;
+      proxy_set_header Upgrade $http_upgrade;
+      proxy_set_header Connection "upgrade";
+      proxy_set_header Host $host;
+  }
+  ```
+- Uruchamianie: usługa systemd (`quiz.service`) z automatycznym restartem.
+- Kod na GitHubie, wdrożenie: `git pull` na serwerze + restart usługi (później ewentualnie skrypt `deploy.sh`).
+- Tomasz często pracuje z iPada lub telefonu (Termius, SSH/SFTP), więc polecenia mają być krótkie i do skopiowania.
+
+## Stos technologiczny
+
+- Node.js (LTS) + Express + Socket.IO.
+- Frontend: czysty HTML/CSS/JS, bez frameworków i bez kroku budowania.
+- Pytania: pliki JSON w repo (`data/questions/*.json`), a pytania własne dodawane przez panel trafiają do `data/custom.json` (poza gitem albo z kopią zapasową).
+- Kod QR do dołączenia: pakiet `qrcode` (generowany na serwerze).
+- Dźwięki: Web Audio API (generowane w przeglądarce, bez plików).
+
+### Ograniczenia ekranu TV (ważne!)
+
+- Przeglądarka TV używa **starego Android WebView** (TV Bro), a telewizor ma mało RAM-u (ok. 2 GB).
+- JS: unikać nowości (`?.`, `??`, `**`, top-level await). Pisać jak w ES2017.
+- CSS: bez `light-dark()`, `:has()` i container queries. Zwykły flex/grid.
+- Ekran 1920×1080 oglądany z kanapy: duże fonty (min. 32 px dla treści), wysoki kontrast.
+- Sterowanie pilotem: strzałki + OK (keyCode 13/23) w trybie bezpośredniej nawigacji TV Bro. Wszystko na ekranie TV musi dać się obsłużyć **tylko strzałkami i OK**. Najlepiej, żeby po rozpoczęciu gry sterował nią host z telefonu.
+- Animacje lekkie (transform/opacity), bez ciężkich efektów.
+
+## Ekrany
+
+### TV (`/tv`)
+1. **Lobby**: duży kod pokoju (4 litery) + QR + adres. Lista graczy z kolorami i awatarami-emoji. Wybór kategorii i długości gry.
+2. **Pytanie**: kategoria, treść, 4 odpowiedzi w kolorach (niebieski, pomarańczowy, zielony, żółty, jak w Buzz), pasek czasu, ikonki „odpowiedział” przy graczach (bez zdradzania odpowiedzi).
+3. **Odsłonięcie**: poprawna odpowiedź, kto trafił, punkty, krótki zabawny komentarz prowadzącego, opcjonalnie ciekawostka.
+4. **Ranking** między rundami: słupki z animacją wzrostu.
+5. **Finał / podium** z tytułami dla graczy (np. „Najszybszy palec”, „Mistrz pudła”).
+
+### Telefon (`/` lub `/join`)
+- Dołączenie: kod pokoju (lub z QR), imię, wybór koloru lub emoji.
+- W trakcie gry: 4 duże przyciski w kolorach odpowiedzi, wibracja przy zatwierdzeniu (`navigator.vibrate`, jeśli jest).
+- Po odpowiedzi: „Odpowiedziałeś, czekaj…”, a po odsłonięciu wynik (dobrze/źle, +punkty, miejsce).
+- Pierwszy gracz zostaje **hostem**: na telefonie ma też przyciski „Start”, „Dalej”, „Pauza”, „Zakończ”.
+- Ponowne połączenie po odświeżeniu lub utracie sieci (token w localStorage) bez utraty punktów.
+
+### Panel pytań (`/admin`, chroniony hasłem z `.env`)
+- Lista, wyszukiwanie i filtr po kategorii.
+- Dodawanie i edycja własnych pytań (te same pola co niżej).
+- Import i eksport JSON.
+
+## Rundy (styl Buzz)
+
+Gra składa się z kilku rund (domyślnie 5 rund po 5–6 pytań, ok. 20–25 minut):
+
+1. **Rozgrzewka**: wszyscy odpowiadają, poprawna odpowiedź daje stałe punkty.
+2. **Kto pierwszy, ten lepszy**: punkty zależą od szybkości (np. 1000 → 200).
+3. **Złodziej punktów**: najszybszy z poprawną odpowiedzią zabiera punkty wybranemu rywalowi (wybór na telefonie).
+4. **Gorący ziemniak (bomba)**: bomba tyka ukryty czas, poprawna odpowiedź przekazuje ją dalej, a gracz trzymający bombę przy wybuchu traci punkty.
+5. **Ryzyko**: przed pytaniem każdy obstawia 0–100% swoich punktów.
+6. **Finał na czas**: punkty topnieją z upływem czasu, kto pierwszy osiągnie 0, odpada (jak „Point Stealer / Final Countdown”).
+
+Przy 1 graczu: tryb solo (rundy bez złodzieja i bomby, cel to rekord).
+
+## Humor
+
+- Krótkie teksty prowadzącego po pytaniu (losowane, kilka wariantów): np. gdy nikt nie trafił, gdy wszyscy trafili, gdy ktoś odpowiedział w 0,5 s, gdy lider spada.
+- Pytania mogą mieć jedną absurdalną, zabawną odpowiedź wśród błędnych, ale **poprawna musi być faktem**.
+- Teksty w pliku `data/host-lines.json`, żeby łatwo dopisywać.
+
+## Format pytania
+
+```json
+{
+  "id": "muz-0001",
+  "category": "muzyka",
+  "difficulty": 2,
+  "question": "Z jakiego kraju pochodzi zespół ABBA?",
+  "answers": ["Norwegia", "Szwecja", "Dania", "Finlandia"],
+  "correct": 1,
+  "fact": "Nazwa to pierwsze litery imion członków zespołu.",
+  "source": "https://pl.wikipedia.org/wiki/ABBA",
+  "verified": "2026-12-06"
+}
+```
+
+- `difficulty`: 1 = łatwe, 2 = średnie, 3 = trudne.
+- Kolejność odpowiedzi mieszana przy wyświetlaniu (serwer pamięta, która jest poprawna).
+- Telefony **nie dostają** informacji o poprawnej odpowiedzi przed odsłonięciem.
+
+### Zasady jakości pytań (obowiązkowe)
+
+- Każde pytanie ma pole `source` z linkiem, który faktycznie potwierdza odpowiedź. Claude Code **sprawdza** to wyszukiwaniem w sieci, a nie z pamięci.
+- Tylko fakty stabilne w czasie. Unikać „obecnie”, „najnowszy”, rekordów, które mogą się zmienić, oraz liczb, co do których źródła się różnią.
+- Jedna bezspornie poprawna odpowiedź. Błędne odpowiedzi muszą być na pewno błędne.
+- Bez pytań politycznych, religijnych, obraźliwych i drastycznych.
+- Pytania wątpliwe trafiają do `data/review.json`, nie do gry.
+- Przed dodaniem paczki uruchamiany jest skrypt walidacji (`npm run validate`): format, duplikaty, 4 odpowiedzi, poprawny indeks, obecność źródła.
+
+## Pytania obrazkowe (plan, wdrażane po podstawowej grze)
+
+Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi. Obrazki pokazuje **tylko TV**, a telefony nadal mają 4 kolorowe przyciski, jak w Buzz.
+
+### Rodzaje
+- **Flaga**: „Jakiego kraju to flaga?” (1 obrazek, 4 nazwy) albo odwrotnie: „Która to flaga Chile?” (4 flagi w kolorowych ramkach).
+- **Kontur**: kraj, wyspa albo województwo jako sylwetka.
+- **Zbliżenie**: wycinek znanego obrazu, budynku lub zwierzęcia („co to jest?”).
+- **Odsłanianie**: obrazek zakryty kafelkami, które znikają po kolei. Im wcześniej odpowiesz, tym więcej punktów (pasuje do „Kto pierwszy”).
+- **Rebus z emoji**: np. 🦁👑 = „Król Lew”. Nie potrzebuje plików, sam tekst.
+
+### Format (rozszerzenie)
+```json
+{
+  "id": "swi-flag-0001",
+  "category": "swiat",
+  "type": "image",
+  "image": "flags/cl.svg",
+  "question": "Jakiego kraju to flaga?",
+  "answers": ["Chile", "Teksas", "Kuba", "Portoryko"],
+  "correct": 0,
+  "credit": "Wikimedia Commons, domena publiczna",
+  "source": "https://pl.wikipedia.org/wiki/Flaga_Chile",
+  "verified": "2026-12-06"
+}
+```
+- `image`: ścieżka względem `public/img/`. `answerImages`: opcjonalnie tablica 4 ścieżek, gdy odpowiedzi są obrazkami.
+- `credit`: licencja i autor. Licencję CC BY pokazujemy małym drukiem na ekranie odsłonięcia.
+
+### Zasady
+- Pliki trzymamy **lokalnie w repo** (`public/img/...`), bez linkowania do obcych stron, bo TV nie może zależeć od cudzego serwera.
+- Tylko materiały wolne: domena publiczna, CC0, CC BY (z podpisem). Bez logo firm i kadrów z filmów.
+- Preferowany **SVG** (flagi, kontury), bo jest mały i ostry na 1080p. Zdjęcia w JPG do 1280 px i ok. 200 KB, bo TV ma mało RAM-u.
+- Kontury generuje skrypt z danych Natural Earth (domena publiczna), a nie ręcznie.
+- Bez krajów ze spornymi granicami w konturach (zasada „bez polityki”).
+- Uwaga na bardzo podobne flagi (Czad/Rumunia, Indonezja/Monako): jako błędne odpowiedzi tylko wtedy, gdy różnica jest widoczna na TV.
+- Odsłanianie przez znikające kafelki (opacity), a nie przez `filter: blur`, bo stary WebView by nie wyrobił.
+- TV wczytuje z wyprzedzeniem obrazek następnego pytania w trakcie odsłonięcia bieżącego.
+- Walidator sprawdza, czy plik istnieje, ma rozsądny rozmiar i pole `credit`.
+
+### Kolejność
+- Etap 2: ekran pytania na TV od razu obsługuje opcjonalne `image`, żeby nie przerabiać go później.
+- Etap 3 lub osobna paczka: flagi (ok. 40) i kontury (ok. 30) jako pierwsze pytania obrazkowe.
+- Etap 4: runda „Odsłanianie”.
+
+## Kategorie (propozycja, ok. 300 pytań na start)
+
+| Kategoria | id | Liczba |
+|---|---|---|
+| Wiedza ogólna | ogolna | 40 |
+| Polska (historia, geografia, ciekawostki) | polska | 40 |
+| Świat i podróże | swiat | 35 |
+| Muzyka | muzyka | 35 |
+| Film i seriale | film | 35 |
+| Sport | sport | 30 |
+| Nauka i przyroda | nauka | 30 |
+| Jedzenie i kuchnia | jedzenie | 25 |
+| Technologia i gry | tech | 20 |
+| Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 10 |
+
+Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
+
+Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pytań o filmy z lat 90.”) według tych samych zasad, ze sprawdzonymi źródłami, w osobnym pliku JSON do przejrzenia przed włączeniem.
+
+## Etapy pracy
+
+1. **Szkielet**: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quiz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
+2. **Podstawowa gra**: runda „Rozgrzewka” i „Kto pierwszy”, odsłonięcie, ranking, host steruje z telefonu.
+3. **Pytania**: walidator, pierwsze 300 pytań ze źródłami (paczkami po kategorii).
+4. **Pozostałe rundy**: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki.
+5. **Panel /admin**: dodawanie i edycja pytań, import i eksport.
+6. **Szlif**: ponowne łączenie, tryb solo, podium z tytułami, testy z 8 telefonami (można symulować w kilku kartach przeglądarki).
+
+## Zasady dla Claude Code
+
+- Małe kroki, każdy etap działa i jest wdrożony, zanim zaczniemy następny.
+- Po każdej zmianie: krótko co zrobione i polecenia do wklejenia na serwerze.
+- Nie commitować `.env` ani haseł.
+- Najpierw zapytaj, zanim zmienisz coś w nginx poza plikiem `quiz`.
