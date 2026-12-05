@@ -194,4 +194,5 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 - Małe kroki, każdy etap działa i jest wdrożony, zanim zaczniemy następny.
 - Po każdej zmianie: krótko co zrobione i polecenia do wklejenia na serwerze.
 - Nie commitować `.env` ani haseł.
+- Gotowe i działające zmiany scalać do `main` (fast-forward) i wypychać, bez pytania. Wdrożenie na serwerze to `git pull` z `main`.
 - Najpierw zapytaj, zanim zmienisz coś w nginx poza plikiem `quiz`.
