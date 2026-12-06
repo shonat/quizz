@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "muz-0003",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego miasta pochodzi zespół The Beatles?",
+    "answers": [
+      "Birmingham",
+      "Liverpool",
+      "Londyn",
+      "Manchester"
+    ],
+    "correct": 1,
+    "fact": "Zaczynali jako The Quarrymen, zespół założony przez Johna Lennona w 1956 roku.",
+    "source": "https://pl.wikipedia.org/wiki/The_Quarry_Men",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0004",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Gdzie spoczywa serce Fryderyka Chopina?",
+    "answers": [
+      "Na cmentarzu Père-Lachaise",
+      "W kościele Świętego Krzyża w Warszawie",
+      "W Żelazowej Woli",
+      "Na Wawelu"
+    ],
+    "correct": 1,
+    "fact": "Siostra Ludwika potajemnie przewiozła je z Paryża w 1850 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Fryderyk_Chopin",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0005",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakim mieście zmarł Fryderyk Chopin?",
+    "answers": [
+      "Londyn",
+      "Paryż",
+      "Wiedeń",
+      "Warszawa"
+    ],
+    "correct": 1,
+    "fact": "Zmarł w 1849 roku, pochowano go na cmentarzu Père-Lachaise.",
+    "source": "https://pl.wikipedia.org/wiki/Fryderyk_Chopin",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0006",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "W jakim mieście urodził się Wolfgang Amadeus Mozart?",
+    "answers": [
+      "Monachium",
+      "Praga",
+      "Salzburg",
+      "Wiedeń"
+    ],
+    "correct": 2,
+    "fact": "Jego dom rodzinny stoi przy Getreidegasse 9.",
+    "source": "https://pl.wikipedia.org/wiki/Pomnik_Mozarta_w_Salzburgu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0007",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Fragment której symfonii Beethovena jest hymnem Europy?",
+    "answers": [
+      "VII",
+      "V",
+      "IX",
+      "III"
+    ],
+    "correct": 2,
+    "fact": "To „Oda do radości”, grana bez słów.",
+    "source": "https://pl.wikipedia.org/wiki/Hymn_Europy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0008",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto skomponował „Cztery pory roku”?",
+    "answers": [
+      "Joseph Haydn",
+      "Antonio Vivaldi",
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach"
+    ],
+    "correct": 1,
+    "fact": "To cztery koncerty skrzypcowe wydane w 1725 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Cztery_pory_roku_(Vivaldi)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0009",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował operę „Straszny dwór”?",
+    "answers": [
+      "Fryderyk Chopin",
+      "Ignacy Jan Paderewski",
+      "Stanisław Moniuszko",
+      "Karol Szymanowski"
+    ],
+    "correct": 2,
+    "fact": "Po prapremierze w 1865 roku carska cenzura zdjęła ją ze sceny.",
+    "source": "https://pl.wikipedia.org/wiki/Straszny_dw%C3%B3r",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0010",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Ile klawiszy ma zwykle fortepian?",
+    "answers": [
+      "88",
+      "100",
+      "64",
+      "76"
+    ],
+    "correct": 0,
+    "fact": "Białe klawisze odpowiadają dźwiękom gamy C-dur.",
+    "source": "https://pl.wikipedia.org/wiki/Fortepian",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0011",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Jaką piosenką ABBA wygrała Eurowizję w 1974 roku?",
+    "answers": [
+      "Waterloo",
+      "Mamma Mia",
+      "Fernando",
+      "Dancing Queen"
+    ],
+    "correct": 0,
+    "fact": "W 2005 roku widzowie uznali ją za najlepszą piosenkę w historii konkursu.",
+    "source": "https://pl.wikipedia.org/wiki/Konkurs_Piosenki_Eurowizji_1974",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0012",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Które miejsce zajęła Edyta Górniak w debiucie Polski na Eurowizji w 1994 roku?",
+    "answers": [
+      "Drugie",
+      "Piąte",
+      "Dziesiąte",
+      "Pierwsze"
+    ],
+    "correct": 0,
+    "fact": "Zaśpiewała „To nie ja!”, to do dziś najlepszy wynik Polski.",
+    "source": "https://pl.wikipedia.org/wiki/Polska_w_Konkursie_Piosenki_Eurowizji",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0013",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Jak często odbywa się Konkurs Chopinowski?",
+    "answers": [
+      "Co 5 lat",
+      "Co 4 lata",
+      "Co roku",
+      "Co 2 lata"
+    ],
+    "correct": 0,
+    "fact": "Pierwszy odbył się w 1927 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Mi%C4%99dzynarodowy_Konkurs_Pianistyczny_im._Fryderyka_Chopina",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0014",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto zaśpiewał „Dziwny jest ten świat”?",
+    "answers": [
+      "Seweryn Krajewski",
+      "Krzysztof Krawczyk",
+      "Marek Grechuta",
+      "Czesław Niemen"
+    ],
+    "correct": 3,
+    "fact": "Utwór z 1967 roku zajmuje 1. miejsce w Polskim Topie Wszech Czasów.",
+    "source": "https://pl.wikipedia.org/wiki/Dziwny_jest_ten_%C5%9Bwiat_(utw%C3%B3r_muzyczny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0015",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Który zespół nagrał przebój „Mniej niż zero”?",
+    "answers": [
+      "Perfect",
+      "Lady Pank",
+      "Republika",
+      "Kult"
+    ],
+    "correct": 1,
+    "fact": "Muzykę napisał Jan Borysewicz, tekst Andrzej Mogielnicki.",
+    "source": "https://pl.wikipedia.org/wiki/Mniej_ni%C5%BC_zero_(singel)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0016",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Który zespół nagrał „Bohemian Rhapsody”?",
+    "answers": [
+      "Queen",
+      "The Beatles",
+      "The Rolling Stones",
+      "Pink Floyd"
+    ],
+    "correct": 0,
+    "fact": "Singel ukazał się w 1975 roku na albumie „A Night at the Opera”.",
+    "source": "https://pl.wikipedia.org/wiki/A_Night_at_the_Opera_(album_Queen)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0017",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto nagrał album „Thriller” z 1982 roku?",
+    "answers": [
+      "Stevie Wonder",
+      "Michael Jackson",
+      "Lionel Richie",
+      "Prince"
+    ],
+    "correct": 1,
+    "fact": "To jeden z najlepiej sprzedających się albumów w historii.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_najlepiej_sprzedaj%C4%85cych_si%C4%99_album%C3%B3w_muzycznych",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0018",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodził Bob Marley?",
+    "answers": [
+      "Jamajka",
+      "Barbados",
+      "Trynidad",
+      "Kuba"
+    ],
+    "correct": 0,
+    "fact": "Zespół The Wailers założył w Kingston w 1963 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Bob_Marley_%26_The_Wailers",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0019",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto jest wokalistą zespołu U2?",
+    "answers": [
+      "Bono",
+      "Mick Jagger",
+      "The Edge",
+      "Sting"
+    ],
+    "correct": 0,
+    "fact": "Naprawdę nazywa się Paul David Hewson.",
+    "source": "https://pl.wikipedia.org/wiki/Paul_David_Hewson",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0020",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Z jakiego kraju pochodzi zespół AC/DC?",
+    "answers": [
+      "Australia",
+      "Wielka Brytania",
+      "Kanada",
+      "USA"
+    ],
+    "correct": 0,
+    "fact": "Gitarzysta Angus Young występuje w stroju ucznia.",
+    "source": "https://pl.wikipedia.org/w/index.php?title=Angus_Young&oldformat=true",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0021",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto był wokalistą zespołu Nirvana?",
+    "answers": [
+      "Chris Cornell",
+      "Eddie Vedder",
+      "Kurt Cobain",
+      "Dave Grohl"
+    ],
+    "correct": 2,
+    "fact": "Dave Grohl był perkusistą zespołu, a później założył Foo Fighters.",
+    "source": "https://pl.wikipedia.org/wiki/Dyskografia_Nirvany",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0022",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który zespół nagrał album „The Wall”?",
+    "answers": [
+      "Deep Purple",
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Genesis"
+    ],
+    "correct": 1,
+    "fact": "Na jego podstawie Alan Parker nakręcił film w 1982 roku.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Aciana_(film_1982)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0023",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto zaśpiewał piosenkę do filmu o Bondzie „Skyfall”?",
+    "answers": [
+      "Adele",
+      "Sam Smith",
+      "Duffy",
+      "Amy Winehouse"
+    ],
+    "correct": 0,
+    "fact": "Była to pierwsza piosenka z filmu o Bondzie nagrodzona Oscarem.",
+    "source": "https://pl.wikipedia.org/wiki/Skyfall_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0024",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto skomponował balet „Jezioro łabędzie”?",
+    "answers": [
+      "Igor Strawiński",
+      "Modest Musorgski",
+      "Piotr Czajkowski",
+      "Siergiej Prokofiew"
+    ],
+    "correct": 2,
+    "fact": "Księżniczkę Odettę czarnoksiężnik zamienił w łabędzia.",
+    "source": "https://pl.wikipedia.org/wiki/Jezioro_%C5%82ab%C4%99dzie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0025",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował „Bolero”?",
+    "answers": [
+      "Georges Bizet",
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Camille Saint-Saëns"
+    ],
+    "correct": 1,
+    "fact": "Utwór powstał w 1928 roku dla tancerki Idy Rubinstein.",
+    "source": "https://pl.wikipedia.org/wiki/Bolero_(balet)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0026",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Kto skomponował utwór „W grocie Króla Gór”?",
+    "answers": [
+      "Jean Sibelius",
+      "Antonín Dvořák",
+      "Edvard Grieg",
+      "Bedřich Smetana"
+    ],
+    "correct": 2,
+    "fact": "To muzyka do dramatu „Peer Gynt” Ibsena.",
+    "source": "https://pl.wikipedia.org/wiki/W_grocie_Kr%C3%B3la_G%C3%B3r",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0027",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował walc „Nad pięknym modrym Dunajem”?",
+    "answers": [
+      "Johann Strauss syn",
+      "Joseph Haydn",
+      "Franz Liszt",
+      "Franz Schubert"
+    ],
+    "correct": 0,
+    "fact": "Nazywano go „królem walca”.",
+    "source": "https://pl.wikipedia.org/wiki/Nad_pi%C4%99knym_modrym_Dunajem",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0028",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Kto napisał piosenkę „I Will Always Love You”, rozsławioną przez Whitney Houston?",
+    "answers": [
+      "Diane Warren",
+      "Whitney Houston",
+      "Dolly Parton",
+      "Mariah Carey"
+    ],
+    "correct": 2,
+    "fact": "Wersja Whitney Houston pochodzi z filmu „Bodyguard” z 1992 roku.",
+    "source": "https://pl.wikipedia.org/wiki/The_Bodyguard_(%C5%9Bcie%C5%BCka_d%C5%BAwi%C4%99kowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0029",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto śpiewa „My Heart Will Go On” z filmu „Titanic”?",
+    "answers": [
+      "Toni Braxton",
+      "Céline Dion",
+      "Whitney Houston",
+      "Mariah Carey"
+    ],
+    "correct": 1,
+    "fact": "Piosenka dostała Oscara, a James Horner nagrał ją bez wiedzy reżysera.",
+    "source": "https://pl.wikipedia.org/wiki/Titanic_(%C5%9Bcie%C5%BCka_d%C5%BAwi%C4%99kowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0030",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi Shakira?",
+    "answers": [
+      "Meksyk",
+      "Kolumbia",
+      "Argentyna",
+      "Hiszpania"
+    ],
+    "correct": 1,
+    "fact": "Jest ambasadorką dobrej woli UNICEF.",
+    "source": "https://pl.wikipedia.org/wiki/Kategoria:Kolumbijskie_wokalistki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0031",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który teledysk jako pierwszy przekroczył miliard wyświetleń na YouTube?",
+    "answers": [
+      "Gangnam Style",
+      "Shape of You",
+      "Baby",
+      "Despacito"
+    ],
+    "correct": 0,
+    "fact": "Stało się to 21 grudnia 2012 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Psy_(raper)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0032",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Z jakiego kraju pochodzi duet Daft Punk?",
+    "answers": [
+      "Szwecja",
+      "Francja",
+      "Belgia",
+      "Niemcy"
+    ],
+    "correct": 1,
+    "fact": "Ich przebój „Get Lucky” nagrali z Pharrellem Williamsem.",
+    "source": "https://pl.wikipedia.org/wiki/Tron:_Legacy_(%C5%9Bcie%C5%BCka_d%C5%BAwi%C4%99kowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0033",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakim zespole śpiewał Sting?",
+    "answers": [
+      "Simply Red",
+      "Genesis",
+      "Dire Straits",
+      "The Police"
+    ],
+    "correct": 3,
+    "fact": "„Every Breath You Take” był numerem 1 w Wielkiej Brytanii i USA.",
+    "source": "https://pl.wikipedia.org/wiki/Dyskografia_The_Police",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0034",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakim zespole zaczynał Ozzy Osbourne?",
+    "answers": [
+      "Iron Maiden",
+      "Black Sabbath",
+      "Judas Priest",
+      "Deep Purple"
+    ],
+    "correct": 1,
+    "fact": "Zespół uważa się za prekursora heavy metalu.",
+    "source": "https://pl.wikipedia.org/wiki/Heaven_and_Hell_(album_Black_Sabbath)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0035",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W którym roku odbył się słynny festiwal Woodstock?",
+    "answers": [
+      "1989",
+      "1969",
+      "1979",
+      "1959"
+    ],
+    "correct": 1,
+    "fact": "Wbrew nazwie odbył się w Bethel, ok. 100 km od miejscowości Woodstock.",
+    "source": "https://pl.wikipedia.org/wiki/Festiwal_w_Woodstock",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0036",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Na co zbierano pieniądze podczas koncertów Live Aid w 1985 roku?",
+    "answers": [
+      "Ochronę lasów deszczowych",
+      "Ofiary trzęsienia ziemi w Meksyku",
+      "Pomoc głodującym w Etiopii",
+      "Walkę z rakiem"
+    ],
+    "correct": 2,
+    "fact": "Koncerty odbyły się jednocześnie w Londynie i Filadelfii.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_koncert%C3%B3w_na_Stadionie_Wembley",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0037",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "W jakim mieście od 1963 roku odbywa się Krajowy Festiwal Piosenki Polskiej?",
+    "answers": [
+      "Sopot",
+      "Opole",
+      "Kołobrzeg",
+      "Jarocin"
+    ],
+    "correct": 1,
+    "fact": "Koncerty odbywają się w Amfiteatrze Tysiąclecia.",
+    "source": "https://pl.wikipedia.org/wiki/Krajowy_Festiwal_Piosenki_Polskiej_w_Opolu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0038",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który zespół nagrał piosenkę „Arahja”?",
+    "answers": [
+      "Lady Pank",
+      "Kult",
+      "T.Love",
+      "Dżem"
+    ],
+    "correct": 1,
+    "fact": "Tekst napisał Kazik Staszewski, piosenka pochodzi z 1988 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Arahja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0039",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Który polski kompozytor napisał muzykę do „Draculi” Francisa Forda Coppoli?",
+    "answers": [
+      "Zbigniew Preisner",
+      "Krzysztof Komeda",
+      "Jan A.P. Kaczmarek",
+      "Wojciech Kilar"
+    ],
+    "correct": 3,
+    "fact": "Za muzykę do „Pianisty” Polańskiego dostał Cezara.",
+    "source": "https://pl.wikipedia.org/wiki/Drakula_(film_1992)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0040",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Ile strun mają skrzypce?",
+    "answers": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "fact": "Struny są strojone w kwintach: g, d, a, e.",
+    "source": "https://pl.wikipedia.org/wiki/Skrzypce",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0041",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z ilu linii składa się pięciolinia?",
+    "answers": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correct": 1,
+    "fact": "Linie numeruje się od dołu do góry.",
+    "source": "https://pl.wikipedia.org/wiki/Pi%C4%99ciolinia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0042",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Na której linii pięciolinii zaczyna się klucz wiolinowy?",
+    "answers": [
+      "Na drugiej",
+      "Na pierwszej",
+      "Na trzeciej",
+      "Na czwartej"
+    ],
+    "correct": 0,
+    "fact": "Wyznacza położenie dźwięku g¹, dlatego nazywa się go też kluczem G.",
+    "source": "https://pl.wikipedia.org/wiki/Klucz_wiolinowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0043",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Co oznacza w muzyce tempo „allegro”?",
+    "answers": [
+      "Cicho",
+      "Bardzo wolno",
+      "Głośno",
+      "Szybko"
+    ],
+    "correct": 3,
+    "fact": "Bardzo wolne tempo to largo.",
+    "source": "https://pl.wikipedia.org/wiki/Allegro_(muzyka)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0044",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Z czego zrobione są sztabki ksylofonu?",
+    "answers": [
+      "Z kamienia",
+      "Z metalu",
+      "Z drewna",
+      "Ze szkła"
+    ],
+    "correct": 2,
+    "fact": "Podobny instrument z metalowymi płytkami to wibrafon.",
+    "source": "https://pl.wikipedia.org/wiki/Ksylofon",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0045",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi zespół Rammstein?",
+    "answers": [
+      "Austria",
+      "Szwecja",
+      "Niemcy",
+      "Norwegia"
+    ],
+    "correct": 2,
+    "fact": "Wokalistą od założenia w 1994 roku jest Till Lindemann.",
+    "source": "https://pl.wikipedia.org/wiki/Dyskografia_Rammsteina",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0046",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kogo nazywa się „królem rock and rolla”?",
+    "answers": [
+      "Johnny’ego Casha",
+      "Chucka Berry’ego",
+      "Elvisa Presleya",
+      "Little Richarda"
+    ],
+    "correct": 2,
+    "fact": "Mieszkał w posiadłości Graceland w Memphis.",
+    "source": "https://pl.wikipedia.org/wiki/Rock%27n%27roll",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0047",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "W jakim mieście jest Graceland, posiadłość Elvisa Presleya?",
+    "answers": [
+      "Nowy Orlean",
+      "Memphis",
+      "Las Vegas",
+      "Nashville"
+    ],
+    "correct": 1,
+    "fact": "To największa atrakcja turystyczna miasta.",
+    "source": "https://pl.wikipedia.org/wiki/Memphis",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0048",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Która piosenkarka zasłynęła piosenkami „La vie en rose” i „Non, je ne regrette rien”?",
+    "answers": [
+      "Patricia Kaas",
+      "Édith Piaf",
+      "Mireille Mathieu",
+      "Dalida"
+    ],
+    "correct": 1,
+    "fact": "W filmie o niej zagrała Marion Cotillard i dostała Oscara.",
+    "source": "https://pl.wikipedia.org/wiki/Niczego_nie_%C5%BCa%C5%82uj%C4%99_%E2%80%93_Edith_Piaf",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0049",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Na okładce którego albumu Beatlesi przechodzą przez pasy?",
+    "answers": [
+      "Revolver",
+      "Abbey Road",
+      "Let It Be",
+      "Help!"
+    ],
+    "correct": 1,
+    "fact": "Przejście w 2010 roku wpisano na listę zabytków.",
+    "source": "https://pl.wikipedia.org/wiki/Abbey_Road_w_Londynie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0050",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto zaśpiewał przebój „Małgośka”?",
+    "answers": [
+      "Urszula Sipińska",
+      "Irena Jarocka",
+      "Maryla Rodowicz",
+      "Anna Jantar"
+    ],
+    "correct": 2,
+    "fact": "Tekst napisała Agnieszka Osiecka, muzykę Katarzyna Gärtner.",
+    "source": "https://pl.wikipedia.org/wiki/Ma%C5%82go%C5%9Bka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0051",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Kto zaśpiewał pierwszą wersję „Jolka, Jolka pamiętasz” Budki Suflera?",
+    "answers": [
+      "Izabela Trojanowska",
+      "Krzysztof Cugowski",
+      "Felicjan Andrzejczak",
+      "Romuald Lipko"
+    ],
+    "correct": 2,
+    "fact": "Muzykę napisał Romuald Lipko, a tekst Marek Dutkiewicz.",
+    "source": "https://pl.wikipedia.org/wiki/Krzysztof_Cugowski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0052",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto śpiewał „Dni, których nie znamy”?",
+    "answers": [
+      "Wojciech Młynarski",
+      "Czesław Niemen",
+      "Marek Grechuta",
+      "Jacek Kaczmarski"
+    ],
+    "correct": 2,
+    "fact": "Piosenka pochodzi z albumu „Korowód” z 1971 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Korow%C3%B3d_(album)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0053",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Za muzykę do jakiego filmu Jan A.P. Kaczmarek dostał Oscara?",
+    "answers": [
+      "Lista Schindlera",
+      "Marzyciel",
+      "Pianista",
+      "Amadeusz"
+    ],
+    "correct": 1,
+    "fact": "Film wyreżyserował Marc Forster.",
+    "source": "https://pl.wikipedia.org/wiki/Jan_A.P._Kaczmarek",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0054",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Do jakiej grupy instrumentów zalicza się saksofon, choć ma metalowy korpus?",
+    "answers": [
+      "Dętych blaszanych",
+      "Strunowych",
+      "Perkusyjnych",
+      "Dętych drewnianych"
+    ],
+    "correct": 3,
+    "fact": "Decyduje drewniany stroik, jak w klarnecie. Wynalazł go Belg Adolphe Sax.",
+    "source": "https://pl.wikipedia.org/wiki/Saksofon",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0055",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który kompozytor pisał wielkie dzieła, będąc już całkowicie głuchy?",
+    "answers": [
+      "Fryderyk Chopin",
+      "Johann Sebastian Bach",
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "correct": 2,
+    "fact": "Na prapremierze IX symfonii w 1824 roku nie był już w stanie dyrygować.",
+    "source": "https://pl.wikipedia.org/wiki/IX_symfonia_Beethovena",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0056",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto jest wokalistą The Rolling Stones?",
+    "answers": [
+      "Mick Jagger",
+      "Keith Richards",
+      "Ron Wood",
+      "Charlie Watts"
+    ],
+    "correct": 0,
+    "fact": "Większość przebojów napisał w duecie z Keithem Richardsem.",
+    "source": "https://pl.wikipedia.org/wiki/Jumpin%E2%80%99_Jack_Flash_(singel)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0057",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który zespół nagrał „Sen o Victorii”?",
+    "answers": [
+      "Lady Pank",
+      "Perfect",
+      "Dżem",
+      "Budka Suflera"
+    ],
+    "correct": 2,
+    "fact": "Tekst napisał wokalista Ryszard Riedel.",
+    "source": "https://pl.wikipedia.org/wiki/Sen_o_Victorii",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0058",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakim mieście powstał zespół Republika?",
+    "answers": [
+      "Gdańsk",
+      "Kraków",
+      "Toruń",
+      "Wrocław"
+    ],
+    "correct": 2,
+    "fact": "Liderem był Grzegorz Ciechowski.",
+    "source": "https://pl.wikipedia.org/wiki/Republika_(zesp%C3%B3%C5%82_muzyczny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0059",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto zaśpiewał przebój „Tyle słońca w całym mieście”?",
+    "answers": [
+      "Irena Santor",
+      "Maryla Rodowicz",
+      "Halina Frąckowiak",
+      "Anna Jantar"
+    ],
+    "correct": 3,
+    "fact": "Piosenkę nagrała też jej córka, Natalia Kukulska.",
+    "source": "https://pl.wikipedia.org/wiki/Tyle_s%C5%82o%C5%84ca_w_ca%C5%82ym_mie%C5%9Bcie_(singel)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0060",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Który kompozytor napisał balet „Harnasie”?",
+    "answers": [
+      "Witold Lutosławski",
+      "Henryk Wieniawski",
+      "Karol Szymanowski",
+      "Stanisław Moniuszko"
+    ],
+    "correct": 2,
+    "fact": "Ukończył go w willi „Atma” w Zakopanem.",
+    "source": "https://pl.wikipedia.org/wiki/Muzeum_Karola_Szymanowskiego_w_willi_%E2%80%9EAtma%E2%80%9D_w_Zakopanem",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0061",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Kto skomponował kołysankę z filmu „Dziecko Rosemary”?",
+    "answers": [
+      "Krzysztof Komeda",
+      "Wojciech Kilar",
+      "Michał Lorenc",
+      "Zbigniew Preisner"
+    ],
+    "correct": 0,
+    "fact": "Był jazzmanem i stałym współpracownikiem Romana Polańskiego.",
+    "source": "https://pl.wikipedia.org/wiki/Ko%C5%82ysanka_Rosemary",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0062",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Którego kompozytora uważa się za „ojca” kwartetu smyczkowego?",
+    "answers": [
+      "Franz Schubert",
+      "Antonio Vivaldi",
+      "Joseph Haydn",
+      "Ludwig van Beethoven"
+    ],
+    "correct": 2,
+    "fact": "Napisał 76 kwartetów.",
+    "source": "https://pl.wikipedia.org/wiki/Kwartet_smyczkowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0063",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kogo nazywa się „królową popu”?",
+    "answers": [
+      "Céline Dion",
+      "Cher",
+      "Madonnę",
+      "Britney Spears"
+    ],
+    "correct": 2,
+    "fact": "Album „Like a Virgin” wydała w 1984 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Madonna_(piosenkarka)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0064",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Po śmierci której osoby Elton John nagrał nową wersję „Candle in the Wind”?",
+    "answers": [
+      "Księżnej Diany",
+      "Freddiego Mercury’ego",
+      "Johna Lennona",
+      "Marilyn Monroe"
+    ],
+    "correct": 0,
+    "fact": "Singel z 1997 roku sprzedał się w ponad 30 mln egzemplarzy.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_najlepiej_sprzedaj%C4%85cych_si%C4%99_singli",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0065",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakim zespole zaczynał karierę Krzysztof Krawczyk?",
+    "answers": [
+      "Niebiesko-Czarni",
+      "Skaldowie",
+      "Czerwone Gitary",
+      "Trubadurzy"
+    ],
+    "correct": 3,
+    "fact": "Był jednym z założycieli zespołu w 1963 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Trubadurzy_(zesp%C3%B3%C5%82_muzyczny)",
+    "verified": "2026-12-06"
+  }
+]
