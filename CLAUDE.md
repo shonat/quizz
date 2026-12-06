@@ -207,7 +207,7 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 
 1. **Szkielet** ✅: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quizz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
 2. **Podstawowa gra** ✅: runda „Rozgrzewka” i „Kto pierwszy”, odsłonięcie, ranking, host steruje z telefonu.
-3. **Pytania**: walidator (próbna paczka 20 pytań: `data/questions/probne.json`), pierwsze 600 pytań ze źródłami (paczkami po kategorii).
+3. **Pytania** ✅: walidator (próbna paczka 20 pytań: `data/questions/probne.json`), pierwsze 600 pytań ze źródłami (paczkami po kategorii).
 4. **Pozostałe rundy**: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki.
 5. **Panel /admin**: dodawanie i edycja pytań, import i eksport.
 6. **Szlif**: ponowne łączenie, tryb solo, podium z tytułami, testy z 8 telefonami (można symulować w kilku kartach przeglądarki).

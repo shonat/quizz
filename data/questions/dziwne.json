@@ -1,0 +1,290 @@
+[
+  {
+    "id": "dzi-0003",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Ile kręgów szyjnych ma żyrafa?",
+    "answers": [
+      "14",
+      "7, tyle samo co człowiek",
+      "25",
+      "Ponad 50"
+    ],
+    "correct": 1,
+    "fact": "Szyja żyrafy jest długa, bo każdy kręg mierzy ok. 28 cm, a nie dlatego, że ma ich więcej.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%BByrafa_siatkowana",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0004",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Kto u koników morskich nosi w sobie młode aż do „porodu”?",
+    "answers": [
+      "Samiec",
+      "Oboje na zmianę",
+      "Babcia konika",
+      "Samica"
+    ],
+    "correct": 0,
+    "fact": "Samica składa ikrę do torby lęgowej samca, a on po kilku tygodniach wypuszcza gotowe młode.",
+    "source": "https://pl.wikipedia.org/wiki/P%C5%82awikoniki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0005",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Skąd bierze się zielonkawy kolor futra leniwców?",
+    "answers": [
+      "Z pleśni z wilgotnych jaskiń",
+      "Z glonów rosnących w sierści",
+      "Z farbowania liści",
+      "Ze zjedzonej trawy"
+    ],
+    "correct": 1,
+    "fact": "Glony dają leniwcom kamuflaż wśród liści, a w futrze żyją też ćmy.",
+    "source": "https://pl.wikipedia.org/wiki/Li%C5%9Bcio%C5%BCery",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0006",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "W którym kraju wymyślono pizzę hawajską?",
+    "answers": [
+      "W Australii",
+      "W Kanadzie",
+      "We Włoszech",
+      "Na Hawajach"
+    ],
+    "correct": 1,
+    "fact": "Wymyślił ją w 1962 roku Sam Panopoulos, a nazwa pochodzi od marki ananasa w puszce.",
+    "source": "https://pl.wikipedia.org/wiki/Pizza_hawajska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0007",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Jakie zwierzę jest narodowym zwierzęciem Szkocji?",
+    "answers": [
+      "Jeleń",
+      "Potwór z Loch Ness",
+      "Jednorożec",
+      "Owca"
+    ],
+    "correct": 2,
+    "fact": "Szkockie jednorożce trzymają tarczę w herbie Szkocji, a jeden z nich jest też w herbie Wielkiej Brytanii.",
+    "source": "https://pl.wikipedia.org/wiki/Szkocja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0008",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Co jest dziwnego w rozmnażaniu dziobaka, choć jest ssakiem?",
+    "answers": [
+      "Młode wykluwają się z ziemi",
+      "Rodzi się z pąka",
+      "Składa jaja",
+      "Rozmnaża się przez podział"
+    ],
+    "correct": 2,
+    "fact": "Samce dziobaka mają też jadowite ostrogi na tylnych łapach.",
+    "source": "https://pl.wikipedia.org/wiki/Dziobak_australijski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0009",
+    "category": "dziwne",
+    "difficulty": 1,
+    "question": "Kiedy wieża Eiffla jest wyższa?",
+    "answers": [
+      "W mroźne dni",
+      "W nocy",
+      "Zawsze jest tak samo wysoka",
+      "W upalne dni"
+    ],
+    "correct": 3,
+    "fact": "Stal rozszerza się w cieple, a wysokość wieży zmienia się nawet o ok. 18 cm.",
+    "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Eiffla",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0010",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Co na Wenus trwa dłużej: obrót wokół własnej osi czy obieg wokół Słońca?",
+    "answers": [
+      "Trwają dokładnie tyle samo",
+      "Obrót wokół osi",
+      "Obieg wokół Słońca",
+      "Wenus w ogóle się nie obraca"
+    ],
+    "correct": 1,
+    "fact": "Obrót Wenus wokół osi trwa ok. 243 ziemskich dni, a obieg wokół Słońca ok. 225 dni. Do tego Słońce wschodzi tam na zachodzie.",
+    "source": "https://pl.wikipedia.org/wiki/Wenus_(planeta)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0011",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Do jakiego rzędu zwierząt należy panda wielka, która je prawie sam bambus?",
+    "answers": [
+      "Torbaczy",
+      "Gryzoni",
+      "Parzystokopytnych",
+      "Drapieżnych"
+    ],
+    "correct": 3,
+    "fact": "Panda ma układ pokarmowy drapieżnika, więc trawi mało bambusa i je nawet 16 godzin dziennie.",
+    "source": "https://pl.wikipedia.org/wiki/Panda_wielka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0012",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Jakie zwierzęta jako pierwsze przeżyły wystawienie na próżnię kosmiczną w 2007 roku?",
+    "answers": [
+      "Karaluchy",
+      "Mrówki",
+      "Niesporczaki",
+      "Złote rybki"
+    ],
+    "correct": 2,
+    "fact": "Po powrocie na Ziemię i podaniu wody część z nich ożyła już po 30 minutach.",
+    "source": "https://pl.wikipedia.org/wiki/Niesporczaki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0013",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Co poleciało w kosmos na pokładzie sondy New Horizons, która w 2015 roku minęła Plutona?",
+    "answers": [
+      "Pizza",
+      "Złota płyta z muzyką Chopina",
+      "Kot astronauta",
+      "Prochy odkrywcy Plutona"
+    ],
+    "correct": 3,
+    "fact": "Clyde Tombaugh odkrył Plutona w 1930 roku, a jego prochy wystartowały z sondą w 2006 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Kosmiczny_pogrzeb",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0014",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Czego nie ma hymn Hiszpanii?",
+    "answers": [
+      "Tytułu",
+      "Nut",
+      "Oficjalnego tekstu",
+      "Melodii"
+    ],
+    "correct": 2,
+    "fact": "„Marcha Real” jest jednym z nielicznych hymnów, które mają tylko melodię.",
+    "source": "https://pl.wikipedia.org/wiki/Hymn_Hiszpanii",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0015",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Kto pierwszy użył słowa „robot” w sztuce z 1921 roku?",
+    "answers": [
+      "Isaac Asimov",
+      "Jules Verne",
+      "Karel Čapek",
+      "Stanisław Lem"
+    ],
+    "correct": 2,
+    "fact": "Słowo pochodzi od czeskiego „robota”, czyli praca pańszczyźniana.",
+    "source": "https://pl.wikipedia.org/wiki/Robotyka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0016",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Jak brzmi łacińska nazwa podgatunku goryla nizinnego?",
+    "answers": [
+      "Homo gorillus",
+      "Gorilla gorilla gorilla",
+      "Gorilla bananus",
+      "Gorilla maximus"
+    ],
+    "correct": 1,
+    "fact": "Gatunek opisał w 1847 roku Thomas Savage, nazywając go najpierw Troglodytes gorilla.",
+    "source": "https://pl.wikipedia.org/wiki/Goryl_nizinny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0017",
+    "category": "dziwne",
+    "difficulty": 3,
+    "question": "Z kim w 1932 roku australijskie wojsko toczyło „wojnę”, której nie wygrało?",
+    "answers": [
+      "Z krokodylami",
+      "Z ptakami emu",
+      "Z kangurami",
+      "Z królikami"
+    ],
+    "correct": 1,
+    "fact": "Żołnierze z karabinami maszynowymi mieli chronić uprawy, ale akcję przerwano jako mało skuteczną.",
+    "source": "https://pl.wikipedia.org/wiki/Wojna_Emu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0018",
+    "category": "dziwne",
+    "difficulty": 3,
+    "question": "Które zwierzę, poza naczelnymi, ma linie papilarne jak ludzie?",
+    "answers": [
+      "Kangur",
+      "Pies",
+      "Kot",
+      "Koala"
+    ],
+    "correct": 3,
+    "fact": "U ludzi nie znaleziono nigdy dwóch osób z identycznym wzorem linii papilarnych.",
+    "source": "https://pl.wikipedia.org/wiki/Linie_papilarne",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0019",
+    "category": "dziwne",
+    "difficulty": 3,
+    "question": "Jakiego koloru jest wydzielina na skórze hipopotama, która chroni go przed słońcem?",
+    "answers": [
+      "Zielonego",
+      "Niebieskiego",
+      "Czerwono-pomarańczowego",
+      "Fioletowego"
+    ],
+    "correct": 2,
+    "fact": "Najpierw jest bezbarwna, potem czerwienieje, a na koniec brązowieje. Działa jak naturalny filtr słoneczny.",
+    "source": "https://pl.wikipedia.org/wiki/Hipopotam_nilowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0020",
+    "category": "dziwne",
+    "difficulty": 3,
+    "question": "Ile może ważyć jajo kiwi plamistego w stosunku do masy samicy?",
+    "answers": [
+      "Jedną setną",
+      "Tyle samo co samica",
+      "Nawet jedną czwartą",
+      "Dwa razy więcej niż samica"
+    ],
+    "correct": 2,
+    "fact": "Przed zniesieniem jaja samica przestaje jeść, bo jajo zajmuje jej tyle miejsca.",
+    "source": "https://pl.wikipedia.org/wiki/Kiwi_plamisty",
+    "verified": "2026-12-06"
+  }
+]
