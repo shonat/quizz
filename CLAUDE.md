@@ -84,16 +84,18 @@ Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej prz
 
 ## Rundy (styl Buzz)
 
-Gra składa się z kilku rund (domyślnie 5 rund po 5–6 pytań, ok. 20–25 minut):
+Zasady dla graczy są na stronie `/zasady` (`public/zasady.html`, link w lobby telefonu i adres na TV). **Każda zmiana zasad = zmiana tutaj, na `/zasady` i w opisie rundy (`desc` w `src/game.js`).**
 
-1. **Rozgrzewka**: wszyscy odpowiadają, poprawna odpowiedź daje stałe punkty.
-2. **Kto pierwszy, ten lepszy**: punkty zależą od szybkości (np. 1000 → 200).
-3. **Złodziej punktów**: najszybszy z poprawną odpowiedzią zabiera punkty wybranemu rywalowi (wybór na telefonie).
-4. **Gorący ziemniak (bomba)**: bomba tyka ukryty czas, poprawna odpowiedź przekazuje ją dalej, a gracz trzymający bombę przy wybuchu traci punkty.
-5. **Ryzyko**: przed pytaniem każdy obstawia 0–100% swoich punktów.
-6. **Finał na czas**: punkty topnieją z upływem czasu, kto pierwszy osiągnie 0, odpada (jak „Point Stealer / Final Countdown”).
+Kolejność rund (`ROUND_PLAN` w `src/game.js`). Przy 1 graczu (solo) pomijamy rundy oznaczone „2+”, więc są 4 rundy zamiast 6. Długość gry (`LENGTHS`): krótka 3, średnia 5, długa 7 pytań na rundę. Każda runda zaczyna się ekranem wstępu z opisem (5 s).
 
-Przy 1 graczu: tryb solo (rundy bez złodzieja i bomby, cel to rekord).
+1. **🔥 Rozgrzewka** (`warmup`): dobra odpowiedź = 500 pkt, czas 20 s.
+2. **⚡ Kto pierwszy, ten lepszy** (`fastest`): 1000 → 200 pkt liniowo od czasu odpowiedzi, czas 15 s.
+3. **🦹 Złodziej punktów** (`steal`, 2+): dobra = 250 pkt. Najszybszy z dobrą odpowiedzią wybiera na telefonie rywala z punktami > 0 i zabiera mu 500 pkt (najwyżej tyle, ile ma). 15 s na wybór, potem (albo po „Dalej” hosta) kradzież liderowi. Nikt nie trafił albo rywale mają 0 → bez kradzieży.
+4. **💣 Gorący ziemniak** (`bomb`, 2+): dobra = 250 pkt. Bomba na start u lidera (remis = losowo). Ukryty lont 15–40 s **łącznego czasu odpowiadania** (lektor i odsłonięcie się nie liczą; lont nie trafia do klientów). Trzymający odpowiada dobrze → bomba przechodzi do najgorszego: bez odpowiedzi (najpierw obecni) → źle (szybciej źle = gorzej) → najwolniejszy z dobrych; remis losowo. Koniec lontu kończy pytanie; najpierw podanie, potem wybuch u aktualnego trzymającego: −500 pkt (nie poniżej 0), nowa bomba u lidera (nie u ofiary). Na koniec rundy bomba zawsze wybucha u trzymającego.
+5. **🎲 Ryzyko** (`risk`): przed każdym pytaniem faza obstawiania (15 s, widać tylko kategorię): 0/25/50/75/100% punktów, brak wyboru = 0%, wszyscy obstawili lub „Dalej” hosta → pytanie. Dobrze: stawka + 100 pkt; źle lub bez odpowiedzi: −stawka. Czas 20 s.
+6. **⏱ Finał na czas** (`final`): start z co najmniej 500 pkt. Punkty topnieją w czasie odpowiadania, aż gracz odpowie. Tempo = średni wynik / (40% czasu finału), zaokrąglone do 10, min. 20 pkt/s; bonus za dobrą = 5 s topnienia. Wynik ≤ 0 → odpada (💀, nie odpowiada, nie blokuje odsłonięcia). Finał kończy się, gdy zostanie 1 gracz (solo: 0) albo skończą się pytania. Remis na 0: wyżej ten, kto odpadł później.
+
+Podium: tytuły „Najszybszy palec”, „Chodząca encyklopedia”, „Mistrz pudła”, „Król złodziei” (najwięcej ukradzionych), „Saper amator” (najwięcej wybuchów).
 
 ## Lektor (czytanie pytań)
 

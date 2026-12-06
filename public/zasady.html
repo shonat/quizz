@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zasady gry – TomGizz</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #13144a; }
+  body {
+    min-height: 100vh; background: #1a0b45; background: linear-gradient(160deg, #1a0b45 0%, #0b1d4d 100%);
+    color: #fff; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 18px; line-height: 1.5;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; }
+  .logo { font-size: 40px; font-weight: 800; letter-spacing: 3px; text-align: center; }
+  .logo span { color: #ffd600; }
+  h1 { font-size: 26px; text-align: center; margin: 4px 0 20px; color: #d8d5f0; font-weight: normal; }
+  h2 { font-size: 24px; margin: 30px 0 10px; color: #ffd600; }
+  .round { background: rgba(255,255,255,0.07); border-radius: 16px; padding: 14px 16px; margin: 12px 0; }
+  .round h3 { font-size: 22px; margin-bottom: 6px; }
+  .round .tag { font-size: 14px; color: #b8b5d6; font-weight: normal; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  p { margin: 8px 0; }
+  .muted { color: #b8b5d6; }
+  .colors span { display: inline-block; padding: 2px 10px; border-radius: 8px; font-weight: bold; margin: 2px; }
+  a { color: #ffd600; }
+  .back { display: block; text-align: center; margin-top: 30px; font-size: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">TOM<span>GIZZ</span></div>
+  <h1>📖 Zasady gry</h1>
+
+  <h2>Jak grać</h2>
+  <ul>
+    <li>Telewizor (albo iPad czy komputer) to <b>ekran gry</b>: pokazuje pytania, czas i wyniki.</li>
+    <li>Twój telefon to <b>przycisk</b>. Zeskanuj kod QR z ekranu albo wpisz 4-literowy kod pokoju, podaj imię i wybierz awatar.</li>
+    <li>Odpowiadasz 4 kolorowymi przyciskami, takimi jak na ekranie:
+      <span class="colors"><span style="background:#1e63c4">A</span><span style="background:#f07d00">B</span><span style="background:#2e9e44">C</span><span style="background:#f5c400;color:#241a00">D</span></span></li>
+    <li>Liczy się pierwsza odpowiedź, zmienić jej nie można.</li>
+    <li>Pierwszy gracz zostaje <b>hostem 👑</b>: wybiera kategorie i długość gry, startuje i przełącza dalej („Dalej”, „Pauza”, „Zakończ”).</li>
+    <li>Gra ma 1–8 graczy. Zgubiony zasięg albo odświeżona strona? Telefon sam wraca do gry, punkty zostają.</li>
+  </ul>
+
+  <h2>Rundy</h2>
+  <p class="muted">Przy kilku graczach jest 6 rund, przy jednym graczu 4 (bez złodzieja i bomby). Długość gry: krótka 3, średnia 5, długa 7 pytań na rundę.</p>
+
+  <div class="round">
+    <h3>🔥 1. Rozgrzewka</h3>
+    <p>Dobra odpowiedź to <b>500 pkt</b>. Na odpowiedź masz 20 s. Szybkość nie ma znaczenia.</p>
+  </div>
+
+  <div class="round">
+    <h3>⚡ 2. Kto pierwszy, ten lepszy</h3>
+    <p>Im szybciej dobrze odpowiesz, tym więcej punktów: od <b>1000</b> (od razu) do <b>200</b> (na ostatnią chwilę). Czas: 15 s.</p>
+  </div>
+
+  <div class="round">
+    <h3>🦹 3. Złodziej punktów <span class="tag">(tylko 2+ graczy)</span></h3>
+    <ul>
+      <li>Dobra odpowiedź to <b>250 pkt</b>.</li>
+      <li>Kto <b>najszybciej</b> odpowie dobrze, zostaje złodziejem i na telefonie wybiera rywala, któremu zabiera <b>500 pkt</b> (najwyżej tyle, ile rywal ma).</li>
+      <li>Złodziej ma 15 s na wybór. Potem albo gdy host kliknie „Dalej”, kradzież idzie automatycznie od lidera.</li>
+    </ul>
+  </div>
+
+  <div class="round">
+    <h3>💣 4. Gorący ziemniak <span class="tag">(tylko 2+ graczy)</span></h3>
+    <ul>
+      <li>Dobra odpowiedź to <b>250 pkt</b>. Na początku bombę dostaje lider.</li>
+      <li>Bomba ma <b>ukryty lont</b>: pali się tylko wtedy, gdy trwa odpowiadanie. Nikt nie wie, kiedy wybuchnie.</li>
+      <li>Kto ma bombę i odpowie <b>dobrze</b>, podaje ją dalej: temu, kto nie odpowiedział, potem temu, kto odpowiedział źle, a gdy wszyscy trafili, najwolniejszemu.</li>
+      <li><b>Wybuch</b> kończy pytanie, a trzymający bombę traci <b>500 pkt</b>. Nową bombę dostaje lider.</li>
+      <li>Na koniec rundy bomba zawsze wybucha u tego, kto ją trzyma.</li>
+    </ul>
+  </div>
+
+  <div class="round">
+    <h3>🎲 5. Ryzyko</h3>
+    <ul>
+      <li>Przed każdym pytaniem widać tylko <b>kategorię</b>. Każdy obstawia na telefonie <b>0, 25, 50, 75 albo 100%</b> swoich punktów (100% to „Va banque!”). Na decyzję jest 15 s, kto nie wybierze, ma 0%.</li>
+      <li>Dobrze: wygrywasz <b>stawkę + 100 pkt</b>. Źle albo bez odpowiedzi: <b>tracisz stawkę</b>.</li>
+    </ul>
+  </div>
+
+  <div class="round">
+    <h3>⏱ 6. Finał na czas</h3>
+    <ul>
+      <li>Każdy startuje ze swoimi punktami, a kto ma mniej niż <b>500</b>, dostaje 500.</li>
+      <li>W czasie pytania Twoje punkty <b>topnieją co sekundę</b>, aż odpowiesz. Tempo zależy od wyników graczy i pokazuje się na początku finału (np. 60 pkt/s).</li>
+      <li>Dobra odpowiedź dodaje <b>bonus</b> równy 5 sekundom topnienia. Szybka dobra odpowiedź się opłaca, wolna albo zła już nie.</li>
+      <li>Kto spadnie do <b>zera, odpada 💀</b>. Finał kończy się, gdy zostanie jeden gracz albo skończą się pytania.</li>
+    </ul>
+  </div>
+
+  <h2>Wynik i tytuły</h2>
+  <p>Wygrywa ten, kto ma najwięcej punktów po finale. Na podium są też tytuły, np. <b>Najszybszy palec</b>, <b>Chodząca encyklopedia</b>, <b>Mistrz pudła</b>, <b>Król złodziei</b>, <b>Saper amator</b>.</p>
+
+  <h2>Dodatki</h2>
+  <ul>
+    <li><b>Lektor 🔊</b>: gdy host go włączy, pytania są czytane na głos, a przyciski pojawiają się po przeczytaniu.</li>
+    <li><b>Gra zdalna 🌍</b>: kto gra spoza pokoju, widzi pytania i odpowiedzi na telefonie. Zaproszenie: „📤 Zaproś kogoś zdalnie” w lobby.</li>
+    <li>Wszystkie pytania mają sprawdzone źródło. Jedna z błędnych odpowiedzi bywa specjalnie absurdalna 😉</li>
+  </ul>
+
+  <a class="back" href="/">◀ Wróć do gry</a>
+</main>
+</body>
+</html>

@@ -45,6 +45,15 @@ const ROUND_TYPES = {
     limitMs: 20000,
     bet: true,
     score: (ok) => (ok ? 100 : 0)
+  },
+  final: {
+    name: 'Finał na czas',
+    desc: 'Punkty topnieją co sekundę, dopóki nie odpowiesz. Dobra odpowiedź dodaje punkty. Kto spadnie do zera, odpada!',
+    icon: '⏱',
+    limitMs: 15000,
+    melt: true,
+    minStart: 500,          // kto ma mniej, startuje z tylu punktami
+    score: () => 0          // liczone w meltReveal()
   }
 };
 const BET_STEPS = [0, 25, 50, 75, 100];
@@ -54,7 +63,7 @@ const LENGTHS = {
   normal: { name: 'Średnia', perRound: 5 },
   long: { name: 'Długa', perRound: 7 }
 };
-const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb', 'risk'];
+const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb', 'risk', 'final'];
 /** Rundy dla danej liczby graczy (solo bez rund „multi”). */
 function planFor(nPlayers) { return ROUND_PLAN.filter(t => !(nPlayers < 2 && ROUND_TYPES[t].multi)); }
 const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
@@ -142,6 +151,7 @@ class Game {
 
   startRound() {
     this.bomb = this.roundType.bombPenalty ? { holderId: this.bombStarter(), fuseMs: this.newFuse() } : null;
+    this.melt = this.roundType.melt ? this.startMelt() : null;
     this.phase = 'intro';
     this.qIdx = -1;
     this.phaseEndsAt = Date.now() + this.timing.introMs;
@@ -238,6 +248,7 @@ class Game {
     const player = this.room.findById(playerId);
     if (!player) return { error: 'Nie ma takiego gracza.' };
     if (this.current.answers[playerId]) return { error: 'Już odpowiedziałeś.' };
+    if (this.melt && (this.melt.out[playerId] || this.meltedScore(player) <= 0)) return { error: 'Odpadasz z finału.' };
     this.current.answers[playerId] = { choice, ms: Math.max(0, this.elapsed()) };
     this.onChange();
     if (this.everyoneAnswered()) this.setTimer(this.timing.allAnsweredDelayMs, () => this.reveal());
@@ -245,7 +256,7 @@ class Game {
   }
 
   everyoneAnswered() {
-    const active = this.room.players.filter(p => p.connected);
+    const active = this.room.players.filter(p => p.connected && !(this.melt && this.melt.out[p.id]));
     return active.length > 0 && active.every(p => this.current.answers[p.id]);
   }
 
@@ -270,7 +281,8 @@ class Game {
     const rt = this.roundType;
     const results = [];
     const prevLeader = this.leaderId;
-    this.room.players.forEach(p => {
+    if (this.melt) this.meltReveal(results);
+    else this.room.players.forEach(p => {
       p.prevScore = p.score;
       const a = c.answers[p.id];
       const stake = c.stakes && c.stakes[p.id] ? c.stakes[p.id].stake : 0;
@@ -299,6 +311,7 @@ class Game {
     if (rt.stealPoints) text = this.prepareSteal(results) || text;
     if (this.bomb) text = this.bombAfterQuestion(results) || text;
     if (c.stakes) text = this.riskComment(results) || text;
+    if (this.melt) text = this.meltComment(results) || text;
     this.setComment(text);
     this.onChange();
   }
@@ -321,6 +334,69 @@ class Game {
     else this.voice.request(text, true).then(r => {
       if (r && this.current === c && c.comment === text && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
     });
+  }
+
+  // ---------- finał na czas ----------
+  startMelt() {
+    const rt = this.roundType;
+    const ps = this.room.players;
+    ps.forEach(p => { if (p.score < rt.minStart) p.score = rt.minStart; });
+    const mean = ps.reduce((a, p) => a + p.score, 0) / Math.max(1, ps.length);
+    // tempo: gracz ze średnim wynikiem bez odpowiedzi topnieje do zera w ok. 40% czasu finału;
+    // bonus = 5 s topnienia, więc opłaca się tylko szybka dobra odpowiedź
+    const secs = this.round.questions.length * rt.limitMs / 1000 * 0.4;
+    const rate = Math.max(20, Math.round(mean / secs / 10) * 10);
+    return { rate, bonus: rate * 5, out: {}, outOrder: [] };
+  }
+
+  /** Wynik gracza w tej chwili pytania (topnieje, dopóki nie odpowie). */
+  meltedScore(p) {
+    const c = this.current;
+    const a = c && c.answers[p.id];
+    const ms = a ? a.ms : Math.min(this.elapsed(), c ? c.limitMs : 0);
+    return p.score - Math.round(ms * this.melt.rate / 1000);
+  }
+
+  meltReveal(results) {
+    const c = this.current;
+    const m = this.melt;
+    this.room.players.forEach(p => {
+      p.prevScore = p.score;
+      if (m.out[p.id]) return;
+      const a = c.answers[p.id];
+      const before = p.score;
+      const left = this.meltedScore(p);
+      const ok = !!a && a.choice === c.correct;
+      p.stats = p.stats || { correct: 0, answered: 0, fastestMs: null };
+      if (a) {
+        p.stats.answered++;
+        if (ok) {
+          p.stats.correct++;
+          if (p.stats.fastestMs === null || a.ms < p.stats.fastestMs) p.stats.fastestMs = a.ms;
+        }
+      }
+      if (left <= 0) {
+        p.score = 0;
+        m.out[p.id] = true;
+        m.outOrder.push(p.id);
+      } else p.score = left + (ok ? m.bonus : 0);
+      results.push({ playerId: p.id, choice: a ? a.choice : null, correct: ok, ms: a ? a.ms : null, points: p.score - before, out: !!m.out[p.id] });
+    });
+    const alive = this.room.players.filter(p => !m.out[p.id]);
+    c.finalOver = this.room.players.length > 1 ? alive.length <= 1 : alive.length === 0;
+  }
+
+  meltComment(results) {
+    const c = this.current;
+    const name = id => { const p = this.room.findById(id); return p ? p.name : ''; };
+    const out = results.filter(r => r.out);
+    if (c.finalOver && this.room.players.length > 1) {
+      const alive = this.room.players.filter(p => !this.melt.out[p.id]);
+      if (alive.length === 1) return pickLine(this.lines, 'final_winner', { name: alive[0].name }, this.rng);
+      return pickLine(this.lines, 'final_nobody', {}, this.rng);
+    }
+    if (out.length) return pickLine(this.lines, 'final_out', { name: out.map(r => name(r.playerId)).join(', ') }, this.rng);
+    return '';
   }
 
   // ---------- ryzyko ----------
@@ -530,7 +606,8 @@ class Game {
   }
 
   standings() {
-    return this.room.players.slice().sort((a, b) => b.score - a.score)
+    const order = this.melt ? this.melt.outOrder : [];
+    return this.room.players.slice().sort((a, b) => b.score - a.score || order.indexOf(b.id) - order.indexOf(a.id))
       .map(p => ({ id: p.id, name: p.name, score: p.score }));
   }
 
@@ -541,7 +618,7 @@ class Game {
     if (this.phase === 'reveal') {
       if (this.current.steal && this.current.steal.pending) { this.autoSteal(); return true; }
       if (this.bomb && this.qIdx + 1 >= this.round.questions.length) this.bomb = null;
-      if (this.qIdx + 1 < this.round.questions.length) this.nextQuestion();
+      if (this.qIdx + 1 < this.round.questions.length && !this.current.finalOver) this.nextQuestion();
       else { this.phase = 'ranking'; this.room.players.forEach(p => { p.prevScore = p.roundStartScore || 0; }); this.onChange(); }
       return true;
     }
@@ -595,6 +672,9 @@ class Game {
     const rt = this.roundType;
     s.round = { index: this.roundIdx, total: this.rounds.length, type: this.round.type, name: rt.name, desc: rt.desc, icon: rt.icon };
     s.questionNo = this.qIdx + 1;
+    if (this.melt && this.phase !== 'final') {
+      s.melt = { rate: this.melt.rate, bonus: this.melt.bonus, out: Object.keys(this.melt.out) };
+    }
     if (this.bomb && this.bomb.holderId && this.phase !== 'ranking' && this.phase !== 'final') s.bombHolderId = this.bomb.holderId;
     s.questionsInRound = this.round.questions.length;
     if (this.phase === 'intro') s.remainingMs = this.paused ? null : Math.max(0, this.phaseEndsAt - Date.now());

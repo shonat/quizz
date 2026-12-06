@@ -20,7 +20,7 @@ function setup(nPlayers, timing) {
   const changes = [];
   const game = new Game(room, {
     bank: bankOf(30, ['muzyka', 'sport', 'film']),
-    hostLines: { risk_allin_win: ['va banque {name}'], risk_allin_lose: ['pudło va banque {name} {points}'], bomb_pass: ['{name}→{target}'], bomb_boom: ['bum {name} {points}'], bomb_end: ['koniec {name}'], steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
+    hostLines: { final_out: ['{name} odpada'], final_winner: ['{name} wygrywa'], final_nobody: ['nikt'], risk_allin_win: ['va banque {name}'], risk_allin_lose: ['pudło va banque {name} {points}'], bomb_pass: ['{name}→{target}'], bomb_boom: ['bum {name} {points}'], bomb_end: ['koniec {name}'], steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
     timing: Object.assign({ introMs: 20, limitScale: 0.01, allAnsweredDelayMs: 5 }, timing || {}),
     onChange: () => changes.push(game.phase),
     rng: Math.random
@@ -54,7 +54,7 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   const { room, game } = setup(2);
   assert.ok(game.start({ length: 'short', categories: [] }).ok);
   assert.strictEqual(game.phase, 'intro');
-  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'steal', 'bomb', 'risk']);
+  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'steal', 'bomb', 'risk', 'final']);
   assert.strictEqual(game.rounds[0].questions.length, 3);
   await wait(40);
   assert.strictEqual(game.phase, 'question');
@@ -97,8 +97,8 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   game.next();
   assert.strictEqual(game.phase, 'ranking');
   assert.ok(!game.publicState().isLastRound);
-  // rundy 3–5 bez odpowiedzi
-  for (const type of ['steal', 'bomb', 'risk']) {
+  // rundy 3–6 bez odpowiedzi
+  for (const type of ['steal', 'bomb', 'risk', 'final']) {
     game.next(); assert.strictEqual(game.publicState().round.type, type);
     game.next();
     for (let i = 0; i < 3; i++) {
@@ -155,8 +155,8 @@ test('polska odmiana liczebników', () => {
 test('solo: bez rundy złodzieja', () => {
   const { game } = setup(1);
   game.start({ length: 'short' });
-  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'risk']);
-  assert.deepStrictEqual(require('../src/game').planFor(1), ['warmup', 'fastest', 'risk']);
+  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'risk', 'final']);
+  assert.deepStrictEqual(require('../src/game').planFor(1), ['warmup', 'fastest', 'risk', 'final']);
 });
 
 function toRound(game, type, len) {
@@ -341,4 +341,62 @@ test('ryzyko: brak odpowiedzi traci stawkę, wszyscy obstawili = start pytania',
   const r = game.current.results.filter(x => x.playerId === p0.id)[0];
   assert.strictEqual(r.choice, null);
   assert.strictEqual(r.points, -150);
+});
+
+test('finał: minimum 500 na start, topnienie do odpowiedzi, bonus za dobrą', async () => {
+  const { room, game } = setup(3);
+  const [p0, p1, p2] = room.players;
+  game.start({ length: 'short' });
+  p0.score = 3000; p1.score = 100; p2.score = 2000;
+  game.roundIdx = game.rounds.findIndex(r => r.type === 'final');
+  game.startRound();
+  assert.strictEqual(p1.score, 500, 'kto miał mniej, startuje z 500');
+  const m = game.melt;
+  assert.ok(m.rate >= 20 && m.bonus === m.rate * 5);
+  game.next();
+  // symulacja czasu: p0 odpowiada dobrze po 1 s, p2 źle po 2 s, p1 milczy do końca (limit)
+  const lim = game.current.limitMs;
+  game.current.answers[p0.id] = { choice: game.current.correct, ms: 1000 };
+  game.current.answers[p2.id] = { choice: (game.current.correct + 1) % 4, ms: 2000 };
+  game.current.startedAt = Date.now() - lim;
+  game.reveal();
+  assert.strictEqual(p0.score, 3000 - m.rate + m.bonus);
+  assert.strictEqual(p2.score, 2000 - 2 * m.rate);
+  const expectP1 = 500 - Math.round(lim * m.rate / 1000);
+  if (expectP1 <= 0) {
+    assert.strictEqual(p1.score, 0);
+    assert.ok(game.publicState().melt.out.indexOf(p1.id) >= 0);
+  } else assert.strictEqual(p1.score, expectP1);
+});
+
+test('finał: kto spadnie do zera, odpada; ostatni gracz kończy finał', () => {
+  const { room, game } = setup(3);
+  const [p0, p1, p2] = room.players;
+  game.start({ length: 'long' });
+  game.roundIdx = game.rounds.findIndex(r => r.type === 'final');
+  game.startRound();
+  game.next();
+  p0.score = 5000; p1.score = 1; p2.score = 1;
+  game.current.startedAt = Date.now() - 2000;
+  game.reveal();
+  assert.ok(game.melt.out[p1.id] && game.melt.out[p2.id]);
+  assert.strictEqual(game.current.finalOver, true);
+  assert.strictEqual(game.current.comment, 'P0 wygrywa');
+  game.next();
+  assert.strictEqual(game.phase, 'ranking', 'finał kończy się przed końcem pytań');
+});
+
+test('finał: odpadnięty nie może odpowiadać i nie blokuje odsłonięcia', async () => {
+  const { room, game } = setup(3);
+  const [p0, p1, p2] = room.players;
+  game.start({ length: 'long' });
+  game.roundIdx = game.rounds.findIndex(r => r.type === 'final');
+  game.startRound();
+  game.next();
+  game.melt.out[p2.id] = true;
+  assert.ok(game.answer(p2.id, 0).error);
+  game.answer(p0.id, 0);
+  game.answer(p1.id, 0);
+  await wait(30);
+  assert.strictEqual(game.phase, 'reveal');
 });

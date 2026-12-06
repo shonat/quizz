@@ -23,6 +23,7 @@
       store(TV_KEY, res.tvToken);
       $('code').textContent = res.code;
       $('addr').textContent = res.host;
+      $('rules-addr').textContent = res.host + '/zasady';
       $('qr').innerHTML = res.qr;
       cats = res.categories || [];
       voiceAvailable = !!res.voiceAvailable;
@@ -147,7 +148,7 @@
     $('intro-icon').textContent = g.round.icon;
     $('intro-no').textContent = 'Runda ' + (g.round.index + 1) + ' z ' + g.round.total;
     $('intro-name').textContent = g.round.name;
-    $('intro-desc').textContent = g.round.desc;
+    $('intro-desc').textContent = g.round.desc + (g.melt ? ' Topnienie: ' + fmt(g.melt.rate) + ' pkt na sekundę, dobra odpowiedź: +' + fmt(g.melt.bonus) + ' pkt.' : '');
     show('intro');
   }
 
@@ -295,14 +296,40 @@
         var bm = q.bomb && q.bomb.exploded && q.bomb.victimId === p.id ? q.bomb : null;
         if (bm) extra -= bm.amount;
         if (extra < 0) mark = '<div class="pts bad">' + (bm ? '💥' : '🦹') + ' −' + fmt(-extra) + '</div>';
+        else if (r && r.out) mark = '<div class="pts bad">💀 odpada</div>';
+        else if (r && g.melt) mark = '<div class="pts ' + (r.points >= 0 ? 'good' : 'bad') + '">' + (r.points >= 0 ? '+' + fmt(r.points) : '−' + fmt(-r.points)) + '</div>';
         else if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points + extra) : r.points < 0 ? '−' + fmt(-r.points) : '✗') + '</div>';
       } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
       if (g.bombHolderId === p.id) mark += '<div class="bomb">💣</div>';
-      html += '<li class="chip' + (p.connected ? '' : ' offline') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
-        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) +
+      var isOut = g.melt && g.melt.out.indexOf(p.id) >= 0;
+      if (isOut && !(reveal && res[p.id] && res[p.id].out)) mark = '<div class="skull">💀</div>';
+      var melting = g.melt && !reveal && !isOut && !q.reading && q.answered.indexOf(p.id) < 0;
+      html += '<li class="chip' + (p.connected ? '' : ' offline') + (isOut ? ' out' : '') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
+        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc"' +
+        (melting ? ' data-melt="' + p.score + '"' : '') + '>' + fmt(p.score) +
         (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + q.stakes[p.id].pct + '%</span>' : '') + '</div></li>';
     }
     $('strip').innerHTML = html;
+    meltTick(g);
+  }
+
+  // Finał: punkty topnieją na żywo (serwer liczy dokładnie przy odsłonięciu)
+  var meltTimer = null;
+  function meltTick(g) {
+    clearInterval(meltTimer);
+    var q = g.question;
+    if (!g.melt || g.phase !== 'question' || g.paused || q.reading) return;
+    var startElapsed = q.limitMs - q.remainingMs, t0 = Date.now(), rate = g.melt.rate;
+    function upd() {
+      var els = $('strip').querySelectorAll('[data-melt]');
+      var ms = Math.min(q.limitMs, startElapsed + Date.now() - t0);
+      for (var i = 0; i < els.length; i++) {
+        var v = Math.max(0, parseInt(els[i].getAttribute('data-melt'), 10) - Math.round(ms * rate / 1000));
+        els[i].textContent = v ? fmt(v) : '💀 0';
+      }
+    }
+    upd();
+    meltTimer = setInterval(upd, 200);
   }
 
   // ----- ranking -----

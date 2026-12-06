@@ -319,7 +319,8 @@
     var extra = '';
 
     if (g.phase === 'intro') {
-      setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc);
+      setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc +
+        (g.melt ? ' Topnienie: ' + fmt(g.melt.rate) + ' pkt/s, dobra odpowiedź: +' + fmt(g.melt.bonus) + ' pkt.' : ''));
     } else if (g.phase === 'bet') {
       var bt = g.bet;
       var mine = bt.done.indexOf(me.playerId) >= 0;
@@ -337,7 +338,10 @@
     } else if (g.phase === 'question') {
       var q = g.question;
       var done = q.answered.indexOf(me.playerId) >= 0;
-      if (q.reading) {
+      var iAmOut = g.melt && g.melt.out.indexOf(me.playerId) >= 0;
+      if (iAmOut) {
+        setMsg('💀', 'Odpadasz z finału', 'Kibicuj reszcie! ' + look);
+      } else if (q.reading) {
         setMsg('🔊', remote ? 'Lektor czyta…' : 'Słuchaj pytania…', look + 'Przyciski pojawią się po przeczytaniu.');
         if (remote) playSound('q' + q.id, q.readUrl);
       } else if (!done) {
@@ -353,7 +357,10 @@
       (g.question.results || []).forEach(function (x) { if (x.playerId === me.playerId) r = x; });
       var place = placeOf(s, me.playerId) + '. miejsce z ' + s.players.length;
       var minus = r && r.points < 0 ? ' −' + fmt(-r.points) : '';
-      if (!r || r.choice === null) setMsg('⌛', 'Brak odpowiedzi' + minus, 'Czas minął. ' + place);
+      if (r && r.out) setMsg('💀', 'Odpadasz z finału!', 'Twoje punkty się roztopiły. ' + place);
+      else if (g.melt && g.melt.out.indexOf(me.playerId) >= 0) setMsg('💀', 'Poza finałem', place);
+      else if (r && g.melt) setMsg(r.correct ? '✅' : r.choice === null ? '⌛' : '❌', (r.correct ? 'Dobrze! ' : r.choice === null ? 'Brak odpowiedzi ' : 'Źle! ') + (r.points >= 0 ? '+' : '−') + fmt(Math.abs(r.points)), place);
+      else if (!r || r.choice === null) setMsg('⌛', 'Brak odpowiedzi' + minus, 'Czas minął. ' + place);
       else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
       else setMsg('❌', 'Źle!' + minus, 'Poprawna: ' + answerLabel(g.question, g.question.correct) + '. ' + place);
       if (remote) {

@@ -63,6 +63,7 @@ function createApp(opts) {
   const pub = path.join(__dirname, '..', 'public');
   app.get(['/', '/join'], (req, res) => res.sendFile(path.join(pub, 'index.html')));
   app.get(['/tv', '/ekran'], (req, res) => res.sendFile(path.join(pub, 'tv.html')));
+  app.get(['/zasady', '/rules'], (req, res) => res.sendFile(path.join(pub, 'zasady.html')));
   // /health: stan dla autowdrażania (nie restartujemy, gdy ktoś gra)
   app.get('/api/categories', (req, res) => res.json(bank.categories()));
   app.get('/health', (req, res) => {

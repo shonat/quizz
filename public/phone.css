@@ -176,3 +176,5 @@ input:focus { border-color: #ffd600; }
 .g-bets { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
 .g-betbtn { background: #6a1b9a; font-size: 20px; padding: 11px; }
 .g-betbtn[data-bet="100"] { background: #c62828; }
+.rules-link { display: block; text-align: center; text-decoration: none; margin-top: 24px; }
+.rules-link + .btn-ghost { margin-top: 12px; }

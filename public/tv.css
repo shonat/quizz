@@ -202,3 +202,6 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .bet-cat { font-size: 56px; color: #ffd600; margin-top: 24px; }
 .bet-sub { font-size: 36px; font-weight: normal; color: #d8d5f0; margin-top: 18px; }
 .chip .stake { color: #ffd600; font-weight: bold; }
+
+.chip.out { opacity: 0.45; }
+.chip .skull { position: absolute; top: -26px; left: 0; right: 0; font-size: 44px; }

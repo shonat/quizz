@@ -87,5 +87,18 @@
     "Va banque… i pudło. {name} traci {points} punktów.",
     "Wszystko na jedną kartę. Karta nie zagrała, {name}.",
     "{name} ryzykuje wszystko i… zostaje z niczym. Auć."
+  ],
+  "final_out": [
+    "Koniec gry dla: {name}. Punkty się roztopiły!",
+    "{name} odpada z finału. Zostaje dym i wspomnienia.",
+    "Zero na liczniku. Do widzenia, {name}!"
+  ],
+  "final_winner": [
+    "Został tylko jeden gracz! {name} wygrywa finał!",
+    "Ostatni na placu boju: {name}. Brawo!",
+    "Topnienie nie dało rady. {name} na tronie!"
+  ],
+  "final_nobody": [
+    "Wszyscy odpadli naraz! Takiego finału jeszcze nie było."
   ]
 }
