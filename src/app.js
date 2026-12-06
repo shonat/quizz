@@ -49,7 +49,7 @@ function createApp(opts) {
   app.get(['/', '/join'], (req, res) => res.sendFile(path.join(pub, 'index.html')));
   app.get(['/tv', '/ekran'], (req, res) => res.sendFile(path.join(pub, 'tv.html')));
   app.get('/health', (req, res) => res.json({ ok: true, rooms: rooms.rooms.size }));
-  app.use(express.static(pub, { maxAge: '1h', index: false }));
+  app.use(express.static(pub, { maxAge: 0, index: false }));
 
   const server = http.createServer(app);
   const io = new Server(server, { pingInterval: 10000, pingTimeout: 8000 });

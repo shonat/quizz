@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#1a0b45">
 <title>TomGizz</title>
+<script src="/diag.js"></script>
 <link rel="stylesheet" href="/phone.css">
 </head>
 <body>
 <div id="offline" class="offline hidden">Brak połączenia, łączę ponownie…</div>
 
 <section id="s-loading" class="screen">
-  <div class="center"><div class="logo">TOM<span>GIZZ</span></div><p class="muted">Łączenie…</p></div>
+  <div class="center"><div class="logo">TOM<span>GIZZ</span></div><p class="muted">Łączenie…</p><p class="muted device"><a href="/?wybor=1" class="link">Nie działa? Zmień wybór</a></p></div>
 </section>
 
 <section id="s-choose" class="screen hidden">
@@ -66,6 +67,7 @@
 </section>
 
 <script src="/socket.io/socket.io.js"></script>
+<script>if (!window.io) Diag.show("Socket.IO", "nie wczytano /socket.io/socket.io.js");</script>
 <script src="/phone.js"></script>
 </body>
 </html>

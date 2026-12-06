@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var TV_KEY = 'quiz.tvToken';
-  var socket = io({ transports: ['websocket', 'polling'] });
+  var socket = io({ autoConnect: false });
   var $ = function (id) { return document.getElementById(id); };
   var state = null;
   try { localStorage.setItem('quiz.role', 'screen'); } catch (e) {}
@@ -60,7 +60,7 @@
   }
   window.addEventListener('resize', fit);
   window.addEventListener('orientationchange', function () { setTimeout(fit, 300); });
-  fit();
+  try { fit(); } catch (e) { Diag.show('Ekran', e.message); }
 
   // ---------- pełny ekran i brak wygaszania (iPad, komputer) ----------
   var root = document.documentElement;
@@ -73,21 +73,39 @@
   });
   document.addEventListener('fullscreenchange', updateFsBtn);
   document.addEventListener('webkitfullscreenchange', updateFsBtn);
-  updateFsBtn();
+  try { updateFsBtn(); } catch (e) {}
 
   var wakeLock = null;
   function keepAwake() {
     if (!navigator.wakeLock || wakeLock) return;
-    navigator.wakeLock.request('screen').then(function (l) {
-      wakeLock = l;
-      l.addEventListener('release', function () { wakeLock = null; });
-    }).catch(function () {});
+    try {
+      navigator.wakeLock.request('screen').then(function (l) {
+        wakeLock = l;
+        l.addEventListener('release', function () { wakeLock = null; });
+      }).catch(function () {});
+    } catch (e) {}
   }
   document.addEventListener('visibilitychange', function () { if (!document.hidden) keepAwake(); });
   document.addEventListener('click', keepAwake);
   keepAwake();
 
+
+  // Połączenie: najpierw HTTP (long-polling), potem przejście na WebSocket – działa nawet gdy WS jest blokowany.
+  var connTimer = null;
+  function watchConnecting() {
+    clearTimeout(connTimer);
+    connTimer = setTimeout(function () {
+      if (!socket.connected) Diag.show('Połączenie', 'nadal łączę z ' + location.host + '…');
+    }, 6000);
+  }
+  socket.on('connect_error', function (err) {
+    Diag.show('Połączenie', 'błąd: ' + (err && err.message ? err.message : err) + (err && err.description ? ' / ' + err.description : ''));
+  });
+  socket.on('connect', function () { clearTimeout(connTimer); Diag.clear('Połączenie'); });
+  socket.io.on('reconnect_attempt', watchConnecting);
   socket.on('connect', function () { $('offline').classList.add('hidden'); hello(); });
   socket.on('disconnect', function () { $('offline').classList.remove('hidden'); });
   socket.on('room:state', render);
+  watchConnecting();
+  socket.connect();
 })();

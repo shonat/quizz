@@ -7,7 +7,7 @@
   var KEY_ROLE = 'quiz.role';         // 'player' | 'screen' – co robi to urządzenie
 
   var $ = function (id) { return document.getElementById(id); };
-  var socket = io({ transports: ['websocket', 'polling'], autoConnect: false });
+  var socket = io({ autoConnect: false });
   var me = { playerId: null, code: null };
   var choice = { emoji: null, color: null };
   var opts = { emojis: [], colors: [] };
@@ -168,13 +168,27 @@
     });
   }
 
+
+  // Połączenie: najpierw HTTP (long-polling), potem przejście na WebSocket – działa nawet gdy WS jest blokowany.
+  var connTimer = null;
+  function watchConnecting() {
+    clearTimeout(connTimer);
+    connTimer = setTimeout(function () {
+      if (!socket.connected) Diag.show('Połączenie', 'nadal łączę z ' + location.host + '…');
+    }, 6000);
+  }
+  socket.on('connect_error', function (err) {
+    Diag.show('Połączenie', 'błąd: ' + (err && err.message ? err.message : err) + (err && err.description ? ' / ' + err.description : ''));
+  });
+  socket.on('connect', function () { clearTimeout(connTimer); Diag.clear('Połączenie'); });
+  socket.io.on('reconnect_attempt', watchConnecting);
   socket.on('connect', function () { $('offline').classList.add('hidden'); hello(); });
   socket.on('disconnect', function () { $('offline').classList.remove('hidden'); });
   socket.on('room:state', renderState);
 
   // Model telefonu (Chrome na Androidzie podaje go przez Client Hints), potem łączymy.
   function boot() {
-    function start() { socket.connect(); }
+    function start() { watchConnecting(); socket.connect(); }
     if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
       var done = false;
       var t = setTimeout(function () { if (!done) { done = true; start(); } }, 800);
