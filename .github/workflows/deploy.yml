@@ -50,8 +50,16 @@ jobs:
             printf '%s\n' "$DEPLOY_KNOWN_HOSTS" | tr -d '\r' \
               | grep -oE '(ssh-[a-z0-9-]+|ecdsa-sha2-[a-z0-9-]+) [A-Za-z0-9+/=]+' \
               | sed "s|^|$H |" > ~/.ssh/known_hosts
-            echo "Znane klucze serwera: $(wc -l < ~/.ssh/known_hosts)"
-            HOSTCHECK=yes
+            N=$(wc -l < ~/.ssh/known_hosts)
+            echo "Znane klucze serwera: $N"
+            if [ "$N" -gt 0 ]; then
+              HOSTCHECK=yes
+            else
+              # Pokaż tylko „kształt” sekretu (litery→a, cyfry→9), żeby dało się zgadnąć format.
+              echo "Kształt sekretu: $(printf '%s' "$DEPLOY_KNOWN_HOSTS" | head -c 120 | tr 'A-Za-z' 'a' | tr '0-9' '9')"
+              echo "::warning::DEPLOY_KNOWN_HOSTS nie zawiera klucza w formacie 'ssh-ed25519 AAAA…' – serwer nie jest weryfikowany"
+              HOSTCHECK=accept-new
+            fi
           else
             echo "::warning::Brak sekretu DEPLOY_KNOWN_HOSTS – serwer nie jest weryfikowany"
             HOSTCHECK=accept-new
