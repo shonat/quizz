@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pierwsza instalacja Quiz TV na serwerze. Uruchom z katalogu repo: bash deploy/install.sh
+# Pierwsza instalacja TomGizz na serwerze. Uruchom z katalogu repo: bash deploy/install.sh
 # Dotyka tylko: usługi quiz.service i pliku nginx "quiz". Innych aplikacji nie zmienia.
 set -euo pipefail
 cd "$(dirname "$0")/.."

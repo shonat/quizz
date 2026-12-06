@@ -1,5 +1,5 @@
 [Unit]
-Description=Quiz TV (Node, port 3100)
+Description=TomGizz (Node, port 3100)
 After=network.target
 
 [Service]

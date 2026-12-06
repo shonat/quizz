@@ -1,6 +1,6 @@
-# Quiz TV
+# TomGizz
 
-Gra imprezowa w stylu Buzz!: pytania na telewizorze, telefony jako przyciski.
+**TomGizz** – gra imprezowa w stylu Buzz!: pytania na telewizorze, telefony jako przyciski.
 Specyfikacja i plan prac: [CLAUDE.md](CLAUDE.md).
 
 - TV: `https://quiz.tomg.com.pl/tv`

@@ -1,6 +1,8 @@
-# Quiz TV – gra imprezowa w stylu Buzz!
+# TomGizz – gra imprezowa w stylu Buzz!
 
 Ten plik to specyfikacja projektu dla Claude Code. Czytaj go na początku każdej sesji.
+
+Nazwa aplikacji: **TomGizz** (logo: „TOM” białe + „GIZZ” żółte). Adres i usługa zostają: `quiz.tomg.com.pl`, `quiz.service`.
 
 ## Cel
 
