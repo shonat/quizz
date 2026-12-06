@@ -1,0 +1,578 @@
+[
+  {
+    "id": "spo-0003",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W jakim klubie Robert Lewandowski grał przed przejściem do Lecha Poznań?",
+    "answers": [
+      "Legia Warszawa",
+      "Górnik Zabrze",
+      "Wisła Kraków",
+      "Znicz Pruszków"
+    ],
+    "correct": 3,
+    "fact": "W 2008 roku był z Zniczem królem strzelców pierwszej ligi.",
+    "source": "https://pl.wikipedia.org/wiki/Kr%C3%B3l_strzelc%C3%B3w_w_pi%C5%82ce_no%C5%BCnej",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0004",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Z którym klubem Robert Lewandowski wygrał Ligę Mistrzów w 2020 roku?",
+    "answers": [
+      "Bayern Monachium",
+      "FC Barcelona",
+      "Real Madryt",
+      "Borussia Dortmund"
+    ],
+    "correct": 0,
+    "fact": "Siedem lat wcześniej przegrał finał LM z Borussią właśnie z Bayernem.",
+    "source": "https://pl.wikipedia.org/wiki/Polscy_pi%C5%82karze-zdobywcy_Pucharu_Europy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0005",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile razy Adam Małysz zdobył Kryształową Kulę za Puchar Świata?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correct": 1,
+    "fact": "Wygrał sezony 2000/01, 2001/02, 2002/03 i 2006/07.",
+    "source": "https://pl.wikipedia.org/wiki/Skoki_narciarskie_w_Polsce",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0006",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Ile indywidualnych złotych medali mistrzostw świata zdobył Adam Małysz?",
+    "answers": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct": 2,
+    "fact": "Dwa z nich wywalczył w 2003 roku w Val di Fiemme.",
+    "source": "https://pl.wikipedia.org/wiki/Medali%C5%9Bci_mistrzostw_%C5%9Bwiata_w_narciarstwie_klasycznym_w_skokach_narciarskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0007",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "W jakiej dyscyplinie Robert Korzeniowski zdobył cztery złote medale olimpijskie?",
+    "answers": [
+      "W chodzie sportowym",
+      "W rzucie młotem",
+      "W biegu na 10 000 m",
+      "W maratonie"
+    ],
+    "correct": 0,
+    "fact": "Wygrywał w Atlancie, Sydney (dwukrotnie) i Atenach.",
+    "source": "https://pl.wikipedia.org/wiki/Polscy_medali%C5%9Bci_letnich_igrzysk_olimpijskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0008",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Ile medali olimpijskich zdobyła Irena Szewińska?",
+    "answers": [
+      "9",
+      "5",
+      "4",
+      "7"
+    ],
+    "correct": 3,
+    "fact": "Trzy złote, dwa srebrne i dwa brązowe, na czterech igrzyskach.",
+    "source": "https://pl.wikipedia.org/wiki/Polscy_medali%C5%9Bci_letnich_igrzysk_olimpijskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0009",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który Polak został królem strzelców mistrzostw świata w piłce nożnej w 1974 roku?",
+    "answers": [
+      "Zbigniew Boniek",
+      "Andrzej Szarmach",
+      "Kazimierz Deyna",
+      "Grzegorz Lato"
+    ],
+    "correct": 3,
+    "fact": "Strzelił 7 goli, a Polska zajęła trzecie miejsce.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_w_Pi%C5%82ce_No%C5%BCnej_1974",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0010",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Kogo pokonała Polska w meczu o trzecie miejsce mundialu w 1974 roku?",
+    "answers": [
+      "Holandię",
+      "Włochy",
+      "Argentynę",
+      "Brazylię"
+    ],
+    "correct": 3,
+    "fact": "Jedynego gola strzelił Grzegorz Lato.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_w_Pi%C5%82ce_No%C5%BCnej_1974",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0011",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Który turniej wielkoszlemowy Iga Świątek wygrała jako pierwszy?",
+    "answers": [
+      "US Open",
+      "French Open",
+      "Wimbledon",
+      "Australian Open"
+    ],
+    "correct": 1,
+    "fact": "W finale w 2020 roku pokonała Sofię Kenin 6:4, 6:1.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzynie_wielkoszlemowych_turniej%C3%B3w_singlowych",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0012",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W jakiej dyscyplinie Kamil Stoch zdobył trzy złote medale olimpijskie?",
+    "answers": [
+      "W biathlonie",
+      "W łyżwiarstwie szybkim",
+      "W biegach narciarskich",
+      "W skokach narciarskich"
+    ],
+    "correct": 3,
+    "fact": "Dwa złota zdobył w Soczi w 2014 roku, a trzecie w Pjongczangu w 2018.",
+    "source": "https://pl.wikipedia.org/wiki/Polscy_medali%C5%9Bci_zimowych_igrzysk_olimpijskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0013",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Na jakim dystansie Justyna Kowalczyk wywalczyła złoto olimpijskie w Vancouver w 2010 roku?",
+    "answers": [
+      "50 km",
+      "10 km",
+      "15 km",
+      "30 km"
+    ],
+    "correct": 3,
+    "fact": "Wyprzedziła Marit Bjørgen o 0,3 sekundy.",
+    "source": "https://pl.wikipedia.org/wiki/Biegi_narciarskie_na_Zimowych_Igrzyskach_Olimpijskich_2010_%E2%80%93_bieg_na_30_km_kobiet_ze_startu_wsp%C3%B3lnego",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0014",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W którym roku polscy siatkarze po raz pierwszy zostali mistrzami świata?",
+    "answers": [
+      "1974",
+      "2014",
+      "1976",
+      "1982"
+    ],
+    "correct": 0,
+    "fact": "Drużynę prowadził trener Hubert Wagner.",
+    "source": "https://pl.wikipedia.org/wiki/Reprezentacja_Polski_w_pi%C5%82ce_siatkowej_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0015",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Z kim Polska zremisowała 1:1 w meczu otwarcia Euro 2012 w Warszawie?",
+    "answers": [
+      "Z Grecją",
+      "Z Ukrainą",
+      "Z Czechami",
+      "Z Rosją"
+    ],
+    "correct": 0,
+    "fact": "Mistrzostwa Polska organizowała razem z Ukrainą.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_Europy_w_Pi%C5%82ce_No%C5%BCnej_2012",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0016",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jaki sport to Tour de Pologne?",
+    "answers": [
+      "Narciarstwo",
+      "Kolarstwo",
+      "Lekkoatletyka",
+      "Żeglarstwo"
+    ],
+    "correct": 1,
+    "fact": "Pierwszy wyścig odbył się w 1928 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Tour_de_Pologne_1928",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0017",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Jakim stylem Otylia Jędrzejczak wygrała złoto olimpijskie w Atenach w 2004 roku?",
+    "answers": [
+      "Klasycznym",
+      "Motylkowym",
+      "Dowolnym",
+      "Grzbietowym"
+    ],
+    "correct": 1,
+    "fact": "Było to pierwsze polskie złoto olimpijskie w pływaniu.",
+    "source": "https://pl.wikipedia.org/wiki/Polska_na_Letnich_Igrzyskach_Olimpijskich_2004",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0018",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Na jakiej wysokości zawieszona jest obręcz kosza do koszykówki?",
+    "answers": [
+      "3,25 m",
+      "3,50 m",
+      "3,05 m",
+      "2,75 m"
+    ],
+    "correct": 2,
+    "fact": "Koszykówkę wymyślił w 1891 roku James Naismith, nauczyciel WF w Springfield.",
+    "source": "https://pl.wikipedia.org/wiki/Boisko_(koszyk%C3%B3wka)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0019",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Ile wynosi dystans maratonu?",
+    "answers": [
+      "38,6 km",
+      "40 km",
+      "45,5 km",
+      "42,195 km"
+    ],
+    "correct": 3,
+    "fact": "Tak długą trasę wyznaczono na igrzyskach w Londynie w 1908 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Bieg_marato%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0020",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Którego koloru NIE ma w kołach olimpijskich?",
+    "answers": [
+      "Żółtego",
+      "Czarnego",
+      "Zielonego",
+      "Fioletowego"
+    ],
+    "correct": 3,
+    "fact": "Koła są niebieskie, żółte, czarne, zielone i czerwone na białym tle.",
+    "source": "https://pl.wikipedia.org/wiki/Flaga_olimpijska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0021",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "W którym mieście odbyły się pierwsze nowożytne igrzyska olimpijskie w 1896 roku?",
+    "answers": [
+      "W Rzymie",
+      "W Paryżu",
+      "W Londynie",
+      "W Atenach"
+    ],
+    "correct": 3,
+    "fact": "Pierwszym mistrzem został trójskoczek James Connolly.",
+    "source": "https://pl.wikipedia.org/wiki/Igrzyska_olimpijskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0022",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Ilu zawodników jednej drużyny gra jednocześnie na boisku w siatkówce?",
+    "answers": [
+      "6",
+      "7",
+      "5",
+      "9"
+    ],
+    "correct": 0,
+    "fact": "Seta wygrywa się do 25 punktów, z przewagą dwóch.",
+    "source": "https://pl.wikipedia.org/wiki/Pi%C5%82ka_siatkowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0023",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jak brzmi kolejno punktacja w gemie tenisowym?",
+    "answers": [
+      "15, 30, 45",
+      "1, 2, 3",
+      "15, 30, 40",
+      "10, 20, 30"
+    ],
+    "correct": 2,
+    "fact": "Jedna z teorii mówi o tarczy zegara, na której 45 skrócono z czasem do 40.",
+    "source": "https://pl.wikipedia.org/wiki/Gem",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0024",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Na jakiej nawierzchni rozgrywa się Wimbledon?",
+    "answers": [
+      "Na korcie twardym",
+      "Na mączce ceglanej",
+      "Na dywanie",
+      "Na trawie"
+    ],
+    "correct": 3,
+    "fact": "Turniej odbywa się w londyńskim All England Lawn Tennis and Croquet Club.",
+    "source": "https://pl.wikipedia.org/wiki/Tenis_ziemny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0025",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Jak w golfie nazywa się wynik o jedno uderzenie lepszy od par dołka?",
+    "answers": [
+      "Bogey",
+      "Birdie",
+      "Eagle",
+      "Albatros"
+    ],
+    "correct": 1,
+    "fact": "Eagle to dwa uderzenia poniżej par, a albatros trzy.",
+    "source": "https://pl.wikipedia.org/wiki/Golf_(sport)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0026",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Na ile tercji dzieli się mecz hokeja na lodzie?",
+    "answers": [
+      "Na pięć",
+      "Na dwie",
+      "Na trzy",
+      "Na cztery"
+    ],
+    "correct": 2,
+    "fact": "Każda tercja to 20 minut czystej gry.",
+    "source": "https://pl.wikipedia.org/wiki/Hokej_na_lodzie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0027",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jakiego koloru koszulkę nosi lider klasyfikacji generalnej Tour de France?",
+    "answers": [
+      "Żółtą",
+      "Białą",
+      "Zieloną",
+      "Różową"
+    ],
+    "correct": 0,
+    "fact": "Zielona koszulka należy do lidera klasyfikacji punktowej.",
+    "source": "https://pl.wikipedia.org/wiki/Klasyfikacje_i_koszulki_w_kolarstwie_szosowym",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0028",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Która konkurencja kończy dziesięciobój?",
+    "answers": [
+      "Bieg na 400 m",
+      "Bieg na 1500 m",
+      "Rzut oszczepem",
+      "Skok o tyczce"
+    ],
+    "correct": 1,
+    "fact": "Dziesięciobój trwa dwa dni, po pięć konkurencji dziennie.",
+    "source": "https://pl.wikipedia.org/wiki/Dziesi%C4%99ciob%C3%B3j_lekkoatletyczny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0029",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ilu zawodników liczy drużyna na boisku w rugby union?",
+    "answers": [
+      "15",
+      "13",
+      "11",
+      "9"
+    ],
+    "correct": 0,
+    "fact": "Przyłożenie daje 5 punktów.",
+    "source": "https://pl.wikipedia.org/wiki/Pozycje_zawodnik%C3%B3w_w_rugby_union",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0030",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Czego nie ma motocykl żużlowy?",
+    "answers": [
+      "Kierownicy",
+      "Hamulców",
+      "Tylnego koła",
+      "Silnika"
+    ],
+    "correct": 1,
+    "fact": "Zawodnicy pokonują łuki kontrolowanym ślizgiem.",
+    "source": "https://pl.wikipedia.org/wiki/Motocykl_%C5%BCu%C5%BClowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0031",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który wyścig Formuły 1 wygrał Robert Kubica w 2008 roku?",
+    "answers": [
+      "Grand Prix Węgier",
+      "Grand Prix Monako",
+      "Grand Prix Włoch",
+      "Grand Prix Kanady"
+    ],
+    "correct": 3,
+    "fact": "Było to pierwsze zwycięstwo Polaka w Formule 1 i pierwsze zespołu BMW Sauber.",
+    "source": "https://pl.wikipedia.org/wiki/Grand_Prix_Kanady_2008",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0032",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Kto zdobył pierwszy dla Polski złoty medal zimowych igrzysk olimpijskich?",
+    "answers": [
+      "Justyna Kowalczyk",
+      "Adam Małysz",
+      "Wojciech Fortuna",
+      "Kamil Stoch"
+    ],
+    "correct": 2,
+    "fact": "Fortuna wygrał konkurs skoków w Sapporo w 1972 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Polska_na_Zimowych_Igrzyskach_Olimpijskich_1972",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0033",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który polski himalaista jako drugi człowiek na świecie zdobył wszystkie 14 ośmiotysięczników?",
+    "answers": [
+      "Andrzej Zawada",
+      "Wanda Rutkiewicz",
+      "Krzysztof Wielicki",
+      "Jerzy Kukuczka"
+    ],
+    "correct": 3,
+    "fact": "Pierwszy był Reinhold Messner, niecały rok wcześniej.",
+    "source": "https://pl.wikipedia.org/wiki/Korona_Himalaj%C3%B3w_i_Karakorum",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0034",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Która Polka jako pierwsza kobieta w historii weszła na K2?",
+    "answers": [
+      "Anna Czerwińska",
+      "Kinga Baranowska",
+      "Halina Krüger-Syrokomska",
+      "Wanda Rutkiewicz"
+    ],
+    "correct": 3,
+    "fact": "W 1978 roku jako pierwsza Europejka stanęła też na Mount Evereście.",
+    "source": "https://pl.wikipedia.org/wiki/Wanda_Rutkiewicz-B%C5%82aszkiewicz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0035",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Kogo pokonali polscy piłkarze w finale igrzysk olimpijskich w Monachium w 1972 roku?",
+    "answers": [
+      "NRD",
+      "Brazylię",
+      "Węgry",
+      "ZSRR"
+    ],
+    "correct": 2,
+    "fact": "Bramki strzelili Kazimierz Deyna i Robert Gadocha, a trenerem był Kazimierz Górski.",
+    "source": "https://pl.wikipedia.org/wiki/Pi%C5%82ka_no%C5%BCna_na_Letnich_Igrzyskach_Olimpijskich_1972",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0036",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W jakiej konkurencji Anita Włodarczyk zdobyła trzy złote medale olimpijskie?",
+    "answers": [
+      "W rzucie dyskiem",
+      "W rzucie oszczepem",
+      "W rzucie młotem",
+      "W pchnięciu kulą"
+    ],
+    "correct": 2,
+    "fact": "Wygrywała w Londynie, Rio de Janeiro i Tokio.",
+    "source": "https://pl.wikipedia.org/wiki/Rzut_m%C5%82otem",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0037",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który kraj zorganizował i wygrał pierwsze mistrzostwa świata w piłce nożnej w 1930 roku?",
+    "answers": [
+      "Argentyna",
+      "Urugwaj",
+      "Brazylia",
+      "Włochy"
+    ],
+    "correct": 1,
+    "fact": "W finale w Montevideo Urugwaj pokonał Argentynę 4:2.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_w_Pi%C5%82ce_No%C5%BCnej_1930",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0038",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Ile razy Pelé zdobył z Brazylią mistrzostwo świata?",
+    "answers": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correct": 0,
+    "fact": "Wygrywał w 1958, 1962 i 1970 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Bwiata_w_pi%C5%82ce_no%C5%BCnej_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  }
+]
