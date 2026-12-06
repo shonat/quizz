@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "ogo-0003",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Ile klawiszy ma standardowy fortepian?",
+    "answers": [
+      "104",
+      "76",
+      "88",
+      "96"
+    ],
+    "correct": 2,
+    "fact": "Za wynalazcę fortepianu uważa się Bartolomea Cristoforiego (ok. 1709 r.).",
+    "source": "https://pl.wikipedia.org/wiki/Fortepian",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0004",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jaki kolor ma zwykle obudowa „czarnej skrzynki” w samolocie?",
+    "answers": [
+      "Czarny",
+      "Srebrny",
+      "Granatowy",
+      "Pomarańczowy"
+    ],
+    "correct": 3,
+    "fact": "Jaskrawy kolor ułatwia odnalezienie rejestratora wśród szczątków.",
+    "source": "https://pl.wikipedia.org/wiki/Rejestrator_parametr%C3%B3w_lotu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0005",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile sztuk to dawna polska „kopa”?",
+    "answers": [
+      "15",
+      "60",
+      "144",
+      "100"
+    ],
+    "correct": 1,
+    "fact": "Kopa to 4 mendle albo 5 tuzinów.",
+    "source": "https://pl.wikipedia.org/wiki/Kopa_(liczba)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0006",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Ile kości liczy szkielet dorosłego człowieka?",
+    "answers": [
+      "312",
+      "256",
+      "206",
+      "186"
+    ],
+    "correct": 2,
+    "fact": "Noworodek ma więcej kości, bo część z nich zrasta się z wiekiem.",
+    "source": "https://pl.wikipedia.org/wiki/Uk%C5%82ad_kostny_cz%C5%82owieka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0007",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Kto jako pierwszy dotarł na biegun południowy?",
+    "answers": [
+      "Ernest Shackleton",
+      "Roald Amundsen",
+      "Robert Scott",
+      "Fridtjof Nansen"
+    ],
+    "correct": 1,
+    "fact": "Norweg był tam 14 grudnia 1911 r., ok. 5 tygodni przed Scottem.",
+    "source": "https://pl.wikipedia.org/wiki/Wyprawa_Amundsena_na_biegun_po%C5%82udniowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0008",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile metrów ma mila morska?",
+    "answers": [
+      "1000 m",
+      "2000 m",
+      "1852 m",
+      "1609 m"
+    ],
+    "correct": 2,
+    "fact": "Mila morska odpowiada jednej minucie kątowej szerokości geograficznej.",
+    "source": "https://pl.wikipedia.org/wiki/Mila_morska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0009",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile lat trwała wojna stuletnia?",
+    "answers": [
+      "100",
+      "87",
+      "99",
+      "116"
+    ],
+    "correct": 3,
+    "fact": "Toczyła się z przerwami w latach 1337–1453 między Anglią a Francją.",
+    "source": "https://pl.wikipedia.org/wiki/Wojna_stuletnia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0010",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Z jakiego kraju pochodzą klocki LEGO?",
+    "answers": [
+      "Holandia",
+      "Dania",
+      "Niemcy",
+      "Szwecja"
+    ],
+    "correct": 1,
+    "fact": "Nazwa pochodzi od duńskiego „leg godt”, czyli „baw się dobrze”.",
+    "source": "https://pl.wikipedia.org/wiki/Lego",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0011",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Które państwo jest najmniejsze na świecie pod względem powierzchni?",
+    "answers": [
+      "Monako",
+      "San Marino",
+      "Watykan",
+      "Malta"
+    ],
+    "correct": 2,
+    "fact": "Watykan ma niecały kilometr kwadratowy powierzchni.",
+    "source": "https://pl.wikipedia.org/wiki/Watykan",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0012",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jak nazywa się najgłębszy rów oceaniczny na Ziemi?",
+    "answers": [
+      "Rów Atakamski",
+      "Rów Kurylski",
+      "Rów Puerto Rico",
+      "Rów Mariański"
+    ],
+    "correct": 3,
+    "fact": "Jego najgłębszy punkt to Głębia Challengera, prawie 11 km pod powierzchnią.",
+    "source": "https://pl.wikipedia.org/wiki/R%C3%B3w_Maria%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0013",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto podsumował zwycięstwo słowami „Veni, vidi, vici”?",
+    "answers": [
+      "Hannibal",
+      "Juliusz Cezar",
+      "Aleksander Wielki",
+      "Napoleon Bonaparte"
+    ],
+    "correct": 1,
+    "fact": "Chodziło o błyskawiczne zwycięstwo pod Zelą w 47 r. p.n.e.",
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Zel%C4%85_(47_p.n.e.)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0014",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Który filozof jest autorem zdania „Myślę, więc jestem”?",
+    "answers": [
+      "Arystoteles",
+      "Sokrates",
+      "Immanuel Kant",
+      "Kartezjusz"
+    ],
+    "correct": 3,
+    "fact": "Po łacinie brzmi ono „Cogito ergo sum”.",
+    "source": "https://pl.wikipedia.org/wiki/Kartezjusz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0015",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Jak nazywał się największy statek Kolumba w wyprawie z 1492 roku?",
+    "answers": [
+      "Victoria",
+      "Niña",
+      "Santa María",
+      "Pinta"
+    ],
+    "correct": 2,
+    "fact": "Santa María osiadła na mieliźnie przy Haiti w Boże Narodzenie 1492 r.",
+    "source": "https://pl.wikipedia.org/wiki/Santa_Mar%C3%ADa_(1492)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0016",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Kto w 1876 roku jako pierwszy opatentował telefon?",
+    "answers": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Guglielmo Marconi"
+    ],
+    "correct": 2,
+    "fact": "Bell wyprzedził konkurencję w urzędzie patentowym o kilka godzin.",
+    "source": "https://pl.wikipedia.org/wiki/Telefon",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0017",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Która grupa krwi to tzw. uniwersalny dawca?",
+    "answers": [
+      "AB Rh+",
+      "B Rh+",
+      "A Rh−",
+      "0 Rh−"
+    ],
+    "correct": 3,
+    "fact": "Krwinki tej grupy nie mają antygenów A, B ani D.",
+    "source": "https://pl.wikipedia.org/wiki/Transfuzja_krwi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0018",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile centymetrów ma jeden cal?",
+    "answers": [
+      "2,54 cm",
+      "2 cm",
+      "3,14 cm",
+      "1,6 cm"
+    ],
+    "correct": 0,
+    "fact": "Cal to 1/12 stopy, a nazwa ma pochodzić od długości ziarna jęczmienia.",
+    "source": "https://pl.wikipedia.org/wiki/Cal",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0019",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "W którym roku człowiek po raz pierwszy stanął na Księżycu?",
+    "answers": [
+      "1969",
+      "1975",
+      "1961",
+      "1972"
+    ],
+    "correct": 0,
+    "fact": "Pierwszy był Neil Armstrong z misji Apollo 11, tuż po nim Buzz Aldrin.",
+    "source": "https://pl.wikipedia.org/wiki/Program_Apollo",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0020",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywał się pierwszy człowiek w kosmosie?",
+    "answers": [
+      "John Glenn",
+      "Jurij Gagarin",
+      "Neil Armstrong",
+      "Aleksiej Leonow"
+    ],
+    "correct": 1,
+    "fact": "Lot Wostoka 1 (12 kwietnia 1961 r.) trwał niecałe dwie godziny.",
+    "source": "https://pl.wikipedia.org/wiki/Mi%C4%99dzynarodowy_Dzie%C5%84_Za%C5%82ogowych_Lot%C3%B3w_Kosmicznych",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0021",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "W którym roku zatonął Titanic?",
+    "answers": [
+      "1898",
+      "1912",
+      "1921",
+      "1905"
+    ],
+    "correct": 1,
+    "fact": "Statek zatonął w swoim dziewiczym rejsie, po zderzeniu z górą lodową.",
+    "source": "https://pl.wikipedia.org/wiki/RMS_Titanic",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0022",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "W którym roku upadł mur berliński?",
+    "answers": [
+      "1979",
+      "1991",
+      "1985",
+      "1989"
+    ],
+    "correct": 3,
+    "fact": "Przejścia otwarto w nocy z 9 na 10 listopada.",
+    "source": "https://pl.wikipedia.org/wiki/Mur_Berli%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0023",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jak nazywa się silny lęk przed pająkami?",
+    "answers": [
+      "Arachnofobia",
+      "Klaustrofobia",
+      "Agorafobia",
+      "Akrofobia"
+    ],
+    "correct": 0,
+    "fact": "Akrofobia to lęk wysokości, a klaustrofobia przed zamkniętą przestrzenią.",
+    "source": "https://pl.wikipedia.org/wiki/Paj%C4%85ki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0024",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto napisał powieść „Rok 1984”?",
+    "answers": [
+      "Aldous Huxley",
+      "George Orwell",
+      "H.G. Wells",
+      "Ray Bradbury"
+    ],
+    "correct": 1,
+    "fact": "Z tej książki pochodzi „Wielki Brat”, od którego nazwano program Big Brother.",
+    "source": "https://pl.wikipedia.org/wiki/Rok_1984",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0025",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto napisał „Małego Księcia”?",
+    "answers": [
+      "Victor Hugo",
+      "Jules Verne",
+      "Hans Christian Andersen",
+      "Antoine de Saint-Exupéry"
+    ],
+    "correct": 3,
+    "fact": "Autor sam narysował ilustracje do książki.",
+    "source": "https://pl.wikipedia.org/wiki/Ma%C5%82y_Ksi%C4%85%C5%BC%C4%99",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0026",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jaki jest język urzędowy Brazylii?",
+    "answers": [
+      "Brazylijski",
+      "Portugalski",
+      "Angielski",
+      "Hiszpański"
+    ],
+    "correct": 1,
+    "fact": "Brazylijska odmiana portugalskiego różni się nieco od europejskiej.",
+    "source": "https://pl.wikipedia.org/wiki/Brazylia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0027",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Z jakiego kraju pochodzi sieć sklepów IKEA?",
+    "answers": [
+      "Finlandia",
+      "Szwecja",
+      "Norwegia",
+      "Dania"
+    ],
+    "correct": 1,
+    "fact": "Nazwa to inicjały założyciela Ingvara Kamprada oraz nazwy jego farmy i wioski.",
+    "source": "https://www.ikea.com/gb/en/newsroom/stories/ikea-80th-anniversary-pub8a3d67a0",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0028",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile pól ma szachownica?",
+    "answers": [
+      "100",
+      "48",
+      "81",
+      "64"
+    ],
+    "correct": 3,
+    "fact": "To 8 rzędów i 8 kolumn, oznaczanych literami a–h i cyframi 1–8.",
+    "source": "https://pl.wikipedia.org/wiki/Szachownica",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0029",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Która figura szachowa porusza się „po literze L”?",
+    "answers": [
+      "Skoczek",
+      "Goniec",
+      "Hetman",
+      "Wieża"
+    ],
+    "correct": 0,
+    "fact": "Skoczek jako jedyna figura może przeskakiwać inne bierki.",
+    "source": "https://pl.wikipedia.org/wiki/Skoczek_(szachy)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0030",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Ile wynosi suma oczek na przeciwległych ściankach zwykłej kostki do gry?",
+    "answers": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "correct": 0,
+    "fact": "Tak układano oczka już w starożytności.",
+    "source": "https://pl.wikipedia.org/wiki/Ko%C5%9B%C4%87_do_gry",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0031",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto namalował „Mona Lisę”?",
+    "answers": [
+      "Rafael Santi",
+      "Michał Anioł",
+      "Rembrandt",
+      "Leonardo da Vinci"
+    ],
+    "correct": 3,
+    "fact": "Obraz wisi w Luwrze, z którego skradziono go w 1911 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Luwr",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0032",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto napisał „Romea i Julię”?",
+    "answers": [
+      "Molier",
+      "William Szekspir",
+      "Dante Alighieri",
+      "Johann Wolfgang Goethe"
+    ],
+    "correct": 1,
+    "fact": "Akcja dramatu toczy się w Weronie i Mantui.",
+    "source": "https://pl.wikipedia.org/wiki/Romeo_i_Julia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0033",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Które z tych zwierząt jest największe?",
+    "answers": [
+      "Kaszalot",
+      "Słoń afrykański",
+      "Rekin wielorybi",
+      "Płetwal błękitny"
+    ],
+    "correct": 3,
+    "fact": "Płetwal błękitny może ważyć ponad 150 ton.",
+    "source": "https://pl.wikipedia.org/wiki/P%C5%82etwal_b%C5%82%C4%99kitny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0034",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Który ocean jest największy?",
+    "answers": [
+      "Ocean Spokojny",
+      "Ocean Indyjski",
+      "Ocean Atlantycki",
+      "Ocean Arktyczny"
+    ],
+    "correct": 0,
+    "fact": "Pacyfik zajmuje mniej więcej 30% powierzchni całej Ziemi.",
+    "source": "https://pl.wikipedia.org/wiki/Ocean_Spokojny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0035",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile kart ma standardowa talia bez jokerów?",
+    "answers": [
+      "32",
+      "54",
+      "52",
+      "48"
+    ],
+    "correct": 2,
+    "fact": "W brydżu każdy z czterech graczy dostaje po 13 kart.",
+    "source": "https://pl.wikipedia.org/wiki/Karty",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0036",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile strun ma klasyczna gitara?",
+    "answers": [
+      "4",
+      "8",
+      "6",
+      "5"
+    ],
+    "correct": 2,
+    "fact": "Szóstą strunę dodano dopiero pod koniec XVIII wieku.",
+    "source": "https://pl.wikipedia.org/wiki/Gitara_klasyczna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0037",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Który kontynent jest największy?",
+    "answers": [
+      "Afryka",
+      "Ameryka Północna",
+      "Azja",
+      "Antarktyda"
+    ],
+    "correct": 2,
+    "fact": "Azja to mniej więcej jedna trzecia lądów Ziemi.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Azji",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0038",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywa się waluta Japonii?",
+    "answers": [
+      "Juan",
+      "Rupia",
+      "Jen",
+      "Won"
+    ],
+    "correct": 2,
+    "fact": "Juan to waluta Chin, a won – Korei.",
+    "source": "https://pl.wikipedia.org/wiki/Jen",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0039",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywa się najwyższy szczyt świata nad poziomem morza?",
+    "answers": [
+      "Mount Everest",
+      "Kilimandżaro",
+      "K2",
+      "Mont Blanc"
+    ],
+    "correct": 0,
+    "fact": "Drugi na liście jest K2, też w Azji.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_najwy%C5%BCszych_szczyt%C3%B3w_Ziemi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0040",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jaką liczbę oznacza rzymska cyfra L?",
+    "answers": [
+      "500",
+      "100",
+      "1000",
+      "50"
+    ],
+    "correct": 3,
+    "fact": "C to 100, D to 500, a M to 1000.",
+    "source": "https://pl.wikipedia.org/wiki/Rzymski_system_zapisywania_liczb",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0041",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile wynosi liczba zapisana rzymskimi cyframi jako MCM?",
+    "answers": [
+      "1900",
+      "2100",
+      "1100",
+      "1950"
+    ],
+    "correct": 0,
+    "fact": "CM to 1000 − 100 = 900, więc MCM = 1000 + 900.",
+    "source": "https://pl.wikipedia.org/wiki/Rzymski_system_zapisywania_liczb",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0042",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Którą rocznicę ślubu nazywa się złotymi godami?",
+    "answers": [
+      "50.",
+      "40.",
+      "60.",
+      "25."
+    ],
+    "correct": 0,
+    "fact": "Srebrne gody to 25 lat, a diamentowe 60.",
+    "source": "https://pl.wikipedia.org/wiki/Rocznica",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0043",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto namalował sklepienie Kaplicy Sykstyńskiej?",
+    "answers": [
+      "Michał Anioł",
+      "Rafael Santi",
+      "Leonardo da Vinci",
+      "Sandro Botticelli"
+    ],
+    "correct": 0,
+    "fact": "Najsłynniejszy fresk ze sklepienia to „Stworzenie Adama”.",
+    "source": "https://pl.wikipedia.org/wiki/Freski_na_sklepieniu_Kaplicy_Syksty%C5%84skiej",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0044",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto jest autorem „Don Kichota”?",
+    "answers": [
+      "Dante Alighieri",
+      "Gabriel García Márquez",
+      "Miguel de Cervantes",
+      "Lope de Vega"
+    ],
+    "correct": 2,
+    "fact": "Giermkiem Don Kichota jest Sancho Pansa.",
+    "source": "https://pl.wikipedia.org/wiki/Don_Kichot_(powie%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0045",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Na jaką wyspę wracał z wojny trojańskiej Odyseusz?",
+    "answers": [
+      "Sycylia",
+      "Rodos",
+      "Itaka",
+      "Kreta"
+    ],
+    "correct": 2,
+    "fact": "Według „Odysei” Odyseusz był królem Itaki.",
+    "source": "https://pl.wikipedia.org/wiki/Itaka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0046",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Ile stopni Fahrenheita odpowiada 0 °C?",
+    "answers": [
+      "100 °F",
+      "64 °F",
+      "32 °F",
+      "0 °F"
+    ],
+    "correct": 2,
+    "fact": "Woda wrze w 212 °F.",
+    "source": "https://pl.wikipedia.org/wiki/Skala_Fahrenheita",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0047",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "W jakich jednostkach mierzy się natężenie prądu elektrycznego?",
+    "answers": [
+      "Amperach",
+      "Omach",
+      "Watach",
+      "Woltach"
+    ],
+    "correct": 0,
+    "fact": "Nazwa pochodzi od francuskiego fizyka André-Marie Ampère'a.",
+    "source": "https://pl.wikipedia.org/wiki/Nat%C4%99%C5%BCenie_pr%C4%85du_elektrycznego",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0048",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Ile zębów ma dorosły człowiek z pełnym uzębieniem stałym?",
+    "answers": [
+      "30",
+      "28",
+      "36",
+      "32"
+    ],
+    "correct": 3,
+    "fact": "Zębów mlecznych jest 20.",
+    "source": "https://pl.wikipedia.org/wiki/Z%C4%99by_cz%C5%82owieka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0049",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Co kolekcjonuje numizmatyk?",
+    "answers": [
+      "Monety",
+      "Znaczki pocztowe",
+      "Minerały",
+      "Motyle"
+    ],
+    "correct": 0,
+    "fact": "Znaczkami zajmuje się filatelistyka.",
+    "source": "https://pl.wikipedia.org/wiki/Numizmatyka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0050",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Który narząd wytwarza insulinę?",
+    "answers": [
+      "Nerki",
+      "Trzustka",
+      "Śledziona",
+      "Wątroba"
+    ],
+    "correct": 1,
+    "fact": "Insulinę wytwarzają komórki beta w tzw. wysepkach Langerhansa.",
+    "source": "https://pl.wikipedia.org/wiki/Wysepki_Langerhansa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0051",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto był pierwszym prezydentem Stanów Zjednoczonych?",
+    "answers": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "Benjamin Franklin"
+    ],
+    "correct": 0,
+    "fact": "Washington sam zrezygnował z trzeciej kadencji.",
+    "source": "https://pl.wikipedia.org/wiki/Jerzy_Waszyngton",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0052",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "W którym roku Krzysztof Kolumb dotarł do Ameryki?",
+    "answers": [
+      "1492",
+      "1525",
+      "1410",
+      "1588"
+    ],
+    "correct": 0,
+    "fact": "Wylądował na jednej z wysp Bahamów 12 października.",
+    "source": "https://pl.wikipedia.org/wiki/Odkrycie_Ameryki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0053",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Jak nazywa się ostatnia litera współczesnego alfabetu greckiego?",
+    "answers": [
+      "Psi",
+      "Sigma",
+      "Zeta",
+      "Omega"
+    ],
+    "correct": 3,
+    "fact": "Stąd powiedzenie „alfa i omega”, czyli początek i koniec.",
+    "source": "https://pl.wikipedia.org/wiki/Omega_(litera)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0054",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Ile liter ma alfabet angielski?",
+    "answers": [
+      "24",
+      "28",
+      "32",
+      "26"
+    ],
+    "correct": 3,
+    "fact": "Angielski ma mimo to ponad 40 różnych dźwięków.",
+    "source": "https://pl.wikipedia.org/wiki/Alfabet_angielski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0055",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Który pierwiastek ma w układzie okresowym numer 1?",
+    "answers": [
+      "Tlen",
+      "Wodór",
+      "Węgiel",
+      "Hel"
+    ],
+    "correct": 1,
+    "fact": "To najczęściej występujący pierwiastek we Wszechświecie.",
+    "source": "https://pl.wikipedia.org/wiki/Wod%C3%B3r",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0056",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto jest autorem ogólnej teorii względności?",
+    "answers": [
+      "Niels Bohr",
+      "Stephen Hawking",
+      "Isaac Newton",
+      "Albert Einstein"
+    ],
+    "correct": 3,
+    "fact": "Einstein ogłosił ją w 1915 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Og%C3%B3lna_teoria_wzgl%C4%99dno%C5%9Bci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0057",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Co rejestruje sejsmograf?",
+    "answers": [
+      "Ciśnienie powietrza",
+      "Prędkość wiatru",
+      "Wilgotność",
+      "Drgania ziemi"
+    ],
+    "correct": 3,
+    "fact": "Pierwszy przyrząd do wykrywania wstrząsów zbudowano w Chinach w 132 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Sejsmograf",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0058",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywa się dorosła samica konia?",
+    "answers": [
+      "Jałówka",
+      "Maciora",
+      "Łania",
+      "Klacz"
+    ],
+    "correct": 3,
+    "fact": "Młode konia to źrebię.",
+    "source": "https://pl.wikipedia.org/wiki/Klacz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0059",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywa się dom ludów Arktyki zbudowany ze śniegu?",
+    "answers": [
+      "Wigwam",
+      "Jurta",
+      "Tipi",
+      "Igloo"
+    ],
+    "correct": 3,
+    "fact": "Latem mieszkano raczej w namiotach ze skór.",
+    "source": "https://pl.wikipedia.org/wiki/Indianie_Ameryki_P%C3%B3%C5%82nocnej",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0060",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jak nazywa się instrument z workiem na powietrze, słynny w muzyce szkockiej?",
+    "answers": [
+      "Dudy",
+      "Fagot",
+      "Harmonijka",
+      "Akordeon"
+    ],
+    "correct": 0,
+    "fact": "Często mylone z kobzą, która jest instrumentem strunowym.",
+    "source": "https://pl.wikipedia.org/wiki/Dudy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0061",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "W którym mieście stoi Koloseum?",
+    "answers": [
+      "Rzym",
+      "Ateny",
+      "Wenecja",
+      "Neapol"
+    ],
+    "correct": 0,
+    "fact": "Nazwa pochodzi od kolosalnego posągu Nerona, który stał obok.",
+    "source": "https://pl.wikipedia.org/wiki/Kolos_Nerona",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0062",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jaka jest waluta Szwajcarii?",
+    "answers": [
+      "Euro",
+      "Korona",
+      "Frank",
+      "Gulden"
+    ],
+    "correct": 2,
+    "fact": "Frankiem płaci się też w Liechtensteinie.",
+    "source": "https://pl.wikipedia.org/wiki/Frank_szwajcarski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0063",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile wynosi pierwiastek kwadratowy ze 144?",
+    "answers": [
+      "12",
+      "16",
+      "14",
+      "72"
+    ],
+    "correct": 0,
+    "fact": "144 to jedyna liczba kwadratowa (poza 0 i 1) w ciągu Fibonacciego.",
+    "source": "https://pl.wikipedia.org/wiki/144_(liczba)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0064",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile wynosi suma kątów w trójkącie (na płaszczyźnie)?",
+    "answers": [
+      "360°",
+      "180°",
+      "90°",
+      "270°"
+    ],
+    "correct": 1,
+    "fact": "Na kuli suma kątów trójkąta jest większa niż 180°.",
+    "source": "https://pl.wikipedia.org/wiki/Tr%C3%B3jk%C4%85t",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0065",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile dni ma rok przestępny?",
+    "answers": [
+      "364",
+      "367",
+      "366",
+      "365"
+    ],
+    "correct": 2,
+    "fact": "Rok 1900 nie był przestępny, a 2000 był.",
+    "source": "https://pl.wikipedia.org/wiki/Rok_przest%C4%99pny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0066",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jaki ptak jest symbolem pokoju?",
+    "answers": [
+      "Łabędź",
+      "Gołąb",
+      "Orzeł",
+      "Bocian"
+    ],
+    "correct": 1,
+    "fact": "Słynny rysunek gołębia pokoju narysował Pablo Picasso.",
+    "source": "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_pokoju",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0067",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jak zapisuje się sygnał SOS alfabetem Morse'a?",
+    "answers": [
+      "·−· ·−· ·−·",
+      "−−− ··· −−−",
+      "−·− −·− −·−",
+      "··· −−− ···"
+    ],
+    "correct": 3,
+    "fact": "Sygnał nadaje się jednym ciągiem, bez przerw między literami.",
+    "source": "https://pl.wikipedia.org/wiki/Kod_Morse%E2%80%99a",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0068",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Jak nazywa się lęk przed małymi, zamkniętymi pomieszczeniami?",
+    "answers": [
+      "Nyktofobia",
+      "Klaustrofobia",
+      "Akrofobia",
+      "Agorafobia"
+    ],
+    "correct": 1,
+    "fact": "Agorafobia to w pewnym sensie jej przeciwieństwo: lęk przed otwartą przestrzenią.",
+    "source": "https://pl.wikipedia.org/wiki/Klaustrofobia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0069",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Kto napisał książki o Harrym Potterze?",
+    "answers": [
+      "J.R.R. Tolkien",
+      "J.K. Rowling",
+      "C.S. Lewis",
+      "Stephen King"
+    ],
+    "correct": 1,
+    "fact": "Seria liczy 7 tomów wydanych w latach 1997–2007.",
+    "source": "https://pl.wikipedia.org/wiki/Harry_Potter_(seria_powie%C5%9Bci)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0070",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Które państwo ma na mapie kształt buta?",
+    "answers": [
+      "Włochy",
+      "Hiszpania",
+      "Chorwacja",
+      "Grecja"
+    ],
+    "correct": 0,
+    "fact": "Mówi się o „włoskim bucie”, a Sycylia leży tuż przy jego czubku.",
+    "source": "https://pl.wikipedia.org/wiki/P%C3%B3%C5%82wysep_Apeni%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0071",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "W którym kraju stoją piramidy w Gizie?",
+    "answers": [
+      "Sudan",
+      "Egipt",
+      "Peru",
+      "Meksyk"
+    ],
+    "correct": 1,
+    "fact": "Piramida Cheopsa to jedyny zachowany z siedmiu cudów świata starożytnego.",
+    "source": "https://pl.wikipedia.org/wiki/Piramida_Cheopsa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0072",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile jest znaków zodiaku?",
+    "answers": [
+      "10",
+      "12",
+      "9",
+      "7"
+    ],
+    "correct": 1,
+    "fact": "Zodiak chiński też ma 12 znaków, ale są to zwierzęta przypisane do lat.",
+    "source": "https://pl.wikipedia.org/wiki/Zodiak",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0073",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "W jakiej temperaturze wrze woda przy normalnym ciśnieniu (w przybliżeniu)?",
+    "answers": [
+      "120 °C",
+      "80 °C",
+      "100 °C",
+      "90 °C"
+    ],
+    "correct": 2,
+    "fact": "W górach woda wrze w niższej temperaturze, bo ciśnienie jest mniejsze.",
+    "source": "https://pl.wikipedia.org/wiki/Wrzenie_(fizyka)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0074",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile nóg ma owad?",
+    "answers": [
+      "4",
+      "10",
+      "6",
+      "8"
+    ],
+    "correct": 2,
+    "fact": "Naukowa nazwa owadów i ich krewnych to sześcionogi.",
+    "source": "https://pl.wikipedia.org/wiki/Sze%C5%9Bcionogi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0075",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Za panowania której dynastii Wielki Mur Chiński zyskał swoją dzisiejszą, znaną postać?",
+    "answers": [
+      "Han",
+      "Ming",
+      "Tang",
+      "Qin"
+    ],
+    "correct": 1,
+    "fact": "Dynastia Ming połączyła stare fragmenty w ciągły system fortyfikacji.",
+    "source": "https://pl.wikipedia.org/wiki/Wielki_Mur_Chi%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0076",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Który kraj podarował Stanom Zjednoczonym Statuę Wolności?",
+    "answers": [
+      "Holandia",
+      "Hiszpania",
+      "Wielka Brytania",
+      "Francja"
+    ],
+    "correct": 3,
+    "fact": "Posąg odsłonięto w Nowym Jorku w 1886 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Statua_Wolno%C5%9Bci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0077",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Kto ukończył wewnętrzną konstrukcję Statui Wolności?",
+    "answers": [
+      "Le Corbusier",
+      "Auguste Rodin",
+      "Gustave Eiffel",
+      "Antoni Gaudí"
+    ],
+    "correct": 2,
+    "fact": "Twórca słynnej paryskiej wieży zaprojektował stalowy szkielet posągu.",
+    "source": "https://pl.wikipedia.org/wiki/Statua_Wolno%C5%9Bci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0078",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Na jaką okazję zbudowano Wieżę Eiffla?",
+    "answers": [
+      "Wystawę światową w 1889 r.",
+      "Igrzyska olimpijskie w 1900 r.",
+      "Koronację Napoleona",
+      "Koniec I wojny światowej"
+    ],
+    "correct": 0,
+    "fact": "Miała stać tylko 20 lat, ale uratowała ją przydatność dla łączności radiowej.",
+    "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Eiffla",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0079",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Kto dostał pierwszą w historii Nagrodę Nobla z fizyki (1901)?",
+    "answers": [
+      "Albert Einstein",
+      "Max Planck",
+      "Wilhelm Röntgen",
+      "Maria Skłodowska-Curie"
+    ],
+    "correct": 2,
+    "fact": "Nagrodzono go za odkrycie promieni X, zwanych też promieniami rentgena.",
+    "source": "https://pl.wikipedia.org/wiki/Promieniowanie_rentgenowskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0080",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto odkrył penicylinę?",
+    "answers": [
+      "Robert Koch",
+      "Ludwik Pasteur",
+      "Edward Jenner",
+      "Alexander Fleming"
+    ],
+    "correct": 3,
+    "fact": "Pleśń przypadkiem zanieczyściła szalkę z bakteriami, gdy Fleming był na urlopie.",
+    "source": "https://pl.wikipedia.org/wiki/Penicyliny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0081",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto wydrukował w Moguncji słynną Biblię ruchomą czcionką?",
+    "answers": [
+      "Mikołaj Kopernik",
+      "Johannes Gutenberg",
+      "Erazm z Rotterdamu",
+      "Marcin Luter"
+    ],
+    "correct": 1,
+    "fact": "Biblię Gutenberga drukowano w latach 1452–1455, w ok. 200 egzemplarzach.",
+    "source": "https://pl.wikipedia.org/wiki/Biblia_Gutenberga",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0082",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto stworzył język esperanto?",
+    "answers": [
+      "Jan Baudouin de Courtenay",
+      "Ludwik Zamenhof",
+      "Joseph Conrad",
+      "Jan Kochanowski"
+    ],
+    "correct": 1,
+    "fact": "Nazwa języka pochodzi od pseudonimu autora: Doktoro Esperanto.",
+    "source": "https://pl.wikipedia.org/wiki/Ludwik_Zamenhof",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0083",
+    "category": "ogolna",
+    "difficulty": 3,
+    "question": "Kto był założycielem Czerwonego Krzyża?",
+    "answers": [
+      "Henri Dunant",
+      "Florence Nightingale",
+      "Albert Schweitzer",
+      "Alfred Nobel"
+    ],
+    "correct": 0,
+    "fact": "Zainspirował go widok rannych po bitwie pod Solferino w 1859 r.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Awiatowy_Dzie%C5%84_Czerwonego_Krzy%C5%BCa_i_Czerwonego_P%C3%B3%C5%82ksi%C4%99%C5%BCyca",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0084",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Kto namalował „Gwiaździstą noc”?",
+    "answers": [
+      "Claude Monet",
+      "Paul Cézanne",
+      "Edvard Munch",
+      "Vincent van Gogh"
+    ],
+    "correct": 3,
+    "fact": "Obraz powstał z pamięci, gdy malarz leczył się w Saint-Rémy.",
+    "source": "https://pl.wikipedia.org/wiki/Gwia%C5%BAdzista_noc",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0085",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Który z tych wyrazów jest palindromem (czyta się go tak samo od tyłu)?",
+    "answers": [
+      "Kotek",
+      "Kajak",
+      "Rower",
+      "Okno"
+    ],
+    "correct": 1,
+    "fact": "Palindromem jest też całe zdanie „Kobyła ma mały bok”.",
+    "source": "https://pl.wikipedia.org/wiki/Palindrom",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0086",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Której bogini poświęcono Partenon w Atenach?",
+    "answers": [
+      "Herze",
+      "Afrodycie",
+      "Atenie",
+      "Artemidzie"
+    ],
+    "correct": 2,
+    "fact": "Wewnątrz stał posąg Ateny dłuta Fidiasza.",
+    "source": "https://pl.wikipedia.org/wiki/Akropol_ate%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0087",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Jaki kształt mają komórki w plastrze miodu?",
+    "answers": [
+      "Koła",
+      "Kwadratu",
+      "Sześciokąta",
+      "Trójkąta"
+    ],
+    "correct": 2,
+    "fact": "Sześciokąty tworzą też atomy węgla w grafenie.",
+    "source": "https://pl.wikipedia.org/wiki/Sze%C5%9Bciok%C4%85t",
+    "verified": "2026-12-06"
+  }
+]

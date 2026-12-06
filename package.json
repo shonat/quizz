@@ -6,7 +6,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test --test-timeout=20000 test/*.test.js"
+    "test": "node scripts/validate.js && node --test --test-timeout=20000 test/*.test.js",
+    "validate": "node scripts/validate.js"
   },
   "engines": {
     "node": ">=18"
