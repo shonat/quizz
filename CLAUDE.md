@@ -49,7 +49,10 @@ Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
 
 ## Ekrany
 
-### TV (`/tv`)
+### Ekran główny (`/tv`, alias `/ekran`)
+
+Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej przeglądarce. Cała scena jest projektowana w 1920×1080 i skalowana do okna (proporcje zachowane, bez przewijania), więc wygląda tak samo wszędzie. Na iPadzie i komputerze jest przycisk „Pełny ekran” i blokada wygaszania ekranu (Wake Lock, jeśli jest). Ograniczenia TV niżej nadal obowiązują, bo TV to najsłabsze z tych urządzeń.
+
 1. **Lobby**: duży kod pokoju (4 litery) + QR + adres. Lista graczy z kolorami i awatarami-emoji. Wybór kategorii i długości gry.
 2. **Pytanie**: kategoria, treść, 4 odpowiedzi w kolorach (niebieski, pomarańczowy, zielony, żółty, jak w Buzz), pasek czasu, ikonki „odpowiedział” przy graczach (bez zdradzania odpowiedzi).
 3. **Odsłonięcie**: poprawna odpowiedź, kto trafił, punkty, krótki zabawny komentarz prowadzącego, opcjonalnie ciekawostka.

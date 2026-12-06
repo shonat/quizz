@@ -9,6 +9,17 @@ body {
   overflow: hidden;
 }
 .hidden { display: none !important; }
+/* Scena 1920×1080 skalowana do okna: TV, iPad i komputer wyglądają tak samo. */
+#stage {
+  position: absolute; top: 0; left: 0; width: 1920px; height: 1080px;
+  -webkit-transform-origin: 0 0; transform-origin: 0 0;
+}
+.fs-btn {
+  position: fixed; right: 16px; bottom: 16px; z-index: 20;
+  font-size: 18px; padding: 10px 16px; border-radius: 12px; border: 0;
+  background: rgba(255,255,255,0.15); color: #fff; cursor: pointer;
+}
+.fs-btn:focus { outline: 3px solid #ffd600; }
 .screen { position: absolute; top: 0; left: 0; right: 0; bottom: 0; padding: 60px 80px; }
 
 .offline {
@@ -57,4 +68,12 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
   0% { transform: scale(0.6); opacity: 0; }
   70% { transform: scale(1.06); opacity: 1; }
   100% { transform: scale(1); }
+}
+
+.rotate-hint { display: none; }
+@media (orientation: portrait) {
+  .rotate-hint {
+    display: block; position: fixed; top: 24px; left: 0; right: 0; z-index: 20;
+    text-align: center; font-size: 22px; color: #b8b5d6;
+  }
 }

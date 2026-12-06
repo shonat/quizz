@@ -48,6 +48,44 @@
       'Host (👑) rozpocznie grę ze swojego telefonu.';
   }
 
+  // ---------- dopasowanie do ekranu (TV, iPad, komputer) ----------
+  function fit() {
+    var w = window.innerWidth, h = window.innerHeight;
+    var k = Math.min(w / 1920, h / 1080);
+    var x = Math.round((w - 1920 * k) / 2), y = Math.round((h - 1080 * k) / 2);
+    var t = 'translate(' + x + 'px,' + y + 'px) scale(' + k + ')';
+    var st = $('stage').style;
+    st.webkitTransform = t; st.transform = t;
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', function () { setTimeout(fit, 300); });
+  fit();
+
+  // ---------- pełny ekran i brak wygaszania (iPad, komputer) ----------
+  var root = document.documentElement;
+  var reqFs = root.requestFullscreen || root.webkitRequestFullscreen;
+  function isFs() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function updateFsBtn() { $('fs-btn').classList.toggle('hidden', !reqFs || isFs()); }
+  $('fs-btn').addEventListener('click', function () {
+    try { var r = reqFs.call(root); if (r && r.catch) r.catch(function () {}); } catch (e) {}
+    keepAwake();
+  });
+  document.addEventListener('fullscreenchange', updateFsBtn);
+  document.addEventListener('webkitfullscreenchange', updateFsBtn);
+  updateFsBtn();
+
+  var wakeLock = null;
+  function keepAwake() {
+    if (!navigator.wakeLock || wakeLock) return;
+    navigator.wakeLock.request('screen').then(function (l) {
+      wakeLock = l;
+      l.addEventListener('release', function () { wakeLock = null; });
+    }).catch(function () {});
+  }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) keepAwake(); });
+  document.addEventListener('click', keepAwake);
+  keepAwake();
+
   socket.on('connect', function () { $('offline').classList.add('hidden'); hello(); });
   socket.on('disconnect', function () { $('offline').classList.remove('hidden'); });
   socket.on('room:state', render);

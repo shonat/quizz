@@ -43,6 +43,7 @@ test('strony i ciasteczko urządzenia', async () => {
   assert.strictEqual(res.status, 200);
   assert.match(res.headers.get('set-cookie'), /qd=[a-f0-9]{32}/);
   assert.strictEqual((await fetch(url + '/tv')).status, 200);
+  assert.strictEqual((await fetch(url + '/ekran')).status, 200);
   assert.strictEqual((await fetch(url + '/socket.io/socket.io.js')).status, 200);
 });
 

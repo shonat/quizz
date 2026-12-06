@@ -55,3 +55,4 @@ input:focus { border-color: #ffd600; }
 #s-lobby h2 { font-size: 34px; }
 .host-box { margin-top: 26px; padding: 16px; border-radius: 16px; background: rgba(255,214,0,0.1); }
 #lobby-info { margin-top: 20px; }
+.link { color: #ffd600; }

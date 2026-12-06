@@ -2,13 +2,19 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1a0b45">
 <title>Quiz TV</title>
 <link rel="stylesheet" href="/tv.css">
 </head>
 <body>
 <div id="offline" class="offline hidden">Łączenie z serwerem…</div>
 
+<div class="rotate-hint">↻ Obróć ekran poziomo, wszystko będzie większe</div>
+<button id="fs-btn" class="fs-btn hidden" type="button">⛶ Pełny ekran</button>
+
+<div id="stage">
 <section id="lobby" class="screen">
   <div class="lobby-left">
     <h1 class="logo">QUIZ<span>TV</span></h1>
@@ -29,6 +35,7 @@
     <p class="hint" id="lobby-hint">Czekamy na graczy…</p>
   </div>
 </section>
+</div>
 
 <script src="/socket.io/socket.io.js"></script>
 <script src="/tv.js"></script>
