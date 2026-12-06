@@ -1,0 +1,610 @@
+[
+  {
+    "id": "tec-0003",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Kto razem ze Steve'em Jobsem i Ronaldem Wayne'em założył firmę Apple w 1976 roku?",
+    "answers": [
+      "Bill Gates",
+      "Jeff Bezos",
+      "Larry Page",
+      "Steve Wozniak"
+    ],
+    "correct": 3,
+    "fact": "Firmę założono 1 kwietnia – w prima aprilis 1976 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Apple_(przedsi%C4%99biorstwo)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0004",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Które polskie studio stworzyło grę „Wiedźmin” z 2007 roku?",
+    "answers": [
+      "People Can Fly",
+      "CD Projekt RED",
+      "Techland",
+      "11 bit studios"
+    ],
+    "correct": 1,
+    "fact": "Prace nad grą trwały pięć lat, a gra uchodzi za przełom dla polskiej branży gier.",
+    "source": "https://pl.wikipedia.org/wiki/Wied%C5%BAmin_(gra_komputerowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0005",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Jakim zwierzęciem jest Sonic, maskotka firmy Sega?",
+    "answers": [
+      "Jeżem",
+      "Lisem",
+      "Kotem",
+      "Jeżozwierzem w kapciach"
+    ],
+    "correct": 0,
+    "fact": "Sonic jest niebieski, bo taki kolor miało logo Segi.",
+    "source": "https://pl.wikipedia.org/wiki/Sonic_the_Hedgehog_(posta%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0006",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Jakiego typu jest Pokémon Pikachu?",
+    "answers": [
+      "Elektrycznego",
+      "Ognistego",
+      "Wodnego",
+      "Trawiastego"
+    ],
+    "correct": 0,
+    "fact": "Pikachu jest uważany za oficjalną maskotkę całej serii Pokémon.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_pok%C3%A9mon%C3%B3w",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0007",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "W jakiej serii gier główną bohaterką jest archeolożka Lara Croft?",
+    "answers": [
+      "Uncharted",
+      "Resident Evil",
+      "Tomb Raider",
+      "Prince of Persia"
+    ],
+    "correct": 2,
+    "fact": "Postać stworzył Toby Gard ze studia Core Design, a seria ruszyła w 1996 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Tomb_Raider_(seria)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0008",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Ile bitów ma oktet, czyli standardowy bajt?",
+    "answers": [
+      "10",
+      "16",
+      "4",
+      "8"
+    ],
+    "correct": 3,
+    "fact": "Dawniej bywały bajty 6-, 9- czy 12-bitowe, ale oktet ma zawsze dokładnie 8 bitów.",
+    "source": "https://pl.wikipedia.org/wiki/Bajt",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0009",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Od czego pochodzi nazwa układu klawiatury QWERTY?",
+    "answers": [
+      "Od pierwszych liter w górnym rzędzie",
+      "Od dźwięku pisania na maszynie",
+      "Od nazwiska wynalazcy",
+      "Od nazwy firmy, która go wymyśliła"
+    ],
+    "correct": 0,
+    "fact": "Układ powstał w maszynie do pisania Sholesa i miał zapobiegać blokowaniu się czcionek.",
+    "source": "https://pl.wikipedia.org/wiki/Maszyna_do_pisania",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0010",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Jak po polsku potocznie nazywa się znak @?",
+    "answers": [
+      "Ślimak",
+      "Małpa",
+      "Precel",
+      "Kotek"
+    ],
+    "correct": 1,
+    "fact": "Ray Tomlinson wybrał ten znak do adresów e-mail na początku lat 70.",
+    "source": "https://pl.wikipedia.org/wiki/Ma%C5%82pa_(znak_pisarski)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0011",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Kto stworzył Facebooka, uruchomionego w 2004 roku na Harvardzie?",
+    "answers": [
+      "Mark Zuckerberg",
+      "Larry Page",
+      "Jack Dorsey",
+      "Elon Musk"
+    ],
+    "correct": 0,
+    "fact": "Serwis na początku nazywał się TheFacebook.",
+    "source": "https://pl.wikipedia.org/wiki/Facebook_(przedsi%C4%99biorstwo)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0012",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Jakich dwóch cyfr używa system dwójkowy?",
+    "answers": [
+      "1 i 2",
+      "0 i 9",
+      "1 i 10",
+      "0 i 1"
+    ],
+    "correct": 3,
+    "fact": "Ojcem nowoczesnego systemu binarnego nazywany jest Leibniz (artykuł z 1703 roku).",
+    "source": "https://pl.wikipedia.org/wiki/Dw%C3%B3jkowy_system_liczbowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0013",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Która firma produkuje konsole Xbox?",
+    "answers": [
+      "Sony",
+      "Sega",
+      "Microsoft",
+      "Nintendo"
+    ],
+    "correct": 2,
+    "fact": "Pierwszy Xbox zadebiutował w USA 15 listopada 2001 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Xbox_(seria)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0014",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Co robi w Windows skrót Ctrl+V?",
+    "answers": [
+      "Cofa",
+      "Wycina",
+      "Kopiuje",
+      "Wkleja"
+    ],
+    "correct": 3,
+    "fact": "Ctrl+C kopiuje, Ctrl+X wycina, a na Macu zamiast Ctrl używa się klawisza Command.",
+    "source": "https://pl.wikipedia.org/wiki/Skr%C3%B3t_klawiaturowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0015",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi studio Mojang, twórca Minecrafta?",
+    "answers": [
+      "Dania",
+      "Finlandia",
+      "Szwecja",
+      "Norwegia"
+    ],
+    "correct": 2,
+    "fact": "W 2014 roku Microsoft kupił Mojang za 2,5 miliarda dolarów.",
+    "source": "https://pl.wikipedia.org/wiki/Mojang_AB",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0016",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Która firma wydała konsolę PlayStation?",
+    "answers": [
+      "Sony",
+      "Microsoft",
+      "Sega",
+      "Nintendo"
+    ],
+    "correct": 0,
+    "fact": "Pierwsze PlayStation trafiło do sklepów w Japonii 3 grudnia 1994 roku.",
+    "source": "https://pl.wikipedia.org/wiki/PlayStation_(seria)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0017",
+    "category": "tech",
+    "difficulty": 1,
+    "question": "Jaki sport symulowała gra Pong firmy Atari z 1972 roku?",
+    "answers": [
+      "Tenis stołowy",
+      "Kręgle",
+      "Koszykówkę",
+      "Piłkę nożną"
+    ],
+    "correct": 0,
+    "fact": "Prototyp automatu przetestowano w barze w Sunnyvale i uchodzi on za pierwszą udaną grę na automaty.",
+    "source": "https://pl.wikipedia.org/wiki/Historia_gier_komputerowych_(pierwsza_generacja)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0018",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Kto jest twórcą World Wide Web, czyli sieci stron WWW?",
+    "answers": [
+      "Linus Torvalds",
+      "Steve Jobs",
+      "Bill Gates",
+      "Tim Berners-Lee"
+    ],
+    "correct": 3,
+    "fact": "Pierwszy serwer WWW ruszył w 1990 roku w CERN-ie na komputerze NeXT.",
+    "source": "https://pl.wikipedia.org/wiki/Www",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0019",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Kto stworzył grę Tetris?",
+    "answers": [
+      "Hideo Kojima",
+      "Aleksiej Pażytnow",
+      "Markus Persson",
+      "Shigeru Miyamoto"
+    ],
+    "correct": 1,
+    "fact": "Tetris powstał w 1984 roku w Moskwie na komputer Elektronika 60.",
+    "source": "https://pl.wikipedia.org/wiki/Aleksiej_Pa%C5%BCytnow",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0020",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Kto zaczął pisać jądro systemu Linux w 1991 roku jako student w Helsinkach?",
+    "answers": [
+      "Steve Wozniak",
+      "Linus Torvalds",
+      "Tim Berners-Lee",
+      "Richard Stallman"
+    ],
+    "correct": 1,
+    "fact": "Torvalds chciał stworzyć jądro, które zastąpi system Minix.",
+    "source": "https://pl.wikipedia.org/wiki/Linux_(j%C4%85dro)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0021",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Jakim zwierzęciem jest Tux, maskotka Linuksa?",
+    "answers": [
+      "Sową",
+      "Pingwinem",
+      "Lisem",
+      "Słoniem"
+    ],
+    "correct": 1,
+    "fact": "Tuxa narysował w 1996 roku Larry Ewing w programie GIMP.",
+    "source": "https://pl.wikipedia.org/wiki/Tux_(maskotka)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0022",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Kto założył Amazon w 1994 roku?",
+    "answers": [
+      "Larry Page",
+      "Jack Ma",
+      "Elon Musk",
+      "Jeff Bezos"
+    ],
+    "correct": 3,
+    "fact": "Na początku firma nazywała się Cadabra i była księgarnią internetową.",
+    "source": "https://pl.wikipedia.org/wiki/Amazon.com",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0023",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "W którym roku wystartowała Wikipedia?",
+    "answers": [
+      "2004",
+      "2008",
+      "1995",
+      "2001"
+    ],
+    "correct": 3,
+    "fact": "Wikipedia ruszyła 15 stycznia 2001 roku jako dodatek do encyklopedii Nupedia.",
+    "source": "https://pl.wikipedia.org/wiki/Wikipedia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0024",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Jak inaczej nazywa się procesor komputera?",
+    "answers": [
+      "RAM",
+      "CPU",
+      "GPU",
+      "USB"
+    ],
+    "correct": 1,
+    "fact": "Skrót CPU pochodzi od angielskiego „central processing unit”, czyli jednostka centralna.",
+    "source": "https://pl.wikipedia.org/wiki/Procesor",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0025",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Co dzieje się z danymi w pamięci RAM po wyłączeniu zasilania?",
+    "answers": [
+      "Zapisują się na dysku same z siebie",
+      "Zostają na zawsze",
+      "Zamieniają się w zdjęcia kotów",
+      "Znikają"
+    ],
+    "correct": 3,
+    "fact": "RAM jest pamięcią ulotną, więc potrzebuje stałego zasilania, żeby pamiętać dane.",
+    "source": "https://pl.wikipedia.org/wiki/RAM",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0026",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Do czego służy język HTML?",
+    "answers": [
+      "Do kompresji zdjęć",
+      "Do tworzenia stron internetowych",
+      "Do sterowania drukarką",
+      "Do obliczeń w arkuszach"
+    ],
+    "correct": 1,
+    "fact": "HTML opracował Tim Berners-Lee w CERN-ie, a pierwsza specyfikacja z 1991 roku miała 22 znaczniki.",
+    "source": "https://pl.wikipedia.org/wiki/Dokument_HTML",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0027",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Z jakiego kraju pochodzi gra Angry Birds?",
+    "answers": [
+      "Kanada",
+      "Finlandia",
+      "Szwecja",
+      "Japonia"
+    ],
+    "correct": 1,
+    "fact": "Grę stworzyło studio Rovio, a premiera była 10 grudnia 2009 roku na iOS.",
+    "source": "https://pl.wikipedia.org/wiki/Angry_Birds_(gra_komputerowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0028",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Jak nazywał się komputer IBM, który w 1997 roku wygrał mecz szachowy z Garrim Kasparowem?",
+    "answers": [
+      "Deep Blue",
+      "Big Brain",
+      "HAL 9000",
+      "Watson"
+    ],
+    "correct": 0,
+    "fact": "Rok wcześniej Kasparow wygrał z nim 4–2, ale w rewanżu przegrał 2½–3½.",
+    "source": "https://pl.wikipedia.org/wiki/Szachy_komputerowe",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0029",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "W jakim kraju powstały emoji?",
+    "answers": [
+      "W Finlandii",
+      "W Korei Południowej",
+      "W Japonii",
+      "W USA"
+    ],
+    "correct": 2,
+    "fact": "Zestaw 176 emoji stworzył w 1999 roku Shigetaka Kurita dla platformy i-mode.",
+    "source": "https://pl.wikipedia.org/wiki/Japo%C5%84ska_kultura_telefon%C3%B3w_kom%C3%B3rkowych",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0030",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Która firma stworzyła grę Pac-Man z 1980 roku?",
+    "answers": [
+      "Nintendo",
+      "Namco",
+      "Sega",
+      "Atari"
+    ],
+    "correct": 1,
+    "fact": "Twórcą gry był Toru Iwatani, a Pac-Man stał się jedną z pierwszych ikon popkultury z gier.",
+    "source": "https://pl.wikipedia.org/wiki/Historia_gier_komputerowych",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0031",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Która gra była sprzedawana razem z pierwszym Game Boyem?",
+    "answers": [
+      "Pong",
+      "Tetris",
+      "Pac-Man",
+      "Super Mario Bros."
+    ],
+    "correct": 1,
+    "fact": "Game Boy wszedł do sprzedaży w Japonii 21 kwietnia 1989 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Game_Boy_(konsola)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0032",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Na jakim telefonie po raz pierwszy pojawiła się gra Snake (Wąż) w 1997 roku?",
+    "answers": [
+      "Motorola StarTAC",
+      "Siemens C25",
+      "Ericsson T28",
+      "Nokia 6110"
+    ],
+    "correct": 3,
+    "fact": "Gra była potem fabrycznie instalowana w większości telefonów Nokii.",
+    "source": "https://pl.wikipedia.org/wiki/W%C4%85%C5%BC_(gra_komputerowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0033",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Od kogo wzięła się nazwa Bluetooth?",
+    "answers": [
+      "Od duńskiego króla Haralda Sinozębego",
+      "Od niebieskiej diody w słuchawkach",
+      "Od wynalazcy z niebieską plombą",
+      "Od nazwy zatoki w Norwegii"
+    ],
+    "correct": 0,
+    "fact": "Duński przydomek króla to Blåtand, czyli „siny ząb”.",
+    "source": "https://pl.wikipedia.org/wiki/Harald_Sinoz%C4%99by",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0034",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "W którym roku wysłano pierwszego SMS-a?",
+    "answers": [
+      "1985",
+      "1997",
+      "2000",
+      "1992"
+    ],
+    "correct": 3,
+    "fact": "3 grudnia 1992 roku Neil Papworth wysłał z komputera życzenia świąteczne.",
+    "source": "https://pl.wikipedia.org/wiki/1992_w_informatyce",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0035",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Od jakiej liczby pochodzi nazwa Google?",
+    "answers": [
+      "Od miliona",
+      "Od liczby 1024",
+      "Od googola, czyli 10 do potęgi 100",
+      "Od liczby pi"
+    ],
+    "correct": 2,
+    "fact": "Wcześniej wyszukiwarka nazywała się roboczo BackRub.",
+    "source": "https://pl.wikipedia.org/wiki/Wyszukiwarka_Google",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0036",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Gdzie nagrano „Me at the zoo”, pierwszy film wrzucony na YouTube?",
+    "answers": [
+      "W zoo",
+      "Na stadionie",
+      "W kuchni",
+      "Na plaży"
+    ],
+    "correct": 0,
+    "fact": "Film wrzucił 23 kwietnia 2005 roku Jawed Karim, jeden z założycieli YouTube.",
+    "source": "https://pl.wikipedia.org/wiki/Kwiecie%C5%84_2005",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0037",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Kto jest uznawany za pierwszą programistkę w historii?",
+    "answers": [
+      "Ada Lovelace",
+      "Grace Kelly",
+      "Marie Curie",
+      "Hedy Lamarr"
+    ],
+    "correct": 0,
+    "fact": "Opisała program dla maszyny analitycznej Babbage'a, a od jej imienia nazwano język Ada.",
+    "source": "https://pl.wikipedia.org/wiki/Maszyna_analityczna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0038",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Z czego była obudowa pierwszej myszy komputerowej z zespołu Douglasa Engelbarta?",
+    "answers": [
+      "Z metalu",
+      "Z gumy",
+      "Z bakelitu",
+      "Z drewna"
+    ],
+    "correct": 3,
+    "fact": "Mysz pokazano publicznie 9 grudnia 1968 roku w San Francisco.",
+    "source": "https://pl.wikipedia.org/wiki/Mysz_komputerowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0039",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Które polskie studio stworzyło grę Frostpunk?",
+    "answers": [
+      "CD Projekt RED",
+      "11 bit studios",
+      "CI Games",
+      "Techland"
+    ],
+    "correct": 1,
+    "fact": "To samo studio wydało wcześniej grę „This War of Mine” (2014).",
+    "source": "https://pl.wikipedia.org/wiki/Lista_najlepiej_sprzedaj%C4%85cych_si%C4%99_gier_na_komputery_osobiste",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0040",
+    "category": "tech",
+    "difficulty": 3,
+    "question": "Kto zaproponował w 1950 roku test sprawdzający, czy maszyna potrafi myśleć?",
+    "answers": [
+      "John von Neumann",
+      "Alan Turing",
+      "Claude Shannon",
+      "Charles Babbage"
+    ],
+    "correct": 1,
+    "fact": "W teście sędzia rozmawia z ukrytym człowiekiem i komputerem i próbuje odgadnąć, kto jest kim.",
+    "source": "https://pl.wikipedia.org/wiki/Alan_Mathison_Turing",
+    "verified": "2026-12-06"
+  }
+]
