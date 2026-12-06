@@ -77,5 +77,15 @@
   "bomb_end": [
     "Koniec rundy i… BUM! Bomba wybucha w rękach: {name}.",
     "Lont dopalił się do końca rundy. {name} traci {points} punktów!"
+  ],
+  "risk_allin_win": [
+    "Va banque i trafione! {name} zgarnia {points} punktów!",
+    "Wszystko postawione i… wygrana! {name}, odwaga popłaca.",
+    "Wszystko albo nic. Tym razem: wszystko! Brawo, {name}."
+  ],
+  "risk_allin_lose": [
+    "Va banque… i pudło. {name} traci {points} punktów.",
+    "Wszystko na jedną kartę. Karta nie zagrała, {name}.",
+    "{name} ryzykuje wszystko i… zostaje z niczym. Auć."
   ]
 }

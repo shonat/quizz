@@ -158,6 +158,7 @@
 
   var cats = [], lengths = {}, voiceAvailable = false, roundCounts = { solo: 2, multi: 2 };
   var myAnswer = { qid: null, choice: null };
+  var myBet = { key: null, pct: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
   var stealBuzz = null, bombBuzz = null;
   var LETTERS = ['A', 'B', 'C', 'D'];
@@ -173,6 +174,7 @@
     setSession({ code: res.code, token: res.token });
     var g = res.state.game;
     if (g && g.question && res.myChoice !== null && res.myChoice !== undefined) myAnswer = { qid: g.question.id, choice: res.myChoice };
+    if (g && g.bet && res.myBet !== null && res.myBet !== undefined) myBet = { key: betKey(g), pct: res.myBet };
     renderState(res.state);
   }
 
@@ -183,6 +185,8 @@
     return p;
   }
   function isHost() { return lastState && lastState.hostId === me.playerId; }
+  function betKey(g) { return g.round.index + '-' + g.questionNo; }
+
   function playerOf(s, id) {
     for (var i = 0; i < s.players.length; i++) if (s.players[i].id === id) return s.players[i];
     return null;
@@ -316,6 +320,20 @@
 
     if (g.phase === 'intro') {
       setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc);
+    } else if (g.phase === 'bet') {
+      var bt = g.bet;
+      var mine = bt.done.indexOf(me.playerId) >= 0;
+      var myPct = myBet.key === betKey(g) ? myBet.pct : null;
+      if (mine || myPct !== null) {
+        setMsg('🎲', 'Obstawione' + (myPct !== null ? ': ' + myPct + '%' : '!'),
+          (myPct !== null ? 'Stawka: ' + fmt(Math.round(p.score * myPct / 100)) + ' pkt. ' : '') + 'Czekaj na pytanie… ' + look);
+      } else {
+        setMsg('🎲', 'Ile ryzykujesz?', 'Następne pytanie: ' + bt.categoryIcon + ' ' + bt.category + '. Masz ' + fmt(p.score) + ' pkt.');
+        extra = '<div class="g-bets">' + bt.steps.map(function (pct) {
+          return '<button class="btn g-betbtn" type="button" data-bet="' + pct + '"><b>' + (pct === 100 ? 'Va banque!' : pct + '%') + '</b> · ' +
+            fmt(Math.round(p.score * pct / 100)) + ' pkt</button>';
+        }).join('') + '</div>';
+      }
     } else if (g.phase === 'question') {
       var q = g.question;
       var done = q.answered.indexOf(me.playerId) >= 0;
@@ -334,9 +352,10 @@
       var r = null;
       (g.question.results || []).forEach(function (x) { if (x.playerId === me.playerId) r = x; });
       var place = placeOf(s, me.playerId) + '. miejsce z ' + s.players.length;
-      if (!r) setMsg('⌛', 'Brak odpowiedzi', 'Czas minął. ' + place);
+      var minus = r && r.points < 0 ? ' −' + fmt(-r.points) : '';
+      if (!r || r.choice === null) setMsg('⌛', 'Brak odpowiedzi' + minus, 'Czas minął. ' + place);
       else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
-      else setMsg('❌', 'Źle!', 'Poprawna: ' + answerLabel(g.question, g.question.correct) + '. ' + place);
+      else setMsg('❌', 'Źle!' + minus, 'Poprawna: ' + answerLabel(g.question, g.question.correct) + '. ' + place);
       if (remote) {
         if (r && r.correct) extra += '<p class="g-good">' + esc(answerLabel(g.question, g.question.correct)) + '</p>';
         if (g.question.comment) extra += '<p class="g-comment">„' + esc(g.question.comment) + '”</p>';
@@ -411,7 +430,7 @@
     // pasek hosta
     $('host-bar').classList.toggle('hidden', !host);
     if (host) {
-      var canNext = g.phase === 'intro' || g.phase === 'reveal' || g.phase === 'ranking' || g.phase === 'final';
+      var canNext = g.phase === 'intro' || g.phase === 'bet' || g.phase === 'reveal' || g.phase === 'ranking' || g.phase === 'final';
       $('h-next').disabled = !canNext;
       $('h-next').textContent = g.phase === 'final' ? '🔁 Nowa gra' :
         g.phase === 'ranking' && g.isLastRound ? 'Wyniki końcowe ▶' : 'Dalej ▶';
@@ -442,6 +461,18 @@
   });
 
   $('g-extra').addEventListener('click', function (ev) {
+    var bb = ev.target.closest ? ev.target.closest('[data-bet]') : null;
+    if (bb && lastState && lastState.game && lastState.game.bet) {
+      var pct = parseInt(bb.getAttribute('data-bet'), 10);
+      myBet = { key: betKey(lastState.game), pct: pct };
+      vibrate(50);
+      socket.emit('player:bet', { pct: pct }, function (res) {
+        if (res && res.error) myBet = { key: null, pct: null };
+        if (lastState) renderState(lastState);
+      });
+      renderState(lastState);
+      return;
+    }
     var b = ev.target.closest ? ev.target.closest('[data-v]') : null;
     if (!b) return;
     vibrate(50);

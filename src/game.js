@@ -37,15 +37,24 @@ const ROUND_TYPES = {
     fuseMinMs: 15000,       // lont: łączny czas odpowiadania do wybuchu (losowo)
     fuseMaxMs: 40000,
     score: (ok) => (ok ? 250 : 0)
+  },
+  risk: {
+    name: 'Ryzyko',
+    desc: 'Przed pytaniem widzisz tylko kategorię i obstawiasz 0–100% swoich punktów. Dobrze: wygrywasz stawkę + 100. Źle: tracisz stawkę!',
+    icon: '🎲',
+    limitMs: 20000,
+    bet: true,
+    score: (ok) => (ok ? 100 : 0)
   }
 };
+const BET_STEPS = [0, 25, 50, 75, 100];
 
 const LENGTHS = {
   short: { name: 'Krótka', perRound: 3 },
   normal: { name: 'Średnia', perRound: 5 },
   long: { name: 'Długa', perRound: 7 }
 };
-const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb'];
+const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb', 'risk'];
 /** Rundy dla danej liczby graczy (solo bez rund „multi”). */
 function planFor(nPlayers) { return ROUND_PLAN.filter(t => !(nPlayers < 2 && ROUND_TYPES[t].multi)); }
 const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
@@ -76,7 +85,7 @@ class Game {
     this.voice = opts.voice || null;     // lektor (src/tts.js) albo null
     this.lines = opts.hostLines || {};
     this.onChange = opts.onChange || function () {};
-    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000, stealMs: 15000 }, opts.timing || {});
+    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000, stealMs: 15000, betMs: 15000 }, opts.timing || {});
     this.rng = opts.rng || Math.random;
     this.timer = null;
     this.phase = 'idle';
@@ -154,8 +163,14 @@ class Game {
       reading: false,
       readUrl: null
     };
-    this.phase = 'question';
     this.paused = false;
+    if (this.roundType.bet) { this.openBets(); return; }
+    this.askQuestion();
+  }
+
+  askQuestion() {
+    const q = this.current.q;
+    this.phase = 'question';
     if (!this.voiceOn()) { this.beginAnswering(); return; }
 
     // Lektor czyta pytanie, odpowiedzi i czas pojawiają się po przeczytaniu.
@@ -236,6 +251,12 @@ class Game {
 
   /** Wywoływane, gdy ktoś się rozłączy/dołączy – może się okazać, że reszta już odpowiedziała. */
   playersChanged() {
+    if (this.phase === 'bet') {
+      const c = this.current;
+      const active = this.room.players.filter(p => p.connected);
+      if (active.length && active.every(p => c.bets[p.id] !== undefined)) this.setTimer(this.timing.allAnsweredDelayMs, () => this.closeBets());
+      return;
+    }
     if (this.phase === 'question' && !this.paused && !this.current.reading && this.everyoneAnswered()) {
       this.setTimer(this.timing.allAnsweredDelayMs, () => this.reveal());
     }
@@ -252,9 +273,16 @@ class Game {
     this.room.players.forEach(p => {
       p.prevScore = p.score;
       const a = c.answers[p.id];
-      if (!a) return;
+      const stake = c.stakes && c.stakes[p.id] ? c.stakes[p.id].stake : 0;
+      if (!a) {
+        if (stake > 0) {
+          p.score -= stake;
+          results.push({ playerId: p.id, choice: null, correct: false, ms: null, points: -stake });
+        }
+        return;
+      }
       const ok = a.choice === c.correct;
-      const pts = rt.score(ok, a.ms, c.limitMs);
+      const pts = rt.score(ok, a.ms, c.limitMs) + (ok ? stake : -stake);
       p.score += pts;
       p.stats = p.stats || { correct: 0, answered: 0, fastestMs: null };
       p.stats.answered++;
@@ -270,6 +298,7 @@ class Game {
     let text = this.comment(results, prevLeader, leader);
     if (rt.stealPoints) text = this.prepareSteal(results) || text;
     if (this.bomb) text = this.bombAfterQuestion(results) || text;
+    if (c.stakes) text = this.riskComment(results) || text;
     this.setComment(text);
     this.onChange();
   }
@@ -292,6 +321,52 @@ class Game {
     else this.voice.request(text, true).then(r => {
       if (r && this.current === c && c.comment === text && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
     });
+  }
+
+  // ---------- ryzyko ----------
+  openBets() {
+    const c = this.current;
+    c.bets = {};
+    c.betEndsAt = Date.now() + this.timing.betMs;
+    this.phase = 'bet';
+    this.setTimer(this.timing.betMs, () => this.closeBets());
+    this.onChange();
+  }
+
+  placeBet(playerId, pct) {
+    const c = this.current;
+    if (this.phase !== 'bet') return { error: 'Teraz nie można obstawiać.' };
+    if (BET_STEPS.indexOf(pct) < 0) return { error: 'Zła stawka.' };
+    if (!this.room.findById(playerId)) return { error: 'Nie ma takiego gracza.' };
+    if (c.bets[playerId] !== undefined) return { error: 'Już obstawione.' };
+    c.bets[playerId] = pct;
+    this.onChange();
+    const active = this.room.players.filter(p => p.connected);
+    if (active.length && active.every(p => c.bets[p.id] !== undefined)) this.setTimer(this.timing.allAnsweredDelayMs, () => this.closeBets());
+    return { ok: true };
+  }
+
+  /** Koniec obstawiania: stawki liczone od punktów w tej chwili, brak wyboru = 0%. */
+  closeBets() {
+    if (this.phase !== 'bet') return;
+    this.clearTimer();
+    const c = this.current;
+    c.stakes = {};
+    this.room.players.forEach(p => {
+      const pct = c.bets[p.id] !== undefined ? c.bets[p.id] : 0;
+      c.stakes[p.id] = { pct, stake: Math.round(Math.max(0, p.score) * pct / 100) };
+    });
+    this.askQuestion();
+  }
+
+  riskComment(results) {
+    const c = this.current;
+    const allIn = results.filter(r => c.stakes[r.playerId] && c.stakes[r.playerId].pct === 100 && c.stakes[r.playerId].stake > 0);
+    if (!allIn.length || this.rng() > 0.7) return '';
+    const r = allIn[Math.floor(this.rng() * allIn.length)];
+    const p = this.room.findById(r.playerId);
+    return pickLine(this.lines, r.correct ? 'risk_allin_win' : 'risk_allin_lose',
+      { name: p ? p.name : '', points: Math.abs(c.stakes[r.playerId].stake) }, this.rng);
   }
 
   // ---------- gorący ziemniak ----------
@@ -462,6 +537,7 @@ class Game {
   // ---------- sterowanie hosta ----------
   next() {
     if (this.phase === 'intro') { this.clearTimer(); this.nextQuestion(); return true; }
+    if (this.phase === 'bet') { this.closeBets(); return true; }
     if (this.phase === 'reveal') {
       if (this.current.steal && this.current.steal.pending) { this.autoSteal(); return true; }
       if (this.bomb && this.qIdx + 1 >= this.round.questions.length) this.bomb = null;
@@ -522,6 +598,15 @@ class Game {
     if (this.bomb && this.bomb.holderId && this.phase !== 'ranking' && this.phase !== 'final') s.bombHolderId = this.bomb.holderId;
     s.questionsInRound = this.round.questions.length;
     if (this.phase === 'intro') s.remainingMs = this.paused ? null : Math.max(0, this.phaseEndsAt - Date.now());
+    if (this.phase === 'bet' && this.current) {
+      const c = this.current;
+      const cat = categoryInfo(c.q.category);
+      s.bet = {
+        category: cat.name, categoryIcon: cat.icon, steps: BET_STEPS,
+        remainingMs: Math.max(0, c.betEndsAt - Date.now()), limitMs: this.timing.betMs,
+        done: Object.keys(c.bets)
+      };
+    }
     if ((this.phase === 'question' || this.phase === 'reveal') && this.current) {
       const c = this.current;
       const q = c.q;
@@ -537,7 +622,8 @@ class Game {
         image: q.image || null,
         limitMs: c.limitMs,
         remainingMs: Math.max(0, c.limitMs - this.elapsed()),
-        answered: Object.keys(c.answers)
+        answered: Object.keys(c.answers),
+        stakes: c.stakes || null
       };
       if (this.phase === 'reveal') {
         s.question.correct = c.correct;
@@ -584,4 +670,4 @@ class Game {
   }
 }
 
-module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, planFor, plural };
+module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, BET_STEPS, planFor, plural };

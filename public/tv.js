@@ -107,6 +107,7 @@
 
     if (phase === 'lobby') { shownKey = 'lobby'; show('lobby'); renderLobby(s); return; }
     if (phase === 'intro') { renderIntro(s, g); return; }
+    if (phase === 'bet') { renderBet(s, g); return; }
     if (phase === 'question' || phase === 'reveal') { renderQuestion(s, g); return; }
     if (phase === 'ranking') { renderRanking(s, g); return; }
     if (phase === 'final') { renderFinal(s, g); }
@@ -175,6 +176,33 @@
   }
   function stopTimer() { clearInterval(countdown); }
 
+  function renderBet(s, g) {
+    var b = g.bet;
+    var key = 'b' + g.round.index + '-' + g.questionNo;
+    if (shownKey !== key) {
+      shownKey = key;
+      show('question');
+      $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
+      $('q-cat').textContent = '';
+      $('q-text').innerHTML = '🎲 Ile ryzykujecie?<div class="bet-cat">Kategoria: ' + esc(b.categoryIcon + ' ' + b.category) + '</div>' +
+        '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów</div>';
+      $('q-text').classList.remove('long');
+      $('q-img').classList.add('hidden');
+      $('answers').innerHTML = '';
+      $('reveal-box').classList.add('hidden');
+      $('timer').classList.remove('hidden');
+      startTimer(b, false);
+    }
+    var html = '';
+    for (var i = 0; i < s.players.length; i++) {
+      var p = s.players[i];
+      var mark = b.done.indexOf(p.id) >= 0 ? '<div class="mark">✔</div>' : '';
+      html += '<li class="chip' + (p.connected ? '' : ' offline') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
+        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
+    }
+    $('strip').innerHTML = html;
+  }
+
   function renderQuestion(s, g) {
     var q = g.question;
     var reveal = g.phase === 'reveal';
@@ -213,7 +241,7 @@
         $('reveal-box').classList.toggle('boom', !!(q.bomb && q.bomb.exploded));
         for (i = 0; i < (q.results || []).length; i++) {
           var r = q.results[i], p = playerById(s, r.playerId);
-          if (p) $('who' + r.choice).textContent += p.emoji;
+          if (p && r.choice !== null) $('who' + r.choice).textContent += p.emoji;
         }
         if (g.nextImage) { var pre = new Image(); pre.src = '/img/' + g.nextImage; }
       } else {
@@ -267,11 +295,12 @@
         var bm = q.bomb && q.bomb.exploded && q.bomb.victimId === p.id ? q.bomb : null;
         if (bm) extra -= bm.amount;
         if (extra < 0) mark = '<div class="pts bad">' + (bm ? '💥' : '🦹') + ' −' + fmt(-extra) + '</div>';
-        else if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points + extra) : '✗') + '</div>';
+        else if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points + extra) : r.points < 0 ? '−' + fmt(-r.points) : '✗') + '</div>';
       } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
       if (g.bombHolderId === p.id) mark += '<div class="bomb">💣</div>';
       html += '<li class="chip' + (p.connected ? '' : ' offline') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
-        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
+        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) +
+        (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + q.stakes[p.id].pct + '%</span>' : '') + '</div></li>';
     }
     $('strip').innerHTML = html;
   }

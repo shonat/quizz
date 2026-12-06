@@ -100,6 +100,7 @@ function createApp(opts) {
       code: room.code, token: player.token, playerId: player.id,
       state: room.publicState(),
       myChoice: mine && (g.phase === 'question' || g.phase === 'reveal') ? mine.choice : null,
+      myBet: g && g.phase === 'bet' && g.current.bets[player.id] !== undefined ? g.current.bets[player.id] : null,
       categories: bank.categories(), lengths: LENGTHS, roundCounts: { solo: planFor(1).length, multi: planFor(2).length }, voiceAvailable: voice.available
     };
   }
@@ -271,6 +272,11 @@ function createApp(opts) {
     socket.on('player:answer', (data, ack) => {
       if (role !== 'player' || !room || !player || !room.game) return reply(ack, { error: 'Nie ma gry.' });
       reply(ack, room.game.answer(player.id, data && data.choice));
+    });
+
+    socket.on('player:bet', (data, ack) => {
+      if (role !== 'player' || !room || !player || !room.game) return reply(ack, { error: 'Nie ma gry.' });
+      reply(ack, room.game.placeBet(player.id, data && data.pct));
     });
 
     socket.on('player:steal', (data, ack) => {

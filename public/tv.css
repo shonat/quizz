@@ -198,3 +198,7 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .sound-hint { font-size: 32px; margin-top: 22px; padding: 14px 20px; border-radius: 16px; background: rgba(255,214,0,0.15); color: #ffd600; }
 .answers.reading { visibility: hidden; }
 .reading-note { font-size: 40px; color: #b8b5d6; text-align: center; margin-top: 60px; }
+
+.bet-cat { font-size: 56px; color: #ffd600; margin-top: 24px; }
+.bet-sub { font-size: 36px; font-weight: normal; color: #d8d5f0; margin-top: 18px; }
+.chip .stake { color: #ffd600; font-weight: bold; }
