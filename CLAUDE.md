@@ -94,6 +94,15 @@ Gra składa się z kilku rund (domyślnie 5 rund po 5–6 pytań, ok. 20–25 mi
 
 Przy 1 graczu: tryb solo (rundy bez złodzieja i bomby, cel to rekord).
 
+## Lektor (czytanie pytań)
+
+- Piper TTS (https://github.com/rhasspy/piper) na serwerze, w `vendor/` (poza gitem). Instalacja: `bash deploy/install-piper.sh [darkman|gosia|mc_speech]` (głos zapisuje się w `.env` jako `PIPER_MODEL`).
+- Nagrania robione **na bieżąco przy starcie gry** (pytania po kolei w tle, w trakcie wstępu rundy) i trzymane w `data/tts/<hash>.wav` (poza gitem). Nazwa = hash głosu i treści, więc poprawione pytanie dostaje nowe nagranie.
+- Przebieg pytania z lektorem: TV pokazuje treść i odtwarza nagranie, odpowiedzi są ukryte, telefony czekają. Czas na odpowiedź rusza dopiero po przeczytaniu. Gdy nagranie nie zdąży (3 s), gra idzie dalej bez lektora.
+- Komentarze prowadzącego też są czytane (stałe teksty przygotowane z góry, z imieniem na bieżąco).
+- Host włącza/wyłącza lektora w lobby. TV może wymagać jednego OK na pilocie (odblokowanie dźwięku); lobby to podpowiada.
+- Licencja polskich głosów: używamy prywatnie, niekomercyjnie (są wątpliwości co do danych treningowych).
+
 ## Humor
 
 - Krótkie teksty prowadzącego po pytaniu (losowane, kilka wariantów): np. gdy nikt nie trafił, gdy wszyscy trafili, gdy ktoś odpowiedział w 0,5 s, gdy lider spada.

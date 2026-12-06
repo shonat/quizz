@@ -37,6 +37,7 @@
     <h2>Gracze <span id="count">0/8</span></h2>
     <ul class="players" id="players"></ul>
     <p class="settings-line" id="settings-line"></p>
+    <p class="sound-hint hidden" id="sound-hint">🔊 Naciśnij OK na pilocie (albo kliknij), żeby włączyć głos lektora</p>
     <p class="hint" id="lobby-hint">Czekamy na graczy…</p>
   </div>
 </section>
@@ -81,6 +82,7 @@
   <p class="rest" id="rest"></p>
 </section>
 
+<audio id="voice" preload="auto"></audio>
 <div id="pause" class="pause hidden"><div>⏸ Pauza</div></div>
 <div id="next-hint" class="next-hint hidden"></div>
 </div>

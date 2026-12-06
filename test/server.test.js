@@ -150,7 +150,7 @@ test('gra przez sockety: ustawienia, start, odpowiedź, odsłonięcie, pilot TV'
   assert.ok((await emit(guest, 'host:start', {})).error);
   const cat = room.categories[0].id;
   assert.ok((await emit(host, 'host:settings', { categories: [cat, 'nie-ma'], length: 'short' })).ok);
-  assert.deepStrictEqual(ctx.rooms.get(room.code).settings, { categories: [cat], length: 'short' });
+  assert.deepStrictEqual(ctx.rooms.get(room.code).settings, { categories: [cat], length: 'short', voice: true });
 
   const asked = waitFor(guest, 'room:state', s => s.game && s.game.phase === 'question');
   assert.ok((await emit(host, 'host:start', {})).ok);

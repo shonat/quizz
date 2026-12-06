@@ -25,13 +25,57 @@
       $('addr').textContent = res.host;
       $('qr').innerHTML = res.qr;
       cats = res.categories || [];
+      voiceAvailable = !!res.voiceAvailable;
       lengths = res.lengths || {};
       shownKey = '';
       render(res.state);
     });
   }
 
-  var cats = [], lengths = {};
+  var cats = [], lengths = {}, voiceAvailable = false;
+
+  // ---------- lektor: odtwarzanie nagrań z serwera ----------
+  var voice = $('voice');
+  var soundOk = false, lastSound = '';
+  function silentWav() {
+    // 0,1 s ciszy (8 kHz, 8 bit) – do odblokowania dźwięku po pierwszym OK/kliknięciu
+    var n = 800, bytes = [], i;
+    function u32(v) { bytes.push(v & 255, (v >> 8) & 255, (v >> 16) & 255, (v >> 24) & 255); }
+    function u16(v) { bytes.push(v & 255, (v >> 8) & 255); }
+    function str(t) { for (var k = 0; k < t.length; k++) bytes.push(t.charCodeAt(k)); }
+    str('RIFF'); u32(36 + n); str('WAVE'); str('fmt '); u32(16); u16(1); u16(1); u32(8000); u32(8000); u16(1); u16(8);
+    str('data'); u32(n);
+    for (i = 0; i < n; i++) bytes.push(128);
+    var bin = '';
+    for (i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return 'data:audio/wav;base64,' + btoa(bin);
+  }
+  var SILENT = silentWav();
+  function voiceWanted() { return voiceAvailable && state && state.settings && state.settings.voice; }
+  function updateSoundHint() {
+    $('sound-hint').classList.toggle('hidden', soundOk || !voiceWanted());
+  }
+  function unlockSound() {
+    if (soundOk) return;
+    try {
+      voice.src = SILENT;
+      var r = voice.play();
+      if (r && r.then) r.then(function () { soundOk = true; updateSoundHint(); }, function () { updateSoundHint(); });
+      else { soundOk = true; updateSoundHint(); }
+    } catch (e) {}
+  }
+  function playSound(url) {
+    if (!url || url === lastSound) return;
+    lastSound = url;
+    try {
+      voice.src = url;
+      var r = voice.play();
+      if (r && r.catch) r.catch(function () { soundOk = false; });
+    } catch (e) {}
+  }
+  function stopSound() { try { voice.pause(); } catch (e) {} }
+  document.addEventListener('click', unlockSound);
+  unlockSound();
   var SCREENS = ['lobby', 'intro', 'question', 'ranking', 'final'];
   var LETTERS = ['A', 'B', 'C', 'D'];
   var shownKey = '';          // co jest aktualnie na ekranie (żeby nie restartować animacji)
@@ -52,6 +96,8 @@
     var g = s.game;
     var phase = g ? g.phase : 'lobby';
     $('pause').classList.toggle('hidden', !(g && g.paused));
+    if (g && g.paused) stopSound();
+    updateSoundHint();
     var hint = '';
     if (phase === 'reveal' || phase === 'ranking') hint = 'Host: „Dalej” na telefonie (albo OK na pilocie)';
     if (phase === 'final') hint = 'Host: „Nowa gra” na telefonie (albo OK na pilocie)';
@@ -85,7 +131,8 @@
     for (i = 0; i < cats.length; i++) if ((st.categories || []).indexOf(cats[i].id) >= 0) catNames.push(cats[i].icon + ' ' + cats[i].name);
     var len = lengths[st.length] || { name: '', perRound: 0 };
     $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
-      'Długość: <b>' + esc(len.name) + '</b> (2 rundy po ' + len.perRound + ' pytań)';
+      'Długość: <b>' + esc(len.name) + '</b> (2 rundy po ' + len.perRound + ' pytań)' +
+      (voiceAvailable ? '<br>Lektor: <b>' + (st.voice ? 'włączony 🔊' : 'wyłączony') + '</b>' : '');
     $('lobby-hint').textContent = s.players.length === 0 ? 'Czekamy na graczy…' :
       'Host (👑) wybiera ustawienia i startuje grę z telefonu.';
   }
@@ -129,10 +176,11 @@
   function renderQuestion(s, g) {
     var q = g.question;
     var reveal = g.phase === 'reveal';
-    var key = 'q' + q.id + (reveal ? 'r' : '') + (g.paused ? 'p' : '');
+    var key = 'q' + q.id + (q.reading ? 'R' : '') + (reveal ? 'r' : '') + (g.paused ? 'p' : '');
     var i;
     if (shownKey !== key) {
       shownKey = key;
+      lastSound = '';
       show('question');
       $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
       $('q-cat').textContent = q.categoryIcon + ' ' + q.category;
@@ -141,13 +189,15 @@
       if (q.image) { $('q-img').src = '/img/' + q.image; $('q-img').classList.remove('hidden'); }
       else $('q-img').classList.add('hidden');
       var html = '';
-      for (i = 0; i < 4; i++) {
+      for (i = 0; i < 4 && q.answers; i++) {
         var img = q.answerImages && q.answerImages[i] ? '<img src="/img/' + esc(q.answerImages[i]) + '" alt="">' : '';
         html += '<div class="ans a' + i + (reveal && i === q.correct ? ' correct' : '') + '"><span class="badge">' + LETTERS[i] + '</span>' +
           img + '<span>' + esc(q.answers[i]) + '</span><span class="who" id="who' + i + '"></span></div>';
       }
+      if (q.reading) html = '<div class="ans a0"></div><div class="ans a1"></div><div class="ans a2"></div><div class="ans a3"></div>';
       $('answers').innerHTML = html;
       $('answers').classList.toggle('revealed', reveal);
+      $('answers').classList.toggle('reading', !!q.reading);
       $('reveal-box').classList.toggle('hidden', !reveal);
       $('timer').classList.toggle('hidden', reveal);
       if (reveal) {
@@ -161,9 +211,12 @@
         }
         if (g.nextImage) { var pre = new Image(); pre.src = '/img/' + g.nextImage; }
       } else {
-        startTimer(q, g.paused);
+        startTimer(q, g.paused || q.reading);
+        if (q.reading) $('timer-num').textContent = '🔊';
       }
     }
+    if (!g.paused && q.reading && q.readUrl) playSound(q.readUrl);
+    if (reveal && q.commentUrl) playSound(q.commentUrl);
     renderStrip(s, g);
   }
 
@@ -249,6 +302,7 @@
   // ---------- pilot: OK = Dalej ----------
   document.addEventListener('keydown', function (ev) {
     var k = ev.keyCode;
+    if (!soundOk) unlockSound();
     if ((k === 13 || k === 23 || k === 32) && state && state.game) {
       var t = document.activeElement;
       if (t && (t.id === 'fs-btn' || t.id === 'switch-btn')) return;

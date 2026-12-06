@@ -51,9 +51,10 @@ class Game {
   constructor(room, opts) {
     this.room = room;
     this.bank = opts.bank;
+    this.voice = opts.voice || null;     // lektor (src/tts.js) albo null
     this.lines = opts.hostLines || {};
     this.onChange = opts.onChange || function () {};
-    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700 }, opts.timing || {});
+    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000 }, opts.timing || {});
     this.rng = opts.rng || Math.random;
     this.timer = null;
     this.phase = 'idle';
@@ -70,7 +71,19 @@ class Game {
     const perRound = Math.ceil(qs.length / ROUND_PLAN.length);
     this.rounds = ROUND_PLAN.map((type, i) => ({ type, questions: qs.slice(i * perRound, (i + 1) * perRound) }))
       .filter(r => r.questions.length);
-    this.settings = { length: settings.length || 'normal', categories: cats };
+    this.settings = { length: settings.length || 'normal', categories: cats, voice: settings.voice !== false };
+    if (this.voiceOn()) {
+      // nagrania pytań po kolei (pierwsze pytanie będzie gotowe w trakcie wstępu rundy)
+      this.voice.prefetch(qs.map(q => q.question));
+      if (!this.voice.linesDone) {
+        this.voice.linesDone = true;
+        const fixed = [];
+        Object.keys(this.lines).forEach(k => {
+          if (Array.isArray(this.lines[k])) this.lines[k].forEach(l => { if (l.indexOf('{') < 0) fixed.push(l); });
+        });
+        this.voice.prefetch(fixed);
+      }
+    }
     this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null }; });
     this.roundIdx = 0;
     this.qIdx = -1;
@@ -79,6 +92,8 @@ class Game {
     this.startRound();
     return { ok: true };
   }
+
+  voiceOn() { return !!(this.voice && this.voice.available && this.settings && this.settings.voice); }
 
   get round() { return this.rounds[this.roundIdx]; }
   get roundType() { return ROUND_TYPES[this.round.type]; }
@@ -107,25 +122,59 @@ class Game {
       q, order,
       correct: order.indexOf(q.correct),
       answers: {},          // playerId → { choice, ms }
-      startedAt: Date.now(),
+      startedAt: null,
       limitMs: this.limitMs(),
-      pausedTotal: 0
+      pausedTotal: 0,
+      reading: false,
+      readUrl: null
     };
     this.phase = 'question';
     this.paused = false;
-    this.setTimer(this.current.limitMs, () => this.reveal());
+    if (!this.voiceOn()) { this.beginAnswering(); return; }
+
+    // Lektor czyta pytanie, odpowiedzi i czas pojawiają się po przeczytaniu.
+    const c = this.current;
+    c.reading = true;
+    const ready = this.voice.get(q.question);
+    if (ready) { this.startReading(ready); return; }
     this.onChange();
+    let done = false;
+    this.setTimer(this.timing.voiceWaitMs, () => { done = true; if (this.current === c && c.reading) this.beginAnswering(); });
+    this.voice.request(q.question).then(v => {
+      if (done || this.current !== c || !c.reading || this.phase !== 'question') return;
+      if (v) this.startReading(v); else this.beginAnswering();
+    });
+  }
+
+  startReading(v) {
+    const c = this.current;
+    c.reading = true;
+    c.readUrl = v.url;
+    c.readMs = v.durationMs;
+    if (!this.paused) this.setTimer(v.durationMs + this.timing.readPadMs, () => this.beginAnswering());
+    this.onChange();
+  }
+
+  beginAnswering() {
+    const c = this.current;
+    c.reading = false;
+    c.startedAt = Date.now();
+    c.pausedTotal = 0;
+    this.setTimer(c.limitMs, () => this.reveal());
+    this.onChange();
+    this.playersChanged();
   }
 
   elapsed() {
     const c = this.current;
+    if (!c.startedAt) return 0;
     const now = this.paused ? this.pausedAt : Date.now();
     return now - c.startedAt - c.pausedTotal;
   }
 
   // ---------- odpowiedzi ----------
   answer(playerId, choice) {
-    if (this.phase !== 'question' || this.paused) return { error: 'Teraz nie można odpowiadać.' };
+    if (this.phase !== 'question' || this.paused || this.current.reading) return { error: 'Teraz nie można odpowiadać.' };
     if (!Number.isInteger(choice) || choice < 0 || choice > 3) return { error: 'Zła odpowiedź.' };
     const player = this.room.findById(playerId);
     if (!player) return { error: 'Nie ma takiego gracza.' };
@@ -143,7 +192,7 @@ class Game {
 
   /** Wywoływane, gdy ktoś się rozłączy/dołączy – może się okazać, że reszta już odpowiedziała. */
   playersChanged() {
-    if (this.phase === 'question' && !this.paused && this.everyoneAnswered()) {
+    if (this.phase === 'question' && !this.paused && !this.current.reading && this.everyoneAnswered()) {
       this.setTimer(this.timing.allAnsweredDelayMs, () => this.reveal());
     }
   }
@@ -176,7 +225,15 @@ class Game {
     this.leaderId = leader ? leader.id : null;
     c.results = results;
     c.comment = this.comment(results, prevLeader, leader);
+    c.commentUrl = null;
     this.phase = 'reveal';
+    if (this.voiceOn() && c.comment) {
+      const v = this.voice.get(c.comment);
+      if (v) c.commentUrl = v.url;
+      else this.voice.request(c.comment).then(r => {
+        if (r && this.current === c && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
+      });
+    }
     this.onChange();
   }
 
@@ -228,6 +285,10 @@ class Game {
         this.paused = true;
         this.pausedAt = Date.now();
         this.clearTimer();
+      } else if (this.current.reading) {
+        this.paused = false;
+        this.beginAnswering();          // po pauzie nie czytamy od nowa
+        return true;
       } else {
         this.current.pausedTotal += Date.now() - this.pausedAt;
         this.paused = false;
@@ -268,8 +329,10 @@ class Game {
         id: q.id,
         category: cat.name, categoryIcon: cat.icon,
         text: q.question,
-        answers: c.order.map(i => q.answers[i]),
-        answerImages: q.answerImages ? c.order.map(i => q.answerImages[i]) : null,
+        answers: c.reading ? null : c.order.map(i => q.answers[i]),
+        answerImages: q.answerImages && !c.reading ? c.order.map(i => q.answerImages[i]) : null,
+        reading: !!c.reading,
+        readUrl: c.readUrl || null,
         image: q.image || null,
         limitMs: c.limitMs,
         remainingMs: Math.max(0, c.limitMs - this.elapsed()),
@@ -279,6 +342,7 @@ class Game {
         s.question.correct = c.correct;
         s.question.results = c.results;
         s.question.comment = c.comment;
+        s.question.commentUrl = c.commentUrl || null;
         s.question.fact = q.fact || '';
         s.question.credit = q.credit || '';
         const nq = this.qIdx + 1 < this.round.questions.length ? this.round.questions[this.qIdx + 1]

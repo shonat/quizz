@@ -80,7 +80,7 @@
     $('join-error').classList.toggle('hidden', !msg);
   }
 
-  var cats = [], lengths = {};
+  var cats = [], lengths = {}, voiceAvailable = false;
   var myAnswer = { qid: null, choice: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
   var LETTERS = ['A', 'B', 'C', 'D'];
@@ -91,6 +91,7 @@
     me.code = res.code;
     if (res.categories) cats = res.categories;
     if (res.lengths) lengths = res.lengths;
+    voiceAvailable = !!res.voiceAvailable;
     setSession({ code: res.code, token: res.token });
     var g = res.state.game;
     if (g && g.question && res.myChoice !== null && res.myChoice !== undefined) myAnswer = { qid: g.question.id, choice: res.myChoice };
@@ -143,10 +144,14 @@
         esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * 2) + ' pyt.</small></button>';
     });
     $('len-list').innerHTML = html;
+    $('voice-box').classList.toggle('hidden', !voiceAvailable);
+    $('voice-btn').textContent = st.voice ? '🔊 Lektor czyta pytania: TAK' : '🔇 Lektor czyta pytania: NIE';
+    $('voice-btn').classList.toggle('on', !!st.voice);
   }
   function sendSettings(change) {
     var st = lastState.settings;
-    var next = { categories: st.categories.slice(), length: st.length };
+    var next = { categories: st.categories.slice(), length: st.length, voice: st.voice };
+    if (change.voice) next.voice = !st.voice;
     if (change.cat) {
       var i = next.categories.indexOf(change.cat);
       if (i >= 0) next.categories.splice(i, 1); else next.categories.push(change.cat);
@@ -167,6 +172,7 @@
     var b = ev.target.closest ? ev.target.closest('[data-len]') : ev.target;
     if (b && b.getAttribute('data-len')) sendSettings({ len: b.getAttribute('data-len') });
   });
+  $('voice-btn').addEventListener('click', function () { sendSettings({ voice: true }); });
   $('start-btn').addEventListener('click', function () {
     hostError('');
     vibrate(40);
@@ -193,7 +199,9 @@
     } else if (g.phase === 'question') {
       var q = g.question;
       var done = q.answered.indexOf(me.playerId) >= 0;
-      if (!done) {
+      if (q.reading) {
+        setMsg('🔊', 'Słuchaj pytania…', 'Patrz na ekran. Przyciski pojawią się po przeczytaniu.');
+      } else if (!done) {
         answering = !g.paused;
         if (g.paused) setMsg('⏸', 'Pauza', 'Za chwilę gramy dalej.');
       } else {

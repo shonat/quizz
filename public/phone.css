@@ -132,3 +132,4 @@ input:focus { border-color: #ffd600; }
 .hb-small { margin-top: 10px; font-size: 17px; padding: 12px; }
 .hb-small:first-child { margin-right: 10px; }
 .hb-end { background: #5a2140; }
+.chip.wide { width: 100%; margin-right: 0; padding: 12px; font-size: 17px; }

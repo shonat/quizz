@@ -10,6 +10,7 @@ const { describeDevice } = require('./device');
 const { ProfileStore } = require('./profiles');
 const { QuestionBank } = require('./questions');
 const { Game, LENGTHS } = require('./game');
+const { Tts } = require('./tts');
 
 const DEVICE_COOKIE = 'qd';
 const VERSION = (() => {
@@ -41,7 +42,8 @@ function createApp(opts) {
   let hostLines = {};
   try { hostLines = JSON.parse(require('fs').readFileSync(path.join(dataDir, 'host-lines.json'), 'utf8')); } catch (e) {}
   const timing = opts.timing || {};
-  console.log('Pytań w banku: ' + bank.all.length);
+  const voice = opts.voice || new Tts();
+  console.log('Pytań w banku: ' + bank.all.length + ', lektor: ' + (voice.available ? 'tak (' + path.basename(voice.model) + ')' : 'nie'));
 
   const app = express();
   app.set('trust proxy', 'loopback');
@@ -69,6 +71,8 @@ function createApp(opts) {
     res.json({ ok: true, version: VERSION, rooms: rooms.rooms.size, players, busy: players > 0 });
   });
   app.use(express.static(pub, { maxAge: 0, index: false }));
+  // nagrania lektora: nazwa = hash treści, więc można je długo trzymać w pamięci przeglądarki
+  app.use('/tts', express.static(voice.dir, { maxAge: '30d', immutable: true, fallthrough: false }));
 
   const server = http.createServer(app);
   const io = new Server(server, { pingInterval: 10000, pingTimeout: 8000 });
@@ -85,7 +89,7 @@ function createApp(opts) {
     return {
       code: room.code, tvToken: room.tvToken, joinUrl: url,
       host: publicUrl.replace(/^https?:\/\//, ''), qr, state: room.publicState(),
-      categories: bank.categories(), lengths: LENGTHS
+      categories: bank.categories(), lengths: LENGTHS, voiceAvailable: voice.available
     };
   }
 
@@ -96,7 +100,7 @@ function createApp(opts) {
       code: room.code, token: player.token, playerId: player.id,
       state: room.publicState(),
       myChoice: mine && (g.phase === 'question' || g.phase === 'reveal') ? mine.choice : null,
-      categories: bank.categories(), lengths: LENGTHS
+      categories: bank.categories(), lengths: LENGTHS, voiceAvailable: voice.available
     };
   }
 
@@ -115,7 +119,7 @@ function createApp(opts) {
     if (room.game && room.game.phase !== 'final') return { error: 'Gra już trwa.' };
     if (!room.players.length) return { error: 'Brak graczy.' };
     if (room.game) room.game.stop();
-    const game = new Game(room, { bank, hostLines, timing, onChange: () => broadcast(room) });
+    const game = new Game(room, { bank, hostLines, timing, voice, onChange: () => broadcast(room) });
     room.game = game;
     const res = game.start(room.settings);
     if (res.error) { room.game = null; broadcast(room); }
@@ -238,6 +242,7 @@ function createApp(opts) {
       const known = bank.categories().map(c => c.id);
       if (Array.isArray(data.categories)) room.settings.categories = data.categories.filter(c => known.indexOf(c) >= 0);
       if (LENGTHS[data.length]) room.settings.length = data.length;
+      if (typeof data.voice === 'boolean') room.settings.voice = data.voice;
       broadcast(room);
       reply(ack);
     });
@@ -293,7 +298,7 @@ function createApp(opts) {
   const cleanupTimer = setInterval(() => rooms.cleanup(ROOM_IDLE_MS), 60 * 1000);
   cleanupTimer.unref();
 
-  return { app, server, io, rooms, profiles, bank };
+  return { app, server, io, rooms, profiles, bank, voice };
 }
 
 module.exports = { createApp, parseCookies };

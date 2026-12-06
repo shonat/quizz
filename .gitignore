@@ -4,3 +4,5 @@ data/custom.json
 data/profiles.json
 data/review.local.json
 *.log
+vendor/
+data/tts/
