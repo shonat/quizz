@@ -32,15 +32,13 @@ curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-ge
 
 Automatycznie: po każdym pushu do `main` GitHub Actions uruchamia testy, a potem łączy się
 przez SSH z serwerem i wdraża (`.github/workflows/deploy.yml`). Sekrety w repo:
-`DEPLOY_HOST` (IP serwera), `DEPLOY_USER` (`ubuntu`), `DEPLOY_KEY` (klucz prywatny), opcjonalnie `DEPLOY_PORT`.
+`DEPLOY_HOST` (IP serwera), `DEPLOY_USER` (`ubuntu`), `DEPLOY_KEY` (klucz prywatny),
+`DEPLOY_KNOWN_HOSTS` (odcisk serwera), opcjonalnie `DEPLOY_PORT`.
 Klucz na serwerze ma wymuszoną komendę, więc może tylko uruchomić wdrożenie.
-
-W trakcie gry restart jest odkładany. Zapasowy timer (co minutę, wdroży po grze):
-`cd ~/quizz && bash deploy/install-autodeploy.sh`
+Nie wrzucamy zmian w trakcie gry: restart kasuje pokoje.
 
 Ręcznie: `cd ~/quizz && bash deploy.sh`
 
-Co robiło autowdrażanie: `journalctl -u quiz-autodeploy -n 20 --no-pager`
 Wersja na serwerze: `curl -s localhost:3100/health`
 
 Logi: `journalctl -u quiz -n 50 --no-pager`

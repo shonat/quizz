@@ -1,9 +1,0 @@
-[Unit]
-Description=TomGizz – autowdrażanie z GitHuba (main)
-After=network-online.target
-
-[Service]
-Type=oneshot
-User=__USER__
-WorkingDirectory=__DIR__
-ExecStart=/bin/bash __DIR__/deploy/autodeploy.sh

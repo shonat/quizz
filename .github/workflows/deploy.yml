@@ -32,6 +32,7 @@ jobs:
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
         run: |
           if [ -z "$DEPLOY_HOST" ] || [ -z "$DEPLOY_KEY" ]; then
             echo "::warning::Brak sekretów DEPLOY_HOST / DEPLOY_KEY – pomijam wdrożenie"
@@ -40,7 +41,15 @@ jobs:
           mkdir -p ~/.ssh
           printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
+          # Odcisk serwera z sekretu – chroni przed podszyciem się pod serwer.
+          if [ -n "$DEPLOY_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+            HOSTCHECK=yes
+          else
+            echo "::warning::Brak sekretu DEPLOY_KNOWN_HOSTS – serwer nie jest weryfikowany"
+            HOSTCHECK=accept-new
+          fi
           # Klucz na serwerze ma wymuszoną komendę (deploy/autodeploy.sh), więc nic innego nie uruchomi.
           ssh -i ~/.ssh/deploy_key -p "${DEPLOY_PORT:-22}" \
-            -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 \
+            -o StrictHostKeyChecking=$HOSTCHECK -o ConnectTimeout=20 \
             "${DEPLOY_USER:-ubuntu}@$DEPLOY_HOST" deploy
