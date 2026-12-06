@@ -48,7 +48,8 @@ class Tts {
     this.timeoutMs = opts.timeoutMs || 30000;
     this.cache = new Map();     // key → { url, durationMs }
     this.pending = new Map();   // key → Promise
-    this.queue = Promise.resolve();
+    this.jobs = [];             // kolejka: { text, key, resolve, urgent }
+    this.busy = false;
     this.available = !!(this.model && fs.existsSync(this.bin) && fs.existsSync(this.model));
     if (this.available) fs.mkdirSync(this.dir, { recursive: true });
   }
@@ -74,20 +75,45 @@ class Tts {
     return null;
   }
 
-  /** Nagranie (generuje, jeśli trzeba). Zwraca null, gdy się nie da. Jedno generowanie naraz. */
-  request(text) {
+  /**
+   * Nagranie (generuje, jeśli trzeba). Zwraca null, gdy się nie da. Jedno generowanie naraz.
+   * urgent = na początek kolejki (np. komentarz potrzebny teraz, pytanie, które zaraz padnie).
+   */
+  request(text, urgent) {
     if (!this.available || !speakable(text)) return Promise.resolve(null);
     const ready = this.get(text);
     if (ready) return Promise.resolve(ready);
     const k = this.key(text);
-    if (this.pending.has(k)) return this.pending.get(k);
-    const p = this.queue.then(() => this.generate(text, k)).catch(err => {
+    if (this.pending.has(k)) {
+      if (urgent) this.bump(k);
+      return this.pending.get(k);
+    }
+    const p = new Promise(resolve => {
+      const job = { text, key: k, resolve };
+      if (urgent) this.jobs.unshift(job); else this.jobs.push(job);
+    }).then(v => { this.pending.delete(k); return v; });
+    this.pending.set(k, p);
+    this.pump();
+    return p;
+  }
+
+  bump(k) {
+    const i = this.jobs.findIndex(j => j.key === k);
+    if (i > 0) this.jobs.unshift(this.jobs.splice(i, 1)[0]);
+  }
+
+  pump() {
+    if (this.busy || !this.jobs.length) return;
+    const job = this.jobs.shift();
+    this.busy = true;
+    this.generate(job.text, job.key).catch(err => {
       console.error('Lektor: nie udało się wygenerować:', err.message);
       return null;
-    }).then(v => { this.pending.delete(k); return v; });
-    this.queue = p;
-    this.pending.set(k, p);
-    return p;
+    }).then(v => {
+      this.busy = false;
+      job.resolve(v);
+      this.pump();
+    });
   }
 
   prefetch(texts) { (texts || []).forEach(t => { this.request(t); }); }

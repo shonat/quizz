@@ -65,3 +65,15 @@ test('gra z lektorem: najpierw czytanie, potem odpowiedzi i czas', async () => {
   assert.strictEqual(g2.publicState().question.reading, false);
   g2.stop(); game.stop();
 });
+
+test('lektor: pilne nagranie wskakuje na początek kolejki', async () => {
+  const tts = makeTts();
+  const order = [];
+  const orig = tts.generate.bind(tts);
+  tts.generate = (text, k) => { order.push(text); return orig(text, k); };
+  const all = ['jeden', 'dwa', 'trzy', 'cztery'].map(t => tts.request(t));
+  all.push(tts.request('pilne', true));
+  await Promise.all(all);
+  assert.strictEqual(order[0], 'jeden', 'pierwsze już się generowało');
+  assert.strictEqual(order[1], 'pilne');
+});

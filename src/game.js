@@ -74,7 +74,8 @@ class Game {
     this.settings = { length: settings.length || 'normal', categories: cats, voice: settings.voice !== false };
     if (this.voiceOn()) {
       // nagrania pytań po kolei (pierwsze pytanie będzie gotowe w trakcie wstępu rundy)
-      this.voice.prefetch(qs.map(q => q.question));
+      // kolejność: 2 pierwsze pytania, stałe komentarze (raz na serwer), reszta pytań
+      this.voice.prefetch(qs.slice(0, 2).map(q => q.question));
       if (!this.voice.linesDone) {
         this.voice.linesDone = true;
         const fixed = [];
@@ -83,6 +84,7 @@ class Game {
         });
         this.voice.prefetch(fixed);
       }
+      this.voice.prefetch(qs.slice(2).map(q => q.question));
     }
     this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null }; });
     this.roundIdx = 0;
@@ -140,7 +142,7 @@ class Game {
     this.onChange();
     let done = false;
     this.setTimer(this.timing.voiceWaitMs, () => { done = true; if (this.current === c && c.reading) this.beginAnswering(); });
-    this.voice.request(q.question).then(v => {
+    this.voice.request(q.question, true).then(v => {
       if (done || this.current !== c || !c.reading || this.phase !== 'question') return;
       if (v) this.startReading(v); else this.beginAnswering();
     });
@@ -155,8 +157,17 @@ class Game {
     this.onChange();
   }
 
+  /** Następne pytanie (także z kolejnej rundy) albo null. */
+  upcoming() {
+    if (this.qIdx + 1 < this.round.questions.length) return this.round.questions[this.qIdx + 1];
+    const nr = this.rounds[this.roundIdx + 1];
+    return nr ? nr.questions[0] : null;
+  }
+
   beginAnswering() {
     const c = this.current;
+    const nq = this.upcoming();
+    if (nq && this.voiceOn()) this.voice.request(nq.question, true);   // następne pytanie przed resztą kolejki
     c.reading = false;
     c.startedAt = Date.now();
     c.pausedTotal = 0;
@@ -230,7 +241,7 @@ class Game {
     if (this.voiceOn() && c.comment) {
       const v = this.voice.get(c.comment);
       if (v) c.commentUrl = v.url;
-      else this.voice.request(c.comment).then(r => {
+      else this.voice.request(c.comment, true).then(r => {
         if (r && this.current === c && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
       });
     }
@@ -345,8 +356,7 @@ class Game {
         s.question.commentUrl = c.commentUrl || null;
         s.question.fact = q.fact || '';
         s.question.credit = q.credit || '';
-        const nq = this.qIdx + 1 < this.round.questions.length ? this.round.questions[this.qIdx + 1]
-          : (this.rounds[this.roundIdx + 1] ? this.rounds[this.roundIdx + 1].questions[0] : null);
+        const nq = this.upcoming();
         s.nextImage = nq && nq.image ? nq.image : null;
       }
     }
