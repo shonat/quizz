@@ -1118,5 +1118,133 @@
     "fact": "Kwestia zajęła 37. miejsce na liście najsłynniejszych cytatów filmowych AFI.",
     "source": "https://pl.wikipedia.org/wiki/I%E2%80%99ll_be_back",
     "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0073",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Kto zagrał Maximusa w filmie „Gladiator” z 2000 roku?",
+    "answers": [
+      "Hugh Jackman",
+      "Brad Pitt",
+      "Russell Crowe",
+      "Mel Gibson"
+    ],
+    "correct": 2,
+    "fact": "Film Ridleya Scotta dostał Oscara za najlepszy film, a Crowe – za najlepszą rolę męską.",
+    "source": "https://pl.wikipedia.org/wiki/Gladiator_(film_2000)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0074",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywają się żółte stworki, pomocnicy Gru z „Jak ukraść księżyc”?",
+    "answers": [
+      "Gremliny",
+      "Minionki",
+      "Ewoki",
+      "Smerfy"
+    ],
+    "correct": 1,
+    "fact": "Doczekały się własnego filmu w 2015 roku. Głosu użycza im Pierre Coffin.",
+    "source": "https://pl.wikipedia.org/wiki/Minionki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0075",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto wyreżyserował komedię kryminalną „Vabank” z 1981 roku?",
+    "answers": [
+      "Stanisław Bareja",
+      "Juliusz Machulski",
+      "Sylwester Chęciński",
+      "Marek Piwowski"
+    ],
+    "correct": 1,
+    "fact": "To był debiut Machulskiego. Kasiarza Kwintę zagrał jego ojciec, Jan Machulski.",
+    "source": "https://pl.wikipedia.org/wiki/Henryk_Kwinto",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0076",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Kto wyreżyserował film „Krzyżacy” z 1960 roku?",
+    "answers": [
+      "Aleksander Ford",
+      "Jerzy Kawalerowicz",
+      "Andrzej Wajda",
+      "Jerzy Hoffman"
+    ],
+    "correct": 0,
+    "fact": "Film według powieści Sienkiewicza był wielkim hitem polskich kin.",
+    "source": "https://pl.wikipedia.org/wiki/Krzy%C5%BCacy_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0077",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jak miał na imię inżynier Karwowski z serialu „Czterdziestolatek”?",
+    "answers": [
+      "Zbigniew",
+      "Jan",
+      "Henryk",
+      "Stefan"
+    ],
+    "correct": 3,
+    "fact": "Zagrał go Andrzej Kopiczyński, a serial wyreżyserował Jerzy Gruza.",
+    "source": "https://pl.wikipedia.org/wiki/Stefan_Karwowski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0078",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Jacka Torrance’a w „Lśnieniu” Stanleya Kubricka?",
+    "answers": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Jack Nicholson",
+      "Dustin Hoffman"
+    ],
+    "correct": 2,
+    "fact": "Torrance zostaje zimowym dozorcą odciętego od świata hotelu Overlook.",
+    "source": "https://pl.wikipedia.org/wiki/L%C5%9Bnienie_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0079",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Kto wyreżyserował film „Faraon” według powieści Bolesława Prusa?",
+    "answers": [
+      "Jerzy Kawalerowicz",
+      "Andrzej Wajda",
+      "Aleksander Ford",
+      "Jerzy Hoffman"
+    ],
+    "correct": 0,
+    "fact": "Film był nominowany do Oscara, a zdjęcia kręcono m.in. w Uzbekistanie i Egipcie.",
+    "source": "https://pl.wikipedia.org/wiki/Faraon_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0080",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Franza Maurera w filmie „Psy” Władysława Pasikowskiego?",
+    "answers": [
+      "Marek Kondrat",
+      "Cezary Pazura",
+      "Bogusław Linda",
+      "Jan Frycz"
+    ],
+    "correct": 2,
+    "fact": "Wiele kwestii z filmu weszło do codziennego języka.",
+    "source": "https://pl.wikipedia.org/wiki/Franz_Maurer",
+    "verified": "2026-12-06"
   }
 ]

@@ -1006,5 +1006,245 @@
     "fact": "Był jednym z założycieli zespołu w 1963 roku.",
     "source": "https://pl.wikipedia.org/wiki/Trubadurzy_(zesp%C3%B3%C5%82_muzyczny)",
     "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0066",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował słynnego poloneza z filmu „Pan Tadeusz” Andrzeja Wajdy?",
+    "answers": [
+      "Michał Lorenc",
+      "Krzysztof Penderecki",
+      "Zbigniew Preisner",
+      "Wojciech Kilar"
+    ],
+    "correct": 3,
+    "fact": "Kilar napisał go w tydzień, jeszcze przed zdjęciami. Dziś to najpopularniejszy polonez na studniówkach.",
+    "source": "https://pl.wikipedia.org/wiki/Polonez_(utw%C3%B3r_Wojciecha_Kilara)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0067",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Na jakiej wyspie urodził się Freddie Mercury?",
+    "answers": [
+      "Jamajka",
+      "Malta",
+      "Cypr",
+      "Zanzibar"
+    ],
+    "correct": 3,
+    "fact": "Naprawdę nazywał się Farrokh Bulsara i urodził się w 1946 roku w Stone Town.",
+    "source": "https://pl.wikipedia.org/wiki/Kamienne_Miasto",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0068",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto nagrał album i film „Purple Rain” z 1984 roku?",
+    "answers": [
+      "David Bowie",
+      "Prince",
+      "Stevie Wonder",
+      "Michael Jackson"
+    ],
+    "correct": 1,
+    "fact": "Za muzykę do filmu Prince dostał Oscara.",
+    "source": "https://pl.wikipedia.org/wiki/Purpurowy_deszcz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0069",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który muzyk dostał w 2016 roku literacką Nagrodę Nobla?",
+    "answers": [
+      "Bruce Springsteen",
+      "Paul McCartney",
+      "Leonard Cohen",
+      "Bob Dylan"
+    ],
+    "correct": 3,
+    "fact": "Nagrodzono go za nowe formy poetyckiej ekspresji w tradycji amerykańskiej pieśni.",
+    "source": "https://pl.wikipedia.org/wiki/Laureaci_Nagrody_Nobla_w_dziedzinie_literatury",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0070",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował operę „Czarodziejski flet”?",
+    "answers": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Giuseppe Verdi",
+      "Richard Wagner"
+    ],
+    "correct": 0,
+    "fact": "W operze występuje ptasznik Papageno. Premiera odbyła się w Wiedniu w 1791 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Czarodziejski_flet_(KV_620)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0071",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Kto skomponował operę „Carmen”?",
+    "answers": [
+      "Georges Bizet",
+      "Gioachino Rossini",
+      "Giuseppe Verdi",
+      "Giacomo Puccini"
+    ],
+    "correct": 0,
+    "fact": "Akcja dzieje się w Sewilli. Melodia słynnej Habanery nie jest Bizeta – zapożyczył ją od Sebastiána Iradiera.",
+    "source": "https://pl.wikipedia.org/wiki/Carmen_(opera)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0072",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "W którym zespole grał Krzysztof Klenczon, zanim założył Trzy Korony?",
+    "answers": [
+      "Trubadurzy",
+      "Skaldowie",
+      "Czerwone Gitary",
+      "No To Co"
+    ],
+    "correct": 2,
+    "fact": "Czerwone Gitary powstały 3 stycznia 1965 roku, a Klenczon był jednym z założycieli.",
+    "source": "https://pl.wikipedia.org/wiki/Trzy_Korony_(zesp%C3%B3%C5%82_muzyczny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0073",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Który zespół nagrał balladę „Stairway to Heaven”?",
+    "answers": [
+      "The Who",
+      "Led Zeppelin",
+      "Deep Purple",
+      "Eagles"
+    ],
+    "correct": 1,
+    "fact": "W Polsce utwór wielokrotnie wygrywał Top Wszech Czasów Marka Niedźwieckiego.",
+    "source": "https://pl.wikipedia.org/wiki/Top_wszech_czas%C3%B3w",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0074",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "Ile członkiń liczył słynny skład Spice Girls?",
+    "answers": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "correct": 2,
+    "fact": "Były to Posh, Baby, Ginger, Sporty i Scary.",
+    "source": "https://pl.wikipedia.org/wiki/Mama_(singel_Spice_Girls)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0075",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto był perkusistą The Beatles?",
+    "answers": [
+      "Ringo Starr",
+      "Paul McCartney",
+      "John Lennon",
+      "George Harrison"
+    ],
+    "correct": 0,
+    "fact": "Jedyne solo perkusyjne Ringo nagrane z Beatlesami jest w utworze „The End”.",
+    "source": "https://pl.wikipedia.org/wiki/The_End_(utw%C3%B3r_The_Beatles)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0076",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto skomponował fortepianowy utwór „Dla Elizy”?",
+    "answers": [
+      "Wolfgang Amadeus Mozart",
+      "Fryderyk Chopin",
+      "Ludwig van Beethoven",
+      "Franz Liszt"
+    ],
+    "correct": 2,
+    "fact": "To bagatela a-moll z około 1810 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Dla_Elizy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0077",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Kto nagrał piosenkę „Imagine”?",
+    "answers": [
+      "John Lennon",
+      "Paul McCartney",
+      "Elton John",
+      "David Bowie"
+    ],
+    "correct": 0,
+    "fact": "Piosenka ukazała się w 1971 roku i była najlepiej sprzedającym się solowym singlem Lennona.",
+    "source": "https://pl.wikipedia.org/wiki/Imagine_(singel_Johna_Lennona)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0078",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Który instrument ma piszczałki, klawiatury ręczne i klawiaturę do gry stopami?",
+    "answers": [
+      "Klawesyn",
+      "Akordeon",
+      "Organy",
+      "Fortepian"
+    ],
+    "correct": 2,
+    "fact": "Klawiatura nożna nazywa się pedałem i zwykle gra basy.",
+    "source": "https://pl.wikipedia.org/wiki/Organy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0079",
+    "category": "muzyka",
+    "difficulty": 3,
+    "question": "Jakiego gatunku muzyki symbolem stali się Sex Pistols?",
+    "answers": [
+      "Disco",
+      "Grunge’u",
+      "Heavy metalu",
+      "Punk rocka"
+    ],
+    "correct": 3,
+    "fact": "Hasło „no future” z ich piosenki „God Save the Queen” stało się symbolem ruchu punkowego.",
+    "source": "https://pl.wikipedia.org/wiki/God_Save_the_Queen_(singel_Sex_Pistols)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0080",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi zespół Metallica?",
+    "answers": [
+      "Kanada",
+      "Wielka Brytania",
+      "Niemcy",
+      "USA"
+    ],
+    "correct": 3,
+    "fact": "Metallica należy do „Wielkiej Czwórki” thrash metalu razem ze Slayerem, Megadeth i Anthrax.",
+    "source": "https://pl.wikipedia.org/wiki/Kategoria:Ameryka%C5%84skie_zespo%C5%82y_thrashmetalowe",
+    "verified": "2026-12-06"
   }
 ]

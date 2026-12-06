@@ -659,16 +659,16 @@
     "id": "swi-0043",
     "category": "swiat",
     "difficulty": 1,
-    "question": "Jaką walutą płaci się w Japonii?",
+    "question": "W którym kraju znajduje się kamienny krąg Stonehenge?",
     "answers": [
-      "Jenem",
-      "Juanem",
-      "Rupią",
-      "Wonem"
+      "Wielka Brytania",
+      "Francja",
+      "Norwegia",
+      "Irlandia"
     ],
     "correct": 0,
-    "fact": "Jen pojawił się w 1872 roku.",
-    "source": "https://pl.wikipedia.org/wiki/Jen",
+    "fact": "To budowla megalityczna z neolitu i epoki brązu, w pobliżu Salisbury w Anglii.",
+    "source": "https://pl.wikipedia.org/wiki/Budowle_megalityczne",
     "verified": "2026-12-06"
   },
   {
@@ -1037,6 +1037,230 @@
     "correct": 3,
     "fact": "Przy ujściu tworzy rozległą deltę.",
     "source": "https://pl.wikipedia.org/wiki/Geografia_Egiptu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0067",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym hiszpańskim mieście stoi mauretański zespół pałacowy Alhambra?",
+    "answers": [
+      "Grenada",
+      "Kordoba",
+      "Toledo",
+      "Sewilla"
+    ],
+    "correct": 0,
+    "fact": "Alhambra była siedzibą emirów z dynastii Nasrydów, ostatniego muzułmańskiego państwa na Półwyspie Iberyjskim.",
+    "source": "https://pl.wikipedia.org/wiki/Grenada_(miasto_w_Hiszpanii)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0068",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Który król kazał zbudować bajkowy zamek Neuschwanstein?",
+    "answers": [
+      "Karol IV",
+      "Ludwik II Bawarski",
+      "Franciszek Józef I",
+      "Fryderyk Wielki"
+    ],
+    "correct": 1,
+    "fact": "Budowa ruszyła w 1869 roku i pochłonęła prawie dwa razy więcej pieniędzy, niż planowano. Król nie doczekał końca prac.",
+    "source": "https://pl.wikipedia.org/wiki/Ludwik_II_Wittelsbach",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0069",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym mieście stoi słynny posąg Chrystusa z rozpostartymi ramionami na szczycie góry Corcovado?",
+    "answers": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Lizbona",
+      "Buenos Aires"
+    ],
+    "correct": 1,
+    "fact": "Posąg odsłonięto w 1931 roku. Ma 30 m wysokości i stoi na 8-metrowym cokole.",
+    "source": "https://pl.wikipedia.org/wiki/Statua_Chrystusa_Zbawiciela_w_Rio_de_Janeiro",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0070",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Z jakiego kraju pochodził Jørn Utzon, architekt Opery w Sydney?",
+    "answers": [
+      "Dania",
+      "Wielka Brytania",
+      "Szwecja",
+      "Australia"
+    ],
+    "correct": 0,
+    "fact": "Utzon wygrał konkurs na projekt w 1957 roku, a w 2003 roku dostał Nagrodę Pritzkera.",
+    "source": "https://pl.wikipedia.org/wiki/Modernizm_poza_Europ%C4%85_i_Stanami_Zjednoczonymi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0071",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na której wyspie leży góra Fudżi?",
+    "answers": [
+      "Honsiu",
+      "Kiusiu",
+      "Hokkaido",
+      "Sikoku"
+    ],
+    "correct": 0,
+    "fact": "Fudżi to czynny wulkan i najwyższy szczyt Japonii (3776 m n.p.m.).",
+    "source": "https://pl.wikipedia.org/wiki/Fud%C5%BCi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0072",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym mieście nad morzem siedzi słynny posąg Małej Syrenki?",
+    "answers": [
+      "Sztokholm",
+      "Oslo",
+      "Kopenhaga",
+      "Amsterdam"
+    ],
+    "correct": 2,
+    "fact": "Posąg przedstawia bohaterkę baśni Andersena. Odsłonięto go w 1913 roku i ma tylko 1,25 m wysokości.",
+    "source": "https://pl.wikipedia.org/wiki/Ma%C5%82a_Syrenka_(pos%C4%85g)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0073",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Którego miasta symbolem jest figurka siusiającego chłopca, Manneken Pis?",
+    "answers": [
+      "Wiednia",
+      "Amsterdamu",
+      "Brukseli",
+      "Luksemburga"
+    ],
+    "correct": 2,
+    "fact": "Figurka pochodzi z 1619 roku i często jest przebierana w różne stroje.",
+    "source": "https://pl.wikipedia.org/wiki/Bruksela",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0074",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką rzeką stoi praski Most Karola?",
+    "answers": [
+      "Wełtawą",
+      "Morawą",
+      "Dunajem",
+      "Łabą"
+    ],
+    "correct": 0,
+    "fact": "Budowę zaczęto w 1357 roku za cesarza Karola IV. Most ma około 516 m długości i 30 posągów.",
+    "source": "https://pl.wikipedia.org/wiki/Most_Karola_w_Pradze",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0075",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym kraju leży Kapadocja, kraina skalnych kominów i domów wykutych w skale?",
+    "answers": [
+      "Maroko",
+      "Grecja",
+      "Turcja",
+      "Egipt"
+    ],
+    "correct": 2,
+    "fact": "Park Narodowy Göreme w Kapadocji jest na liście UNESCO, a w skałach wykuto setki kościołów.",
+    "source": "https://pl.wikipedia.org/wiki/Kapadocja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0076",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Który stan jako pięćdziesiąty, ostatni, dołączył do USA?",
+    "answers": [
+      "Teksas",
+      "Portoryko",
+      "Alaska",
+      "Hawaje"
+    ],
+    "correct": 3,
+    "fact": "Hawaje zostały stanem 21 sierpnia 1959 roku, kilka miesięcy po Alasce.",
+    "source": "https://pl.wikipedia.org/wiki/Hawaje_(archipelag)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0077",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do którego oceanu uchodzi Amazonka?",
+    "answers": [
+      "Arktycznego",
+      "Atlantyckiego",
+      "Spokojnego",
+      "Indyjskiego"
+    ],
+    "correct": 1,
+    "fact": "Amazonka ma największe dorzecze na Ziemi, ponad 7 mln km².",
+    "source": "https://pl.wikipedia.org/wiki/Ocean_Atlantycki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0078",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które miasto jest stolicą Maroka?",
+    "answers": [
+      "Casablanca",
+      "Tanger",
+      "Rabat",
+      "Marrakesz"
+    ],
+    "correct": 2,
+    "fact": "Największym miastem Maroka jest Casablanca, ale stolicą od 1912 roku jest Rabat.",
+    "source": "https://pl.wikipedia.org/wiki/Rabat_(Maroko)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0079",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Stolicą którego kraju jest Lizbona?",
+    "answers": [
+      "Włoch",
+      "Brazylii",
+      "Hiszpanii",
+      "Portugalii"
+    ],
+    "correct": 3,
+    "fact": "Lizbona leży na siedmiu wzgórzach u ujścia rzeki Tag do Atlantyku.",
+    "source": "https://pl.wikipedia.org/wiki/Metropolia_lizbo%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0080",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą Kenii?",
+    "answers": [
+      "Nairobi",
+      "Addis Abeba",
+      "Mombasa",
+      "Dar es Salaam"
+    ],
+    "correct": 0,
+    "fact": "Na obrzeżach Nairobi leży park narodowy z dzikimi zwierzętami, widocznymi na tle wieżowców.",
+    "source": "https://pl.wikipedia.org/wiki/Park_Narodowy_Nairobi",
     "verified": "2026-12-06"
   }
 ]

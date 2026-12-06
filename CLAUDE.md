@@ -184,16 +184,16 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 - Etap 3 lub osobna paczka: flagi (ok. 40) i kontury (ok. 30) jako pierwsze pytania obrazkowe.
 - Etap 4: runda „Odsłanianie”.
 
-## Kategorie (ok. 600 pytań na start, liczby podwojone na prośbę Tomasza)
+## Kategorie (ok. 640 pytań na start, liczby podwojone na prośbę Tomasza)
 
 | Kategoria | id | Liczba |
 |---|---|---|
 | Wiedza ogólna | ogolna | 80 |
 | Polska (historia, geografia, ciekawostki) | polska | 80 |
-| Świat i podróże | swiat | 70 |
-| Muzyka | muzyka | 70 |
-| Film i seriale | film | 70 |
-| Sport | sport | 60 |
+| Świat i podróże | swiat | 80 |
+| Muzyka | muzyka | 80 |
+| Film i seriale | film | 80 |
+| Sport | sport | 80 |
 | Nauka i przyroda | nauka | 60 |
 | Jedzenie i kuchnia | jedzenie | 50 |
 | Technologia i gry | tech | 40 |
