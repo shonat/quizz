@@ -1,0 +1,546 @@
+[
+  {
+    "id": "swi-0002",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Australii?",
+    "answers": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct": 0,
+    "fact": "Wybrano ją w 1909 roku jako kompromis między Sydney a Melbourne.",
+    "source": "https://pl.wikipedia.org/wiki/Australijskie_Terytorium_Sto%C5%82eczne",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0003",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jaki jest najwyższy szczyt Ameryki Południowej?",
+    "answers": [
+      "Chimborazo",
+      "Aconcagua",
+      "Huascarán",
+      "Kilimandżaro"
+    ],
+    "correct": 1,
+    "fact": "Ma prawie 7 km wysokości i leży w Argentynie.",
+    "source": "https://pl.wikipedia.org/wiki/Ameryka_Po%C5%82udniowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0004",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Z jakiej okazji zbudowano wieżę Eiffla?",
+    "answers": [
+      "Wystawy światowej w 1889 roku",
+      "Otwarcia metra w Paryżu",
+      "Koronacji Napoleona",
+      "Igrzysk olimpijskich w 1900 roku"
+    ],
+    "correct": 0,
+    "fact": "Miała stać tylko 20 lat, ale uratowała ją przydatność dla radia.",
+    "source": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Eiffla",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0005",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju leży skalne miasto Petra?",
+    "answers": [
+      "Maroko",
+      "Turcja",
+      "Jordania",
+      "Egipt"
+    ],
+    "correct": 2,
+    "fact": "Prowadzi do niego wąski wąwóz As-Sik.",
+    "source": "https://pl.wikipedia.org/wiki/Petra_(Jordania)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0006",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Flagę którego kraju zdobi wizerunek świątyni Angkor Wat?",
+    "answers": [
+      "Tajlandii",
+      "Laosu",
+      "Kambodży",
+      "Wietnamu"
+    ],
+    "correct": 2,
+    "fact": "To jedna z nielicznych flag z budowlą.",
+    "source": "https://pl.wikipedia.org/wiki/Flaga_Kambod%C5%BCy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0007",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które jezioro jest najgłębsze na świecie?",
+    "answers": [
+      "Górne",
+      "Tanganika",
+      "Wiktorii",
+      "Bajkał"
+    ],
+    "correct": 3,
+    "fact": "Ma ponad 1600 m głębokości.",
+    "source": "https://pl.wikipedia.org/wiki/Bajka%C5%82",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0008",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Gdzie jest najniżej położone miejsce na lądzie?",
+    "answers": [
+      "W Dolinie Śmierci",
+      "Nad Morzem Martwym",
+      "W Holandii",
+      "Nad Morzem Kaspijskim"
+    ],
+    "correct": 1,
+    "fact": "Lustro wody leży ok. 430 m poniżej poziomu morza i wciąż opada.",
+    "source": "https://pl.wikipedia.org/wiki/Morze_Martwe",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0009",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie morza łączy Kanał Sueski?",
+    "answers": [
+      "Czarne i Śródziemne",
+      "Śródziemne i Kaspijskie",
+      "Czerwone i Arabskie",
+      "Śródziemne i Czerwone"
+    ],
+    "correct": 3,
+    "fact": "Otwarto go w 1869 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Kana%C5%82_Sueski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0010",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Co naprawdę nazywa się Big Ben?",
+    "answers": [
+      "Cała wieża zegarowa",
+      "Tarcza zegara",
+      "Most obok parlamentu",
+      "Dzwon w wieży zegarowej"
+    ],
+    "correct": 3,
+    "fact": "Wieża od 2012 roku nazywa się Elizabeth Tower.",
+    "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Westminsterski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0011",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do jakiego kraju należy Wyspa Wielkanocna, słynąca z posągów moai?",
+    "answers": [
+      "Francji",
+      "Chile",
+      "Nowej Zelandii",
+      "Peru"
+    ],
+    "correct": 1,
+    "fact": "Na wyspie jest kilkaset kamiennych posągów.",
+    "source": "https://pl.wikipedia.org/wiki/Wyspa_Wielkanocna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0012",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "W którym kraju jest Salto Angel, uważany za najwyższy wodospad świata?",
+    "answers": [
+      "Wenezuela",
+      "Kolumbia",
+      "Brazylia",
+      "Peru"
+    ],
+    "correct": 0,
+    "fact": "Woda spada z płaskowyżu Auyantepui.",
+    "source": "https://pl.wikipedia.org/wiki/Salto_Angel",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0013",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym kraju stoi Tadż Mahal?",
+    "answers": [
+      "Turcja",
+      "Indie",
+      "Iran",
+      "Pakistan"
+    ],
+    "correct": 1,
+    "fact": "To mauzoleum, które władca Szahdżahan zbudował dla zmarłej żony.",
+    "source": "https://pl.wikipedia.org/wiki/Tad%C5%BA_Mahal",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0014",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Turcji?",
+    "answers": [
+      "Antalya",
+      "Ankara",
+      "Stambuł",
+      "Izmir"
+    ],
+    "correct": 1,
+    "fact": "Stolicę przeniesiono ze Stambułu do Ankary w 1923 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Turcja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0015",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jakie oceany łączy Kanał Panamski?",
+    "answers": [
+      "Arktyczny i Atlantycki",
+      "Spokojny i Indyjski",
+      "Atlantycki i Indyjski",
+      "Atlantycki i Spokojny"
+    ],
+    "correct": 3,
+    "fact": "Statki pokonują po drodze śluzy i sztuczne jezioro Gatún.",
+    "source": "https://pl.wikipedia.org/wiki/Kana%C5%82_Panamski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0016",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju jest gejzer Geysir, od którego pochodzi słowo „gejzer”?",
+    "answers": [
+      "Nowa Zelandia",
+      "Islandia",
+      "Norwegia",
+      "Stany Zjednoczone"
+    ],
+    "correct": 1,
+    "fact": "Leży w dolinie Haukadalur.",
+    "source": "https://pl.wikipedia.org/wiki/Islandia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0017",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Nowej Zelandii?",
+    "answers": [
+      "Queenstown",
+      "Wellington",
+      "Auckland",
+      "Christchurch"
+    ],
+    "correct": 1,
+    "fact": "Największym miastem kraju jest Auckland.",
+    "source": "https://pl.wikipedia.org/wiki/Nowa_Zelandia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0018",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Brazylii?",
+    "answers": [
+      "Rio de Janeiro",
+      "Salvador",
+      "Brasília",
+      "São Paulo"
+    ],
+    "correct": 2,
+    "fact": "Zbudowano ją od podstaw, stolicą jest od 1960 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Brazylia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0019",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Który kraj nazywa się „krajem tysiąca jezior”?",
+    "answers": [
+      "Szwajcaria",
+      "Irlandia",
+      "Kanada",
+      "Finlandia"
+    ],
+    "correct": 3,
+    "fact": "W rzeczywistości jezior jest tam ponad 180 tysięcy.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Finlandii",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0020",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju leżą ruiny miasta Majów Chichén Itzá?",
+    "answers": [
+      "Kolumbia",
+      "Meksyk",
+      "Peru",
+      "Gwatemala"
+    ],
+    "correct": 1,
+    "fact": "Schody piramidy Kukulkana mają razem 365 stopni.",
+    "source": "https://pl.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0021",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Która wyspa jest największa na świecie?",
+    "answers": [
+      "Madagaskar",
+      "Wielka Brytania",
+      "Borneo",
+      "Grenlandia"
+    ],
+    "correct": 3,
+    "fact": "Jest trzy razy większa od drugiej w kolejności Nowej Gwinei.",
+    "source": "https://pl.wikipedia.org/wiki/Grenlandia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0022",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Przez które z tych stolic NIE przepływa Dunaj?",
+    "answers": [
+      "Budapeszt",
+      "Bratysławę",
+      "Pragę",
+      "Wiedeń"
+    ],
+    "correct": 2,
+    "fact": "Dunaj płynie też przez Belgrad, a Praga leży nad Wełtawą.",
+    "source": "https://pl.wikipedia.org/wiki/Dunaj",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0023",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jak inaczej nazywa się słynna australijska skała Uluru?",
+    "answers": [
+      "Ayers Rock",
+      "Rock of Ages",
+      "Table Mountain",
+      "Red Mountain"
+    ],
+    "correct": 0,
+    "fact": "Dla Aborygenów to święte miejsce.",
+    "source": "https://pl.wikipedia.org/wiki/Terytorium_P%C3%B3%C5%82nocne",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0024",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które jezioro jest największe na świecie pod względem powierzchni?",
+    "answers": [
+      "Bajkał",
+      "Jezioro Górne",
+      "Morze Kaspijskie",
+      "Jezioro Wiktorii"
+    ],
+    "correct": 2,
+    "fact": "Mimo nazwy to słone jezioro bez odpływu.",
+    "source": "https://pl.wikipedia.org/wiki/Morze_Kaspijskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0025",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do jakiego kraju należą wyspy Galapagos?",
+    "answers": [
+      "Wenezueli",
+      "Ekwadoru",
+      "Chile",
+      "Hiszpanii"
+    ],
+    "correct": 1,
+    "fact": "Nazwa pochodzi od hiszpańskiego słowa oznaczającego żółwia.",
+    "source": "https://pl.wikipedia.org/wiki/Galapagos",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0026",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju leży pustynia Atakama, uznawana za najsuchszą na Ziemi?",
+    "answers": [
+      "Mongolia",
+      "Chile",
+      "Meksyk",
+      "Egipt"
+    ],
+    "correct": 1,
+    "fact": "W niektórych miejscach deszcz nie padał przez setki lat.",
+    "source": "https://pl.wikipedia.org/wiki/Atakama",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0027",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką cieśniną leży Stambuł?",
+    "answers": [
+      "Gibraltar",
+      "Dardanele",
+      "Bosfor",
+      "Kanał La Manche"
+    ],
+    "correct": 2,
+    "fact": "Część miasta leży w Europie, a część w Azji.",
+    "source": "https://pl.wikipedia.org/wiki/Bosfor",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0028",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Między którymi krajami leży Andora?",
+    "answers": [
+      "Austrią i Szwajcarią",
+      "Francją i Hiszpanią",
+      "Francją i Włochami",
+      "Hiszpanią i Portugalią"
+    ],
+    "correct": 1,
+    "fact": "Jej stolica jest najwyżej położoną stolicą Europy.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Andory",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0029",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Z którymi krajami graniczy Liechtenstein?",
+    "answers": [
+      "Szwajcarią i Francją",
+      "Niemcami i Austrią",
+      "Włochami i Szwajcarią",
+      "Szwajcarią i Austrią"
+    ],
+    "correct": 3,
+    "fact": "Żaden z jego sąsiadów nie ma dostępu do morza.",
+    "source": "https://pl.wikipedia.org/wiki/Kraje_podw%C3%B3jnie_%C5%9Br%C3%B3dl%C4%85dowe",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0030",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do jakiego kraju należy wyspa Madera?",
+    "answers": [
+      "Hiszpanii",
+      "Maroka",
+      "Portugalii",
+      "Wielkiej Brytanii"
+    ],
+    "correct": 2,
+    "fact": "Leży ok. 570 km od wybrzeży Afryki.",
+    "source": "https://pl.wikipedia.org/wiki/Madera_(wyspa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0031",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Która wyspa jest największa na Morzu Śródziemnym?",
+    "answers": [
+      "Sardynia",
+      "Sycylia",
+      "Cypr",
+      "Kreta"
+    ],
+    "correct": 1,
+    "fact": "Wznosi się na niej Etna, najwyższy czynny wulkan Europy.",
+    "source": "https://pl.wikipedia.org/wiki/Sycylia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0032",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na jakiej wyspie urodził się Napoleon Bonaparte?",
+    "answers": [
+      "Korsyce",
+      "Elbie",
+      "Świętej Helenie",
+      "Sardynii"
+    ],
+    "correct": 0,
+    "fact": "Przyszedł na świat w Ajaccio w 1769 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Korsyka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0033",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Która wyspa jest największa w Grecji?",
+    "answers": [
+      "Santorini",
+      "Korfu",
+      "Rodos",
+      "Kreta"
+    ],
+    "correct": 3,
+    "fact": "Według mitu w pałacu w Knossos żył Minotaur.",
+    "source": "https://pl.wikipedia.org/wiki/Wyspy_Grecji",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0034",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Czym jest słynna Krzywa Wieża w Pizie?",
+    "answers": [
+      "Wieżą obronną",
+      "Ratuszem",
+      "Dzwonnicą katedry",
+      "Latarnią morską"
+    ],
+    "correct": 2,
+    "fact": "Zaczęła się przechylać już w trakcie budowy w XIII wieku.",
+    "source": "https://pl.wikipedia.org/wiki/Krzywa_Wie%C5%BCa_w_Pizie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0035",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Na jakiej wyspie żyją dziko lemury?",
+    "answers": [
+      "Borneo",
+      "Kuba",
+      "Madagaskar",
+      "Sri Lanka"
+    ],
+    "correct": 2,
+    "fact": "Wszystkie lemury to endemity, nie występują nigdzie indziej.",
+    "source": "https://pl.wikipedia.org/wiki/Kraina_madagaskarska",
+    "verified": "2026-12-06"
+  }
+]
