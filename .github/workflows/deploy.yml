@@ -43,7 +43,14 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           # Odcisk serwera z sekretu – chroni przed podszyciem się pod serwer.
           if [ -n "$DEPLOY_KNOWN_HOSTS" ]; then
-            printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+            # Bierzemy sam klucz (typ + odcisk) i przypisujemy go do DEPLOY_HOST,
+            # więc nie szkodzi, jaki adres był na początku wklejonej linii.
+            PORT="${DEPLOY_PORT:-22}"
+            if [ "$PORT" = "22" ]; then H="$DEPLOY_HOST"; else H="[$DEPLOY_HOST]:$PORT"; fi
+            printf '%s\n' "$DEPLOY_KNOWN_HOSTS" | tr -d '\r' \
+              | grep -oE '(ssh-[a-z0-9-]+|ecdsa-sha2-[a-z0-9-]+) [A-Za-z0-9+/=]+' \
+              | sed "s|^|$H |" > ~/.ssh/known_hosts
+            echo "Znane klucze serwera: $(wc -l < ~/.ssh/known_hosts)"
             HOSTCHECK=yes
           else
             echo "::warning::Brak sekretu DEPLOY_KNOWN_HOSTS – serwer nie jest weryfikowany"
