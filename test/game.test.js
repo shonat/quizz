@@ -20,7 +20,7 @@ function setup(nPlayers, timing) {
   const changes = [];
   const game = new Game(room, {
     bank: bankOf(30, ['muzyka', 'sport', 'film']),
-    hostLines: { none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
+    hostLines: { steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
     timing: Object.assign({ introMs: 20, limitScale: 0.01, allAnsweredDelayMs: 5 }, timing || {}),
     onChange: () => changes.push(game.phase),
     rng: Math.random
@@ -54,7 +54,8 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   const { room, game } = setup(2);
   assert.ok(game.start({ length: 'short', categories: [] }).ok);
   assert.strictEqual(game.phase, 'intro');
-  assert.strictEqual(game.rounds.length, 2);
+  assert.strictEqual(game.rounds.length, 3);
+  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'steal']);
   assert.strictEqual(game.rounds[0].questions.length, 4);
   await wait(40);
   assert.strictEqual(game.phase, 'question');
@@ -95,6 +96,11 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   assert.ok(p1.score > 900, 'szybka odpowiedź ~1000 pkt, jest ' + p1.score);
   for (let i = 1; i < 4; i++) { game.next(); game.reveal(); }
   game.next();
+  assert.strictEqual(game.phase, 'ranking');
+  assert.ok(!game.publicState().isLastRound);
+  game.next(); game.next();
+  assert.strictEqual(game.publicState().round.type, 'steal');
+  for (let i = 0; i < 4; i++) { game.reveal(); game.next(); }
   assert.strictEqual(game.phase, 'ranking');
   assert.ok(game.publicState().isLastRound);
   game.next();
@@ -139,4 +145,82 @@ test('polska odmiana liczebników', () => {
   assert.strictEqual(plural(5, 'pudło', 'pudła', 'pudeł'), '5 pudeł');
   assert.strictEqual(plural(12, 'pudło', 'pudła', 'pudeł'), '12 pudeł');
   assert.strictEqual(plural(22, 'pudło', 'pudła', 'pudeł'), '22 pudła');
+});
+
+test('solo: bez rundy złodzieja', () => {
+  const { game } = setup(1);
+  game.start({ length: 'short' });
+  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest']);
+});
+
+function toStealRound(game) {
+  game.start({ length: 'short' });
+  game.roundIdx = 2;
+  game.startRound();
+  game.next();
+  assert.strictEqual(game.round.type, 'steal');
+  assert.strictEqual(game.phase, 'question');
+}
+
+test('złodziej: najszybszy z dobrą odpowiedzią wybiera ofiarę', async () => {
+  const { room, game } = setup(3, { stealMs: 5000 });
+  toStealRound(game);
+  const [p0, p1, p2] = room.players;
+  p1.score = 300; p2.score = 1200;
+  const ok = game.current.correct;
+  game.answer(p0.id, ok);
+  await wait(5);
+  game.answer(p1.id, ok);
+  game.answer(p2.id, (ok + 1) % 4);
+  game.reveal();
+  assert.strictEqual(p0.score, 250);
+  const st = game.publicState().question.steal;
+  assert.ok(st.pending);
+  assert.strictEqual(st.thiefId, p0.id);
+  assert.deepStrictEqual(st.options, [p2.id, p1.id], 'ofiary od najbogatszej');
+  assert.ok(game.steal(p1.id, p2.id).error, 'kradnie tylko najszybszy');
+  assert.ok(game.steal(p0.id, p0.id).error, 'nie można okraść siebie');
+  assert.ok(game.steal(p0.id, p1.id).ok);
+  assert.strictEqual(p1.score, 50);
+  assert.strictEqual(p0.score, 250 + 500);
+  const done = game.publicState().question.steal;
+  assert.strictEqual(done.pending, false);
+  assert.strictEqual(done.amount, 500);
+  assert.ok(game.publicState().question.comment.indexOf('okrada') >= 0);
+  assert.ok(game.steal(p0.id, p2.id).error, 'drugi raz nie');
+  game.finish();
+  assert.ok(game.publicState().awards.some(a => a.title === 'Król złodziei'));
+});
+
+test('złodziej: kradzież nie schodzi poniżej zera, „Dalej” i czas kradną liderowi', async () => {
+  const { room, game } = setup(3, { stealMs: 30 });
+  toStealRound(game);
+  const [p0, p1, p2] = room.players;
+  p1.score = 100; p2.score = 900;
+  game.answer(p0.id, game.current.correct);
+  game.reveal();
+  assert.ok(game.next(), 'Dalej rozstrzyga kradzież');
+  assert.strictEqual(game.phase, 'reveal');
+  assert.strictEqual(p2.score, 400);
+  assert.strictEqual(game.current.steal.auto, true);
+  // następne pytanie: kradzież po czasie, ofiara ma mniej niż 500
+  p2.score = 0; p1.score = 120;
+  game.next();
+  game.answer(p0.id, game.current.correct);
+  game.reveal();
+  await wait(60);
+  assert.strictEqual(p1.score, 0);
+  assert.strictEqual(game.current.steal.amount, 120);
+});
+
+test('złodziej: nikt nie ma punktów albo nikt nie trafił', () => {
+  const { room, game } = setup(2);
+  toStealRound(game);
+  game.answer(room.players[0].id, game.current.correct);
+  game.reveal();
+  assert.strictEqual(game.current.steal.pending, false);
+  assert.strictEqual(game.current.comment, 'P0 pusto');
+  game.next();
+  game.reveal();
+  assert.strictEqual(game.current.steal, undefined);
 });

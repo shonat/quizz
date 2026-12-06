@@ -1,5 +1,5 @@
 {
-  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach. Dopisuj śmiało, losujemy jeden wariant.",
+  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach, {thief}/{victim} = złodziej/ofiara, {points} = punkty. Dopisuj śmiało, losujemy jeden wariant.",
   "none": [
     "Cisza na sali. Nikt nie trafił!",
     "Zero trafień. Pytanie wygrało z wami wszystkimi.",
@@ -44,5 +44,24 @@
     "Podzielone zdania. Prawda jest jedna.",
     "Nieźle, ale stać was na więcej.",
     "Kto trafił, ten trafił. Lecimy dalej!"
+  ],
+  "steal_wait": [
+    "{thief} ma najszybszy palec i teraz wybiera ofiarę. Kto straci punkty?",
+    "Uwaga, {thief} sięga do cudzej kieszeni!",
+    "{thief} ma prawo kraść. Pilnujcie portfeli!"
+  ],
+  "steal": [
+    "{thief} zabiera {points} punktów! {victim}, przykro nam.",
+    "Napad stulecia! {thief} okrada: {victim}.",
+    "{victim} traci {points} punktów. {thief} nawet się nie wstydzi.",
+    "{thief} wskazuje: {victim}. Czy będzie zemsta?"
+  ],
+  "steal_auto": [
+    "Za długo! Kradniemy liderowi: {victim} traci {points} punktów.",
+    "Czas minął! Automat zabiera {points} punktów graczowi {victim}."
+  ],
+  "steal_nobody": [
+    "{thief} może kraść, ale nikt nie ma jeszcze punktów. Same puste kieszenie!",
+    "Nie ma kogo okraść. {thief} odchodzi z pustymi rękami."
   ]
 }

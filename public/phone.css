@@ -166,3 +166,6 @@ input:focus { border-color: #ffd600; }
 .g-list li { display: flex; justify-content: space-between; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.06); margin-bottom: 6px; font-size: 18px; }
 .g-list li.mine { background: rgba(255,214,0,0.18); }
 .g-list b { color: #ffd600; }
+
+.g-steal { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+.g-victim { background: #c62828; font-size: 22px; padding: 18px; }

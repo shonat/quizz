@@ -273,6 +273,11 @@ function createApp(opts) {
       reply(ack, room.game.answer(player.id, data && data.choice));
     });
 
+    socket.on('player:steal', (data, ack) => {
+      if (role !== 'player' || !room || !player || !room.game) return reply(ack, { error: 'Nie ma gry.' });
+      reply(ack, room.game.steal(player.id, data && data.victimId));
+    });
+
     // Pilot TV: OK = Dalej (gdy host zgubi telefon)
     socket.on('tv:next', (data, ack) => {
       if (role !== 'tv' || !room) return reply(ack, { error: 'Brak pokoju.' });

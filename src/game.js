@@ -17,6 +17,15 @@ const ROUND_TYPES = {
     icon: '⚡',
     limitMs: 15000,
     score: (ok, ms, limit) => (ok ? Math.max(200, Math.round(1000 - 800 * Math.min(1, ms / limit))) : 0)
+  },
+  steal: {
+    name: 'Złodziej punktów',
+    desc: 'Dobra odpowiedź to 250 punktów. Najszybszy z dobrą odpowiedzią kradnie 500 punktów wybranemu rywalowi!',
+    icon: '🦹',
+    limitMs: 20000,
+    multi: true,             // tylko przy 2+ graczach
+    stealPoints: 500,
+    score: (ok) => (ok ? 250 : 0)
   }
 };
 
@@ -25,7 +34,7 @@ const LENGTHS = {
   normal: { name: 'Średnia', perRound: 6 },
   long: { name: 'Długa', perRound: 8 }
 };
-const ROUND_PLAN = ['warmup', 'fastest'];
+const ROUND_PLAN = ['warmup', 'fastest', 'steal'];
 const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
 
 /** Polska odmiana: plural(5, 'pudło', 'pudła', 'pudeł') → '5 pudeł'. */
@@ -54,7 +63,7 @@ class Game {
     this.voice = opts.voice || null;     // lektor (src/tts.js) albo null
     this.lines = opts.hostLines || {};
     this.onChange = opts.onChange || function () {};
-    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000 }, opts.timing || {});
+    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000, stealMs: 15000 }, opts.timing || {});
     this.rng = opts.rng || Math.random;
     this.timer = null;
     this.phase = 'idle';
@@ -65,11 +74,13 @@ class Game {
     settings = settings || {};
     const len = LENGTHS[settings.length] || LENGTHS.normal;
     const cats = Array.isArray(settings.categories) ? settings.categories : [];
-    const total = len.perRound * ROUND_PLAN.length;
+    const solo = this.room.players.length < 2;
+    const plan = ROUND_PLAN.filter(t => !(solo && ROUND_TYPES[t].multi));
+    const total = len.perRound * plan.length;
     const qs = this.bank.pick(total, cats, this.rng);
     if (!qs.length) return { error: 'Brak pytań w wybranych kategoriach.' };
-    const perRound = Math.ceil(qs.length / ROUND_PLAN.length);
-    this.rounds = ROUND_PLAN.map((type, i) => ({ type, questions: qs.slice(i * perRound, (i + 1) * perRound) }))
+    const perRound = Math.ceil(qs.length / plan.length);
+    this.rounds = plan.map((type, i) => ({ type, questions: qs.slice(i * perRound, (i + 1) * perRound) }))
       .filter(r => r.questions.length);
     this.settings = { length: settings.length || 'normal', categories: cats, voice: settings.voice !== false };
     if (this.voiceOn()) {
@@ -86,7 +97,7 @@ class Game {
       }
       this.voice.prefetch(qs.slice(2).map(q => q.question));
     }
-    this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null }; });
+    this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null, stolen: 0 }; });
     this.roundIdx = 0;
     this.qIdx = -1;
     this.leaderId = null;
@@ -231,20 +242,87 @@ class Game {
       }
       results.push({ playerId: p.id, choice: a.choice, correct: ok, ms: a.ms, points: pts });
     });
+    const leader = this.updateLeader();
+    c.results = results;
+    this.phase = 'reveal';
+    let text = this.comment(results, prevLeader, leader);
+    if (rt.stealPoints) text = this.prepareSteal(results) || text;
+    this.setComment(text);
+    this.onChange();
+  }
+
+  updateLeader() {
     const standings = this.standings();
     const leader = standings.length && standings[0].score > 0 ? standings[0] : null;
     this.leaderId = leader ? leader.id : null;
-    c.results = results;
-    c.comment = this.comment(results, prevLeader, leader);
+    return leader;
+  }
+
+  /** Komentarz prowadzącego (+ nagranie lektora, gdy jest). */
+  setComment(text) {
+    const c = this.current;
+    c.comment = text;
     c.commentUrl = null;
-    this.phase = 'reveal';
-    if (this.voiceOn() && c.comment) {
-      const v = this.voice.get(c.comment);
-      if (v) c.commentUrl = v.url;
-      else this.voice.request(c.comment, true).then(r => {
-        if (r && this.current === c && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
-      });
+    if (!this.voiceOn() || !text) return;
+    const v = this.voice.get(text);
+    if (v) c.commentUrl = v.url;
+    else this.voice.request(text, true).then(r => {
+      if (r && this.current === c && c.comment === text && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
+    });
+  }
+
+  // ---------- złodziej punktów ----------
+  /** Po odsłonięciu: najszybszy z dobrą odpowiedzią wybiera ofiarę. Zwraca komentarz albo ''. */
+  prepareSteal(results) {
+    const c = this.current;
+    const good = results.filter(r => r.correct).sort((a, b) => a.ms - b.ms);
+    if (!good.length || this.room.players.length < 2) return '';
+    const thief = this.room.findById(good[0].playerId);
+    const options = this.room.players.filter(p => p.id !== thief.id && p.score > 0)
+      .sort((a, b) => b.score - a.score).map(p => p.id);
+    if (!options.length) {
+      c.steal = { thiefId: thief.id, victimId: null, amount: 0, pending: false };
+      return pickLine(this.lines, 'steal_nobody', { thief: thief.name }, this.rng);
     }
+    c.steal = { thiefId: thief.id, options, pending: true, endsAt: Date.now() + this.timing.stealMs };
+    this.setTimer(this.timing.stealMs, () => this.autoSteal());
+    return pickLine(this.lines, 'steal_wait', { thief: thief.name }, this.rng);
+  }
+
+  /** Wybór złodzieja z telefonu. */
+  steal(playerId, victimId) {
+    const c = this.current;
+    if (this.phase !== 'reveal' || !c || !c.steal || !c.steal.pending) return { error: 'Teraz nie można kraść.' };
+    if (c.steal.thiefId !== playerId) return { error: 'Kradnie ktoś inny.' };
+    if (c.steal.options.indexOf(victimId) < 0) return { error: 'Temu graczowi nie można nic zabrać.' };
+    this.doSteal(victimId, false);
+    return { ok: true };
+  }
+
+  /** Czas minął (albo host klika „Dalej”): kradniemy liderowi. */
+  autoSteal() {
+    const c = this.current;
+    if (this.phase !== 'reveal' || !c || !c.steal || !c.steal.pending) return;
+    const ids = c.steal.options.slice().sort((a, b) => this.room.findById(b).score - this.room.findById(a).score);
+    this.doSteal(ids[0], true);
+  }
+
+  doSteal(victimId, auto) {
+    this.clearTimer();
+    const c = this.current;
+    const thief = this.room.findById(c.steal.thiefId);
+    const victim = this.room.findById(victimId);
+    const amount = Math.min(this.roundType.stealPoints, victim.score);
+    victim.score -= amount;
+    if (thief) {
+      thief.score += amount;
+      thief.stats = thief.stats || { correct: 0, answered: 0, fastestMs: null, stolen: 0 };
+      thief.stats.stolen = (thief.stats.stolen || 0) + amount;
+    }
+    c.steal = { thiefId: c.steal.thiefId, victimId, amount, auto: !!auto, pending: false };
+    this.updateLeader();
+    this.setComment(pickLine(this.lines, auto ? 'steal_auto' : 'steal',
+      { thief: thief ? thief.name : '', victim: victim.name, points: amount }, this.rng));
     this.onChange();
   }
 
@@ -275,6 +353,7 @@ class Game {
   next() {
     if (this.phase === 'intro') { this.clearTimer(); this.nextQuestion(); return true; }
     if (this.phase === 'reveal') {
+      if (this.current.steal && this.current.steal.pending) { this.autoSteal(); return true; }
       if (this.qIdx + 1 < this.round.questions.length) this.nextQuestion();
       else { this.phase = 'ranking'; this.room.players.forEach(p => { p.prevScore = p.roundStartScore || 0; }); this.onChange(); }
       return true;
@@ -355,6 +434,11 @@ class Game {
         s.question.comment = c.comment;
         s.question.commentUrl = c.commentUrl || null;
         s.question.fact = q.fact || '';
+        if (c.steal) {
+          s.question.steal = Object.assign({}, c.steal);
+          if (c.steal.pending) s.question.steal.remainingMs = Math.max(0, c.steal.endsAt - Date.now());
+          delete s.question.steal.endsAt;
+        }
         s.question.credit = q.credit || '';
         const nq = this.upcoming();
         s.nextImage = nq && nq.image ? nq.image : null;
@@ -377,6 +461,8 @@ class Game {
     if (acc && ps.length > 1) out.push({ playerId: acc.id, title: 'Chodząca encyklopedia', detail: plural(acc.stats.correct, 'trafienie', 'trafienia', 'trafień') });
     const miss = ps.filter(p => p.stats.answered > 0).sort((a, b) => (b.stats.answered - b.stats.correct) - (a.stats.answered - a.stats.correct))[0];
     if (miss && ps.length > 2 && miss.stats.answered - miss.stats.correct > 0) out.push({ playerId: miss.id, title: 'Mistrz pudła', detail: plural(miss.stats.answered - miss.stats.correct, 'pudło', 'pudła', 'pudeł') });
+    const thief = ps.filter(p => p.stats.stolen > 0).sort((a, b) => b.stats.stolen - a.stats.stolen)[0];
+    if (thief) out.push({ playerId: thief.id, title: 'Król złodziei', detail: plural(thief.stats.stolen, 'punkt', 'punkty', 'punktów') + ' łupu' });
     return out;
   }
 }

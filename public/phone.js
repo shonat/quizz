@@ -159,6 +159,7 @@
   var cats = [], lengths = {}, voiceAvailable = false;
   var myAnswer = { qid: null, choice: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
+  var stealBuzz = null;
   var LETTERS = ['A', 'B', 'C', 'D'];
   var COLORS_A = ['#1e63c4', '#f07d00', '#2e9e44', '#f5c400'];
 
@@ -181,6 +182,11 @@
     return p;
   }
   function isHost() { return lastState && lastState.hostId === me.playerId; }
+  function playerOf(s, id) {
+    for (var i = 0; i < s.players.length; i++) if (s.players[i].id === id) return s.players[i];
+    return null;
+  }
+
   function placeOf(s, id) {
     var list = s.players.slice().sort(function (a, b) { return b.score - a.score; });
     for (var i = 0; i < list.length; i++) if (list[i].id === id) return i + 1;
@@ -336,6 +342,27 @@
         if (g.question.fact) extra += '<p class="g-fact">💡 ' + esc(g.question.fact) + '</p>';
         playSound('c' + g.question.id, g.question.commentUrl);
       }
+      var st = g.question.steal;
+      if (st) {
+        var thief = playerOf(s, st.thiefId), victim = playerOf(s, st.victimId);
+        var tn = thief ? thief.emoji + ' ' + thief.name : '';
+        if (st.pending && st.thiefId === me.playerId) {
+          setMsg('🦹', 'Kradniesz!', 'Wybierz, komu zabrać 500 punktów:');
+          extra = '<div class="g-steal">' + st.options.map(function (id) {
+            var v = playerOf(s, id);
+            return v ? '<button class="btn g-victim" type="button" data-v="' + esc(id) + '">' + esc(v.emoji + ' ' + v.name) + ' · ' + fmt(v.score) + ' pkt</button>' : '';
+          }).join('') + '</div>' + extra;
+          if (stealBuzz !== g.question.id) { stealBuzz = g.question.id; vibrate([60, 40, 60, 40, 60]); }
+        } else if (st.pending) {
+          extra = '<p class="g-comment">🦹 ' + esc(tn) + ' wybiera, komu ukraść punkty…</p>' + extra;
+        } else if (victim && st.victimId === me.playerId) {
+          setMsg('😱', 'Okradziono cię!', tn + ' zabiera ci ' + fmt(st.amount) + ' pkt. ' + place);
+        } else if (victim && st.thiefId === me.playerId) {
+          setMsg('💰', 'Łup: +' + fmt(st.amount) + ' pkt', 'Okradasz: ' + victim.emoji + ' ' + victim.name + '. ' + place);
+        } else if (victim) {
+          extra = '<p class="g-comment">🦹 ' + esc(tn) + ' okrada: ' + esc(victim.emoji + ' ' + victim.name) + '</p>' + extra;
+        }
+      }
       if (r && buzzedFor !== g.question.id) { buzzedFor = g.question.id; vibrate(r.correct ? [40, 60, 40] : 200); }
     } else if (g.phase === 'ranking') {
       setMsg('📊', placeOf(s, me.playerId) + '. miejsce', fmt(p.score) + ' punktów. ' + (remote ? '' : 'Patrz na ekran!'));
@@ -398,6 +425,17 @@
     var mp = myPlayer();
     setMsg('<span class="g-chosen" style="background:' + COLORS_A[myAnswer.choice] + '">' + LETTERS[myAnswer.choice] + '</span>',
       'Odpowiedź wysłana!', mp && mp.remote ? answerLabel(lastState.game.question, myAnswer.choice) : 'Czekaj na resztę… Patrz na ekran.');
+  });
+
+  $('g-extra').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('[data-v]') : null;
+    if (!b) return;
+    vibrate(50);
+    var bs = $('g-extra').querySelectorAll('[data-v]');
+    for (var i = 0; i < bs.length; i++) bs[i].disabled = true;
+    socket.emit('player:steal', { victimId: b.getAttribute('data-v') }, function (res) {
+      if (res && res.error) { for (var j = 0; j < bs.length; j++) bs[j].disabled = false; }
+    });
   });
 
   function hostCmd(ev) { vibrate(30); socket.emit(ev, {}, function () {}); }

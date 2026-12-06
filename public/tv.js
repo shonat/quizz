@@ -177,7 +177,8 @@
   function renderQuestion(s, g) {
     var q = g.question;
     var reveal = g.phase === 'reveal';
-    var key = 'q' + q.id + (q.reading ? 'R' : '') + (reveal ? 'r' : '') + (g.paused ? 'p' : '');
+    var st = reveal && q.steal ? q.steal : null;
+    var key = 'q' + q.id + (q.reading ? 'R' : '') + (reveal ? 'r' : '') + (g.paused ? 'p' : '') + (st ? (st.pending ? 's' : 'S') : '');
     var i;
     if (shownKey !== key) {
       shownKey = key;
@@ -206,6 +207,7 @@
         $('comment').textContent = q.comment || '';
         $('fact').textContent = q.fact ? '💡 ' + q.fact : '';
         if (q.credit) $('fact').textContent += (q.fact ? '  ·  ' : '') + q.credit;
+        if (st) $('fact').textContent = stealText(s, st);
         for (i = 0; i < (q.results || []).length; i++) {
           var r = q.results[i], p = playerById(s, r.playerId);
           if (p) $('who' + r.choice).textContent += p.emoji;
@@ -221,6 +223,14 @@
     renderStrip(s, g);
   }
 
+  function stealText(s, st) {
+    var t = playerById(s, st.thiefId), v = playerById(s, st.victimId);
+    var tn = t ? t.emoji + ' ' + t.name : '';
+    if (st.pending) return '🦹 ' + tn + ' wybiera na telefonie, komu ukraść punkty…';
+    if (!v) return '🦹 ' + tn + ' nie ma kogo okraść';
+    return '🦹 ' + tn + ' zabiera ' + fmt(st.amount) + ' pkt: ' + v.emoji + ' ' + v.name;
+  }
+
   function renderStrip(s, g) {
     var q = g.question;
     var reveal = g.phase === 'reveal';
@@ -233,7 +243,12 @@
       var mark = '';
       if (reveal) {
         var r = res[p.id];
-        if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points) : '✗') + '</div>';
+        var st = q.steal && !q.steal.pending ? q.steal : null;
+        var extra = 0;
+        if (st && st.thiefId === p.id) extra = st.amount;
+        if (st && st.victimId === p.id) extra = -st.amount;
+        if (extra < 0) mark = '<div class="pts bad">🦹 −' + fmt(-extra) + '</div>';
+        else if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points + extra) : '✗') + '</div>';
       } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
       html += '<li class="chip' + (p.connected ? '' : ' offline') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
         '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
