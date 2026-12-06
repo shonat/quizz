@@ -43,6 +43,7 @@ function createApp(opts) {
   let hostLines = {};
   try { hostLines = JSON.parse(require('fs').readFileSync(path.join(dataDir, 'host-lines.json'), 'utf8')); } catch (e) {}
   const timing = opts.timing || {};
+  const handoverMs = opts.hostHandoverMs || HOST_HANDOVER_MS;
   const voice = opts.voice || new Tts();
   console.log('Pytań w banku: ' + bank.all.length + ', lektor: ' + (voice.available ? 'tak (' + path.basename(voice.model) + ')' : 'nie'));
 
@@ -117,11 +118,11 @@ function createApp(opts) {
   function scheduleHostCheck(room) {
     setTimeout(() => {
       const host = room.findById(room.hostId);
-      if (host && !host.connected && Date.now() - host.disconnectedAt >= HOST_HANDOVER_MS) {
+      if (host && !host.connected && Date.now() - host.disconnectedAt >= handoverMs) {
         const other = room.players.find(p => p.connected);
         if (other) { room.hostId = other.id; broadcast(room); }
       }
-    }, HOST_HANDOVER_MS + 100).unref();
+    }, handoverMs + 100).unref();
   }
 
   // ---------- gra ----------

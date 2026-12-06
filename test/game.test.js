@@ -152,6 +152,18 @@ test('polska odmiana liczebników', () => {
   assert.strictEqual(plural(22, 'pudło', 'pudła', 'pudeł'), '22 pudła');
 });
 
+test('solo: podsumowanie zamiast tytułów', () => {
+  const { room, game } = setup(1);
+  game.start({ length: 'short' });
+  game.next();
+  game.answer(room.players[0].id, game.current.correct);
+  game.reveal();
+  game.finish();
+  const aw = game.publicState().awards;
+  assert.deepStrictEqual(aw.map(a => a.title), ['Trafienia', 'Najszybsza dobra odpowiedź']);
+  assert.strictEqual(aw[0].detail, '1 z 1');
+});
+
 test('solo: bez rundy złodzieja', () => {
   const { game } = setup(1);
   game.start({ length: 'short' });

@@ -32,6 +32,14 @@ class Room {
 
   usedColors() { return this.players.map(p => p.color); }
 
+  /** Wybrane emoji, a gdy ktoś już je ma (albo jest złe): losowe wolne. */
+  freeEmoji(preferred) {
+    const taken = this.players.map(p => p.emoji);
+    if (EMOJIS.indexOf(preferred) >= 0 && taken.indexOf(preferred) < 0) return preferred;
+    const free = EMOJIS.filter(e => taken.indexOf(e) < 0);
+    return free.length ? free[Math.floor(Math.random() * free.length)] : EMOJIS[this.players.length % EMOJIS.length];
+  }
+
   freeColor(preferred) {
     const used = this.usedColors();
     if (preferred && COLORS.indexOf(preferred) >= 0 && used.indexOf(preferred) < 0) return preferred;
@@ -50,7 +58,7 @@ class Room {
       id: token().slice(0, 8),
       token: token(),
       name,
-      emoji: EMOJIS.indexOf(info.emoji) >= 0 ? info.emoji : EMOJIS[this.players.length % EMOJIS.length],
+      emoji: this.freeEmoji(info.emoji),
       color: this.freeColor(info.color),
       deviceId: info.deviceId || null,
       device: info.device || '',

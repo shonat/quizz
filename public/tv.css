@@ -14,7 +14,11 @@ body {
   position: absolute; top: 0; left: 0; width: 1920px; height: 1080px;
   -webkit-transform-origin: 0 0; transform-origin: 0 0;
 }
-.corner { position: fixed; right: 16px; bottom: 16px; z-index: 20; }
+.corner { position: fixed; right: 16px; bottom: 16px; z-index: 20; -webkit-transition: opacity 0.3s; transition: opacity 0.3s; }
+/* w trakcie gry przyciski w rogu chowają się (nie zasłaniają graczy); dotknięcie lub ruch myszy je pokazuje */
+body:not(.ingame) .corner { top: 16px; bottom: auto; }
+.ingame .corner { opacity: 0; pointer-events: none; }
+.ingame.pointer .corner { opacity: 1; pointer-events: auto; }
 .fs-btn {
   display: inline-block; margin-left: 10px; text-decoration: none;
   font-size: 18px; padding: 10px 16px; border-radius: 12px; border: 0;
@@ -134,7 +138,7 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .comment { font-size: 44px; font-weight: bold; color: #ffd600; }
 .fact { font-size: 32px; color: #d8d5f0; margin-top: 10px; }
 
-.strip { position: absolute; left: 70px; right: 70px; bottom: 30px; list-style: none; display: flex; justify-content: center; }
+.strip { position: absolute; left: 70px; right: 70px; bottom: 40px; list-style: none; display: flex; justify-content: center; }
 .chip {
   position: relative; width: 205px; margin: 0 6px; padding: 10px 8px; border-radius: 18px; text-align: center;
   background: rgba(255,255,255,0.08); border-bottom: 8px solid #888;
@@ -184,7 +188,8 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .awards { display: flex; justify-content: center; margin-top: 40px; }
 .award { margin: 0 24px; padding: 18px 28px; border-radius: 18px; background: rgba(255,255,255,0.08); font-size: 32px; text-align: center; }
 .award b { display: block; color: #ffd600; font-size: 36px; }
-.rest { text-align: center; font-size: 32px; color: #b8b5d6; margin-top: 30px; }
+.rest { text-align: center; font-size: 28px; color: #b8b5d6; margin-top: 24px; }
+.rest span { display: inline-block; white-space: nowrap; margin: 0 14px; }
 
 /* ---------- pauza i podpowiedzi ---------- */
 .pause {
@@ -192,7 +197,7 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
   background: rgba(10,5,35,0.82); display: flex; align-items: center; justify-content: center;
   font-size: 140px; font-weight: bold;
 }
-.next-hint { position: absolute; left: 70px; bottom: 6px; font-size: 26px; color: #8f8bb8; z-index: 5; }
+.next-hint { position: absolute; left: 70px; bottom: 4px; font-size: 24px; color: #8f8bb8; z-index: 5; }
 
 /* ---------- lektor ---------- */
 .sound-hint { font-size: 32px; margin-top: 22px; padding: 14px 20px; border-radius: 16px; background: rgba(255,214,0,0.15); color: #ffd600; }

@@ -98,7 +98,7 @@ Kolejność rund (`ROUND_PLAN` w `src/game.js`). Przy 1 graczu (solo) pomijamy r
 5. **🎲 Ryzyko** (`risk`): przed każdym pytaniem faza obstawiania (15 s, widać tylko kategorię): 0/25/50/75/100% punktów, brak wyboru = 0%, wszyscy obstawili lub „Dalej” hosta → pytanie. Dobrze: stawka + 100 pkt; źle lub bez odpowiedzi: −stawka. Czas 20 s.
 6. **⏱ Finał na czas** (`final`): start z co najmniej 500 pkt. Punkty topnieją w czasie odpowiadania, aż gracz odpowie. Tempo = średni wynik / (40% czasu finału), zaokrąglone do 10, min. 20 pkt/s; bonus za dobrą = 5 s topnienia. Wynik ≤ 0 → odpada (💀, nie odpowiada, nie blokuje odsłonięcia). Finał kończy się, gdy zostanie 1 gracz (solo: 0) albo skończą się pytania. Remis na 0: wyżej ten, kto odpadł później.
 
-Podium: tytuły „Najszybszy palec”, „Chodząca encyklopedia”, „Mistrz pudła”, „Król złodziei” (najwięcej ukradzionych), „Saper amator” (najwięcej wybuchów).
+Podium (2+ graczy): tytuły „Najszybszy palec”, „Chodząca encyklopedia”, „Mistrz pudła”, „Król złodziei” (najwięcej ukradzionych), „Saper amator” (najwięcej wybuchów). Solo: „Trafienia” (X z Y) i „Najszybsza dobra odpowiedź”.
 
 ## Lektor (czytanie pytań)
 
@@ -215,7 +215,7 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 3. **Pytania** ✅: walidator (próbna paczka 20 pytań: `data/questions/probne.json`), pierwsze 600 pytań ze źródłami (paczkami po kategorii).
 4. **Pozostałe rundy** ✅: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki (`public/sfx.js`, Web Audio; host wyłącza je w lobby, zdalni gracze słyszą je na telefonie).
 5. **Panel /admin** ✅: dodawanie i edycja pytań, import i eksport.
-6. **Szlif**: ponowne łączenie, tryb solo, podium z tytułami, testy z 8 telefonami (można symulować w kilku kartach przeglądarki).
+6. **Szlif** ✅: ponowne łączenie (odświeżenie, utrata sieci, przejęcie hosta po minucie), tryb solo (4 rundy, na podium podsumowanie: trafienia i najszybsza odpowiedź), podium z tytułami (też na telefonie gracza), symulacja pełnej gry z 8 telefonami bez błędów. Awatary w pokoju są unikalne. Na ekranie gry przyciski w rogu chowają się w trakcie gry (pokazuje je ruch myszy lub dotknięcie).
 
 ## Zasady dla Claude Code
 

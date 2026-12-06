@@ -193,3 +193,29 @@ test('gra przez sockety: ustawienia, start, odpowiedź, odsłonięcie, pilot TV'
   assert.strictEqual(ctx.rooms.get(room.code).phase, 'lobby');
   assert.ok(ctx.rooms.get(room.code).players.every(p => p.score === 0));
 });
+
+test('host offline dłużej niż limit → host przechodzi na innego gracza, punkty zostają', async () => {
+  const c2 = createApp({ publicUrl: 'https://quiz.example', profiles: new ProfileStore(null), hostHandoverMs: 80 });
+  await new Promise(r => c2.server.listen(0, '127.0.0.1', r));
+  const u = 'http://127.0.0.1:' + c2.server.address().port;
+  const mk = d => ioc(u, { transports: ['websocket'], forceNew: true, reconnection: false, extraHeaders: { cookie: 'qd=' + d } });
+  const tv = mk(DEV(400));
+  const room = await emit(tv, 'tv:hello', { fresh: true });
+  const a = mk(DEV(401)), b = mk(DEV(402));
+  const ja = await emit(a, 'player:join', { code: room.code, name: 'Ala' });
+  await emit(b, 'player:join', { code: room.code, name: 'Bob' });
+  const r = c2.rooms.get(room.code);
+  assert.strictEqual(r.hostId, ja.playerId);
+  r.findById(ja.playerId).score = 1234;
+  a.close();
+  await new Promise(res => setTimeout(res, 300));
+  assert.notStrictEqual(r.hostId, ja.playerId, 'nowy host');
+  // Ala wraca tokenem: punkty te same, ale już nie jest hostem
+  const a2 = mk(DEV(401));
+  const back = await emit(a2, 'phone:hello', { token: ja.token });
+  assert.ok(back.resumed);
+  assert.strictEqual(r.findById(ja.playerId).score, 1234);
+  assert.strictEqual(r.findById(ja.playerId).connected, true);
+  [tv, a2, b].forEach(c => c.close());
+  c2.io.close(); c2.server.close();
+});

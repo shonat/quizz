@@ -138,6 +138,16 @@
     }
   }
 
+  // ruch myszy albo dotknięcie pokazuje na chwilę przyciski w rogu
+  var pointerTimer = null;
+  function showCorner() {
+    if (!/\bpointer\b/.test(document.body.className)) document.body.className += ' pointer';
+    clearTimeout(pointerTimer);
+    pointerTimer = setTimeout(function () { document.body.className = document.body.className.replace(/\s*\bpointer\b/g, ''); }, 3000);
+  }
+  document.addEventListener('mousemove', showCorner);
+  document.addEventListener('touchstart', showCorner);
+
   function render(s) {
     state = s;
     sfxEvents(s);
@@ -150,6 +160,7 @@
     if (phase === 'reveal' || phase === 'ranking') hint = 'Host: „Dalej” na telefonie (albo OK na pilocie)';
     if (phase === 'final') hint = 'Host: „Nowa gra” na telefonie (albo OK na pilocie)';
     $('next-hint').textContent = hint;
+    document.body.className = document.body.className.replace(/\s*\bingame\b/g, '') + (phase !== 'lobby' ? ' ingame' : '');
     $('next-hint').classList.toggle('hidden', !hint);
 
     if (phase === 'lobby') { shownKey = 'lobby'; show('lobby'); renderLobby(s); return; }
@@ -443,7 +454,7 @@
     $('awards').innerHTML = html;
     var rest = [];
     for (i = 3; i < list.length; i++) rest.push((i + 1) + '. ' + list[i].emoji + ' ' + list[i].name + ' (' + fmt(list[i].score) + ')');
-    $('rest').textContent = rest.join('   ');
+    $('rest').innerHTML = rest.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
   }
 
   // ---------- pilot: OK = Dalej ----------

@@ -767,10 +767,17 @@ class Game {
     return s;
   }
 
-  /** Proste tytuły na podium (więcej w etapie 6). */
+  /** Tytuły na podium; w grze solo zamiast nich podsumowanie wyniku. */
   awards() {
     const ps = this.room.players.filter(p => p.stats);
     const out = [];
+    if (this.room.players.length === 1) {
+      const p = ps[0];
+      if (!p) return out;
+      out.push({ playerId: p.id, title: 'Trafienia', detail: p.stats.correct + ' z ' + p.stats.answered });
+      if (p.stats.fastestMs !== null) out.push({ playerId: p.id, title: 'Najszybsza dobra odpowiedź', detail: (p.stats.fastestMs / 1000).toFixed(1).replace('.', ',') + ' s' });
+      return out;
+    }
     const fast = ps.filter(p => p.stats.fastestMs !== null).sort((a, b) => a.stats.fastestMs - b.stats.fastestMs)[0];
     if (fast && ps.length > 1) out.push({ playerId: fast.id, title: 'Najszybszy palec', detail: (fast.stats.fastestMs / 1000).toFixed(1).replace('.', ',') + ' s' });
     const acc = ps.filter(p => p.stats.answered > 0).sort((a, b) => b.stats.correct - a.stats.correct)[0];

@@ -441,6 +441,10 @@
       var pl = placeOf(s, me.playerId);
       if (remote && sfxOn(s) && !finalSnd) { finalSnd = true; Sfx.play('fanfare'); }
       setMsg(pl === 1 ? '🏆' : pl === 2 ? '🥈' : pl === 3 ? '🥉' : '🎉', 'Koniec gry! ' + pl + '. miejsce', fmt(p.score) + ' punktów');
+      var mine = (g.awards || []).filter(function (a) { return a.playerId === me.playerId; });
+      if (mine.length && !remote) extra = '<div class="g-titles">' + mine.map(function (a) {
+        return '<p>🏅 ' + esc(a.title) + (a.detail ? ' · ' + esc(a.detail) : '') + '</p>';
+      }).join('') + '</div>';
       if (remote) extra = scoreList(s) + (g.awards || []).map(function (a) {
         var ap = null;
         s.players.forEach(function (x) { if (x.id === a.playerId) ap = x; });
