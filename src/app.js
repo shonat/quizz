@@ -10,6 +10,11 @@ const { describeDevice } = require('./device');
 const { ProfileStore } = require('./profiles');
 
 const DEVICE_COOKIE = 'qd';
+const VERSION = (() => {
+  try {
+    return require('child_process').execSync('git rev-parse --short HEAD', { cwd: __dirname, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+  } catch (e) { return 'dev'; }
+})();
 const HOST_HANDOVER_MS = 60 * 1000;     // host offline dłużej niż minutę → nowy host
 const ROOM_IDLE_MS = 30 * 60 * 1000;    // pusty pokój znika po 30 min
 
@@ -48,7 +53,12 @@ function createApp(opts) {
   const pub = path.join(__dirname, '..', 'public');
   app.get(['/', '/join'], (req, res) => res.sendFile(path.join(pub, 'index.html')));
   app.get(['/tv', '/ekran'], (req, res) => res.sendFile(path.join(pub, 'tv.html')));
-  app.get('/health', (req, res) => res.json({ ok: true, rooms: rooms.rooms.size }));
+  // /health: stan dla autowdrażania (nie restartujemy, gdy ktoś gra)
+  app.get('/health', (req, res) => {
+    let players = 0;
+    for (const r of rooms.rooms.values()) players += r.players.filter(p => p.connected).length;
+    res.json({ ok: true, version: VERSION, rooms: rooms.rooms.size, players, busy: players > 0 });
+  });
   app.use(express.static(pub, { maxAge: 0, index: false }));
 
   const server = http.createServer(app);

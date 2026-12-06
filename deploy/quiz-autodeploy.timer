@@ -1,0 +1,10 @@
+[Unit]
+Description=TomGizz – sprawdzaj nową wersję co minutę
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=1min
+Unit=quiz-autodeploy.service
+
+[Install]
+WantedBy=timers.target

@@ -44,6 +44,9 @@ test('strony i ciasteczko urządzenia', async () => {
   assert.match(res.headers.get('set-cookie'), /qd=[a-f0-9]{32}/);
   assert.strictEqual((await fetch(url + '/tv')).status, 200);
   assert.strictEqual((await fetch(url + '/ekran')).status, 200);
+  const h = await (await fetch(url + '/health')).json();
+  assert.strictEqual(h.ok, true);
+  assert.strictEqual(h.busy, false);
   assert.strictEqual((await fetch(url + '/socket.io/socket.io.js')).status, 200);
 });
 
@@ -127,6 +130,7 @@ test('limit 8 graczy', async () => {
   }
   const extra = client(DEV(200));
   const r = await emit(extra, 'player:join', { code: room.code, name: 'Nadmiarowy' });
+  assert.strictEqual((await (await fetch(url + '/health')).json()).busy, true);
   assert.match(r.error, /pełny/);
   // 8 graczy ma 8 różnych kolorów
   const st = ctx.rooms.get(room.code).publicState();

@@ -30,8 +30,13 @@ curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-ge
 
 ## Aktualizacja
 
-```
-cd ~/quizz && bash deploy.sh
-```
+Automatycznie: serwer co minutę sprawdza gałąź `main` i sam wdraża nową wersję,
+ale **nie w trakcie gry** (czeka, aż nikt nie będzie podłączony, najdłużej 3 h).
+Włączenie (raz): `cd ~/quizz && bash deploy/install-autodeploy.sh`
+
+Ręcznie: `cd ~/quizz && bash deploy.sh`
+
+Co robiło autowdrażanie: `journalctl -u quiz-autodeploy -n 20 --no-pager`
+Wersja na serwerze: `curl -s localhost:3100/health`
 
 Logi: `journalctl -u quiz -n 50 --no-pager`
