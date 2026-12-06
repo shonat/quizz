@@ -150,6 +150,10 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .chip .pts { position: absolute; top: -22px; left: 0; right: 0; font-size: 34px; font-weight: bold; animation: pop 0.4s ease-out; }
 .chip .pts.good { color: #69f0ae; }
 .chip .pts.bad { color: #ff8a80; }
+.chip .bomb { position: absolute; top: -30px; left: -16px; font-size: 56px; animation: tick 0.8s ease-in-out infinite; }
+.chip.has-bomb { background: rgba(255,82,82,0.25); }
+.reveal-box.boom .comment { color: #ff5252; }
+@keyframes tick { 0%, 100% { transform: scale(1) rotate(-8deg); } 50% { transform: scale(1.15) rotate(8deg); } }
 
 /* ---------- ranking ---------- */
 #ranking, #final { padding: 50px 120px; }

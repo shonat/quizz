@@ -20,7 +20,7 @@ function setup(nPlayers, timing) {
   const changes = [];
   const game = new Game(room, {
     bank: bankOf(30, ['muzyka', 'sport', 'film']),
-    hostLines: { steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
+    hostLines: { bomb_pass: ['{name}→{target}'], bomb_boom: ['bum {name} {points}'], bomb_end: ['koniec {name}'], steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
     timing: Object.assign({ introMs: 20, limitScale: 0.01, allAnsweredDelayMs: 5 }, timing || {}),
     onChange: () => changes.push(game.phase),
     rng: Math.random
@@ -54,9 +54,8 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   const { room, game } = setup(2);
   assert.ok(game.start({ length: 'short', categories: [] }).ok);
   assert.strictEqual(game.phase, 'intro');
-  assert.strictEqual(game.rounds.length, 3);
-  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'steal']);
-  assert.strictEqual(game.rounds[0].questions.length, 4);
+  assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'steal', 'bomb']);
+  assert.strictEqual(game.rounds[0].questions.length, 3);
   await wait(40);
   assert.strictEqual(game.phase, 'question');
 
@@ -79,7 +78,7 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   assert.ok(rev.comment);
 
   // reszta rundy 1 bez odpowiedzi (czas mija)
-  for (let i = 1; i < 4; i++) {
+  for (let i = 1; i < 3; i++) {
     assert.ok(game.next());
     assert.strictEqual(game.phase, 'question');
     game.reveal();
@@ -94,14 +93,17 @@ test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', a
   game.answer(p1.id, game.current.correct);
   game.reveal();
   assert.ok(p1.score > 900, 'szybka odpowiedź ~1000 pkt, jest ' + p1.score);
-  for (let i = 1; i < 4; i++) { game.next(); game.reveal(); }
+  for (let i = 1; i < 3; i++) { game.next(); game.reveal(); }
   game.next();
   assert.strictEqual(game.phase, 'ranking');
   assert.ok(!game.publicState().isLastRound);
-  game.next(); game.next();
-  assert.strictEqual(game.publicState().round.type, 'steal');
-  for (let i = 0; i < 4; i++) { game.reveal(); game.next(); }
-  assert.strictEqual(game.phase, 'ranking');
+  // rundy 3 i 4 bez odpowiedzi
+  for (const type of ['steal', 'bomb']) {
+    game.next(); assert.strictEqual(game.publicState().round.type, type);
+    game.next();
+    for (let i = 0; i < 3; i++) { game.reveal(); game.next(); }
+    assert.strictEqual(game.phase, 'ranking');
+  }
   assert.ok(game.publicState().isLastRound);
   game.next();
   assert.strictEqual(game.phase, 'final');
@@ -151,16 +153,18 @@ test('solo: bez rundy złodzieja', () => {
   const { game } = setup(1);
   game.start({ length: 'short' });
   assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest']);
+  assert.deepStrictEqual(require('../src/game').planFor(1), ['warmup', 'fastest']);
 });
 
-function toStealRound(game) {
-  game.start({ length: 'short' });
-  game.roundIdx = 2;
+function toRound(game, type, len) {
+  game.start({ length: len || 'short' });
+  game.roundIdx = game.rounds.findIndex(r => r.type === type);
   game.startRound();
   game.next();
-  assert.strictEqual(game.round.type, 'steal');
+  assert.strictEqual(game.round.type, type);
   assert.strictEqual(game.phase, 'question');
 }
+const toStealRound = game => toRound(game, 'steal');
 
 test('złodziej: najszybszy z dobrą odpowiedzią wybiera ofiarę', async () => {
   const { room, game } = setup(3, { stealMs: 5000 });
@@ -223,4 +227,70 @@ test('złodziej: nikt nie ma punktów albo nikt nie trafił', () => {
   game.next();
   game.reveal();
   assert.strictEqual(game.current.steal, undefined);
+});
+
+test('bomba: podanie po dobrej odpowiedzi do najsłabszego, lont ukryty', () => {
+  const { room, game } = setup(3);
+  toRound(game, 'bomb', 'long');
+  const [p0, p1, p2] = room.players;
+  game.bomb.holderId = p0.id;
+  game.bomb.fuseMs = 1e9;
+  const pub = game.publicState();
+  assert.strictEqual(pub.bombHolderId, p0.id);
+  assert.ok(JSON.stringify(pub).indexOf('fuse') < 0, 'lont nie wycieka do klientów');
+  const ok = game.current.correct;
+  game.answer(p0.id, ok);
+  game.answer(p1.id, ok);
+  game.answer(p2.id, (ok + 1) % 4);
+  game.reveal();
+  const b = game.publicState().question.bomb;
+  assert.strictEqual(b.passed, true);
+  assert.strictEqual(b.fromId, p0.id);
+  assert.strictEqual(b.holderId, p2.id, 'bomba do tego, kto odpowiedział źle');
+  assert.strictEqual(game.publicState().bombHolderId, p2.id);
+  assert.strictEqual(p0.score, 250);
+  // trzymający bez dobrej odpowiedzi zatrzymuje bombę
+  game.next();
+  game.answer(p0.id, game.current.correct);
+  game.reveal();
+  assert.strictEqual(game.current.bomb.passed, false);
+  assert.strictEqual(game.bomb.holderId, p2.id);
+});
+
+test('bomba: wybuch po lontcie zabiera punkty i daje nową bombę liderowi', async () => {
+  const { room, game } = setup(3);
+  toRound(game, 'bomb', 'long');
+  const [p0, p1, p2] = room.players;
+  p0.score = 2000; p1.score = 300; p2.score = 1000;
+  game.bomb.holderId = p1.id;
+  game.bomb.fuseMs = 20;
+  game.armQuestionTimer();
+  await wait(60);
+  assert.strictEqual(game.phase, 'reveal', 'wybuch kończy pytanie');
+  const b = game.current.bomb;
+  assert.ok(b.exploded);
+  assert.strictEqual(b.victimId, p1.id);
+  assert.strictEqual(b.amount, 300, 'nie schodzimy poniżej zera');
+  assert.strictEqual(p1.score, 0);
+  assert.strictEqual(b.holderId, p0.id, 'nowa bomba u lidera');
+  assert.ok(game.current.comment.indexOf('bum') === 0);
+  game.finish();
+  assert.ok(game.publicState().awards.some(a => a.title === 'Saper amator'));
+});
+
+test('bomba: na koniec rundy wybucha u trzymającego', () => {
+  const { room, game } = setup(2);
+  toRound(game, 'bomb');
+  game.bomb.fuseMs = 1e9;
+  const holder = room.findById(game.bomb.holderId);
+  holder.score = 800;
+  for (let i = 0; i < 2; i++) { game.reveal(); game.next(); }
+  game.reveal();
+  const b = game.current.bomb;
+  assert.ok(b.exploded && b.roundEnd);
+  assert.strictEqual(holder.score, 300);
+  assert.strictEqual(game.publicState().bombHolderId, undefined);
+  game.next();
+  assert.strictEqual(game.phase, 'ranking');
+  assert.strictEqual(game.bomb, null);
 });

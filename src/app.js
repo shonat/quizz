@@ -9,7 +9,7 @@ const { RoomManager, COLORS, EMOJIS } = require('./rooms');
 const { describeDevice } = require('./device');
 const { ProfileStore } = require('./profiles');
 const { QuestionBank } = require('./questions');
-const { Game, LENGTHS } = require('./game');
+const { Game, LENGTHS, planFor } = require('./game');
 const { Tts } = require('./tts');
 
 const DEVICE_COOKIE = 'qd';
@@ -89,7 +89,7 @@ function createApp(opts) {
     return {
       code: room.code, tvToken: room.tvToken, joinUrl: url,
       host: publicUrl.replace(/^https?:\/\//, ''), qr, state: room.publicState(),
-      categories: bank.categories(), lengths: LENGTHS, voiceAvailable: voice.available
+      categories: bank.categories(), lengths: LENGTHS, roundCounts: { solo: planFor(1).length, multi: planFor(2).length }, voiceAvailable: voice.available
     };
   }
 
@@ -100,7 +100,7 @@ function createApp(opts) {
       code: room.code, token: player.token, playerId: player.id,
       state: room.publicState(),
       myChoice: mine && (g.phase === 'question' || g.phase === 'reveal') ? mine.choice : null,
-      categories: bank.categories(), lengths: LENGTHS, voiceAvailable: voice.available
+      categories: bank.categories(), lengths: LENGTHS, roundCounts: { solo: planFor(1).length, multi: planFor(2).length }, voiceAvailable: voice.available
     };
   }
 

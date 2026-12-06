@@ -156,10 +156,10 @@
     $('join-error').classList.toggle('hidden', !msg);
   }
 
-  var cats = [], lengths = {}, voiceAvailable = false;
+  var cats = [], lengths = {}, voiceAvailable = false, roundCounts = { solo: 2, multi: 2 };
   var myAnswer = { qid: null, choice: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
-  var stealBuzz = null;
+  var stealBuzz = null, bombBuzz = null;
   var LETTERS = ['A', 'B', 'C', 'D'];
   var COLORS_A = ['#1e63c4', '#f07d00', '#2e9e44', '#f5c400'];
 
@@ -168,6 +168,7 @@
     me.code = res.code;
     if (res.categories) cats = res.categories;
     if (res.lengths) lengths = res.lengths;
+    if (res.roundCounts) roundCounts = res.roundCounts;
     voiceAvailable = !!res.voiceAvailable;
     setSession({ code: res.code, token: res.token });
     var g = res.state.game;
@@ -210,7 +211,7 @@
     var host = s.hostId === me.playerId;
     $('host-box').classList.toggle('hidden', !host);
     var st = s.settings || { categories: [], length: 'normal' };
-    if (host) renderSettings(st);
+    if (host) renderSettings(st, s.players.length);
     var names = [];
     cats.forEach(function (c) { if (st.categories.indexOf(c.id) >= 0) names.push(c.icon + ' ' + c.name); });
     $('guest-settings').textContent = host ? '' : 'Kategorie: ' + (names.length ? names.join(', ') : 'wszystkie') +
@@ -221,7 +222,7 @@
   }
 
   // ---------- ustawienia hosta ----------
-  function renderSettings(st) {
+  function renderSettings(st, nPlayers) {
     $('cat-list').innerHTML = cats.map(function (c) {
       return '<button type="button" class="chip' + (st.categories.indexOf(c.id) >= 0 ? ' on' : '') + '" data-cat="' + c.id + '">' +
         c.icon + ' ' + esc(c.name) + ' <small>(' + c.count + ')</small></button>';
@@ -229,7 +230,7 @@
     var html = '';
     Object.keys(lengths).forEach(function (k) {
       html += '<button type="button" data-len="' + k + '" class="' + (st.length === k ? 'on' : '') + '">' +
-        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * 2) + ' pyt.</small></button>';
+        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * (nPlayers > 1 ? roundCounts.multi : roundCounts.solo)) + ' pyt.</small></button>';
     });
     $('len-list').innerHTML = html;
     $('voice-box').classList.toggle('hidden', !voiceAvailable);
@@ -342,6 +343,18 @@
         if (g.question.fact) extra += '<p class="g-fact">💡 ' + esc(g.question.fact) + '</p>';
         playSound('c' + g.question.id, g.question.commentUrl);
       }
+      var bm = g.question.bomb;
+      if (bm) {
+        var bv = playerOf(s, bm.victimId), bto = playerOf(s, bm.holderId);
+        if (bm.exploded && bm.victimId === me.playerId) {
+          setMsg('💥', 'BUM! Bomba wybuchła u ciebie', '−' + fmt(bm.amount) + ' pkt. ' + place);
+        } else {
+          if (bm.passed && bm.fromId === me.playerId) extra = '<p class="g-good">💣 Bomba podana dalej. Uff!</p>' + extra;
+          if (bm.exploded && bv) extra = '<p class="g-comment">💥 Bomba wybuchła u: ' + esc(bv.emoji + ' ' + bv.name) + '</p>' + extra;
+        }
+        if (bto && bm.holderId === me.playerId && !(bm.exploded && bm.roundEnd)) extra = '<p class="g-comment">💣 Teraz ty masz bombę!</p>' + extra;
+        if (bombBuzz !== g.question.id && (bm.holderId === me.playerId || bm.victimId === me.playerId)) { bombBuzz = g.question.id; vibrate([300, 100, 300]); }
+      }
       var st = g.question.steal;
       if (st) {
         var thief = playerOf(s, st.thiefId), victim = playerOf(s, st.victimId);
@@ -377,6 +390,7 @@
       }).join('');
     }
     $('g-extra').innerHTML = extra;
+    $('g-bomb').classList.toggle('hidden', g.bombHolderId !== me.playerId || g.phase === 'reveal');
 
     // treść pytania i odpowiedzi na telefonie (gra zdalna)
     var q2 = g.question;

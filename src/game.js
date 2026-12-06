@@ -26,15 +26,28 @@ const ROUND_TYPES = {
     multi: true,             // tylko przy 2+ graczach
     stealPoints: 500,
     score: (ok) => (ok ? 250 : 0)
+  },
+  bomb: {
+    name: 'Gorący ziemniak',
+    desc: 'Dobra odpowiedź to 250 punktów. Kto ma bombę 💣 i odpowie dobrze, podaje ją dalej. Lont jest ukryty, a przy wybuchu trzymający traci 500 punktów!',
+    icon: '💣',
+    limitMs: 15000,
+    multi: true,
+    bombPenalty: 500,
+    fuseMinMs: 15000,       // lont: łączny czas odpowiadania do wybuchu (losowo)
+    fuseMaxMs: 40000,
+    score: (ok) => (ok ? 250 : 0)
   }
 };
 
 const LENGTHS = {
-  short: { name: 'Krótka', perRound: 4 },
-  normal: { name: 'Średnia', perRound: 6 },
-  long: { name: 'Długa', perRound: 8 }
+  short: { name: 'Krótka', perRound: 3 },
+  normal: { name: 'Średnia', perRound: 5 },
+  long: { name: 'Długa', perRound: 7 }
 };
-const ROUND_PLAN = ['warmup', 'fastest', 'steal'];
+const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb'];
+/** Rundy dla danej liczby graczy (solo bez rund „multi”). */
+function planFor(nPlayers) { return ROUND_PLAN.filter(t => !(nPlayers < 2 && ROUND_TYPES[t].multi)); }
 const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
 
 /** Polska odmiana: plural(5, 'pudło', 'pudła', 'pudeł') → '5 pudeł'. */
@@ -74,8 +87,7 @@ class Game {
     settings = settings || {};
     const len = LENGTHS[settings.length] || LENGTHS.normal;
     const cats = Array.isArray(settings.categories) ? settings.categories : [];
-    const solo = this.room.players.length < 2;
-    const plan = ROUND_PLAN.filter(t => !(solo && ROUND_TYPES[t].multi));
+    const plan = planFor(this.room.players.length);
     const total = len.perRound * plan.length;
     const qs = this.bank.pick(total, cats, this.rng);
     if (!qs.length) return { error: 'Brak pytań w wybranych kategoriach.' };
@@ -97,7 +109,7 @@ class Game {
       }
       this.voice.prefetch(qs.slice(2).map(q => q.question));
     }
-    this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null, stolen: 0 }; });
+    this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null, stolen: 0, booms: 0 }; });
     this.roundIdx = 0;
     this.qIdx = -1;
     this.leaderId = null;
@@ -120,6 +132,7 @@ class Game {
   }
 
   startRound() {
+    this.bomb = this.roundType.bombPenalty ? { holderId: this.bombStarter(), fuseMs: this.newFuse() } : null;
     this.phase = 'intro';
     this.qIdx = -1;
     this.phaseEndsAt = Date.now() + this.timing.introMs;
@@ -182,9 +195,18 @@ class Game {
     c.reading = false;
     c.startedAt = Date.now();
     c.pausedTotal = 0;
-    this.setTimer(c.limitMs, () => this.reveal());
+    this.armQuestionTimer();
     this.onChange();
     this.playersChanged();
+  }
+
+  /** Zegar pytania: koniec czasu albo wcześniejszy wybuch bomby. */
+  armQuestionTimer(minMs) {
+    const c = this.current;
+    const left = Math.max(minMs || 0, c.limitMs - this.elapsed());
+    if (this.bomb && this.bomb.fuseMs - this.elapsed() < left) {
+      this.setTimer(Math.max(0, this.bomb.fuseMs - this.elapsed()), () => { c.exploded = true; this.reveal(); });
+    } else this.setTimer(left, () => this.reveal());
   }
 
   elapsed() {
@@ -247,6 +269,7 @@ class Game {
     this.phase = 'reveal';
     let text = this.comment(results, prevLeader, leader);
     if (rt.stealPoints) text = this.prepareSteal(results) || text;
+    if (this.bomb) text = this.bombAfterQuestion(results) || text;
     this.setComment(text);
     this.onChange();
   }
@@ -269,6 +292,93 @@ class Game {
     else this.voice.request(text, true).then(r => {
       if (r && this.current === c && c.comment === text && this.phase === 'reveal') { c.commentUrl = r.url; this.onChange(); }
     });
+  }
+
+  // ---------- gorący ziemniak ----------
+  newFuse() {
+    const rt = this.roundType;
+    const ms = rt.fuseMinMs + this.rng() * (rt.fuseMaxMs - rt.fuseMinMs);
+    return Math.round(ms * this.timing.limitScale);
+  }
+
+  /** Bomba na start (i po wybuchu): lider, a przy remisie/zerach losowy gracz. */
+  bombStarter(exceptId) {
+    const ps = this.room.players.filter(p => p.id !== exceptId);
+    const pool = ps.length ? ps : this.room.players;
+    const top = Math.max.apply(null, pool.map(p => p.score));
+    const best = pool.filter(p => p.score === top);
+    return best[Math.floor(this.rng() * best.length)].id;
+  }
+
+  /** Komu podać bombę: najpierw tym bez dobrej odpowiedzi, potem najwolniejszemu. */
+  bombTarget(holderId, results) {
+    const res = {};
+    results.forEach(r => { res[r.playerId] = r; });
+    const others = this.room.players.filter(p => p.id !== holderId);
+    if (!others.length) return holderId;
+    const rank = p => {
+      const r = res[p.id];
+      if (!r) return [0, p.connected ? 1 : 2, 0];          // bez odpowiedzi (obecni przed rozłączonymi)
+      if (!r.correct) return [1, 0, -r.ms];                 // źle (szybciej źle = gorzej)
+      return [2, 0, -r.ms];                                 // dobrze, ale najwolniej
+    };
+    const sorted = others.slice().sort((a, b) => {
+      const x = rank(a), y = rank(b);
+      for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] - y[i];
+      return 0;
+    });
+    const first = rank(sorted[0]);
+    const ties = sorted.filter(p => rank(p).join() === first.join());
+    return ties[Math.floor(this.rng() * ties.length)].id;
+  }
+
+  /** Po pytaniu w rundzie bomby: lont, podanie, wybuch. Zwraca komentarz albo ''. */
+  bombAfterQuestion(results) {
+    const c = this.current;
+    const b = this.bomb;
+    if (!this.room.findById(b.holderId)) b.holderId = this.bombStarter();
+    const used = Math.max(0, Math.min(this.elapsed(), c.limitMs));
+    b.fuseMs -= used;
+    const info = { fromId: b.holderId, holderId: b.holderId, passed: false, exploded: false };
+    let text = '';
+    const holderRes = results.filter(r => r.playerId === b.holderId)[0];
+    // najpierw podanie (dobra odpowiedź trzymającego), potem ewentualny wybuch u nowego trzymającego
+    if (holderRes && holderRes.correct) {
+      b.holderId = this.bombTarget(b.holderId, results);
+      info.holderId = b.holderId;
+      info.passed = b.holderId !== info.fromId;
+    }
+    const last = this.qIdx + 1 >= this.round.questions.length;
+    if (c.exploded || b.fuseMs <= 0 || last) {
+      info.roundEnd = !(c.exploded || b.fuseMs <= 0);
+      this.explode(info);
+      text = pickLine(this.lines, info.roundEnd ? 'bomb_end' : 'bomb_boom', { name: info.victimName, points: info.amount }, this.rng);
+    } else if (info.passed) {
+      const from = this.room.findById(info.fromId), to = this.room.findById(info.holderId);
+      text = pickLine(this.lines, 'bomb_pass', { name: from ? from.name : '', target: to ? to.name : '' }, this.rng);
+    }
+    c.bomb = info;
+    this.updateLeader();
+    return text;
+  }
+
+  explode(info) {
+    const b = this.bomb;
+    const victim = this.room.findById(b.holderId);
+    const amount = victim ? Math.min(this.roundType.bombPenalty, victim.score) : 0;
+    if (victim) {
+      victim.score -= amount;
+      victim.stats = victim.stats || { correct: 0, answered: 0, fastestMs: null, stolen: 0, booms: 0 };
+      victim.stats.booms = (victim.stats.booms || 0) + 1;
+    }
+    info.exploded = true;
+    info.victimId = b.holderId;
+    info.victimName = victim ? victim.name : '';
+    info.amount = amount;
+    // nowa bomba: lider (ale nie ten, komu właśnie wybuchła); na koniec rundy już bez bomby
+    b.holderId = info.roundEnd ? null : this.bombStarter(info.victimId);
+    b.fuseMs = this.newFuse();
+    info.holderId = b.holderId;
   }
 
   // ---------- złodziej punktów ----------
@@ -354,6 +464,7 @@ class Game {
     if (this.phase === 'intro') { this.clearTimer(); this.nextQuestion(); return true; }
     if (this.phase === 'reveal') {
       if (this.current.steal && this.current.steal.pending) { this.autoSteal(); return true; }
+      if (this.bomb && this.qIdx + 1 >= this.round.questions.length) this.bomb = null;
       if (this.qIdx + 1 < this.round.questions.length) this.nextQuestion();
       else { this.phase = 'ranking'; this.room.players.forEach(p => { p.prevScore = p.roundStartScore || 0; }); this.onChange(); }
       return true;
@@ -382,8 +493,7 @@ class Game {
       } else {
         this.current.pausedTotal += Date.now() - this.pausedAt;
         this.paused = false;
-        const left = Math.max(500, this.current.limitMs - this.elapsed());
-        this.setTimer(left, () => this.reveal());
+        this.armQuestionTimer(500);
         this.playersChanged();
       }
     } else if (this.phase === 'intro') {
@@ -409,6 +519,7 @@ class Game {
     const rt = this.roundType;
     s.round = { index: this.roundIdx, total: this.rounds.length, type: this.round.type, name: rt.name, desc: rt.desc, icon: rt.icon };
     s.questionNo = this.qIdx + 1;
+    if (this.bomb && this.bomb.holderId && this.phase !== 'ranking' && this.phase !== 'final') s.bombHolderId = this.bomb.holderId;
     s.questionsInRound = this.round.questions.length;
     if (this.phase === 'intro') s.remainingMs = this.paused ? null : Math.max(0, this.phaseEndsAt - Date.now());
     if ((this.phase === 'question' || this.phase === 'reveal') && this.current) {
@@ -439,6 +550,10 @@ class Game {
           if (c.steal.pending) s.question.steal.remainingMs = Math.max(0, c.steal.endsAt - Date.now());
           delete s.question.steal.endsAt;
         }
+        if (c.bomb) {
+          s.question.bomb = Object.assign({}, c.bomb);
+          delete s.question.bomb.victimName;
+        }
         s.question.credit = q.credit || '';
         const nq = this.upcoming();
         s.nextImage = nq && nq.image ? nq.image : null;
@@ -462,9 +577,11 @@ class Game {
     const miss = ps.filter(p => p.stats.answered > 0).sort((a, b) => (b.stats.answered - b.stats.correct) - (a.stats.answered - a.stats.correct))[0];
     if (miss && ps.length > 2 && miss.stats.answered - miss.stats.correct > 0) out.push({ playerId: miss.id, title: 'Mistrz pudła', detail: plural(miss.stats.answered - miss.stats.correct, 'pudło', 'pudła', 'pudeł') });
     const thief = ps.filter(p => p.stats.stolen > 0).sort((a, b) => b.stats.stolen - a.stats.stolen)[0];
+    const boom = ps.filter(p => p.stats.booms > 0).sort((a, b) => b.stats.booms - a.stats.booms)[0];
+    if (boom) out.push({ playerId: boom.id, title: 'Saper amator', detail: plural(boom.stats.booms, 'wybuch', 'wybuchy', 'wybuchów') });
     if (thief) out.push({ playerId: thief.id, title: 'Król złodziei', detail: plural(thief.stats.stolen, 'punkt', 'punkty', 'punktów') + ' łupu' });
     return out;
   }
 }
 
-module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, plural };
+module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, planFor, plural };

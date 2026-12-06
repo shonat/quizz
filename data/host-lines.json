@@ -1,5 +1,5 @@
 {
-  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach, {thief}/{victim} = złodziej/ofiara, {points} = punkty. Dopisuj śmiało, losujemy jeden wariant.",
+  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach, {thief}/{victim} = złodziej/ofiara, {points} = punkty, {target} = kto dostaje bombę. Dopisuj śmiało, losujemy jeden wariant.",
   "none": [
     "Cisza na sali. Nikt nie trafił!",
     "Zero trafień. Pytanie wygrało z wami wszystkimi.",
@@ -63,5 +63,19 @@
   "steal_nobody": [
     "{thief} może kraść, ale nikt nie ma jeszcze punktów. Same puste kieszenie!",
     "Nie ma kogo okraść. {thief} odchodzi z pustymi rękami."
+  ],
+  "bomb_pass": [
+    "{name} pozbywa się bomby. Łap, {target}!",
+    "Bomba leci do: {target}. {name} oddycha z ulgą.",
+    "Gorący ziemniak ląduje w rękach: {target}!"
+  ],
+  "bomb_boom": [
+    "BUM! Bomba wybucha w rękach: {name}. Minus {points} punktów!",
+    "Wybuch! {name} traci {points} punktów. Kto następny?",
+    "Tik, tak… BUM! Przykro nam, {name}."
+  ],
+  "bomb_end": [
+    "Koniec rundy i… BUM! Bomba wybucha w rękach: {name}.",
+    "Lont dopalił się do końca rundy. {name} traci {points} punktów!"
   ]
 }

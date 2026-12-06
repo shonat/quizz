@@ -27,12 +27,13 @@
       cats = res.categories || [];
       voiceAvailable = !!res.voiceAvailable;
       lengths = res.lengths || {};
+      roundCounts = res.roundCounts || roundCounts;
       shownKey = '';
       render(res.state);
     });
   }
 
-  var cats = [], lengths = {}, voiceAvailable = false;
+  var cats = [], lengths = {}, voiceAvailable = false, roundCounts = { solo: 2, multi: 2 };
 
   // ---------- lektor: odtwarzanie nagrań z serwera ----------
   var voice = $('voice');
@@ -132,7 +133,7 @@
     for (i = 0; i < cats.length; i++) if ((st.categories || []).indexOf(cats[i].id) >= 0) catNames.push(cats[i].icon + ' ' + cats[i].name);
     var len = lengths[st.length] || { name: '', perRound: 0 };
     $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
-      'Długość: <b>' + esc(len.name) + '</b> (2 rundy po ' + len.perRound + ' pytań)' +
+      'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length) + ' po ' + len.perRound + ' pyt.)' +
       (voiceAvailable ? '<br>Lektor: <b>' + (st.voice ? 'włączony 🔊' : 'wyłączony') + '</b>' : '');
     $('lobby-hint').textContent = s.players.length === 0 ? 'Czekamy na graczy…' :
       'Host (👑) wybiera ustawienia i startuje grę z telefonu.';
@@ -208,6 +209,8 @@
         $('fact').textContent = q.fact ? '💡 ' + q.fact : '';
         if (q.credit) $('fact').textContent += (q.fact ? '  ·  ' : '') + q.credit;
         if (st) $('fact').textContent = stealText(s, st);
+        if (q.bomb && bombText(s, q.bomb)) $('fact').textContent = bombText(s, q.bomb);
+        $('reveal-box').classList.toggle('boom', !!(q.bomb && q.bomb.exploded));
         for (i = 0; i < (q.results || []).length; i++) {
           var r = q.results[i], p = playerById(s, r.playerId);
           if (p) $('who' + r.choice).textContent += p.emoji;
@@ -221,6 +224,20 @@
     if (!g.paused && q.reading && q.readUrl) playSound(q.readUrl);
     if (reveal && q.commentUrl) playSound(q.commentUrl);
     renderStrip(s, g);
+  }
+
+  function roundsText(n) {
+    var r = n > 1 ? roundCounts.multi : roundCounts.solo;
+    return r + (r >= 2 && r <= 4 ? ' rundy' : ' rund');
+  }
+
+  function bombText(s, b) {
+    var from = playerById(s, b.fromId), to = playerById(s, b.holderId), v = playerById(s, b.victimId);
+    var name = function (p) { return p ? p.emoji + ' ' + p.name : ''; };
+    var t = b.passed ? '💣 ' + name(from) + ' podaje bombę: ' + name(to) : '';
+    if (b.exploded) t = (t ? t + '  ·  ' : '') + '💥 BUM! ' + name(v) + ' traci ' + fmt(b.amount) + ' pkt' +
+      (b.roundEnd ? ' (koniec rundy)' : '  ·  nowa bomba: ' + name(to));
+    return t;
   }
 
   function stealText(s, st) {
@@ -247,10 +264,13 @@
         var extra = 0;
         if (st && st.thiefId === p.id) extra = st.amount;
         if (st && st.victimId === p.id) extra = -st.amount;
-        if (extra < 0) mark = '<div class="pts bad">🦹 −' + fmt(-extra) + '</div>';
+        var bm = q.bomb && q.bomb.exploded && q.bomb.victimId === p.id ? q.bomb : null;
+        if (bm) extra -= bm.amount;
+        if (extra < 0) mark = '<div class="pts bad">' + (bm ? '💥' : '🦹') + ' −' + fmt(-extra) + '</div>';
         else if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points + extra) : '✗') + '</div>';
       } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
-      html += '<li class="chip' + (p.connected ? '' : ' offline') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
+      if (g.bombHolderId === p.id) mark += '<div class="bomb">💣</div>';
+      html += '<li class="chip' + (p.connected ? '' : ' offline') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
         '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
     }
     $('strip').innerHTML = html;

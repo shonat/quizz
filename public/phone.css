@@ -169,3 +169,6 @@ input:focus { border-color: #ffd600; }
 
 .g-steal { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .g-victim { background: #c62828; font-size: 22px; padding: 18px; }
+
+.g-bomb { margin: 8px 0 10px; padding: 10px 14px; border-radius: 14px; background: #c62828; color: #fff; font-weight: bold; text-align: center; animation: bombpulse 1s ease-in-out infinite; }
+@keyframes bombpulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
