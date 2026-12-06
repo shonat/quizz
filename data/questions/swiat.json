@@ -542,5 +542,501 @@
     "fact": "Wszystkie lemury to endemity, nie występują nigdzie indziej.",
     "source": "https://pl.wikipedia.org/wiki/Kraina_madagaskarska",
     "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0036",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jakie góry wyznaczają umowną granicę między Europą a Azją?",
+    "answers": [
+      "Karpaty",
+      "Ural",
+      "Alpy",
+      "Kaukaz"
+    ],
+    "correct": 1,
+    "fact": "Granica biegnie dalej rzeką Ural do Morza Kaspijskiego.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Europy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0037",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Na granicy których państw leży wodospad Niagara?",
+    "answers": [
+      "USA i Meksyku",
+      "Brazylii i Argentyny",
+      "Zambii i Zimbabwe",
+      "Kanady i USA"
+    ],
+    "correct": 3,
+    "fact": "Wodospad tworzą trzy kaskady, największa to Horseshoe Falls.",
+    "source": "https://pl.wikipedia.org/wiki/Niagara_(wodospad)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0038",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W jakim mieście stoi wieżowiec Burdż Chalifa?",
+    "answers": [
+      "Rijad",
+      "Dubaj",
+      "Doha",
+      "Abu Zabi"
+    ],
+    "correct": 1,
+    "fact": "Ma 828 metrów wysokości, otwarto go w 2010 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Burd%C5%BC_Chalifa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0039",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jak nazywają się osuszone tereny w Holandii, często leżące poniżej poziomu morza?",
+    "answers": [
+      "Poldery",
+      "Delty",
+      "Fiordy",
+      "Mangrowe"
+    ],
+    "correct": 0,
+    "fact": "Mniej więcej jedna czwarta Holandii leży poniżej poziomu morza.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Holandii",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0040",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "U wybrzeży którego kraju leży Wielka Rafa Koralowa?",
+    "answers": [
+      "Brazylii",
+      "Indonezji",
+      "Meksyku",
+      "Australii"
+    ],
+    "correct": 3,
+    "fact": "Ciągnie się na ponad 2300 km.",
+    "source": "https://pl.wikipedia.org/wiki/Wielka_Rafa_Koralowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0041",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jaka góra jest najwyższa w Afryce?",
+    "answers": [
+      "Ruwenzori",
+      "Kilimandżaro",
+      "Atlas",
+      "Mount Kenya"
+    ],
+    "correct": 1,
+    "fact": "Najwyższy punkt, Uhuru, ma 5895 m n.p.m.",
+    "source": "https://pl.wikipedia.org/wiki/Kilimand%C5%BCaro",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0042",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Kanady?",
+    "answers": [
+      "Vancouver",
+      "Toronto",
+      "Montreal",
+      "Ottawa"
+    ],
+    "correct": 3,
+    "fact": "Największym miastem Kanady jest Toronto.",
+    "source": "https://pl.wikipedia.org/wiki/Miasta_w_Kanadzie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0043",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jaką walutą płaci się w Japonii?",
+    "answers": [
+      "Jenem",
+      "Juanem",
+      "Rupią",
+      "Wonem"
+    ],
+    "correct": 0,
+    "fact": "Jen pojawił się w 1872 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Jen",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0044",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym mieście najważniejszą „ulicą” jest Canal Grande?",
+    "answers": [
+      "Wenecja",
+      "Sztokholm",
+      "Brugia",
+      "Amsterdam"
+    ],
+    "correct": 0,
+    "fact": "Najpopularniejszy transport to tramwaj wodny vaporetto.",
+    "source": "https://pl.wikipedia.org/wiki/Canal_Grande",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0045",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym mieście stoi most Golden Gate?",
+    "answers": [
+      "Los Angeles",
+      "San Francisco",
+      "Seattle",
+      "Nowy Jork"
+    ],
+    "correct": 1,
+    "fact": "Most otwarto w 1937 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Most_Golden_Gate",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0046",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Szkocji?",
+    "answers": [
+      "Aberdeen",
+      "Edynburg",
+      "Dundee",
+      "Glasgow"
+    ],
+    "correct": 1,
+    "fact": "Nad miastem góruje zamek na skale ok. 120 m n.p.m.",
+    "source": "https://pl.wikipedia.org/wiki/Zamek_w_Edynburgu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0047",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Która stolica państwa leży najdalej na północ?",
+    "answers": [
+      "Sztokholm",
+      "Reykjavík",
+      "Helsinki",
+      "Oslo"
+    ],
+    "correct": 1,
+    "fact": "Islandia jest też najdalej na zachód wysuniętym krajem Europy.",
+    "source": "https://pl.wikipedia.org/wiki/Islandia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0048",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na której wyspie jest Teide, najwyższy szczyt Hiszpanii?",
+    "answers": [
+      "Ibizie",
+      "Teneryfie",
+      "Gran Canarii",
+      "Majorce"
+    ],
+    "correct": 1,
+    "fact": "Teide ma 3718 m n.p.m.",
+    "source": "https://pl.wikipedia.org/wiki/Wyspy_Kanaryjskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0049",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "W którym kraju jest Sognefjord, najdłuższy fiord Europy?",
+    "answers": [
+      "Szwecja",
+      "Norwegia",
+      "Islandia",
+      "Szkocja"
+    ],
+    "correct": 1,
+    "fact": "Ma ok. 204 km długości.",
+    "source": "https://pl.wikipedia.org/wiki/Wybrze%C5%BCe_fiordowe",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0050",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W jakim mieście stoją Casa Milà i Park Güell, dzieła Antoniego Gaudíego?",
+    "answers": [
+      "Madryt",
+      "Walencja",
+      "Barcelona",
+      "Lizbona"
+    ],
+    "correct": 2,
+    "fact": "Casa Milà mieszkańcy nazwali „La Pedrera”, czyli kamieniołom.",
+    "source": "https://pl.wikipedia.org/wiki/Casa_Mil%C3%A0",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0051",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju leży park narodowy Serengeti?",
+    "answers": [
+      "RPA",
+      "Kenia",
+      "Namibia",
+      "Tanzania"
+    ],
+    "correct": 3,
+    "fact": "Słynie z wielkiej wędrówki gnu, zebr i gazel.",
+    "source": "https://pl.wikipedia.org/wiki/Park_Narodowy_Serengeti",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0052",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Który kraj ma najdłuższą linię brzegową na świecie?",
+    "answers": [
+      "Kanada",
+      "Australia",
+      "Indonezja",
+      "Rosja"
+    ],
+    "correct": 0,
+    "fact": "Liczy ona ponad 200 tysięcy kilometrów.",
+    "source": "https://pl.wikipedia.org/wiki/Linia_brzegowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0053",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W jakim mieście stoi Partenon?",
+    "answers": [
+      "Ateny",
+      "Olimpia",
+      "Rzym",
+      "Sparta"
+    ],
+    "correct": 0,
+    "fact": "Zbudowano go na Akropolu w V wieku p.n.e.",
+    "source": "https://pl.wikipedia.org/wiki/Akropol_ate%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0054",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które państwo ma najbardziej wydłużony kształt na świecie?",
+    "answers": [
+      "Norwegia",
+      "Chile",
+      "Wietnam",
+      "Włochy"
+    ],
+    "correct": 1,
+    "fact": "Ma ok. 4300 km długości i miejscami tylko 90 km szerokości.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Chile",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0055",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W jakim mieście jest Zakazane Miasto, dawny pałac cesarzy Chin?",
+    "answers": [
+      "Szanghaj",
+      "Hongkong",
+      "Tokio",
+      "Pekin"
+    ],
+    "correct": 3,
+    "fact": "Kompleks zbudowano w latach 1406–1420.",
+    "source": "https://pl.wikipedia.org/wiki/Zakazane_Miasto",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0056",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jak nazywa się największa pustynia Afryki?",
+    "answers": [
+      "Kalahari",
+      "Sahara",
+      "Namib",
+      "Gobi"
+    ],
+    "correct": 1,
+    "fact": "Zajmuje ok. 9 mln km².",
+    "source": "https://pl.wikipedia.org/wiki/Pustynia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0057",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Indii?",
+    "answers": [
+      "Mumbaj",
+      "Bangalore",
+      "Nowe Delhi",
+      "Kalkuta"
+    ],
+    "correct": 2,
+    "fact": "Wcześniej stolicą Indii Brytyjskich była Kalkuta.",
+    "source": "https://pl.wikipedia.org/wiki/Terytorium_Sto%C5%82eczne_Delhi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0058",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Ilu prezydentów USA wykuto w skale Mount Rushmore?",
+    "answers": [
+      "Pięciu",
+      "Trzech",
+      "Sześciu",
+      "Czterech"
+    ],
+    "correct": 3,
+    "fact": "Są to Washington, Jefferson, Theodore Roosevelt i Lincoln.",
+    "source": "https://pl.wikipedia.org/wiki/Dakota_Po%C5%82udniowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0059",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "W którym kraju jest Cabo da Roca, najdalej na zachód wysunięty punkt kontynentalnej Europy?",
+    "answers": [
+      "Irlandia",
+      "Portugalia",
+      "Hiszpania",
+      "Francja"
+    ],
+    "correct": 1,
+    "fact": "Stoi tam latarnia na klifie ok. 140 m nad oceanem.",
+    "source": "https://pl.wikipedia.org/wiki/Latarnia_morska_Cabo_da_Roca",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0060",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym kraju leży przylądek Nordkapp?",
+    "answers": [
+      "Szwecja",
+      "Finlandia",
+      "Islandia",
+      "Norwegia"
+    ],
+    "correct": 3,
+    "fact": "Wbrew powszechnej opinii nie jest najdalej na północ wysuniętym punktem Europy.",
+    "source": "https://pl.wikipedia.org/wiki/Przyl%C4%85dek_P%C3%B3%C5%82nocny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0061",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jaki szczyt jest najwyższy w Alpach?",
+    "answers": [
+      "Grossglockner",
+      "Mont Blanc",
+      "Matterhorn",
+      "Zugspitze"
+    ],
+    "correct": 1,
+    "fact": "Ma ok. 4808 m n.p.m.",
+    "source": "https://pl.wikipedia.org/wiki/Masyw_Mont_Blanc",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0062",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Jakie dwa kontynenty rozdziela Cieśnina Gibraltarska?",
+    "answers": [
+      "Afrykę i Azję",
+      "Europę i Amerykę",
+      "Europę i Azję",
+      "Europę i Afrykę"
+    ],
+    "correct": 3,
+    "fact": "W najwęższym miejscu ma ok. 14 km.",
+    "source": "https://pl.wikipedia.org/wiki/Cie%C5%9Bnina_Gibraltarska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0063",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Jaka rzeka wyżłobiła Wielki Kanion?",
+    "answers": [
+      "Missouri",
+      "Kolorado",
+      "Missisipi",
+      "Rio Grande"
+    ],
+    "correct": 1,
+    "fact": "Kanion ma 446 km długości.",
+    "source": "https://pl.wikipedia.org/wiki/Wielki_Kanion_Kolorado",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0064",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na jakiej rzece są Wodospady Wiktorii?",
+    "answers": [
+      "Nil",
+      "Kongo",
+      "Niger",
+      "Zambezi"
+    ],
+    "correct": 3,
+    "fact": "Miejscowa nazwa Mosi-oa-Tunya znaczy „dym, który grzmi”.",
+    "source": "https://pl.wikipedia.org/wiki/Wodospady_Wiktorii",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0065",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Malty?",
+    "answers": [
+      "Valletta",
+      "Mdina",
+      "Birgu",
+      "Sliema"
+    ],
+    "correct": 0,
+    "fact": "Miasto zbudowali joannici po wielkim oblężeniu w 1565 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwo_Malta",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0066",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Do jakiego morza wpada Nil?",
+    "answers": [
+      "Czerwonego",
+      "Arabskiego",
+      "Martwego",
+      "Śródziemnego"
+    ],
+    "correct": 3,
+    "fact": "Przy ujściu tworzy rozległą deltę.",
+    "source": "https://pl.wikipedia.org/wiki/Geografia_Egiptu",
+    "verified": "2026-12-06"
   }
 ]
