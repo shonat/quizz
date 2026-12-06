@@ -43,7 +43,7 @@
 
   // ---------- ekrany ----------
   function show(id) {
-    ['s-loading', 's-choose', 's-join', 's-lobby'].forEach(function (s) { $(s).classList.toggle('hidden', s !== id); });
+    ['s-loading', 's-choose', 's-join', 's-lobby', 's-game'].forEach(function (s) { $(s).classList.toggle('hidden', s !== id); });
   }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -80,12 +80,29 @@
     $('join-error').classList.toggle('hidden', !msg);
   }
 
+  var cats = [], lengths = {};
+  var myAnswer = { qid: null, choice: null };
+  var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  var COLORS_A = ['#1e63c4', '#f07d00', '#2e9e44', '#f5c400'];
+
   function enterRoom(res) {
     me.playerId = res.playerId;
     me.code = res.code;
+    if (res.categories) cats = res.categories;
+    if (res.lengths) lengths = res.lengths;
     setSession({ code: res.code, token: res.token });
+    var g = res.state.game;
+    if (g && g.question && res.myChoice !== null && res.myChoice !== undefined) myAnswer = { qid: g.question.id, choice: res.myChoice };
     renderState(res.state);
-    show('s-lobby');
+  }
+
+  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+  function isHost() { return lastState && lastState.hostId === me.playerId; }
+  function placeOf(s, id) {
+    var list = s.players.slice().sort(function (a, b) { return b.score - a.score; });
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return i + 1;
+    return 0;
   }
 
   function renderState(s) {
@@ -96,14 +113,150 @@
     if (!p) { // ktoś nas usunął albo pokój się zmienił
       me.playerId = null; setSession(null); show('s-join'); return;
     }
+    if (s.game) { renderGame(s, p); return; }
+    show('s-lobby');
     $('me').textContent = p.emoji;
     $('me').style.borderColor = p.color;
     $('me-name').textContent = p.name;
     $('me-sub').textContent = 'Pokój ' + s.code + (p.device ? ' · ' + p.device : '');
-    $('host-box').classList.toggle('hidden', s.hostId !== me.playerId);
-    var n = s.players.length;
-    $('lobby-info').textContent = 'Jesteś w grze! Graczy: ' + n + '. Patrz na telewizor.';
+    var host = s.hostId === me.playerId;
+    $('host-box').classList.toggle('hidden', !host);
+    var st = s.settings || { categories: [], length: 'normal' };
+    if (host) renderSettings(st);
+    var names = [];
+    cats.forEach(function (c) { if (st.categories.indexOf(c.id) >= 0) names.push(c.icon + ' ' + c.name); });
+    $('guest-settings').textContent = host ? '' : 'Kategorie: ' + (names.length ? names.join(', ') : 'wszystkie') +
+      ' · długość: ' + ((lengths[st.length] || {}).name || '').toLowerCase();
+    $('lobby-info').textContent = 'Jesteś w grze! Graczy: ' + s.players.length + '. ' +
+      (host ? 'Gdy wszyscy dołączą, naciśnij Start.' : 'Czekamy, aż host wystartuje grę.');
   }
+
+  // ---------- ustawienia hosta ----------
+  function renderSettings(st) {
+    $('cat-list').innerHTML = cats.map(function (c) {
+      return '<button type="button" class="chip' + (st.categories.indexOf(c.id) >= 0 ? ' on' : '') + '" data-cat="' + c.id + '">' +
+        c.icon + ' ' + esc(c.name) + ' <small>(' + c.count + ')</small></button>';
+    }).join('');
+    var html = '';
+    Object.keys(lengths).forEach(function (k) {
+      html += '<button type="button" data-len="' + k + '" class="' + (st.length === k ? 'on' : '') + '">' +
+        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * 2) + ' pyt.</small></button>';
+    });
+    $('len-list').innerHTML = html;
+  }
+  function sendSettings(change) {
+    var st = lastState.settings;
+    var next = { categories: st.categories.slice(), length: st.length };
+    if (change.cat) {
+      var i = next.categories.indexOf(change.cat);
+      if (i >= 0) next.categories.splice(i, 1); else next.categories.push(change.cat);
+    }
+    if (change.len) next.length = change.len;
+    vibrate(15);
+    socket.emit('host:settings', next, function (res) { if (res && res.error) hostError(res.error); });
+  }
+  function hostError(msg) {
+    $('host-error').textContent = msg || '';
+    $('host-error').classList.toggle('hidden', !msg);
+  }
+  $('cat-list').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('[data-cat]') : ev.target;
+    if (b && b.getAttribute('data-cat')) sendSettings({ cat: b.getAttribute('data-cat') });
+  });
+  $('len-list').addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('[data-len]') : ev.target;
+    if (b && b.getAttribute('data-len')) sendSettings({ len: b.getAttribute('data-len') });
+  });
+  $('start-btn').addEventListener('click', function () {
+    hostError('');
+    vibrate(40);
+    socket.emit('host:start', {}, function (res) { if (res && res.error) hostError(res.error); });
+  });
+
+  // ---------- gra ----------
+  function setMsg(big, title, sub) {
+    $('g-big').innerHTML = big || '';
+    $('g-title').textContent = title || '';
+    $('g-sub').textContent = sub || '';
+  }
+
+  function renderGame(s, p) {
+    show('s-game');
+    var g = s.game;
+    var host = s.hostId === me.playerId;
+    $('g-me').textContent = p.emoji + ' ' + p.name;
+    $('g-score').textContent = fmt(p.score) + ' pkt';
+    var answering = false;
+
+    if (g.phase === 'intro') {
+      setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc);
+    } else if (g.phase === 'question') {
+      var q = g.question;
+      var done = q.answered.indexOf(me.playerId) >= 0;
+      if (!done) {
+        answering = !g.paused;
+        if (g.paused) setMsg('⏸', 'Pauza', 'Za chwilę gramy dalej.');
+      } else {
+        var c = myAnswer.qid === q.id ? myAnswer.choice : null;
+        setMsg(c !== null ? '<span class="g-chosen" style="background:' + COLORS_A[c] + '">' + LETTERS[c] + '</span>' : '✔',
+          'Odpowiedź wysłana!', 'Czekaj na resztę… Patrz na ekran.');
+      }
+    } else if (g.phase === 'reveal') {
+      var r = null;
+      (g.question.results || []).forEach(function (x) { if (x.playerId === me.playerId) r = x; });
+      var place = placeOf(s, me.playerId) + '. miejsce z ' + s.players.length;
+      if (!r) setMsg('⌛', 'Brak odpowiedzi', 'Czas minął. ' + place);
+      else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
+      else setMsg('❌', 'Źle!', 'Poprawna: ' + LETTERS[g.question.correct] + ' – ' + g.question.answers[g.question.correct] + '. ' + place);
+      if (r && buzzedFor !== g.question.id) { buzzedFor = g.question.id; vibrate(r.correct ? [40, 60, 40] : 200); }
+    } else if (g.phase === 'ranking') {
+      setMsg('📊', placeOf(s, me.playerId) + '. miejsce', fmt(p.score) + ' punktów. Patrz na ekran!');
+    } else if (g.phase === 'final') {
+      var pl = placeOf(s, me.playerId);
+      setMsg(pl === 1 ? '🏆' : pl === 2 ? '🥈' : pl === 3 ? '🥉' : '🎉', 'Koniec gry! ' + pl + '. miejsce', fmt(p.score) + ' punktów');
+    }
+    $('g-answer').classList.toggle('hidden', !answering);
+    $('g-msg').classList.toggle('hidden', answering);
+
+    // pasek hosta
+    $('host-bar').classList.toggle('hidden', !host);
+    if (host) {
+      var canNext = g.phase === 'intro' || g.phase === 'reveal' || g.phase === 'ranking' || g.phase === 'final';
+      $('h-next').disabled = !canNext;
+      $('h-next').textContent = g.phase === 'final' ? '🔁 Nowa gra' :
+        g.phase === 'ranking' && g.isLastRound ? 'Wyniki końcowe ▶' : 'Dalej ▶';
+      $('h-pause').disabled = !(g.phase === 'question' || g.phase === 'intro');
+      $('h-pause').textContent = g.paused ? '▶ Wznów' : '⏸ Pauza';
+      $('h-end').textContent = g.phase === 'final' ? '⏹ Do lobby' : '⏹ Zakończ';
+    }
+  }
+
+  $('g-answer').addEventListener('click', function (ev) {
+    var c = ev.target.getAttribute('data-c');
+    if (c === null || !lastState || !lastState.game || !lastState.game.question) return;
+    var qid = lastState.game.question.id;
+    if (myAnswer.qid === qid) return;
+    myAnswer = { qid: qid, choice: parseInt(c, 10) };
+    vibrate(50);
+    socket.emit('player:answer', { choice: myAnswer.choice }, function (res) {
+      if (res && res.error) { myAnswer = { qid: null, choice: null }; }
+      if (lastState) renderState(lastState);
+    });
+    // od razu pokaż „wysłane”, nie czekając na serwer
+    $('g-answer').classList.add('hidden');
+    $('g-msg').classList.remove('hidden');
+    setMsg('<span class="g-chosen" style="background:' + COLORS_A[myAnswer.choice] + '">' + LETTERS[myAnswer.choice] + '</span>',
+      'Odpowiedź wysłana!', 'Czekaj na resztę… Patrz na ekran.');
+  });
+
+  function hostCmd(ev) { vibrate(30); socket.emit(ev, {}, function () {}); }
+  $('h-next').addEventListener('click', function () { hostCmd('host:next'); });
+  $('h-pause').addEventListener('click', function () { hostCmd('host:pause'); });
+  $('h-end').addEventListener('click', function () {
+    var g = lastState && lastState.game;
+    if (g && g.phase !== 'final' && !confirm('Zakończyć grę teraz? Pokażemy wyniki końcowe.')) return;
+    hostCmd('host:end');
+  });
 
   $('join-btn').addEventListener('click', function () {
     var name = $('name').value.trim();

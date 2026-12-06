@@ -59,11 +59,42 @@
   <h2 id="me-name"></h2>
   <p class="muted" id="me-sub"></p>
   <div id="host-box" class="host-box hidden">
-    <p>👑 Jesteś hostem: sterujesz grą z telefonu.</p>
-    <button class="btn btn-big" disabled>Start (wkrótce)</button>
+    <p>👑 Jesteś hostem: ustawiasz grę i nią sterujesz.</p>
+    <label>Kategorie (nic nie zaznaczone = wszystkie)</label>
+    <div id="cat-list" class="chips"></div>
+    <label>Długość gry</label>
+    <div id="len-list" class="seg"></div>
+    <p id="host-error" class="error hidden"></p>
+    <button id="start-btn" class="btn btn-big">▶ Start</button>
   </div>
+  <p id="guest-settings" class="muted guest-settings"></p>
   <p class="muted" id="lobby-info"></p>
   <button id="leave-btn" class="btn btn-ghost">Wyjdź z pokoju</button>
+</section>
+
+<section id="s-game" class="screen hidden">
+  <div class="g-top">
+    <span id="g-me" class="g-me"></span>
+    <span id="g-score" class="g-score"></span>
+  </div>
+  <div id="g-answer" class="g-answer hidden">
+    <button class="abtn a0" data-c="0">A</button>
+    <button class="abtn a1" data-c="1">B</button>
+    <button class="abtn a2" data-c="2">C</button>
+    <button class="abtn a3" data-c="3">D</button>
+  </div>
+  <div id="g-msg" class="g-msg">
+    <div id="g-big" class="g-big"></div>
+    <div id="g-title" class="g-title"></div>
+    <div id="g-sub" class="g-sub muted"></div>
+  </div>
+  <div id="host-bar" class="host-bar hidden">
+    <button id="h-next" class="btn hb-next">Dalej ▶</button>
+    <div class="hb-row">
+      <button id="h-pause" class="btn hb-small">⏸ Pauza</button>
+      <button id="h-end" class="btn hb-small hb-end">⏹ Zakończ</button>
+    </div>
+  </div>
 </section>
 
 <script src="/socket.io/socket.io.js"></script>

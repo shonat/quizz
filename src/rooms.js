@@ -13,7 +13,8 @@ class Room {
   constructor(code) {
     this.code = code;
     this.tvToken = token();
-    this.phase = 'lobby';
+    this.game = null;
+    this.settings = { categories: [], length: 'normal' };
     this.players = []; // kolejność dołączania
     this.hostId = null;
     this.tvSockets = new Set();
@@ -56,7 +57,9 @@ class Room {
       connected: true,
       socketId: info.socketId || null,
       disconnectedAt: null,
-      score: 0
+      score: 0,
+      prevScore: 0,
+      roundStartScore: 0
     };
     this.players.push(player);
     if (!this.hostId) this.hostId = player.id;
@@ -86,16 +89,20 @@ class Room {
     return this.tvSockets.size === 0 && !this.players.some(p => p.connected);
   }
 
+  get phase() { return this.game ? this.game.phase : 'lobby'; }
+
   publicState() {
     return {
       code: this.code,
       phase: this.phase,
       hostId: this.hostId,
       maxPlayers: MAX_PLAYERS,
+      settings: this.settings,
       players: this.players.map(p => ({
         id: p.id, name: p.name, emoji: p.emoji, color: p.color,
-        device: p.device, connected: p.connected, score: p.score
-      }))
+        device: p.device, connected: p.connected, score: p.score, prevScore: p.prevScore || 0
+      })),
+      game: this.game ? this.game.publicState() : null
     };
   }
 }
@@ -141,11 +148,11 @@ class RoomManager {
     return null;
   }
 
-  /** Pokoje w lobby z podłączonym TV – telefon może podpowiedzieć kod. */
+  /** Pokoje z podłączonym ekranem – telefon może podpowiedzieć kod. */
   openLobbies() {
     const out = [];
     for (const r of this.rooms.values()) {
-      if (r.phase === 'lobby' && r.tvSockets.size > 0) out.push(r.code);
+      if (r.tvSockets.size > 0) out.push(r.code);
     }
     return out;
   }
@@ -154,7 +161,10 @@ class RoomManager {
   cleanup(maxIdleMs) {
     const now = Date.now();
     for (const [code, r] of this.rooms) {
-      if (r.isEmpty() && now - r.lastActive > maxIdleMs) this.rooms.delete(code);
+      if (r.isEmpty() && now - r.lastActive > maxIdleMs) {
+        if (r.game) r.game.stop();
+        this.rooms.delete(code);
+      }
     }
   }
 }

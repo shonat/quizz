@@ -1,0 +1,94 @@
+'use strict';
+// Bank pytań: wczytuje data/questions/*.json (+ data/custom.json), losuje bez powtórek.
+const fs = require('fs');
+const path = require('path');
+const { CATEGORIES } = require('./categories');
+
+function shuffle(arr, rng) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor((rng || Math.random)() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function isPlayable(q) {
+  return q && typeof q.id === 'string' && typeof q.question === 'string' &&
+    Array.isArray(q.answers) && q.answers.length === 4 &&
+    Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4 && typeof q.category === 'string';
+}
+
+class QuestionBank {
+  constructor(questions) {
+    this.all = [];
+    this.recent = [];            // ostatnio użyte id (bez powtórek między grami)
+    this.recentMax = 400;
+    (questions || []).forEach(q => this.add(q));
+  }
+
+  static fromDir(dir, extraFiles) {
+    const list = [];
+    const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()
+      .map(f => path.join(dir, f)) : [];
+    (extraFiles || []).forEach(f => { if (fs.existsSync(f)) files.push(f); });
+    for (const f of files) {
+      try {
+        const data = JSON.parse(fs.readFileSync(f, 'utf8'));
+        (Array.isArray(data) ? data : data.questions || []).forEach(q => list.push(q));
+      } catch (e) {
+        console.error('Błąd w pliku pytań', f, e.message);
+      }
+    }
+    return new QuestionBank(list);
+  }
+
+  add(q) {
+    if (!isPlayable(q)) return;
+    if (this.all.some(x => x.id === q.id)) return;
+    this.all.push(q);
+  }
+
+  /** Kategorie z liczbą pytań (tylko te, które mają pytania). */
+  categories() {
+    return CATEGORIES.map(c => ({
+      id: c.id, name: c.name, icon: c.icon,
+      count: this.all.filter(q => q.category === c.id).length
+    })).filter(c => c.count > 0);
+  }
+
+  /**
+   * Losuje n pytań z podanych kategorii (puste = wszystkie), unikając ostatnio użytych.
+   * Kategorie są przeplatane, żeby nie było kilku pytań z jednej pod rząd.
+   */
+  pick(n, categories, rng) {
+    const cats = categories && categories.length ? categories : null;
+    const pool = this.all.filter(q => !cats || cats.indexOf(q.category) >= 0);
+    // Każda kategoria: najpierw świeże pytania (losowo), potem najdawniej użyte.
+    const byCat = {};
+    shuffle(pool, rng).forEach(q => { (byCat[q.category] = byCat[q.category] || []).push(q); });
+    Object.keys(byCat).forEach(k => {
+      byCat[k].sort((a, b) => this.recent.indexOf(a.id) - this.recent.indexOf(b.id));
+    });
+    // Po kolei z każdej kategorii – równe proporcje i brak dwóch z tej samej kategorii pod rząd.
+    const out = [];
+    let keys = shuffle(Object.keys(byCat), rng);
+    while (out.length < n && keys.length) {
+      for (const k of keys) {
+        if (out.length >= n) break;
+        if (byCat[k].length) out.push(byCat[k].shift());
+      }
+      keys = keys.filter(k => byCat[k].length);
+    }
+    out.forEach(q => this.markUsed(q.id));
+    return out;
+  }
+
+  markUsed(id) {
+    this.recent = this.recent.filter(x => x !== id);
+    this.recent.push(id);
+    if (this.recent.length > this.recentMax) this.recent.shift();
+  }
+}
+
+module.exports = { QuestionBank, shuffle, isPlayable };

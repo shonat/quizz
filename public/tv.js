@@ -24,13 +24,48 @@
       $('code').textContent = res.code;
       $('addr').textContent = res.host;
       $('qr').innerHTML = res.qr;
+      cats = res.categories || [];
+      lengths = res.lengths || {};
+      shownKey = '';
       render(res.state);
     });
   }
 
+  var cats = [], lengths = {};
+  var SCREENS = ['lobby', 'intro', 'question', 'ranking', 'final'];
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  var shownKey = '';          // co jest aktualnie na ekranie (żeby nie restartować animacji)
+  var countdown = null;
+
+  function show(id) {
+    for (var i = 0; i < SCREENS.length; i++) $(SCREENS[i]).classList.toggle('hidden', SCREENS[i] !== id);
+    $('switch-btn').classList.toggle('hidden', id !== 'lobby');
+  }
+  function playerById(s, id) {
+    for (var i = 0; i < s.players.length; i++) if (s.players[i].id === id) return s.players[i];
+    return null;
+  }
+  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+
   function render(s) {
     state = s;
-    var list = $('players');
+    var g = s.game;
+    var phase = g ? g.phase : 'lobby';
+    $('pause').classList.toggle('hidden', !(g && g.paused));
+    var hint = '';
+    if (phase === 'reveal' || phase === 'ranking') hint = 'Host: „Dalej” na telefonie (albo OK na pilocie)';
+    if (phase === 'final') hint = 'Host: „Nowa gra” na telefonie (albo OK na pilocie)';
+    $('next-hint').textContent = hint;
+    $('next-hint').classList.toggle('hidden', !hint);
+
+    if (phase === 'lobby') { shownKey = 'lobby'; show('lobby'); renderLobby(s); return; }
+    if (phase === 'intro') { renderIntro(s, g); return; }
+    if (phase === 'question' || phase === 'reveal') { renderQuestion(s, g); return; }
+    if (phase === 'ranking') { renderRanking(s, g); return; }
+    if (phase === 'final') { renderFinal(s, g); }
+  }
+
+  function renderLobby(s) {
     var html = '';
     var i;
     for (i = 0; i < s.maxPlayers; i++) {
@@ -43,11 +78,184 @@
         '<div class="emoji">' + esc(p.emoji) + '</div>' +
         '<div class="info"><div class="name">' + esc(p.name) + '</div><div class="sub">' + sub + '</div></div></li>';
     }
-    list.innerHTML = html;
+    $('players').innerHTML = html;
     $('count').textContent = s.players.length + '/' + s.maxPlayers;
+    var st = s.settings || {};
+    var catNames = [];
+    for (i = 0; i < cats.length; i++) if ((st.categories || []).indexOf(cats[i].id) >= 0) catNames.push(cats[i].icon + ' ' + cats[i].name);
+    var len = lengths[st.length] || { name: '', perRound: 0 };
+    $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
+      'Długość: <b>' + esc(len.name) + '</b> (2 rundy po ' + len.perRound + ' pytań)';
     $('lobby-hint').textContent = s.players.length === 0 ? 'Czekamy na graczy…' :
-      'Host (👑) rozpocznie grę ze swojego telefonu.';
+      'Host (👑) wybiera ustawienia i startuje grę z telefonu.';
   }
+
+  function renderIntro(s, g) {
+    var key = 'intro' + g.round.index;
+    if (shownKey === key) return;
+    shownKey = key;
+    $('intro-icon').textContent = g.round.icon;
+    $('intro-no').textContent = 'Runda ' + (g.round.index + 1) + ' z ' + g.round.total;
+    $('intro-name').textContent = g.round.name;
+    $('intro-desc').textContent = g.round.desc;
+    show('intro');
+  }
+
+  // ----- pytanie i odsłonięcie -----
+  function startTimer(q, paused) {
+    var bar = $('timer-bar');
+    var frac = q.limitMs ? q.remainingMs / q.limitMs : 0;
+    var end = Date.now() + q.remainingMs;
+    bar.style.webkitTransition = 'none'; bar.style.transition = 'none';
+    bar.style.webkitTransform = 'scaleX(' + frac + ')'; bar.style.transform = 'scaleX(' + frac + ')';
+    bar.classList.toggle('low', q.remainingMs < 5000);
+    clearInterval(countdown);
+    function tick() {
+      var left = Math.max(0, end - Date.now());
+      $('timer-num').textContent = Math.ceil(left / 1000);
+      if (left < 5000) bar.classList.add('low');
+      if (!left) clearInterval(countdown);
+    }
+    tick();
+    if (paused || !q.remainingMs) return;
+    bar.offsetWidth; // wymuszenie przeliczenia przed animacją
+    var tr = 'transform ' + q.remainingMs + 'ms linear';
+    bar.style.webkitTransition = '-webkit-' + tr; bar.style.transition = tr;
+    bar.style.webkitTransform = 'scaleX(0)'; bar.style.transform = 'scaleX(0)';
+    countdown = setInterval(tick, 250);
+  }
+  function stopTimer() { clearInterval(countdown); }
+
+  function renderQuestion(s, g) {
+    var q = g.question;
+    var reveal = g.phase === 'reveal';
+    var key = 'q' + q.id + (reveal ? 'r' : '') + (g.paused ? 'p' : '');
+    var i;
+    if (shownKey !== key) {
+      shownKey = key;
+      show('question');
+      $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
+      $('q-cat').textContent = q.categoryIcon + ' ' + q.category;
+      $('q-text').textContent = q.text;
+      $('q-text').classList.toggle('long', q.text.length > 90);
+      if (q.image) { $('q-img').src = '/img/' + q.image; $('q-img').classList.remove('hidden'); }
+      else $('q-img').classList.add('hidden');
+      var html = '';
+      for (i = 0; i < 4; i++) {
+        var img = q.answerImages && q.answerImages[i] ? '<img src="/img/' + esc(q.answerImages[i]) + '" alt="">' : '';
+        html += '<div class="ans a' + i + (reveal && i === q.correct ? ' correct' : '') + '"><span class="badge">' + LETTERS[i] + '</span>' +
+          img + '<span>' + esc(q.answers[i]) + '</span><span class="who" id="who' + i + '"></span></div>';
+      }
+      $('answers').innerHTML = html;
+      $('answers').classList.toggle('revealed', reveal);
+      $('reveal-box').classList.toggle('hidden', !reveal);
+      $('timer').classList.toggle('hidden', reveal);
+      if (reveal) {
+        stopTimer();
+        $('comment').textContent = q.comment || '';
+        $('fact').textContent = q.fact ? '💡 ' + q.fact : '';
+        if (q.credit) $('fact').textContent += (q.fact ? '  ·  ' : '') + q.credit;
+        for (i = 0; i < (q.results || []).length; i++) {
+          var r = q.results[i], p = playerById(s, r.playerId);
+          if (p) $('who' + r.choice).textContent += p.emoji;
+        }
+        if (g.nextImage) { var pre = new Image(); pre.src = '/img/' + g.nextImage; }
+      } else {
+        startTimer(q, g.paused);
+      }
+    }
+    renderStrip(s, g);
+  }
+
+  function renderStrip(s, g) {
+    var q = g.question;
+    var reveal = g.phase === 'reveal';
+    var res = {};
+    var i;
+    for (i = 0; reveal && i < (q.results || []).length; i++) res[q.results[i].playerId] = q.results[i];
+    var html = '';
+    for (i = 0; i < s.players.length; i++) {
+      var p = s.players[i];
+      var mark = '';
+      if (reveal) {
+        var r = res[p.id];
+        if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points) : '✗') + '</div>';
+      } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
+      html += '<li class="chip' + (p.connected ? '' : ' offline') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
+        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
+    }
+    $('strip').innerHTML = html;
+  }
+
+  // ----- ranking -----
+  function sorted(players) {
+    return players.slice().sort(function (a, b) { return b.score - a.score; });
+  }
+  function renderRanking(s, g) {
+    var key = 'rank' + g.round.index;
+    var list = sorted(s.players);
+    var max = 1, i;
+    for (i = 0; i < list.length; i++) max = Math.max(max, list[i].score);
+    if (shownKey !== key) {
+      shownKey = key;
+      show('ranking');
+      $('rank-title').textContent = g.isLastRound ? '📊 Ranking po ostatniej rundzie' : '📊 Ranking po rundzie ' + (g.round.index + 1);
+      var html = '';
+      for (i = 0; i < list.length; i++) {
+        var p = list[i];
+        html += '<li class="bar-row"><span class="pl">' + (i + 1) + '.</span><span class="em">' + esc(p.emoji) + '</span>' +
+          '<span class="nm">' + esc(p.name) + '</span><span class="track"><span class="fill" data-to="' + (p.score / max) +
+          '" style="background:' + esc(p.color) + ';-webkit-transform:scaleX(' + (p.prevScore / max) + ');transform:scaleX(' + (p.prevScore / max) + ')"></span></span>' +
+          '<span class="val">' + fmt(p.score) + '</span></li>';
+      }
+      $('bars').innerHTML = html;
+      $('rank-hint').textContent = g.isLastRound ? 'Następny ekran: wyniki końcowe!' : '';
+      setTimeout(function () {
+        var fills = document.querySelectorAll('#bars .fill');
+        for (var k = 0; k < fills.length; k++) {
+          var to = fills[k].getAttribute('data-to');
+          fills[k].style.webkitTransform = 'scaleX(' + to + ')'; fills[k].style.transform = 'scaleX(' + to + ')';
+        }
+      }, 300);
+    }
+  }
+
+  // ----- finał -----
+  function renderFinal(s, g) {
+    if (shownKey === 'final') return;
+    shownKey = 'final';
+    show('final');
+    var list = sorted(s.players);
+    var order = [1, 0, 2];        // podium: 2. – 1. – 3.
+    var html = '', i;
+    for (i = 0; i < order.length; i++) {
+      var p = list[order[i]];
+      if (!p) continue;
+      html += '<div class="pod p' + (order[i] + 1) + '"><div class="em">' + esc(p.emoji) + '</div><div class="nm">' + esc(p.name) + '</div>' +
+        '<div class="sc">' + fmt(p.score) + '</div><div class="block">' + (order[i] + 1) + '</div></div>';
+    }
+    $('podium').innerHTML = html;
+    html = '';
+    for (i = 0; i < (g.awards || []).length; i++) {
+      var a = g.awards[i], ap = playerById(s, a.playerId);
+      if (ap) html += '<div class="award"><b>' + esc(a.title) + '</b>' + esc(ap.emoji + ' ' + ap.name) + ' · ' + esc(a.detail) + '</div>';
+    }
+    $('awards').innerHTML = html;
+    var rest = [];
+    for (i = 3; i < list.length; i++) rest.push((i + 1) + '. ' + list[i].emoji + ' ' + list[i].name + ' (' + fmt(list[i].score) + ')');
+    $('rest').textContent = rest.join('   ');
+  }
+
+  // ---------- pilot: OK = Dalej ----------
+  document.addEventListener('keydown', function (ev) {
+    var k = ev.keyCode;
+    if ((k === 13 || k === 23 || k === 32) && state && state.game) {
+      var t = document.activeElement;
+      if (t && (t.id === 'fs-btn' || t.id === 'switch-btn')) return;
+      ev.preventDefault();
+      socket.emit('tv:next', {}, function () {});
+    }
+  });
 
   // ---------- dopasowanie do ekranu (TV, iPad, komputer) ----------
   function fit() {

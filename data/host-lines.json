@@ -1,0 +1,48 @@
+{
+  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach. Dopisuj śmiało, losujemy jeden wariant.",
+  "none": [
+    "Cisza na sali. Nikt nie trafił!",
+    "Zero trafień. Pytanie wygrało z wami wszystkimi.",
+    "Nikt? Serio? Udam, że tego nie widziałem.",
+    "Pudło zbiorowe. Przynajmniej jesteście zgrani!",
+    "Gdyby za błędne odpowiedzi były punkty, bylibyście mistrzami."
+  ],
+  "all": [
+    "Wszyscy trafili! Za łatwe? Zaraz to naprawimy.",
+    "Komplet poprawnych odpowiedzi. Szacunek!",
+    "Pełna zgoda. Rzadki widok przy tym stole.",
+    "Wszyscy dobrze. Ktoś tu podpowiada?"
+  ],
+  "solo_correct": [
+    "Dobrze! Tak trzymaj.",
+    "Trafione! Rekord się sam nie zrobi.",
+    "Brawo, punkt dla mózgu."
+  ],
+  "solo_wrong": [
+    "Pudło. Następne będzie lepsze.",
+    "Nie tym razem.",
+    "Ups. Udajmy, że to był test."
+  ],
+  "fast": [
+    "{name} odpowiada w {time} s! Czy to w ogóle legalne?",
+    "{time} s! {name} chyba znał pytanie wcześniej.",
+    "{name}: {time} s. Palec szybszy niż myśl!",
+    "Błyskawica! {name} w {time} s."
+  ],
+  "lonely": [
+    "Tylko {name} zna odpowiedź! Reszta: do nauki.",
+    "Samotny geniusz przy stole: {name}.",
+    "Jedna osoba ogarnia: {name}."
+  ],
+  "leader": [
+    "{name} wskakuje na prowadzenie!",
+    "Zmiana lidera! Teraz rządzi {name}.",
+    "{name} na czele stawki. Reszta, do roboty!"
+  ],
+  "some": [
+    "Część z was wie, część zgaduje. Klasyka.",
+    "Podzielone zdania. Prawda jest jedna.",
+    "Nieźle, ale stać was na więcej.",
+    "Kto trafił, ten trafił. Lecimy dalej!"
+  ]
+}

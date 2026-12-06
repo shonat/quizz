@@ -1,0 +1,310 @@
+'use strict';
+// Silnik gry: rundy, pytania, odpowiedzi, punkty, odsłonięcie, ranking, finał.
+const { shuffle } = require('./questions');
+const { categoryInfo } = require('./categories');
+
+const ROUND_TYPES = {
+  warmup: {
+    name: 'Rozgrzewka',
+    desc: 'Każda dobra odpowiedź to 500 punktów. Czas na odpowiedź: 20 s.',
+    icon: '🔥',
+    limitMs: 20000,
+    score: (ok) => (ok ? 500 : 0)
+  },
+  fastest: {
+    name: 'Kto pierwszy, ten lepszy',
+    desc: 'Im szybciej dobrze odpowiesz, tym więcej punktów: od 1000 do 200.',
+    icon: '⚡',
+    limitMs: 15000,
+    score: (ok, ms, limit) => (ok ? Math.max(200, Math.round(1000 - 800 * Math.min(1, ms / limit))) : 0)
+  }
+};
+
+const LENGTHS = {
+  short: { name: 'Krótka', perRound: 4 },
+  normal: { name: 'Średnia', perRound: 6 },
+  long: { name: 'Długa', perRound: 8 }
+};
+const ROUND_PLAN = ['warmup', 'fastest'];
+const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
+
+/** Polska odmiana: plural(5, 'pudło', 'pudła', 'pudeł') → '5 pudeł'. */
+function plural(n, one, few, many) {
+  const d = n % 10, h = n % 100;
+  const w = n === 1 ? one : (d >= 2 && d <= 4 && (h < 12 || h > 14) ? few : many);
+  return n + ' ' + w;
+}
+
+function pickLine(lines, key, vars, rng) {
+  const arr = (lines && lines[key]) || [];
+  if (!arr.length) return '';
+  let s = arr[Math.floor((rng || Math.random)() * arr.length)];
+  Object.keys(vars || {}).forEach(k => { s = s.split('{' + k + '}').join(vars[k]); });
+  return s;
+}
+
+class Game {
+  /**
+   * @param {object} room   pokój (players, hostId)
+   * @param {object} opts   { bank, hostLines, onChange, timing: { introMs, limitScale, allAnsweredDelayMs }, rng }
+   */
+  constructor(room, opts) {
+    this.room = room;
+    this.bank = opts.bank;
+    this.lines = opts.hostLines || {};
+    this.onChange = opts.onChange || function () {};
+    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700 }, opts.timing || {});
+    this.rng = opts.rng || Math.random;
+    this.timer = null;
+    this.phase = 'idle';
+  }
+
+  // ---------- start ----------
+  start(settings) {
+    settings = settings || {};
+    const len = LENGTHS[settings.length] || LENGTHS.normal;
+    const cats = Array.isArray(settings.categories) ? settings.categories : [];
+    const total = len.perRound * ROUND_PLAN.length;
+    const qs = this.bank.pick(total, cats, this.rng);
+    if (!qs.length) return { error: 'Brak pytań w wybranych kategoriach.' };
+    const perRound = Math.ceil(qs.length / ROUND_PLAN.length);
+    this.rounds = ROUND_PLAN.map((type, i) => ({ type, questions: qs.slice(i * perRound, (i + 1) * perRound) }))
+      .filter(r => r.questions.length);
+    this.settings = { length: settings.length || 'normal', categories: cats };
+    this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null }; });
+    this.roundIdx = 0;
+    this.qIdx = -1;
+    this.leaderId = null;
+    this.paused = false;
+    this.startRound();
+    return { ok: true };
+  }
+
+  get round() { return this.rounds[this.roundIdx]; }
+  get roundType() { return ROUND_TYPES[this.round.type]; }
+  limitMs() { return Math.round(this.roundType.limitMs * this.timing.limitScale); }
+
+  clearTimer() { if (this.timer) { clearTimeout(this.timer); this.timer = null; } }
+  setTimer(ms, fn) {
+    this.clearTimer();
+    this.timer = setTimeout(() => { this.timer = null; fn(); }, ms);
+    if (this.timer.unref) this.timer.unref();
+  }
+
+  startRound() {
+    this.phase = 'intro';
+    this.qIdx = -1;
+    this.phaseEndsAt = Date.now() + this.timing.introMs;
+    this.setTimer(this.timing.introMs, () => this.nextQuestion());
+    this.onChange();
+  }
+
+  nextQuestion() {
+    this.qIdx++;
+    const q = this.round.questions[this.qIdx];
+    const order = shuffle([0, 1, 2, 3], this.rng);   // order[i] = indeks oryginalnej odpowiedzi na pozycji i
+    this.current = {
+      q, order,
+      correct: order.indexOf(q.correct),
+      answers: {},          // playerId → { choice, ms }
+      startedAt: Date.now(),
+      limitMs: this.limitMs(),
+      pausedTotal: 0
+    };
+    this.phase = 'question';
+    this.paused = false;
+    this.setTimer(this.current.limitMs, () => this.reveal());
+    this.onChange();
+  }
+
+  elapsed() {
+    const c = this.current;
+    const now = this.paused ? this.pausedAt : Date.now();
+    return now - c.startedAt - c.pausedTotal;
+  }
+
+  // ---------- odpowiedzi ----------
+  answer(playerId, choice) {
+    if (this.phase !== 'question' || this.paused) return { error: 'Teraz nie można odpowiadać.' };
+    if (!Number.isInteger(choice) || choice < 0 || choice > 3) return { error: 'Zła odpowiedź.' };
+    const player = this.room.findById(playerId);
+    if (!player) return { error: 'Nie ma takiego gracza.' };
+    if (this.current.answers[playerId]) return { error: 'Już odpowiedziałeś.' };
+    this.current.answers[playerId] = { choice, ms: Math.max(0, this.elapsed()) };
+    this.onChange();
+    if (this.everyoneAnswered()) this.setTimer(this.timing.allAnsweredDelayMs, () => this.reveal());
+    return { ok: true };
+  }
+
+  everyoneAnswered() {
+    const active = this.room.players.filter(p => p.connected);
+    return active.length > 0 && active.every(p => this.current.answers[p.id]);
+  }
+
+  /** Wywoływane, gdy ktoś się rozłączy/dołączy – może się okazać, że reszta już odpowiedziała. */
+  playersChanged() {
+    if (this.phase === 'question' && !this.paused && this.everyoneAnswered()) {
+      this.setTimer(this.timing.allAnsweredDelayMs, () => this.reveal());
+    }
+  }
+
+  // ---------- odsłonięcie ----------
+  reveal() {
+    if (this.phase !== 'question') return;
+    this.clearTimer();
+    const c = this.current;
+    const rt = this.roundType;
+    const results = [];
+    const prevLeader = this.leaderId;
+    this.room.players.forEach(p => {
+      p.prevScore = p.score;
+      const a = c.answers[p.id];
+      if (!a) return;
+      const ok = a.choice === c.correct;
+      const pts = rt.score(ok, a.ms, c.limitMs);
+      p.score += pts;
+      p.stats = p.stats || { correct: 0, answered: 0, fastestMs: null };
+      p.stats.answered++;
+      if (ok) {
+        p.stats.correct++;
+        if (p.stats.fastestMs === null || a.ms < p.stats.fastestMs) p.stats.fastestMs = a.ms;
+      }
+      results.push({ playerId: p.id, choice: a.choice, correct: ok, ms: a.ms, points: pts });
+    });
+    const standings = this.standings();
+    const leader = standings.length && standings[0].score > 0 ? standings[0] : null;
+    this.leaderId = leader ? leader.id : null;
+    c.results = results;
+    c.comment = this.comment(results, prevLeader, leader);
+    this.phase = 'reveal';
+    this.onChange();
+  }
+
+  comment(results, prevLeader, leader) {
+    const name = id => { const p = this.room.findById(id); return p ? p.name : ''; };
+    const good = results.filter(r => r.correct);
+    const many = this.room.players.length > 1;
+    const rng = this.rng;
+    if (!many) return pickLine(this.lines, good.length ? 'solo_correct' : 'solo_wrong', {}, rng);
+    if (!good.length) return pickLine(this.lines, 'none', {}, rng);
+    const fastest = good.slice().sort((a, b) => a.ms - b.ms)[0];
+    if (fastest.ms < FAST_MS && rng() < 0.7) {
+      return pickLine(this.lines, 'fast', { name: name(fastest.playerId), time: (fastest.ms / 1000).toFixed(1).replace('.', ',') }, rng);
+    }
+    if (leader && prevLeader && leader.id !== prevLeader) return pickLine(this.lines, 'leader', { name: leader.name }, rng);
+    const answered = this.room.players.filter(p => this.current.answers[p.id]).length;
+    if (good.length === this.room.players.length) return pickLine(this.lines, 'all', {}, rng);
+    if (good.length === 1 && answered > 2) return pickLine(this.lines, 'lonely', { name: name(good[0].playerId) }, rng);
+    return pickLine(this.lines, 'some', {}, rng);
+  }
+
+  standings() {
+    return this.room.players.slice().sort((a, b) => b.score - a.score)
+      .map(p => ({ id: p.id, name: p.name, score: p.score }));
+  }
+
+  // ---------- sterowanie hosta ----------
+  next() {
+    if (this.phase === 'intro') { this.clearTimer(); this.nextQuestion(); return true; }
+    if (this.phase === 'reveal') {
+      if (this.qIdx + 1 < this.round.questions.length) this.nextQuestion();
+      else { this.phase = 'ranking'; this.room.players.forEach(p => { p.prevScore = p.roundStartScore || 0; }); this.onChange(); }
+      return true;
+    }
+    if (this.phase === 'ranking') {
+      if (this.roundIdx + 1 < this.rounds.length) {
+        this.roundIdx++;
+        this.room.players.forEach(p => { p.roundStartScore = p.score; });
+        this.startRound();
+      } else this.finish();
+      return true;
+    }
+    return false;
+  }
+
+  togglePause() {
+    if (this.phase === 'question') {
+      if (!this.paused) {
+        this.paused = true;
+        this.pausedAt = Date.now();
+        this.clearTimer();
+      } else {
+        this.current.pausedTotal += Date.now() - this.pausedAt;
+        this.paused = false;
+        const left = Math.max(500, this.current.limitMs - this.elapsed());
+        this.setTimer(left, () => this.reveal());
+        this.playersChanged();
+      }
+    } else if (this.phase === 'intro') {
+      if (!this.paused) { this.paused = true; this.clearTimer(); } else { this.paused = false; this.nextQuestion(); return true; }
+    } else return false;
+    this.onChange();
+    return true;
+  }
+
+  finish() {
+    this.clearTimer();
+    this.phase = 'final';
+    this.paused = false;
+    this.onChange();
+  }
+
+  stop() { this.clearTimer(); this.phase = 'idle'; }
+
+  // ---------- stan dla klientów (bez poprawnej odpowiedzi przed odsłonięciem!) ----------
+  publicState() {
+    const s = { phase: this.phase, paused: !!this.paused };
+    if (!this.rounds) return s;
+    const rt = this.roundType;
+    s.round = { index: this.roundIdx, total: this.rounds.length, type: this.round.type, name: rt.name, desc: rt.desc, icon: rt.icon };
+    s.questionNo = this.qIdx + 1;
+    s.questionsInRound = this.round.questions.length;
+    if (this.phase === 'intro') s.remainingMs = this.paused ? null : Math.max(0, this.phaseEndsAt - Date.now());
+    if ((this.phase === 'question' || this.phase === 'reveal') && this.current) {
+      const c = this.current;
+      const q = c.q;
+      const cat = categoryInfo(q.category);
+      s.question = {
+        id: q.id,
+        category: cat.name, categoryIcon: cat.icon,
+        text: q.question,
+        answers: c.order.map(i => q.answers[i]),
+        answerImages: q.answerImages ? c.order.map(i => q.answerImages[i]) : null,
+        image: q.image || null,
+        limitMs: c.limitMs,
+        remainingMs: Math.max(0, c.limitMs - this.elapsed()),
+        answered: Object.keys(c.answers)
+      };
+      if (this.phase === 'reveal') {
+        s.question.correct = c.correct;
+        s.question.results = c.results;
+        s.question.comment = c.comment;
+        s.question.fact = q.fact || '';
+        s.question.credit = q.credit || '';
+        const nq = this.qIdx + 1 < this.round.questions.length ? this.round.questions[this.qIdx + 1]
+          : (this.rounds[this.roundIdx + 1] ? this.rounds[this.roundIdx + 1].questions[0] : null);
+        s.nextImage = nq && nq.image ? nq.image : null;
+      }
+    }
+    if (this.phase === 'ranking' || this.phase === 'final') {
+      s.isLastRound = this.roundIdx + 1 >= this.rounds.length;
+    }
+    if (this.phase === 'final') s.awards = this.awards();
+    return s;
+  }
+
+  /** Proste tytuły na podium (więcej w etapie 6). */
+  awards() {
+    const ps = this.room.players.filter(p => p.stats);
+    const out = [];
+    const fast = ps.filter(p => p.stats.fastestMs !== null).sort((a, b) => a.stats.fastestMs - b.stats.fastestMs)[0];
+    if (fast && ps.length > 1) out.push({ playerId: fast.id, title: 'Najszybszy palec', detail: (fast.stats.fastestMs / 1000).toFixed(1).replace('.', ',') + ' s' });
+    const acc = ps.filter(p => p.stats.answered > 0).sort((a, b) => b.stats.correct - a.stats.correct)[0];
+    if (acc && ps.length > 1) out.push({ playerId: acc.id, title: 'Chodząca encyklopedia', detail: plural(acc.stats.correct, 'trafienie', 'trafienia', 'trafień') });
+    const miss = ps.filter(p => p.stats.answered > 0).sort((a, b) => (b.stats.answered - b.stats.correct) - (a.stats.answered - a.stats.correct))[0];
+    if (miss && ps.length > 2 && miss.stats.answered - miss.stats.correct > 0) out.push({ playerId: miss.id, title: 'Mistrz pudła', detail: plural(miss.stats.answered - miss.stats.correct, 'pudło', 'pudła', 'pudeł') });
+    return out;
+  }
+}
+
+module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, plural };

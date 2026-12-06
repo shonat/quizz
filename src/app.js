@@ -8,6 +8,8 @@ const QRCode = require('qrcode');
 const { RoomManager, COLORS, EMOJIS } = require('./rooms');
 const { describeDevice } = require('./device');
 const { ProfileStore } = require('./profiles');
+const { QuestionBank } = require('./questions');
+const { Game, LENGTHS } = require('./game');
 
 const DEVICE_COOKIE = 'qd';
 const VERSION = (() => {
@@ -34,6 +36,12 @@ function createApp(opts) {
   const publicUrl = (opts.publicUrl || process.env.PUBLIC_URL || 'http://localhost:3100').replace(/\/+$/, '');
   const rooms = new RoomManager();
   const profiles = opts.profiles || new ProfileStore();
+  const dataDir = path.join(__dirname, '..', 'data');
+  const bank = opts.bank || QuestionBank.fromDir(path.join(dataDir, 'questions'), [path.join(dataDir, 'custom.json')]);
+  let hostLines = {};
+  try { hostLines = JSON.parse(require('fs').readFileSync(path.join(dataDir, 'host-lines.json'), 'utf8')); } catch (e) {}
+  const timing = opts.timing || {};
+  console.log('Pytań w banku: ' + bank.all.length);
 
   const app = express();
   app.set('trust proxy', 'loopback');
@@ -54,6 +62,7 @@ function createApp(opts) {
   app.get(['/', '/join'], (req, res) => res.sendFile(path.join(pub, 'index.html')));
   app.get(['/tv', '/ekran'], (req, res) => res.sendFile(path.join(pub, 'tv.html')));
   // /health: stan dla autowdrażania (nie restartujemy, gdy ktoś gra)
+  app.get('/api/categories', (req, res) => res.json(bank.categories()));
   app.get('/health', (req, res) => {
     let players = 0;
     for (const r of rooms.rooms.values()) players += r.players.filter(p => p.connected).length;
@@ -75,14 +84,19 @@ function createApp(opts) {
     const qr = await QRCode.toString(url, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' });
     return {
       code: room.code, tvToken: room.tvToken, joinUrl: url,
-      host: publicUrl.replace(/^https?:\/\//, ''), qr, state: room.publicState()
+      host: publicUrl.replace(/^https?:\/\//, ''), qr, state: room.publicState(),
+      categories: bank.categories(), lengths: LENGTHS
     };
   }
 
   function playerPayload(room, player) {
+    const g = room.game;
+    const mine = g && g.current && g.current.answers[player.id];
     return {
       code: room.code, token: player.token, playerId: player.id,
-      state: room.publicState()
+      state: room.publicState(),
+      myChoice: mine && (g.phase === 'question' || g.phase === 'reveal') ? mine.choice : null,
+      categories: bank.categories(), lengths: LENGTHS
     };
   }
 
@@ -94,6 +108,32 @@ function createApp(opts) {
         if (other) { room.hostId = other.id; broadcast(room); }
       }
     }, HOST_HANDOVER_MS + 100).unref();
+  }
+
+  // ---------- gra ----------
+  function startGame(room) {
+    if (room.game && room.game.phase !== 'final') return { error: 'Gra już trwa.' };
+    if (!room.players.length) return { error: 'Brak graczy.' };
+    if (room.game) room.game.stop();
+    const game = new Game(room, { bank, hostLines, timing, onChange: () => broadcast(room) });
+    room.game = game;
+    const res = game.start(room.settings);
+    if (res.error) { room.game = null; broadcast(room); }
+    return res;
+  }
+
+  function backToLobby(room) {
+    if (room.game) room.game.stop();
+    room.game = null;
+    room.players.forEach(p => { p.score = 0; p.prevScore = 0; });
+    broadcast(room);
+  }
+
+  /** Wspólne „Dalej” dla hosta i pilota TV. */
+  function advance(room) {
+    if (!room.game) return startGame(room);
+    if (room.game.phase === 'final') { backToLobby(room); return { ok: true }; }
+    return room.game.next() ? { ok: true } : { error: 'Teraz nie można przejść dalej.' };
   }
 
   io.on('connection', socket => {
@@ -180,6 +220,52 @@ function createApp(opts) {
       ack(playerPayload(r, res.player));
     });
 
+    // ---------- host ----------
+    function hostOnly(ack) {
+      if (role !== 'player' || !room || !player || room.hostId !== player.id) {
+        if (typeof ack === 'function') ack({ error: 'Tylko host może to zrobić.' });
+        return false;
+      }
+      room.touch();
+      return true;
+    }
+    function reply(ack, res) { if (typeof ack === 'function') ack(res || { ok: true }); }
+
+    socket.on('host:settings', (data, ack) => {
+      if (!hostOnly(ack)) return;
+      if (room.game) return reply(ack, { error: 'Ustawienia zmienia się przed grą.' });
+      data = data || {};
+      const known = bank.categories().map(c => c.id);
+      if (Array.isArray(data.categories)) room.settings.categories = data.categories.filter(c => known.indexOf(c) >= 0);
+      if (LENGTHS[data.length]) room.settings.length = data.length;
+      broadcast(room);
+      reply(ack);
+    });
+    socket.on('host:start', (data, ack) => { if (hostOnly(ack)) reply(ack, startGame(room)); });
+    socket.on('host:next', (data, ack) => { if (hostOnly(ack)) reply(ack, advance(room)); });
+    socket.on('host:pause', (data, ack) => {
+      if (!hostOnly(ack)) return;
+      reply(ack, room.game && room.game.togglePause() ? { ok: true } : { error: 'Teraz nie można zatrzymać.' });
+    });
+    socket.on('host:end', (data, ack) => {
+      if (!hostOnly(ack)) return;
+      if (room.game && room.game.phase !== 'final') room.game.finish();
+      else backToLobby(room);
+      reply(ack);
+    });
+
+    socket.on('player:answer', (data, ack) => {
+      if (role !== 'player' || !room || !player || !room.game) return reply(ack, { error: 'Nie ma gry.' });
+      reply(ack, room.game.answer(player.id, data && data.choice));
+    });
+
+    // Pilot TV: OK = Dalej (gdy host zgubi telefon)
+    socket.on('tv:next', (data, ack) => {
+      if (role !== 'tv' || !room) return reply(ack, { error: 'Brak pokoju.' });
+      room.touch();
+      reply(ack, advance(room));
+    });
+
     socket.on('player:leave', (data, ack) => {
       if (room && player) {
         const r = room;
@@ -197,6 +283,7 @@ function createApp(opts) {
         room.touch();
       } else if (role === 'player' && room && player && player.socketId === socket.id) {
         room.setConnected(player, null);
+        if (room.game) room.game.playersChanged();
         broadcast(room);
         if (room.hostId === player.id) scheduleHostCheck(room);
       }
@@ -206,7 +293,7 @@ function createApp(opts) {
   const cleanupTimer = setInterval(() => rooms.cleanup(ROOM_IDLE_MS), 60 * 1000);
   cleanupTimer.unref();
 
-  return { app, server, io, rooms, profiles };
+  return { app, server, io, rooms, profiles, bank };
 }
 
 module.exports = { createApp, parseCookies };

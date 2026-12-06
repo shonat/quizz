@@ -28,7 +28,7 @@ function client(deviceId) {
 const DEV = n => String(n).padStart(32, 'a').replace(/[^a-f0-9]/g, 'a');
 
 test.before(async () => {
-  ctx = createApp({ publicUrl: 'https://quiz.example', profiles: new ProfileStore(null) });
+  ctx = createApp({ publicUrl: 'https://quiz.example', profiles: new ProfileStore(null), timing: { introMs: 30, limitScale: 0.02, allAnsweredDelayMs: 5 } });
   await new Promise(r => ctx.server.listen(0, '127.0.0.1', r));
   url = 'http://127.0.0.1:' + ctx.server.address().port;
 });
@@ -135,4 +135,51 @@ test('limit 8 graczy', async () => {
   // 8 graczy ma 8 różnych kolorów
   const st = ctx.rooms.get(room.code).publicState();
   assert.strictEqual(new Set(st.players.map(p => p.color)).size, 8);
+});
+
+test('gra przez sockety: ustawienia, start, odpowiedź, odsłonięcie, pilot TV', async () => {
+  const tv = client();
+  const room = await emit(tv, 'tv:hello', { fresh: true });
+  assert.ok(room.categories.length > 0, 'są kategorie z pytaniami');
+  const host = client(DEV(300));
+  const guest = client(DEV(301));
+  const h = await emit(host, 'player:join', { code: room.code, name: 'Host' });
+  const g = await emit(guest, 'player:join', { code: room.code, name: 'Gość' });
+
+  // tylko host zmienia ustawienia i startuje
+  assert.ok((await emit(guest, 'host:start', {})).error);
+  const cat = room.categories[0].id;
+  assert.ok((await emit(host, 'host:settings', { categories: [cat, 'nie-ma'], length: 'short' })).ok);
+  assert.deepStrictEqual(ctx.rooms.get(room.code).settings, { categories: [cat], length: 'short' });
+
+  const asked = waitFor(guest, 'room:state', s => s.game && s.game.phase === 'question');
+  assert.ok((await emit(host, 'host:start', {})).ok);
+  const qs = await asked;
+  assert.strictEqual(qs.game.question.correct, undefined, 'telefon nie zna odpowiedzi');
+  assert.strictEqual(qs.game.question.category, room.categories[0].name);
+
+  const revealed = waitFor(tv, 'room:state', s => s.game && s.game.phase === 'reveal');
+  assert.ok((await emit(guest, 'player:answer', { choice: 0 })).ok);
+  assert.ok((await emit(guest, 'player:answer', { choice: 1 })).error);
+  // powrót po odświeżeniu w trakcie pytania pamięta wybór
+  const again = client(DEV(301));
+  guest.close();
+  const back = await emit(again, 'phone:hello', { token: g.token });
+  assert.strictEqual(back.resumed.myChoice, 0);
+  assert.ok((await emit(host, 'player:answer', { choice: 2 })).ok);
+  const rs = await revealed;
+  assert.strictEqual(typeof rs.game.question.correct, 'number');
+  assert.strictEqual(rs.game.question.results.length, 2);
+
+  // pilot TV: OK = Dalej
+  const next = waitFor(tv, 'room:state', s => s.game && s.game.phase !== 'reveal');
+  assert.ok((await emit(tv, 'tv:next', {})).ok);
+  await next;
+
+  // host kończy grę → finał → lobby
+  assert.ok((await emit(host, 'host:end', {})).ok);
+  assert.strictEqual(ctx.rooms.get(room.code).phase, 'final');
+  assert.ok((await emit(host, 'host:next', {})).ok);
+  assert.strictEqual(ctx.rooms.get(room.code).phase, 'lobby');
+  assert.ok(ctx.rooms.get(room.code).players.every(p => p.score === 0));
 });

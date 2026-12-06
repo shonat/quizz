@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ogo-0001",
+    "category": "ogolna",
+    "difficulty": 1,
+    "question": "Ile nóg ma pająk?",
+    "answers": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correct": 1,
+    "fact": "Pająki mają 4 pary odnóży krocznych, a owady tylko 3 pary.",
+    "source": "https://zpe.gov.pl/a/stawonogi---skorupiaki-i-pajeczaki/DiColcn1W",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "ogo-0002",
+    "category": "ogolna",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą Australii?",
+    "answers": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "correct": 2,
+    "fact": "Canberrę zbudowano od zera jako kompromis między Sydney a Melbourne.",
+    "source": "https://www.britannica.com/place/Canberra",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0001",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Która rzeka jest najdłuższa w Polsce?",
+    "answers": [
+      "Odra",
+      "Warta",
+      "Bug",
+      "Wisła"
+    ],
+    "correct": 3,
+    "fact": "Wisła wypływa ze zboczy Baraniej Góry w Beskidzie Śląskim.",
+    "source": "https://zpe.gov.pl/a/wisla-i-odra---walory-przyrodnicze-charakterystyka-systemow-rzecznych/DMxFNhiBz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0002",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jak nazywa się najwyższy szczyt Polski?",
+    "answers": [
+      "Śnieżka",
+      "Rysy",
+      "Babia Góra",
+      "Kasprowy Wierch"
+    ],
+    "correct": 1,
+    "fact": "Rysy leżą na granicy polsko-słowackiej, a najwyższy wierzchołek masywu jest po stronie słowackiej.",
+    "source": "https://en.wikipedia.org/wiki/Rysy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0003",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym roku Polska wstąpiła do Unii Europejskiej?",
+    "answers": [
+      "1999",
+      "2002",
+      "2004",
+      "2007"
+    ],
+    "correct": 2,
+    "fact": "Razem z Polską do UE weszło 9 innych krajów: było to największe rozszerzenie w historii Unii.",
+    "source": "https://www.wroclaw.pl/dla-mieszkanca/jak-polska-wchodzila-do-unii-europejskiej-kalendarium-wydarzen",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "swi-0001",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym kraju leży Machu Picchu?",
+    "answers": [
+      "Meksyk",
+      "Chile",
+      "Boliwia",
+      "Peru"
+    ],
+    "correct": 3,
+    "fact": "To XV-wieczne miasto Inków na wysokości ok. 2430 m n.p.m.",
+    "source": "https://www.britannica.com/place/Machu-Picchu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0001",
+    "category": "muzyka",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi zespół ABBA?",
+    "answers": [
+      "Norwegia",
+      "Szwecja",
+      "Dania",
+      "Finlandia"
+    ],
+    "correct": 1,
+    "fact": "Nazwa to pierwsze litery imion członków: Agnetha, Björn, Benny, Anni-Frid.",
+    "source": "https://www.britannica.com/topic/ABBA",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "muz-0002",
+    "category": "muzyka",
+    "difficulty": 2,
+    "question": "W jakiej miejscowości urodził się Fryderyk Chopin?",
+    "answers": [
+      "W Krakowie",
+      "W Żelazowej Woli",
+      "W Paryżu",
+      "Na pokładzie statku"
+    ],
+    "correct": 1,
+    "fact": "Kilka miesięcy po jego narodzinach rodzina przeniosła się do Warszawy.",
+    "source": "https://culture.pl/pl/artykul/kalendarium-zycia-fryderyka-chopina",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0001",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto wyreżyserował film „Szczęki” z 1975 roku?",
+    "answers": [
+      "George Lucas",
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "Francis Ford Coppola"
+    ],
+    "correct": 1,
+    "fact": "„Szczęki” uznaje się za pierwszy wakacyjny blockbuster w historii kina.",
+    "source": "https://catalog.afi.com/Catalog/MovieDetails/55193",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0002",
+    "category": "film",
+    "difficulty": 1,
+    "question": "W jakim mieście mieszka rodzina Simpsonów?",
+    "answers": [
+      "Springfield",
+      "Shelbyville",
+      "Pcim Dolny",
+      "Hill Valley"
+    ],
+    "correct": 0,
+    "fact": "Matt Groening nazwał miasto po Springfield w Oregonie.",
+    "source": "https://en.wikipedia.org/wiki/Springfield_(The_Simpsons)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0001",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "W którym mieście odbyły się Letnie Igrzyska Olimpijskie w 2008 roku?",
+    "answers": [
+      "Ateny",
+      "Londyn",
+      "Pekin",
+      "Sydney"
+    ],
+    "correct": 2,
+    "fact": "Podczas tych igrzysk Michael Phelps zdobył 8 złotych medali.",
+    "source": "https://www.britannica.com/event/Beijing-2008-Olympic-Games",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0002",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Ilu zawodników jednej drużyny może jednocześnie grać na boisku w piłce nożnej?",
+    "answers": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "fact": "Bramkarz wlicza się do tej jedenastki.",
+    "source": "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-3---the-players",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0001",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jaki symbol chemiczny ma złoto?",
+    "answers": [
+      "Ag",
+      "Au",
+      "Zł",
+      "Go"
+    ],
+    "correct": 1,
+    "fact": "Symbol pochodzi od łacińskiego słowa aurum.",
+    "source": "https://en.wikipedia.org/wiki/Gold",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0002",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Która planeta jest najbliżej Słońca?",
+    "answers": [
+      "Wenus",
+      "Mars",
+      "Merkury",
+      "Ziemia"
+    ],
+    "correct": 2,
+    "fact": "Merkury okrąża Słońce w zaledwie 88 dni.",
+    "source": "https://zpe.gov.pl/a/wprowadzenie/DzYMX8GTR",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0001",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi ser feta?",
+    "answers": [
+      "Z Grecji",
+      "Z Włoch",
+      "Z Francji",
+      "Z Islandii"
+    ],
+    "correct": 0,
+    "fact": "Nazwa „feta” jest w UE chroniona: tak może się nazywać tylko ser z Grecji.",
+    "source": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/feta-pdo_pl",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0002",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Co jest głównym składnikiem meksykańskiego guacamole?",
+    "answers": [
+      "Fasola",
+      "Awokado",
+      "Kukurydza",
+      "Żelki"
+    ],
+    "correct": 1,
+    "fact": "Żeby guacamole nie ciemniało, dodaje się sok z limonki.",
+    "source": "https://www.mp.pl/pacjent/dieta/przepisy/79614,guacamole",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0001",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Kto założył Microsoft razem z Billem Gatesem?",
+    "answers": [
+      "Steve Jobs",
+      "Paul Allen",
+      "Steve Wozniak",
+      "Larry Page"
+    ],
+    "correct": 1,
+    "fact": "Firma powstała w 1975 roku i początkowo nazywała się Micro-Soft.",
+    "source": "https://www.history.com/this-day-in-history/april-4/microsoft-founded",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "tec-0002",
+    "category": "tech",
+    "difficulty": 2,
+    "question": "Która postać zadebiutowała w grze „Donkey Kong” z 1981 roku?",
+    "answers": [
+      "Sonic",
+      "Pac-Man",
+      "Mario",
+      "Link"
+    ],
+    "correct": 2,
+    "fact": "W tej grze Mario był cieślą, a hydraulikiem został dopiero później.",
+    "source": "https://en.wikipedia.org/wiki/Mario",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0001",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Ile serc ma ośmiornica?",
+    "answers": [
+      "Jedno",
+      "Dwa",
+      "Trzy",
+      "Osiem, po jednym w każdym ramieniu"
+    ],
+    "correct": 2,
+    "fact": "Krew ośmiornicy jest niebieska, bo zawiera miedź.",
+    "source": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "dzi-0002",
+    "category": "dziwne",
+    "difficulty": 2,
+    "question": "Jaki kształt mają odchody wombata?",
+    "answers": [
+      "Kulki",
+      "Sześciany",
+      "Spirale",
+      "Gwiazdki"
+    ],
+    "correct": 1,
+    "fact": "Wombat robi ich nawet 80–100 dziennie, a naukowcy badali ten fenomen przez lata.",
+    "source": "https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
+    "verified": "2026-12-06"
+  }
+]

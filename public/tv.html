@@ -36,9 +36,53 @@
   <div class="lobby-right">
     <h2>Gracze <span id="count">0/8</span></h2>
     <ul class="players" id="players"></ul>
+    <p class="settings-line" id="settings-line"></p>
     <p class="hint" id="lobby-hint">Czekamy na graczy…</p>
   </div>
 </section>
+
+<section id="intro" class="screen hidden">
+  <div class="intro-box">
+    <div class="intro-icon" id="intro-icon"></div>
+    <div class="intro-no" id="intro-no"></div>
+    <h1 class="intro-name" id="intro-name"></h1>
+    <p class="intro-desc" id="intro-desc"></p>
+  </div>
+</section>
+
+<section id="question" class="screen hidden">
+  <div class="q-head">
+    <div id="q-round"></div>
+    <div id="q-cat"></div>
+  </div>
+  <div class="timer" id="timer"><div class="timer-bar" id="timer-bar"></div><div class="timer-num" id="timer-num"></div></div>
+  <div class="q-body" id="q-body">
+    <img id="q-img" class="q-img hidden" alt="">
+    <div class="q-text" id="q-text"></div>
+  </div>
+  <div class="answers" id="answers"></div>
+  <div class="reveal-box hidden" id="reveal-box">
+    <div class="comment" id="comment"></div>
+    <div class="fact" id="fact"></div>
+  </div>
+  <ul class="strip" id="strip"></ul>
+</section>
+
+<section id="ranking" class="screen hidden">
+  <h1 class="rank-title" id="rank-title">Ranking</h1>
+  <ul class="bars" id="bars"></ul>
+  <p class="hint center" id="rank-hint"></p>
+</section>
+
+<section id="final" class="screen hidden">
+  <h1 class="rank-title">🏆 Koniec gry!</h1>
+  <div class="podium" id="podium"></div>
+  <div class="awards" id="awards"></div>
+  <p class="rest" id="rest"></p>
+</section>
+
+<div id="pause" class="pause hidden"><div>⏸ Pauza</div></div>
+<div id="next-hint" class="next-hint hidden"></div>
 </div>
 
 <script src="/socket.io/socket.io.js"></script>

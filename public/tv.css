@@ -78,3 +78,114 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
     text-align: center; font-size: 22px; color: #b8b5d6;
   }
 }
+
+/* ---------- ustawienia w lobby ---------- */
+.settings-line { font-size: 32px; margin-top: 26px; color: #fff; }
+.settings-line b { color: #ffd600; }
+.center { text-align: center; }
+
+/* ---------- wstęp rundy ---------- */
+.intro-box { text-align: center; padding-top: 170px; animation: pop 0.5s ease-out; }
+.intro-icon { font-size: 180px; line-height: 1; }
+.intro-no { font-size: 44px; color: #b8b5d6; margin-top: 30px; }
+.intro-name { font-size: 110px; color: #ffd600; margin: 10px 0 30px; }
+.intro-desc { font-size: 46px; max-width: 1400px; margin: 0 auto; }
+
+/* ---------- pytanie ---------- */
+#question { padding: 40px 70px; }
+.q-head { display: flex; justify-content: space-between; font-size: 36px; color: #b8b5d6; }
+.timer.hidden { visibility: hidden; display: block !important; }
+.timer { position: relative; height: 22px; margin: 18px 150px 0 0; background: rgba(255,255,255,0.12); border-radius: 11px; }
+.timer-bar {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 11px; background: #ffd600;
+  -webkit-transform-origin: 0 50%; transform-origin: 0 50%;
+}
+.timer-bar.low { background: #ff5252; }
+.timer-num { position: absolute; right: -150px; top: -22px; width: 130px; text-align: right; font-size: 56px; font-weight: bold; }
+.q-body { display: flex; align-items: center; justify-content: center; height: 300px; margin: 20px 0; }
+.q-img { max-height: 290px; max-width: 520px; margin-right: 40px; border-radius: 14px; background: #fff; }
+.q-text { font-size: 62px; font-weight: bold; text-align: center; line-height: 1.2; max-width: 1700px; }
+.q-text.long { font-size: 50px; }
+
+.answers { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.ans {
+  position: relative; width: 49.3%; height: 128px; margin-bottom: 18px; border-radius: 22px;
+  display: flex; align-items: center; padding: 0 30px 0 110px; font-size: 46px; font-weight: bold; color: #fff;
+  -webkit-transition: opacity 0.4s, -webkit-transform 0.4s; transition: opacity 0.4s, transform 0.4s;
+}
+.ans .badge {
+  position: absolute; left: 22px; top: 24px; width: 72px; height: 80px; border-radius: 40px;
+  background: rgba(255,255,255,0.25); text-align: center; line-height: 80px; font-size: 40px;
+}
+.ans .who { position: absolute; right: 18px; bottom: 8px; font-size: 40px; }
+.ans img { max-height: 110px; max-width: 300px; margin-right: 20px; background: #fff; border-radius: 8px; }
+.a0 { background: #1e63c4; }
+.a1 { background: #f07d00; }
+.a2 { background: #2e9e44; }
+.a3 { background: #f5c400; color: #241a00; }
+.answers.revealed .ans:after {
+  content: ''; position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 22px; background: rgba(18,10,46,0.72);
+}
+.answers.revealed .ans .who { z-index: 2; }
+.answers.revealed .ans.correct:after { display: none; }
+.answers.revealed .ans.correct { -webkit-transform: scale(1.03); transform: scale(1.03); box-shadow: 0 0 0 8px #fff; }
+
+.reveal-box { text-align: center; margin-top: 6px; height: 120px; }
+.comment { font-size: 44px; font-weight: bold; color: #ffd600; }
+.fact { font-size: 32px; color: #d8d5f0; margin-top: 10px; }
+
+.strip { position: absolute; left: 70px; right: 70px; bottom: 30px; list-style: none; display: flex; justify-content: center; }
+.chip {
+  position: relative; width: 205px; margin: 0 6px; padding: 10px 8px; border-radius: 18px; text-align: center;
+  background: rgba(255,255,255,0.08); border-bottom: 8px solid #888;
+}
+.chip.offline { opacity: 0.35; }
+.chip .e { font-size: 52px; line-height: 1.1; }
+.chip .n { font-size: 28px; font-weight: bold; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chip .sc { font-size: 26px; color: #b8b5d6; }
+.chip .mark {
+  position: absolute; top: -14px; right: -6px; width: 54px; height: 54px; border-radius: 27px;
+  font-size: 32px; line-height: 54px; background: #43a047; color: #fff; animation: pop 0.3s ease-out;
+}
+.chip .pts { position: absolute; top: -22px; left: 0; right: 0; font-size: 34px; font-weight: bold; animation: pop 0.4s ease-out; }
+.chip .pts.good { color: #69f0ae; }
+.chip .pts.bad { color: #ff8a80; }
+
+/* ---------- ranking ---------- */
+#ranking, #final { padding: 50px 120px; }
+.rank-title { font-size: 76px; text-align: center; margin-bottom: 40px; }
+.bars { list-style: none; }
+.bar-row { display: flex; align-items: center; height: 92px; margin-bottom: 12px; }
+.bar-row .pl { width: 70px; font-size: 44px; color: #b8b5d6; }
+.bar-row .em { width: 80px; font-size: 56px; }
+.bar-row .nm { width: 330px; font-size: 42px; font-weight: bold; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-row .track { flex: 1; height: 56px; position: relative; }
+.bar-row .fill {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 14px;
+  -webkit-transform-origin: 0 50%; transform-origin: 0 50%;
+  -webkit-transition: -webkit-transform 1.6s ease-out; transition: transform 1.6s ease-out;
+}
+.bar-row .val { width: 200px; text-align: right; font-size: 46px; font-weight: bold; }
+
+/* ---------- finał ---------- */
+.podium { display: flex; justify-content: center; align-items: flex-end; height: 560px; }
+.pod { width: 380px; margin: 0 20px; text-align: center; animation: pop 0.6s ease-out; }
+.pod .em { font-size: 110px; }
+.pod .nm { font-size: 46px; font-weight: bold; }
+.pod .sc { font-size: 38px; color: #ffd600; margin-bottom: 14px; }
+.pod .block { border-radius: 20px 20px 0 0; font-size: 90px; font-weight: bold; color: rgba(255,255,255,0.85); padding-top: 20px; }
+.pod.p1 .block { height: 260px; background: #f5c400; color: #5a4600; }
+.pod.p2 .block { height: 190px; background: #b0bec5; color: #37474f; }
+.pod.p3 .block { height: 140px; background: #d08a4a; color: #5d3410; }
+.awards { display: flex; justify-content: center; margin-top: 40px; }
+.award { margin: 0 24px; padding: 18px 28px; border-radius: 18px; background: rgba(255,255,255,0.08); font-size: 32px; text-align: center; }
+.award b { display: block; color: #ffd600; font-size: 36px; }
+.rest { text-align: center; font-size: 32px; color: #b8b5d6; margin-top: 30px; }
+
+/* ---------- pauza i podpowiedzi ---------- */
+.pause {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 30;
+  background: rgba(10,5,35,0.82); display: flex; align-items: center; justify-content: center;
+  font-size: 140px; font-weight: bold;
+}
+.next-hint { position: absolute; left: 70px; bottom: 6px; font-size: 26px; color: #8f8bb8; z-index: 5; }
