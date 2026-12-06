@@ -78,9 +78,12 @@ Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej prz
 - **Gra zdalna** (dla gracza spoza pokoju): przy dołączaniu „Skąd grasz?” 📺 Przy ekranie / 🌍 Zdalnie (pamiętane w localStorage, zmiana w lobby i w trakcie gry). Zdalny gracz widzi na telefonie kategorię, treść pytania, pasek czasu i odpowiedzi na przyciskach, a po odsłonięciu komentarz, ciekawostkę i ranking. Lektor gra z jego telefonu. Link „📤 Zaproś kogoś zdalnie” (`/?r=KOD`). Na TV zdalni mają 🌍. Głos rozmowy (np. Messenger, Discord) gracze organizują sami.
 
 ### Panel pytań (`/admin`, chroniony hasłem z `.env`)
-- Lista, wyszukiwanie i filtr po kategorii.
-- Dodawanie i edycja własnych pytań (te same pola co niżej).
-- Import i eksport JSON.
+- Lista, wyszukiwanie i filtr po kategorii, trudności i pochodzeniu (własne / z repo).
+- Dodawanie i edycja własnych pytań (te same pola co niżej). Zapis przechodzi tę samą walidację co `npm run validate` (też duplikaty względem całego banku). Nowe pytanie od razu trafia do gry.
+- Pytania z repo są tylko do odczytu („📄 Kopiuj jako własne”), bo `git pull` nadpisałby zmiany.
+- Własne mają id `<prefiks>-wNNNN` (np. `muz-w0001`) i są w `data/custom.json` (poza gitem; przed każdym zapisem kopia `custom.json.bak`).
+- Import JSON (plik lub wklejony tekst): własne o tym samym id są podmieniane, błędne pomijane z opisem. Eksport: własne albo wszystkie (opcjonalnie jedna kategoria).
+- Hasło: `ADMIN_PASSWORD` w `.env`, czytane przy każdym logowaniu (zmiana bez restartu). Pokazanie / zmiana: `bash deploy/admin-password.sh [nowe|HASŁO]`. Sesja: ciasteczko `qa` na 30 dni; limit 10 błędnych prób na 15 min.
 
 ## Rundy (styl Buzz)
 
@@ -211,7 +214,7 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 2. **Podstawowa gra** ✅: runda „Rozgrzewka” i „Kto pierwszy”, odsłonięcie, ranking, host steruje z telefonu.
 3. **Pytania** ✅: walidator (próbna paczka 20 pytań: `data/questions/probne.json`), pierwsze 600 pytań ze źródłami (paczkami po kategorii).
 4. **Pozostałe rundy** ✅: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki (`public/sfx.js`, Web Audio; host wyłącza je w lobby, zdalni gracze słyszą je na telefonie).
-5. **Panel /admin**: dodawanie i edycja pytań, import i eksport.
+5. **Panel /admin** ✅: dodawanie i edycja pytań, import i eksport.
 6. **Szlif**: ponowne łączenie, tryb solo, podium z tytułami, testy z 8 telefonami (można symulować w kilku kartach przeglądarki).
 
 ## Zasady dla Claude Code

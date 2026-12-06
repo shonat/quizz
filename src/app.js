@@ -11,6 +11,7 @@ const { ProfileStore } = require('./profiles');
 const { QuestionBank } = require('./questions');
 const { Game, LENGTHS, planFor } = require('./game');
 const { Tts } = require('./tts');
+const { createAdmin } = require('./admin');
 
 const DEVICE_COOKIE = 'qd';
 const VERSION = (() => {
@@ -64,6 +65,13 @@ function createApp(opts) {
   app.get(['/', '/join'], (req, res) => res.sendFile(path.join(pub, 'index.html')));
   app.get(['/tv', '/ekran'], (req, res) => res.sendFile(path.join(pub, 'tv.html')));
   app.get(['/zasady', '/rules'], (req, res) => res.sendFile(path.join(pub, 'zasady.html')));
+  // panel pytań
+  const admin = createAdmin({
+    bank, password: opts.adminPassword,
+    file: opts.customFile !== undefined ? opts.customFile : (opts.bank ? null : path.join(dataDir, 'custom.json'))
+  });
+  app.get(['/admin', '/admin/'], (req, res) => res.sendFile(path.join(pub, 'admin.html')));
+  app.use('/admin/api', admin.router);
   // /health: stan dla autowdrażania (nie restartujemy, gdy ktoś gra)
   app.get('/api/categories', (req, res) => res.json(bank.categories()));
   app.get('/health', (req, res) => {

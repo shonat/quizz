@@ -41,4 +41,7 @@ Ręcznie: `cd ~/quizz && bash deploy.sh`
 
 Wersja na serwerze: `curl -s localhost:3100/health`
 
+Hasło do panelu pytań `/admin`: `cd ~/quizz && bash deploy/admin-password.sh`
+(pokazuje hasło; `… nowe` ustawia losowe, `… MojeHaslo` ustawia podane; restart niepotrzebny).
+
 Logi: `journalctl -u quiz -n 50 --no-pager`

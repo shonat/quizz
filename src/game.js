@@ -247,7 +247,7 @@ class Game {
     if (!Number.isInteger(choice) || choice < 0 || choice > 3) return { error: 'Zła odpowiedź.' };
     const player = this.room.findById(playerId);
     if (!player) return { error: 'Nie ma takiego gracza.' };
-    if (this.current.answers[playerId]) return { error: 'Już odpowiedziałeś.' };
+    if (this.current.answers[playerId]) return { error: 'Odpowiedź już wysłana.' };
     if (this.melt && (this.melt.out[playerId] || this.meltedScore(player) <= 0)) return { error: 'Odpadasz z finału.' };
     this.current.answers[playerId] = { choice, ms: Math.max(0, this.elapsed()) };
     this.onChange();

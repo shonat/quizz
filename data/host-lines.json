@@ -3,7 +3,7 @@
   "none": [
     "Cisza na sali. Nikt nie trafił!",
     "Zero trafień. Pytanie wygrało z wami wszystkimi.",
-    "Nikt? Serio? Udam, że tego nie widziałem.",
+    "Nikt? Serio? Udajmy, że tego nie było.",
     "Pudło zbiorowe. Przynajmniej jesteście zgrani!",
     "Gdyby za błędne odpowiedzi były punkty, bylibyście mistrzami."
   ],
@@ -25,13 +25,13 @@
   ],
   "fast": [
     "{name} odpowiada w {time} s! Czy to w ogóle legalne?",
-    "{time} s! {name} chyba znał pytanie wcześniej.",
+    "{time} s! Czy {name} dostaje pytania wcześniej?",
     "{name}: {time} s. Palec szybszy niż myśl!",
     "Błyskawica! {name} w {time} s."
   ],
   "lonely": [
     "Tylko {name} zna odpowiedź! Reszta: do nauki.",
-    "Samotny geniusz przy stole: {name}.",
+    "Jedna głowa przy stole to wie: {name}.",
     "Jedna osoba ogarnia: {name}."
   ],
   "leader": [

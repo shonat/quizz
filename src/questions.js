@@ -24,29 +24,53 @@ class QuestionBank {
     this.all = [];
     this.recent = [];            // ostatnio użyte id (bez powtórek między grami)
     this.recentMax = 400;
+    this.origin = {};            // id → nazwa pliku, z którego pochodzi pytanie
     (questions || []).forEach(q => this.add(q));
   }
 
   static fromDir(dir, extraFiles) {
     const list = [];
+    const origin = {};
     const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()
       .map(f => path.join(dir, f)) : [];
     (extraFiles || []).forEach(f => { if (fs.existsSync(f)) files.push(f); });
     for (const f of files) {
       try {
         const data = JSON.parse(fs.readFileSync(f, 'utf8'));
-        (Array.isArray(data) ? data : data.questions || []).forEach(q => list.push(q));
+        (Array.isArray(data) ? data : data.questions || []).forEach(q => {
+          list.push(q);
+          if (q && q.id && !origin[q.id]) origin[q.id] = path.basename(f);
+        });
       } catch (e) {
         console.error('Błąd w pliku pytań', f, e.message);
       }
     }
-    return new QuestionBank(list);
+    const bank = new QuestionBank(list);
+    bank.origin = origin;
+    return bank;
   }
 
   add(q) {
     if (!isPlayable(q)) return;
     if (this.all.some(x => x.id === q.id)) return;
     this.all.push(q);
+  }
+
+  /** Dodaje albo podmienia pytanie (panel /admin). */
+  upsert(q, origin) {
+    if (!isPlayable(q)) return false;
+    const i = this.all.findIndex(x => x.id === q.id);
+    if (i >= 0) this.all[i] = q; else this.all.push(q);
+    if (origin) this.origin[q.id] = origin;
+    return true;
+  }
+
+  remove(id) {
+    const i = this.all.findIndex(x => x.id === id);
+    if (i < 0) return false;
+    this.all.splice(i, 1);
+    delete this.origin[id];
+    return true;
   }
 
   /** Kategorie z liczbą pytań (tylko te, które mają pytania). */

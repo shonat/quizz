@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel pytań – TomGizz</title>
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+<header>
+  <div class="logo">TOM<span>GIZZ</span> <small>panel pytań</small></div>
+  <button id="logout" class="ghost hidden" type="button">Wyloguj</button>
+</header>
+
+<main>
+  <!-- logowanie -->
+  <section id="login" class="card narrow hidden">
+    <h1>🔐 Zaloguj się</h1>
+    <form id="login-form">
+      <label for="pass">Hasło administratora</label>
+      <input id="pass" type="password" autocomplete="current-password" required>
+      <button type="submit">Zaloguj</button>
+      <p id="login-err" class="err"></p>
+    </form>
+  </section>
+
+  <!-- lista pytań -->
+  <section id="panel" class="hidden">
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="🔍 Szukaj w pytaniach i odpowiedziach…">
+      <select id="f-cat"><option value="">Wszystkie kategorie</option></select>
+      <select id="f-origin">
+        <option value="">Wszystkie źródła</option>
+        <option value="custom">Tylko własne</option>
+        <option value="repo">Tylko z repo</option>
+      </select>
+      <select id="f-diff">
+        <option value="">Każda trudność</option>
+        <option value="1">● łatwe</option>
+        <option value="2">●● średnie</option>
+        <option value="3">●●● trudne</option>
+      </select>
+    </div>
+    <div class="actions">
+      <button id="add" type="button">➕ Nowe pytanie</button>
+      <button id="import-btn" class="ghost" type="button">⬆ Import JSON</button>
+      <a id="exp-custom" class="btn ghost" href="/admin/api/export?scope=custom">⬇ Eksport własnych</a>
+      <a id="exp-all" class="btn ghost" href="/admin/api/export?scope=all">⬇ Eksport wszystkich</a>
+    </div>
+    <p id="summary" class="muted"></p>
+    <div id="list"></div>
+    <button id="more" class="ghost wide hidden" type="button">Pokaż więcej</button>
+  </section>
+</main>
+
+<!-- edytor pytania -->
+<div id="editor" class="overlay hidden">
+  <form id="ed-form" class="card">
+    <h2 id="ed-title">Nowe pytanie</h2>
+    <p id="ed-id" class="muted"></p>
+    <div class="row">
+      <div>
+        <label for="ed-cat">Kategoria</label>
+        <select id="ed-cat" required></select>
+      </div>
+      <div>
+        <label for="ed-diff">Trudność</label>
+        <select id="ed-diff">
+          <option value="1">● łatwe</option>
+          <option value="2" selected>●● średnie</option>
+          <option value="3">●●● trudne</option>
+        </select>
+      </div>
+    </div>
+    <label for="ed-question">Pytanie</label>
+    <textarea id="ed-question" rows="3" maxlength="300" required></textarea>
+    <p class="count" id="ed-qcount"></p>
+    <label>Odpowiedzi (zaznacz poprawną)</label>
+    <div id="ed-answers"></div>
+    <label for="ed-fact">Ciekawostka (opcjonalnie, pokazywana po odsłonięciu)</label>
+    <textarea id="ed-fact" rows="2" maxlength="200"></textarea>
+    <label for="ed-source">Źródło (link, który potwierdza odpowiedź)</label>
+    <input id="ed-source" type="url" placeholder="https://pl.wikipedia.org/wiki/…" required>
+    <label for="ed-verified">Data sprawdzenia</label>
+    <input id="ed-verified" type="date" required>
+    <div id="ed-msg"></div>
+    <div class="actions">
+      <button type="submit" id="ed-save">💾 Zapisz</button>
+      <button type="button" class="ghost" id="ed-cancel">Anuluj</button>
+      <button type="button" class="danger hidden" id="ed-delete">🗑 Usuń</button>
+    </div>
+  </form>
+</div>
+
+<!-- import -->
+<div id="importer" class="overlay hidden">
+  <div class="card">
+    <h2>⬆ Import pytań</h2>
+    <p class="muted">Plik JSON z tablicą pytań (taki jak z eksportu). Pytania własne o tym samym id zostaną podmienione,
+      pozostałe dodane jako własne. Błędne pytania są pomijane z opisem błędu.</p>
+    <label for="imp-file">Plik</label>
+    <input id="imp-file" type="file" accept=".json,application/json">
+    <label for="imp-text">albo wklej JSON</label>
+    <textarea id="imp-text" rows="6" placeholder='[ { "category": "muzyka", "question": "…", … } ]'></textarea>
+    <div id="imp-msg"></div>
+    <div class="actions">
+      <button type="button" id="imp-go">⬆ Importuj</button>
+      <button type="button" class="ghost" id="imp-close">Zamknij</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+<script src="/admin.js"></script>
+</body>
+</html>
