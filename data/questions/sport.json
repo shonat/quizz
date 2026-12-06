@@ -18,7 +18,7 @@
   {
     "id": "spo-0004",
     "category": "sport",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "Z którym klubem Robert Lewandowski wygrał Ligę Mistrzów w 2020 roku?",
     "answers": [
       "Bayern Monachium",
@@ -146,7 +146,7 @@
   {
     "id": "spo-0012",
     "category": "sport",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "W jakiej dyscyplinie Kamil Stoch zdobył trzy złote medale olimpijskie?",
     "answers": [
       "W biathlonie",
@@ -274,7 +274,7 @@
   {
     "id": "spo-0020",
     "category": "sport",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "Którego koloru NIE ma w kołach olimpijskich?",
     "answers": [
       "Żółtego",
@@ -338,7 +338,7 @@
   {
     "id": "spo-0024",
     "category": "sport",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "Na jakiej nawierzchni rozgrywa się Wimbledon?",
     "answers": [
       "Na korcie twardym",
@@ -370,7 +370,7 @@
   {
     "id": "spo-0026",
     "category": "sport",
-    "difficulty": 2,
+    "difficulty": 1,
     "question": "Na ile tercji dzieli się mecz hokeja na lodzie?",
     "answers": [
       "Na pięć",
@@ -573,6 +573,678 @@
     "correct": 0,
     "fact": "Wygrywał w 1958, 1962 i 1970 roku.",
     "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Bwiata_w_pi%C5%82ce_no%C5%BCnej_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0039",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Z jakim numerem grał Michael Jordan w Chicago Bulls?",
+    "answers": [
+      "10",
+      "7",
+      "23",
+      "33"
+    ],
+    "correct": 2,
+    "fact": "Z Bulls zdobył sześć mistrzostw NBA.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_mistrzowskich_sezon%C3%B3w_Chicago_Bulls",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0040",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi sprinter Usain Bolt?",
+    "answers": [
+      "Z Jamajki",
+      "Z Trynidadu i Tobago",
+      "Z USA",
+      "Z Kenii"
+    ],
+    "correct": 0,
+    "fact": "Wygrywał biegi na 100 i 200 m na trzech igrzyskach z rzędu.",
+    "source": "https://pl.wikipedia.org/wiki/Multimedali%C5%9Bci_igrzysk_olimpijskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0041",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Jak nazywa się najwyższa ranga zapaśnika sumo?",
+    "answers": [
+      "Ōzeki",
+      "Shōgun",
+      "Yokozuna",
+      "Sensei"
+    ],
+    "correct": 2,
+    "fact": "Yokozuna nosi podczas ceremonii wejścia na ring ozdobną linę shimenawa.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_zapa%C5%9Bnik%C3%B3w_sum%C5%8D_rangi_yokozuna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0042",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile najwięcej punktów można zdobyć w darcie jedną kolejką trzech lotek?",
+    "answers": [
+      "200",
+      "180",
+      "150",
+      "100"
+    ],
+    "correct": 1,
+    "fact": "Trzeba trzy razy trafić w potrójną dwudziestkę.",
+    "source": "https://pl.wikipedia.org/wiki/Wygrana_w_dziewi%C4%99ciu_rzutkach",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0043",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jakie dwie dyscypliny łączy biathlon?",
+    "answers": [
+      "Biegi narciarskie i strzelanie",
+      "Pływanie i bieg",
+      "Łyżwiarstwo i strzelanie",
+      "Skoki i biegi narciarskie"
+    ],
+    "correct": 0,
+    "fact": "Za każde pudło biegnie się karną rundę 150 m.",
+    "source": "https://pl.wikipedia.org/wiki/Patrol_wojskowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0044",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Od której konkurencji zaczyna się triathlon?",
+    "answers": [
+      "Od biegu",
+      "Od jazdy na rowerze",
+      "Od wiosłowania",
+      "Od pływania"
+    ],
+    "correct": 3,
+    "fact": "Na dystansie olimpijskim to 1,5 km pływania, 40 km roweru i 10 km biegu.",
+    "source": "https://pl.wikipedia.org/wiki/Medali%C5%9Bci_igrzysk_olimpijskich_w_triathlonie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0045",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Jak nazywa się pole punktowe w curlingu, złożone z trzech okręgów?",
+    "answers": [
+      "Gniazdo",
+      "Dom",
+      "Tarcza",
+      "Oko"
+    ],
+    "correct": 1,
+    "fact": "Szczotkowanie lodu wydłuża drogę kamienia.",
+    "source": "https://pl.wikipedia.org/wiki/Terminologia_curlingu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0046",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Ilu zawodników jednej drużyny gra jednocześnie na boisku w piłce ręcznej?",
+    "answers": [
+      "9",
+      "7",
+      "6",
+      "11"
+    ],
+    "correct": 1,
+    "fact": "W polu bramkowym, za linią 6 m, może stać tylko bramkarz.",
+    "source": "https://pl.wikipedia.org/wiki/Pi%C5%82ka_r%C4%99czna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0047",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi judo?",
+    "answers": [
+      "Z Korei",
+      "Z Tajlandii",
+      "Z Japonii",
+      "Z Chin"
+    ],
+    "correct": 2,
+    "fact": "Stworzył je w 1882 roku Jigorō Kanō na bazie jujutsu.",
+    "source": "https://pl.wikipedia.org/wiki/D%C5%BCudo",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0048",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Który polski piłkarz strzelił trzy gole Belgii na mundialu w 1982 roku?",
+    "answers": [
+      "Włodzimierz Smolarek",
+      "Zbigniew Boniek",
+      "Andrzej Szarmach",
+      "Grzegorz Lato"
+    ],
+    "correct": 1,
+    "fact": "Polska zajęła wtedy, tak jak w 1974, trzecie miejsce.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_w_Pi%C5%82ce_No%C5%BCnej_1982",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0049",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który bramkarz został „bohaterem z Wembley” w 1973 roku?",
+    "answers": [
+      "Jan Tomaszewski",
+      "Józef Młynarczyk",
+      "Jerzy Dudek",
+      "Artur Boruc"
+    ],
+    "correct": 0,
+    "fact": "Remis 1:1 z Anglią dał Polsce awans na mundial 1974.",
+    "source": "https://pl.wikipedia.org/wiki/Mecz_na_Wembley",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0050",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Z kim Agnieszka Radwańska przegrała finał Wimbledonu w 2012 roku?",
+    "answers": [
+      "Z Sereną Williams",
+      "Z Marią Szarapową",
+      "Z Wiktorią Azarenką",
+      "Z Petrą Kvitovą"
+    ],
+    "correct": 0,
+    "fact": "Trzy lata później wygrała turniej WTA Finals w Singapurze.",
+    "source": "https://pl.wikipedia.org/wiki/Wimbledon_2012_(gra_pojedyncza_kobiet)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0051",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Z kim Polska przegrała w karnych ćwierćfinał Euro 2016?",
+    "answers": [
+      "Z Francją",
+      "Z Walią",
+      "Z Niemcami",
+      "Z Portugalią"
+    ],
+    "correct": 3,
+    "fact": "Gola w 2. minucie strzelił Robert Lewandowski.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_Europy_w_Pi%C5%82ce_No%C5%BCnej_2016/Faza_pucharowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0052",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile razy Mariusz Pudzianowski został mistrzem świata strongman?",
+    "answers": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct": 0,
+    "fact": "Wygrywał w latach 2002, 2003, 2005, 2007 i 2008.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_Strongman",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0053",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W jakiej konkurencji Tomasz Majewski wygrał igrzyska w Pekinie i Londynie?",
+    "answers": [
+      "W skoku o tyczce",
+      "W rzucie dyskiem",
+      "W pchnięciu kulą",
+      "W rzucie młotem"
+    ],
+    "correct": 2,
+    "fact": "W Londynie w 2012 roku obronił tytuł z Pekinu.",
+    "source": "https://pl.wikipedia.org/wiki/Pchni%C4%99cie_kul%C4%85",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0054",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W jakiej dyscyplinie Zbigniew Bródka zdobył złoto olimpijskie w Soczi?",
+    "answers": [
+      "W biathlonie",
+      "W łyżwiarstwie szybkim",
+      "W snowboardzie",
+      "W skokach narciarskich"
+    ],
+    "correct": 1,
+    "fact": "Wygrał bieg na 1500 m o 0,003 sekundy.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%81y%C5%BCwiarstwo_szybkie_na_Zimowych_Igrzyskach_Olimpijskich_2014_%E2%80%93_1500_m_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0055",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W jakiej dyscyplinie Leszek Blanik zdobył złoto olimpijskie w Pekinie w 2008 roku?",
+    "answers": [
+      "W szermierce",
+      "W podnoszeniu ciężarów",
+      "W kajakarstwie",
+      "W gimnastyce sportowej"
+    ],
+    "correct": 3,
+    "fact": "Był to pierwszy polski złoty medal olimpijski w gimnastyce. Wygrał w skoku.",
+    "source": "https://pl.wikipedia.org/wiki/Gimnastyka_sportowa_na_Letnich_Igrzyskach_Olimpijskich_2008_%E2%80%93_skoki_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0056",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile tytułów mistrza świata Formuły 1 zdobył Michael Schumacher?",
+    "answers": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "correct": 2,
+    "fact": "Pięć z nich wywalczył z rzędu w Ferrari, w latach 2000–2004.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_mistrz%C3%B3w_%C5%9Bwiata_kierowc%C3%B3w_Formu%C5%82y_1",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0057",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Przeciwko jakiej drużynie Diego Maradona strzelił gola „ręką Boga” w 1986 roku?",
+    "answers": [
+      "Anglii",
+      "Niemcom",
+      "Włochom",
+      "Brazylii"
+    ],
+    "correct": 0,
+    "fact": "W tym samym meczu strzelił też gola po minięciu kilku Anglików.",
+    "source": "https://pl.wikipedia.org/wiki/R%C4%99ka_Boga",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0058",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który polski sędzia prowadził finał mundialu w 2022 roku?",
+    "answers": [
+      "Tomasz Kwiatkowski",
+      "Paweł Raczkowski",
+      "Michał Listkiewicz",
+      "Szymon Marciniak"
+    ],
+    "correct": 3,
+    "fact": "Argentyna pokonała w nim Francję w rzutach karnych.",
+    "source": "https://pl.wikipedia.org/wiki/Fina%C5%82_Mistrzostw_%C5%9Awiata_w_Pi%C5%82ce_No%C5%BCnej_2022",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0059",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Z kim Cassius Clay, późniejszy Muhammad Ali, wygrał finał olimpijski w Rzymie w 1960 roku?",
+    "answers": [
+      "Z Leszkiem Drogoszem",
+      "Ze Zbigniewem Pietrzykowskim",
+      "Z Jerzym Kuleiem",
+      "Z Tadeuszem Walasekiem"
+    ],
+    "correct": 1,
+    "fact": "Miał wtedy 18 lat i boksował w wadze półciężkiej.",
+    "source": "https://pl.wikipedia.org/wiki/Boks_na_Letnich_Igrzyskach_Olimpijskich_1960_%E2%80%93_waga_p%C3%B3%C5%82ci%C4%99%C5%BCka_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0060",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "W jakiej dyscyplinie walczy się o Puchar Stanleya?",
+    "answers": [
+      "W koszykówce",
+      "W golfie",
+      "W hokeju na lodzie",
+      "W baseballu"
+    ],
+    "correct": 2,
+    "fact": "Trofeum ufundował w 1892 roku lord Stanley.",
+    "source": "https://pl.wikipedia.org/wiki/Puchar_Stanleya",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0061",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jak nazywa się finał ligi NFL w futbolu amerykańskim?",
+    "answers": [
+      "Grand Slam",
+      "World Series",
+      "Final Four",
+      "Super Bowl"
+    ],
+    "correct": 3,
+    "fact": "W przerwie meczu odbywa się słynny koncert.",
+    "source": "https://pl.wikipedia.org/wiki/NFL",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0062",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Gdzie zapala się ogień olimpijski przed każdymi igrzyskami?",
+    "answers": [
+      "W Lozannie przy siedzibie MKOl",
+      "W Olimpii w Grecji",
+      "W mieście gospodarza",
+      "W Atenach na Akropolu"
+    ],
+    "correct": 1,
+    "fact": "Rozpala się go promieniami słońca skupionymi przez wklęsłe lustro.",
+    "source": "https://pl.wikipedia.org/wiki/Znicz_olimpijski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0063",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który z tych turniejów NIE należy do tenisowego Wielkiego Szlema?",
+    "answers": [
+      "US Open",
+      "Australian Open",
+      "Wimbledon",
+      "Indian Wells"
+    ],
+    "correct": 3,
+    "fact": "Czwartym turniejem wielkoszlemowym jest French Open (Roland Garros).",
+    "source": "https://pl.wikipedia.org/wiki/Wielki_Szlem_(tenis)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0064",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Która z tych broni NIE jest używana w szermierce sportowej?",
+    "answers": [
+      "Floret",
+      "Szpada",
+      "Rapier",
+      "Szabla"
+    ],
+    "correct": 2,
+    "fact": "Szabla jako jedyna broń sportowa liczy też cięcia, a nie tylko pchnięcia.",
+    "source": "https://pl.wikipedia.org/wiki/Szermierka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0065",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Który polski bokser dwa razy z rzędu został mistrzem olimpijskim, w 1964 i 1968 roku?",
+    "answers": [
+      "Tadeusz Walasek",
+      "Jerzy Kulej",
+      "Zbigniew Pietrzykowski",
+      "Andrzej Gołota"
+    ],
+    "correct": 1,
+    "fact": "W 2024 roku powstał o nim film „Kulej. Dwie strony medalu”.",
+    "source": "https://pl.wikipedia.org/wiki/Medali%C5%9Bci_igrzysk_olimpijskich_w_boksie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0066",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W jakiej dyscyplinie Renata Mauer zdobyła dwa złote medale olimpijskie?",
+    "answers": [
+      "W kolarstwie torowym",
+      "W szermierce",
+      "W strzelectwie",
+      "W łucznictwie"
+    ],
+    "correct": 2,
+    "fact": "Pierwsze złoto zdobyła w Atlancie w 1996 roku z karabinu pneumatycznego.",
+    "source": "https://pl.wikipedia.org/wiki/Renata_Mauer-R%C3%B3%C5%BCa%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0067",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Jak nazywa się słynna, najtrudniejsza przeszkoda Wielkiej Pardubickiej?",
+    "answers": [
+      "Kanał Pardubicki",
+      "Wielki Taxis",
+      "Diabelski Rów",
+      "Becher's Brook"
+    ],
+    "correct": 1,
+    "fact": "To głęboki rów ukryty za żywopłotem wysokim na 150 cm.",
+    "source": "https://pl.wikipedia.org/wiki/Wielka_Pardubicka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0068",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W jakiej kategorii Rafał Sonik wygrał Rajd Dakar w 2015 roku?",
+    "answers": [
+      "Motocykli",
+      "Quadów",
+      "Samochodów",
+      "Ciężarówek"
+    ],
+    "correct": 1,
+    "fact": "Wcześniej był na Dakarze trzeci (2013) i drugi (2014).",
+    "source": "https://pl.wikipedia.org/wiki/Rajd_Dakar_2015",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0069",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Który polski siatkarz został MVP mistrzostw świata w 2018 roku?",
+    "answers": [
+      "Wilfredo León",
+      "Mariusz Wlazły",
+      "Bartosz Kurek",
+      "Michał Kubiak"
+    ],
+    "correct": 2,
+    "fact": "W finale Polska pokonała Brazylię 3:0.",
+    "source": "https://pl.wikipedia.org/wiki/Mistrzostwa_%C5%9Awiata_w_Pi%C5%82ce_Siatkowej_M%C4%99%C5%BCczyzn_2018",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0070",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Który turniej rangi Masters 1000 wygrał Hubert Hurkacz w 2021 roku?",
+    "answers": [
+      "Indian Wells",
+      "Monte Carlo",
+      "Miami Open",
+      "Paris Masters"
+    ],
+    "correct": 2,
+    "fact": "W finale pokonał Jannika Sinnera 7:6, 6:4.",
+    "source": "https://pl.wikipedia.org/wiki/ATP_Tour_Masters_1000",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0071",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Gdzie odbyły się zimowe igrzyska olimpijskie w 2026 roku?",
+    "answers": [
+      "W Austrii",
+      "W Szwajcarii",
+      "We Francji",
+      "We Włoszech"
+    ],
+    "correct": 3,
+    "fact": "Gospodarzami były Mediolan i Cortina d'Ampezzo.",
+    "source": "https://pl.wikipedia.org/wiki/Zimowe_Igrzyska_Olimpijskie_2026",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0072",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile goli strzelił Robert Lewandowski Wolfsburgowi w 9 minut we wrześniu 2015 roku?",
+    "answers": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correct": 0,
+    "fact": "Wszedł na boisko z ławki rezerwowych po przerwie.",
+    "source": "https://pl.wikipedia.org/wiki/Rekordy_Bundesligi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0073",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "Do jakiego angielskiego klubu przeszedł Kazimierz Deyna z Legii w 1978 roku?",
+    "answers": [
+      "Tottenham",
+      "Arsenal",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "correct": 2,
+    "fact": "Przed Legią w Warszawie stoi dziś jego pomnik.",
+    "source": "https://pl.wikipedia.org/wiki/Legia_Warszawa_(pi%C5%82ka_no%C5%BCna)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0074",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Który stadion nazywany jest „Kotłem Czarownic”?",
+    "answers": [
+      "Stadion w Gdańsku",
+      "Stadion Śląski w Chorzowie",
+      "Stadion Wisły w Krakowie",
+      "Stadion Narodowy w Warszawie"
+    ],
+    "correct": 1,
+    "fact": "Nazwę nadały mu brytyjskie media po wygranej Polski z Anglią 2:0 w 1973 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Stadion_%C5%9Al%C4%85ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0075",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "W barwach którego klubu Jerzy Dudek wygrał Ligę Mistrzów w 2005 roku?",
+    "answers": [
+      "AC Milan",
+      "Realu Madryt",
+      "Liverpoolu",
+      "Feyenoordu"
+    ],
+    "correct": 2,
+    "fact": "W finale w Stambule obronił dwa rzuty karne, w tym strzał Szewczenki.",
+    "source": "https://pl.wikipedia.org/wiki/Polscy_pi%C5%82karze-zdobywcy_Pucharu_Europy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0076",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W jakiej dyscyplinie startuje Natalia Partyka, uczestniczka igrzysk olimpijskich i paraolimpijskich?",
+    "answers": [
+      "W łucznictwie",
+      "W badmintonie",
+      "W tenisie stołowym",
+      "W pływaniu"
+    ],
+    "correct": 2,
+    "fact": "Wielokrotnie zdobywała złoto paraolimpijskie w grze pojedynczej.",
+    "source": "https://pl.wikipedia.org/wiki/Polska_na_Letnich_Igrzyskach_Paraolimpijskich_2012",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0077",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W jakiej konkurencji Szymon Ziółkowski został mistrzem olimpijskim w Sydney w 2000 roku?",
+    "answers": [
+      "W rzucie młotem",
+      "W pchnięciu kulą",
+      "W rzucie oszczepem",
+      "W rzucie dyskiem"
+    ],
+    "correct": 0,
+    "fact": "Jego zwycięski rzut miał 80,02 m.",
+    "source": "https://pl.wikipedia.org/wiki/Lekkoatletyka_na_Letnich_Igrzyskach_Olimpijskich_2000_%E2%80%93_rzut_m%C5%82otem_m%C4%99%C5%BCczyzn",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0078",
+    "category": "sport",
+    "difficulty": 1,
+    "question": "Jak nazywano polskie siatkarki, które zostały mistrzyniami Europy w 2003 i 2005 roku?",
+    "answers": [
+      "Złotka",
+      "Perełki",
+      "Biało-czerwone lwice",
+      "Orlice"
+    ],
+    "correct": 0,
+    "fact": "Prowadził je trener Andrzej Niemczyk.",
+    "source": "https://pl.wikipedia.org/wiki/Z%C5%82otka_vs_Reprezentacja_Polski_w_Pi%C5%82ce_Siatkowej",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0079",
+    "category": "sport",
+    "difficulty": 2,
+    "question": "Ile konkursów Turnieju Czterech Skoczni 2017/2018 wygrał Kamil Stoch?",
+    "answers": [
+      "Trzy",
+      "Jeden",
+      "Dwa",
+      "Wszystkie cztery"
+    ],
+    "correct": 3,
+    "fact": "Przed nim wszystkie cztery wygrał tylko Sven Hannawald w 2002 roku.",
+    "source": "https://pl.wikipedia.org/wiki/66._Turniej_Czterech_Skoczni",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "spo-0080",
+    "category": "sport",
+    "difficulty": 3,
+    "question": "W którym sezonie Adam Małysz wygrał Turniej Czterech Skoczni?",
+    "answers": [
+      "2000/2001",
+      "2006/2007",
+      "1999/2000",
+      "2002/2003"
+    ],
+    "correct": 0,
+    "fact": "Jako pierwszy skoczek przekroczył w nim 1000 punktów w klasyfikacji łącznej.",
+    "source": "https://pl.wikipedia.org/wiki/49._Turniej_Czterech_Skoczni",
     "verified": "2026-12-06"
   }
 ]
