@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "fil-0003",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Ile Oscarów zdobył film „Titanic” z 1997 roku?",
+    "answers": [
+      "11",
+      "9",
+      "8",
+      "13"
+    ],
+    "correct": 0,
+    "fact": "Film był nominowany w 14 kategoriach, a nagrodzona została też piosenka „My Heart Will Go On”.",
+    "source": "https://pl.wikipedia.org/wiki/Titanic_(film_1997)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0004",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Kto zagrał dona Vito Corleone w „Ojcu chrzestnym” z 1972 roku?",
+    "answers": [
+      "Dustin Hoffman",
+      "Al Pacino",
+      "Marlon Brando",
+      "Jack Nicholson"
+    ],
+    "correct": 2,
+    "fact": "Brando dostał za tę rolę Oscara, ale odmówił jego przyjęcia.",
+    "source": "https://pl.wikipedia.org/wiki/Ojciec_chrzestny_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0005",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Kto okazuje się ojcem Luke'a Skywalkera w „Gwiezdnych wojnach”?",
+    "answers": [
+      "Obi-Wan Kenobi",
+      "Han Solo",
+      "Yoda",
+      "Darth Vader"
+    ],
+    "correct": 3,
+    "fact": "Darth Vader to dawny rycerz Jedi Anakin Skywalker.",
+    "source": "https://pl.wikipedia.org/wiki/Anakin_Skywalker",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0006",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Po jakiej rzece płynie statek w kultowym filmie „Rejs”?",
+    "answers": [
+      "Wisła",
+      "Odra",
+      "Warta",
+      "Bug"
+    ],
+    "correct": 0,
+    "fact": "Film Marka Piwowskiego w dużej części zagrali aktorzy niezawodowi.",
+    "source": "https://pl.wikipedia.org/wiki/Rejs_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0007",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał prezesa Ryszarda Ochódzkiego w filmie „Miś”?",
+    "answers": [
+      "Stanisław Tym",
+      "Jerzy Stuhr",
+      "Zbigniew Zamachowski",
+      "Jan Himilsbach"
+    ],
+    "correct": 0,
+    "fact": "Tym napisał też scenariusz razem z reżyserem Stanisławem Bareją.",
+    "source": "https://pl.wikipedia.org/wiki/Mi%C5%9B_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0008",
+    "category": "film",
+    "difficulty": 3,
+    "question": "W którym roku budzą się z hibernacji bohaterowie „Seksmisji”?",
+    "answers": [
+      "2000",
+      "2084",
+      "2044",
+      "2144"
+    ],
+    "correct": 2,
+    "fact": "Maks i Albert zasypiają w 1991 roku i budzą się w świecie bez mężczyzn.",
+    "source": "https://pl.wikipedia.org/wiki/Seksmisja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0009",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Z kim przez płot kłóci się Kazimierz Pawlak w filmie „Sami swoi”?",
+    "answers": [
+      "Z Kiepskim",
+      "Z Klossem",
+      "Z Kargulem",
+      "Z Kmicicem"
+    ],
+    "correct": 2,
+    "fact": "„Kargul, podejdź no do płota” weszło do codziennej polszczyzny.",
+    "source": "https://pl.wikipedia.org/wiki/Sami_swoi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0010",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywał się pies z serialu „Czterej pancerni i pies”?",
+    "answers": [
+      "Reks",
+      "Szarik",
+      "Cywil",
+      "Burek"
+    ],
+    "correct": 1,
+    "fact": "Szarik był owczarkiem niemieckim Janka Kosa.",
+    "source": "https://pl.wikipedia.org/wiki/Szarik",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0011",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Jaki numer taktyczny miał czołg Rudy z „Czterech pancernych”?",
+    "answers": [
+      "315",
+      "007",
+      "101",
+      "102"
+    ],
+    "correct": 3,
+    "fact": "Jeden z czołgów grających Rudego stoi w muzeum w Otrębusach.",
+    "source": "https://pl.wikipedia.org/wiki/Rudy_(czo%C5%82g)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0012",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Który film jako pierwszy polski zdobył Oscara dla najlepszego filmu nieanglojęzycznego?",
+    "answers": [
+      "Nóż w wodzie",
+      "Zimna wojna",
+      "Boże Ciało",
+      "Ida"
+    ],
+    "correct": 3,
+    "fact": "Film Pawła Pawlikowskiego dostał statuetkę w 2015 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Ida_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0013",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Który polski reżyser odebrał Oscara honorowego w 2000 roku?",
+    "answers": [
+      "Andrzej Wajda",
+      "Agnieszka Holland",
+      "Roman Polański",
+      "Krzysztof Kieślowski"
+    ],
+    "correct": 0,
+    "fact": "Nagroda była „w uznaniu pięciu dekad niezwykłej reżyserii filmowej”.",
+    "source": "https://pl.wikipedia.org/wiki/72._ceremonia_wr%C4%99czenia_Oscar%C3%B3w",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0014",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Władysława Szpilmana w „Pianiście” Romana Polańskiego?",
+    "answers": [
+      "Ewan McGregor",
+      "Daniel Craig",
+      "Adrien Brody",
+      "Joaquin Phoenix"
+    ],
+    "correct": 2,
+    "fact": "Film zdobył Złotą Palmę w Cannes i trzy Oscary.",
+    "source": "https://pl.wikipedia.org/wiki/Pianista_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0015",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Który film jako pierwszy zdobył Oscara w kategorii pełnometrażowych filmów animowanych?",
+    "answers": [
+      "Toy Story",
+      "Shrek",
+      "Gdzie jest Nemo",
+      "Król Lew"
+    ],
+    "correct": 1,
+    "fact": "Kategorię wprowadzono na 74. ceremonii w 2002 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Oscar_za_najlepszy_pe%C5%82nometra%C5%BCowy_film_animowany",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0016",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Która aktorka grała Hermionę Granger w filmach o Harrym Potterze?",
+    "answers": [
+      "Kristen Stewart",
+      "Emma Stone",
+      "Emma Watson",
+      "Keira Knightley"
+    ],
+    "correct": 2,
+    "fact": "Harry, Ron i Hermiona trafiają w Hogwarcie do Gryffindoru.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_obsady_serii_film%C3%B3w_Harry_Potter",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0017",
+    "category": "film",
+    "difficulty": 1,
+    "question": "W jakim kraju kręcono trylogię „Władca Pierścieni” Petera Jacksona?",
+    "answers": [
+      "Irlandia",
+      "Nowa Zelandia",
+      "Kanada",
+      "Islandia"
+    ],
+    "correct": 1,
+    "fact": "Wszystkie trzy części kręcono jednocześnie.",
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82adca_Pier%C5%9Bcieni:_Dru%C5%BCyna_Pier%C5%9Bcienia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0018",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Kto wyreżyserował film „Park Jurajski” z 1993 roku?",
+    "answers": [
+      "James Cameron",
+      "George Lucas",
+      "Steven Spielberg",
+      "Ridley Scott"
+    ],
+    "correct": 2,
+    "fact": "Film powstał na podstawie powieści Michaela Crichtona.",
+    "source": "https://pl.wikipedia.org/wiki/Park_Jurajski_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0019",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywa się kawiarnia, w której spotykają się bohaterowie serialu „Przyjaciele”?",
+    "answers": [
+      "Starbucks",
+      "Moe's",
+      "Central Perk",
+      "Monk's Café"
+    ],
+    "correct": 2,
+    "fact": "Joey przez jakiś czas pracował tam jako kelner.",
+    "source": "https://pl.wikipedia.org/wiki/Przyjaciele",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0020",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jakiego przedmiotu uczył Walter White z serialu „Breaking Bad”?",
+    "answers": [
+      "Biologii",
+      "Matematyki",
+      "Fizyki",
+      "Chemii"
+    ],
+    "correct": 3,
+    "fact": "Akcja serialu toczy się w Albuquerque w Nowym Meksyku.",
+    "source": "https://pl.wikipedia.org/wiki/Walter_White_(posta%C4%87_fikcyjna)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0021",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak ma na imię ojciec Simby w „Królu Lwie”?",
+    "answers": [
+      "Skaza",
+      "Pumba",
+      "Mufasa",
+      "Rafiki"
+    ],
+    "correct": 2,
+    "fact": "W polskim dubbingu Mufasie głosu użyczył Wiktor Zborowski.",
+    "source": "https://pl.wikipedia.org/wiki/Kr%C3%B3l_lew_(film_1994)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0022",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Który film był pierwszym pełnometrażowym filmem zrobionym w całości w animacji komputerowej?",
+    "answers": [
+      "Toy Story",
+      "Shrek",
+      "Potwory i spółka",
+      "Mrówka Z"
+    ],
+    "correct": 0,
+    "fact": "To był też pierwszy film studia Pixar, z 1995 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Animacja_komputerowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0023",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak ma na imię bałwanek z filmu „Kraina lodu”?",
+    "answers": [
+      "Hans",
+      "Olaf",
+      "Sven",
+      "Kristoff"
+    ],
+    "correct": 1,
+    "fact": "Elsa i Anna ulepiły go, gdy były dziećmi.",
+    "source": "https://pl.wikipedia.org/wiki/Kraina_lodu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0024",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Jamesa Bonda w pierwszym filmie z serii, „Doktor No” z 1962 roku?",
+    "answers": [
+      "Timothy Dalton",
+      "Roger Moore",
+      "Sean Connery",
+      "David Niven"
+    ],
+    "correct": 2,
+    "fact": "Postać agenta 007 wymyślił pisarz Ian Fleming.",
+    "source": "https://pl.wikipedia.org/wiki/Doktor_No_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0025",
+    "category": "film",
+    "difficulty": 2,
+    "question": "W jakim mieście mieszka bokser Rocky Balboa?",
+    "answers": [
+      "Chicago",
+      "Boston",
+      "Filadelfia",
+      "Detroit"
+    ],
+    "correct": 2,
+    "fact": "W „Rocky III” miasto stawia mu pomnik.",
+    "source": "https://pl.wikipedia.org/wiki/Rocky_(seria)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0026",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jaki kryptonim nosił Hans Kloss w „Stawce większej niż życie”?",
+    "answers": [
+      "X-15",
+      "007",
+      "J-23",
+      "K-9"
+    ],
+    "correct": 2,
+    "fact": "Naprawdę nazywał się Stanisław Kolicki, a grał go Stanisław Mikulski.",
+    "source": "https://pl.wikipedia.org/wiki/Hans_Kloss",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0027",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywa się wieś, w której dzieje się akcja serialu „Ranczo”?",
+    "answers": [
+      "Chlewiska",
+      "Wilkowyje",
+      "Wąchock",
+      "Lipce"
+    ],
+    "correct": 1,
+    "fact": "Lucy Wilska przyjeżdża tam ze Stanów Zjednoczonych.",
+    "source": "https://pl.wikipedia.org/wiki/Wilkowyje_(fikcyjna_miejscowo%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0028",
+    "category": "film",
+    "difficulty": 1,
+    "question": "W jakim mieście mieszka rodzina Kiepskich?",
+    "answers": [
+      "We Wrocławiu",
+      "W Katowicach",
+      "W Poznaniu",
+      "W Łodzi"
+    ],
+    "correct": 0,
+    "fact": "Kamienica stała przy fikcyjnej ulicy Ćwiartki 3/4.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Awiat_wed%C5%82ug_Kiepskich",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0029",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Kto zagrał tytułowego Jurka Kilera w filmie Juliusza Machulskiego?",
+    "answers": [
+      "Marek Kondrat",
+      "Bogusław Linda",
+      "Jerzy Stuhr",
+      "Cezary Pazura"
+    ],
+    "correct": 3,
+    "fact": "Dwa lata później powstała kontynuacja „Kiler-ów 2-óch”.",
+    "source": "https://pl.wikipedia.org/wiki/Filmografia_Cezarego_Pazury",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0030",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Andrzeja Kmicica w „Potopie” Jerzego Hoffmana z 1974 roku?",
+    "answers": [
+      "Michał Żebrowski",
+      "Andrzej Seweryn",
+      "Jan Nowicki",
+      "Daniel Olbrychski"
+    ],
+    "correct": 3,
+    "fact": "Film był nominowany do Oscara dla filmu nieanglojęzycznego.",
+    "source": "https://pl.wikipedia.org/wiki/Potop_(film_1974)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0031",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Który aktor grał Geralta w pierwszych trzech sezonach serialu „Wiedźmin” Netfliksa?",
+    "answers": [
+      "Henry Cavill",
+      "Chris Hemsworth",
+      "Liam Hemsworth",
+      "Michał Żebrowski"
+    ],
+    "correct": 0,
+    "fact": "W polskim dubbingu Cavillowi głosu użyczał Michał Żebrowski, filmowy Geralt z 2001 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Wied%C5%BAmin_(serial_telewizyjny_2019)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0032",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jak nazywa się miasteczko, w którym dzieje się akcja serialu „Stranger Things”?",
+    "answers": [
+      "Springfield",
+      "Derry",
+      "Hawkins",
+      "Twin Peaks"
+    ],
+    "correct": 2,
+    "fact": "Hawkins leży w stanie Indiana, a akcja toczy się w latach 80.",
+    "source": "https://pl.wikipedia.org/wiki/Jedenastka_(posta%C4%87_fikcyjna)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0033",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jak nazywa się księżyc, na którym rozgrywa się akcja filmu „Avatar”?",
+    "answers": [
+      "Tatooine",
+      "Pandora",
+      "Arrakis",
+      "Endor"
+    ],
+    "correct": 1,
+    "fact": "Mieszkają tam niebieskoskórzy Na'vi.",
+    "source": "https://pl.wikipedia.org/wiki/Avatar_(film_2009)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0034",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywa się statek kapitana Jacka Sparrowa w „Piratach z Karaibów”?",
+    "answers": [
+      "Złota Łania",
+      "Queen Anne's Revenge",
+      "Czarna Perła",
+      "Latający Holender"
+    ],
+    "correct": 2,
+    "fact": "Statek odebrał mu po buncie załogi Hektor Barbossa.",
+    "source": "https://pl.wikipedia.org/wiki/Piraci_z_Karaib%C3%B3w:_Kl%C4%85twa_Czarnej_Per%C5%82y",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0035",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jakie zwierzę jest bohaterem i kucharzem w filmie „Ratatuj”?",
+    "answers": [
+      "Chomik",
+      "Szczur",
+      "Mysz",
+      "Kot"
+    ],
+    "correct": 1,
+    "fact": "Remy pomaga w gotowaniu w paryskiej restauracji, a po polsku mówi głosem Zbigniewa Zamachowskiego.",
+    "source": "https://pl.wikipedia.org/wiki/Ratatuj",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0036",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Co okradają bohaterowie pierwszych sezonów serialu „Dom z papieru”?",
+    "answers": [
+      "Muzeum",
+      "Mennicę",
+      "Pociąg ze złotem",
+      "Kasyno"
+    ],
+    "correct": 1,
+    "fact": "Planem kieruje tajemniczy „Profesor”.",
+    "source": "https://pl.wikipedia.org/wiki/Dom_z_papieru",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0037",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Z jakiego kraju pochodzi serial „Squid Game”?",
+    "answers": [
+      "Z Korei Południowej",
+      "Z Tajlandii",
+      "Z Japonii",
+      "Z Chin"
+    ],
+    "correct": 0,
+    "fact": "Pierwszy sezon trafił na Netflix we wrześniu 2021 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_oryginalnych_seriali_aktorskich_Netfliksa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0038",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jakie kolory noszą w tytułach filmy trylogii Krzysztofa Kieślowskiego?",
+    "answers": [
+      "Czerwony, zielony, niebieski",
+      "Biały, czarny, czerwony",
+      "Niebieski, biały, czerwony",
+      "Żółty, niebieski, czerwony"
+    ],
+    "correct": 2,
+    "fact": "To kolory flagi Francji, nawiązujące do haseł wolność, równość, braterstwo.",
+    "source": "https://pl.wikipedia.org/wiki/Trzy_kolory",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0039",
+    "category": "film",
+    "difficulty": 2,
+    "question": "W jakim miejscu ginie Marion w słynnej scenie z „Psychozy” Hitchcocka?",
+    "answers": [
+      "Na schodach",
+      "W samochodzie",
+      "Pod prysznicem",
+      "W windzie"
+    ],
+    "correct": 2,
+    "fact": "Hitchcock nie chciał w tej scenie muzyki, ale kompozytor Bernard Herrmann go nie posłuchał.",
+    "source": "https://pl.wikipedia.org/wiki/Psychoza_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0040",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Jak nazywa się komputer, który buntuje się przeciw załodze w „2001: Odysei kosmicznej”?",
+    "answers": [
+      "Matka",
+      "HAL 9000",
+      "Deep Thought",
+      "Skynet"
+    ],
+    "correct": 1,
+    "fact": "Statek Discovery leci w tym filmie Stanleya Kubricka w stronę Jowisza.",
+    "source": "https://pl.wikipedia.org/wiki/2001:_Odyseja_kosmiczna_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0041",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Z czym Forrest Gump porównuje życie w słynnym cytacie?",
+    "answers": [
+      "Z pudełkiem czekoladek",
+      "Z jazdą rowerem",
+      "Z grą w szachy",
+      "Z biegiem maratonu"
+    ],
+    "correct": 0,
+    "fact": "Tom Hanks dostał za tę rolę Oscara.",
+    "source": "https://pl.wikipedia.org/wiki/Forrest_Gump_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0042",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jaką pigułkę wybiera Neo w „Matriksie”, żeby poznać prawdę?",
+    "answers": [
+      "Zieloną",
+      "Niebieską",
+      "Czerwoną",
+      "Białą"
+    ],
+    "correct": 2,
+    "fact": "Pigułki podaje mu Morfeusz, grany przez Laurence'a Fishburne'a.",
+    "source": "https://pl.wikipedia.org/wiki/Morfeusz_(Matrix)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0043",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Jaki kapelusz nosił Włóczęga, słynna postać Charliego Chaplina?",
+    "answers": [
+      "Cylinder",
+      "Kowbojski",
+      "Melonik",
+      "Beret"
+    ],
+    "correct": 2,
+    "fact": "Strój uzupełniały laseczka, za ciasny płaszcz, workowate spodnie i za duże buty.",
+    "source": "https://pl.wikipedia.org/wiki/Charlie_jest_zadowolony_z_siebie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0044",
+    "category": "film",
+    "difficulty": 2,
+    "question": "W jakim mieście powstawały filmy o Bolku i Lolku?",
+    "answers": [
+      "W Krakowie",
+      "W Warszawie",
+      "W Bielsku-Białej",
+      "W Łodzi"
+    ],
+    "correct": 2,
+    "fact": "Stoi tam pomnik obu bohaterów, odsłonięty w 2011 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Bolek_i_Lolek",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0045",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Jakiej rasy był pies, który był wzorem dla Reksia?",
+    "answers": [
+      "Pudel",
+      "Jamnik",
+      "Foksterier szorstkowłosy",
+      "Kundel"
+    ],
+    "correct": 2,
+    "fact": "Była to suczka Trola, należąca do reżysera Lechosława Marszałka.",
+    "source": "https://pl.wikipedia.org/wiki/Reksio_(serial_animowany)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0046",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak ma na imię kot czarownika Gargamela ze „Smerfów”?",
+    "answers": [
+      "Bonifacy",
+      "Filemon",
+      "Garfield",
+      "Klakier"
+    ],
+    "correct": 3,
+    "fact": "W oryginale kot nazywa się Azrael.",
+    "source": "https://pl.wikipedia.org/wiki/Klakier",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0047",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Która postać z „Muminków” mieszka w namiocie i co zimę wyrusza na południe?",
+    "answers": [
+      "Mała Mi",
+      "Ryjek",
+      "Paszczak",
+      "Włóczykij"
+    ],
+    "correct": 3,
+    "fact": "Muminki wymyśliła fińska pisarka Tove Jansson.",
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82%C3%B3czykij",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0048",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak ma na imię lokaj i opiekun Bruce'a Wayne'a, czyli Batmana?",
+    "answers": [
+      "Alfred",
+      "Jeeves",
+      "Sebastian",
+      "Jarvis"
+    ],
+    "correct": 0,
+    "fact": "Alfreda grali w kinie m.in. Michael Gough, Jeremy Irons i Andy Serkis.",
+    "source": "https://pl.wikipedia.org/wiki/Gotham_(serial_telewizyjny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0049",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Z jakiej planety pochodzi Superman?",
+    "answers": [
+      "Z Tatooine",
+      "Z Gallifrey",
+      "Z Kryptonu",
+      "Z Vulcana"
+    ],
+    "correct": 2,
+    "fact": "Odłamki kryptonitu z jego rodzinnej planety osłabiają go.",
+    "source": "https://pl.wikipedia.org/wiki/Superman_(film_1978)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0050",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Tony'ego Starka w filmie „Iron Man” z 2008 roku?",
+    "answers": [
+      "Robert Downey Jr.",
+      "Mark Ruffalo",
+      "Chris Evans",
+      "Chris Hemsworth"
+    ],
+    "correct": 0,
+    "fact": "Tym filmem rozpoczęło się Filmowe Uniwersum Marvela.",
+    "source": "https://pl.wikipedia.org/wiki/Iron_Man_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0051",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jaki zawód ma Indiana Jones?",
+    "answers": [
+      "Geolog",
+      "Archeolog",
+      "Detektyw",
+      "Pilot"
+    ],
+    "correct": 1,
+    "fact": "W rolę Indiany wciela się Harrison Ford.",
+    "source": "https://pl.wikipedia.org/wiki/Poszukiwacze_zaginionej_Arki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0052",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Do jakiej prędkości trzeba rozpędzić DeLoreana, żeby przenieść się w czasie w „Powrocie do przyszłości”?",
+    "answers": [
+      "100 mil na godzinę",
+      "121 mil na godzinę",
+      "66 mil na godzinę",
+      "88 mil na godzinę"
+    ],
+    "correct": 3,
+    "fact": "To około 142 km/h.",
+    "source": "https://pl.wikipedia.org/wiki/Powr%C3%B3t_do_przysz%C5%82o%C5%9Bci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0053",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Dokąd na święta leci rodzina McCallisterów, zostawiając Kevina samego w domu?",
+    "answers": [
+      "Na Florydę",
+      "Do Paryża",
+      "Do Rzymu",
+      "Do Londynu"
+    ],
+    "correct": 1,
+    "fact": "Sceny na paryskim lotnisku nakręcono w Chicago.",
+    "source": "https://pl.wikipedia.org/wiki/Kevin_sam_w_domu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0054",
+    "category": "film",
+    "difficulty": 1,
+    "question": "O jaki tron walczą rody w serialu „Gra o tron”?",
+    "answers": [
+      "O Żelazny Tron",
+      "O Kamienny Tron",
+      "O Złoty Tron",
+      "O Smoczy Tron"
+    ],
+    "correct": 0,
+    "fact": "Akcja toczy się na fikcyjnych kontynentach Westeros i Essos.",
+    "source": "https://pl.wikipedia.org/wiki/Gra_o_tron_(serial_telewizyjny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0055",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Który film Quentina Tarantino zdobył Złotą Palmę w Cannes?",
+    "answers": [
+      "Pulp Fiction",
+      "Django",
+      "Kill Bill",
+      "Wściekłe psy"
+    ],
+    "correct": 0,
+    "fact": "W 1994 roku faworytem był „Czerwony” Kieślowskiego.",
+    "source": "https://pl.wikipedia.org/wiki/1994_w_filmie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0056",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Który był pierwszym pełnometrażowym filmem animowanym wytwórni Disneya?",
+    "answers": [
+      "Bambi",
+      "Pinokio",
+      "Królewna Śnieżka i siedmiu krasnoludków",
+      "Kopciuszek"
+    ],
+    "correct": 2,
+    "fact": "Film z 1937 roku powstawał około czterech lat.",
+    "source": "https://pl.wikipedia.org/wiki/Kr%C3%B3lewna_%C5%9Anie%C5%BCka_i_siedmiu_krasnoludk%C3%B3w_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0057",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Która kreskówka z 1928 roku była pierwszym udźwiękowionym filmem z Myszką Miki?",
+    "answers": [
+      "Szalony lot",
+      "Fantazja",
+      "Parowiec Willie",
+      "Galopujący Gaucho"
+    ],
+    "correct": 2,
+    "fact": "Wcześniejsze filmy z Mikim były nieme.",
+    "source": "https://pl.wikipedia.org/wiki/Myszka_Miki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0058",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Który film z 1927 roku uważa się za pierwszy pełnometrażowy film dźwiękowy?",
+    "answers": [
+      "Śpiewak jazzbandu",
+      "Przeminęło z wiatrem",
+      "Metropolis",
+      "Gorączka złota"
+    ],
+    "correct": 0,
+    "fact": "Główną rolę zagrał w nim Al Jolson.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Apiewak_jazzbandu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0059",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Jak nazywa się główna nagroda Festiwalu Polskich Filmów Fabularnych w Gdyni?",
+    "answers": [
+      "Złote Kaczki",
+      "Złote Taśmy",
+      "Złote Lwy",
+      "Orły"
+    ],
+    "correct": 2,
+    "fact": "Do 1986 roku festiwal odbywał się w Gdańsku.",
+    "source": "https://pl.wikipedia.org/wiki/Z%C5%82ote_Lwy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0060",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Na którym festiwalu filmowym przyznaje się Złotego Niedźwiedzia?",
+    "answers": [
+      "W Cannes",
+      "W Karlowych Warach",
+      "W Wenecji",
+      "W Berlinie"
+    ],
+    "correct": 3,
+    "fact": "W Cannes najważniejsza jest Złota Palma, a w Wenecji Złoty Lew.",
+    "source": "https://pl.wikipedia.org/wiki/75._Mi%C4%99dzynarodowy_Festiwal_Filmowy_w_Berlinie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0061",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Z którego filmu pochodzi piosenka „Over the Rainbow”?",
+    "answers": [
+      "Dźwięki muzyki",
+      "Deszczowa piosenka",
+      "Mary Poppins",
+      "Czarnoksiężnik z Oz"
+    ],
+    "correct": 3,
+    "fact": "Zaśpiewała ją Judy Garland jako Dorotka i piosenka dostała Oscara.",
+    "source": "https://pl.wikipedia.org/wiki/Czarnoksi%C4%99%C5%BCnik_z_Oz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0062",
+    "category": "film",
+    "difficulty": 1,
+    "question": "Jak nazywa się rodzina z Grabiny, bohaterowie serialu „M jak miłość”?",
+    "answers": [
+      "Lubiczowie",
+      "Mostowiakowie",
+      "Boscy",
+      "Kiepscy"
+    ],
+    "correct": 1,
+    "fact": "Dom w Grabinie zbudowano w hali zdjęciowej w Orzeszynie pod Warszawą.",
+    "source": "https://pl.wikipedia.org/wiki/Hanka_Mostowiak",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0063",
+    "category": "film",
+    "difficulty": 1,
+    "question": "O losach której rodziny opowiada serial „Klan”?",
+    "answers": [
+      "Pawlaków",
+      "Mostowiaków",
+      "Kiepskich",
+      "Lubiczów"
+    ],
+    "correct": 3,
+    "fact": "Serial jest emitowany w TVP1 od 1997 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Klan_(serial_telewizyjny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0064",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kim był Stanisław Anioł w serialu „Alternatywy 4”?",
+    "answers": [
+      "Taksówkarzem",
+      "Gospodarzem domu",
+      "Dyrektorem szkoły",
+      "Milicjantem"
+    ],
+    "correct": 1,
+    "fact": "Grał go Roman Wilhelmi, a serial wyreżyserował Stanisław Bareja.",
+    "source": "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_Anio%C5%82_(posta%C4%87_filmowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0065",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał tytułową rolę w serialu „Janosik” z 1973 roku?",
+    "answers": [
+      "Jan Englert",
+      "Daniel Olbrychski",
+      "Marek Perepeczko",
+      "Bogusz Bilewski"
+    ],
+    "correct": 2,
+    "fact": "Reżyser wybrał go po rolach w „Panu Wołodyjowskim” i „Kolumbach”.",
+    "source": "https://pl.wikipedia.org/wiki/Janosik_(serial_telewizyjny)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0066",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto zagrał Adasia Miauczyńskiego w filmie „Dzień świra”?",
+    "answers": [
+      "Jerzy Stuhr",
+      "Janusz Gajos",
+      "Andrzej Chyra",
+      "Marek Kondrat"
+    ],
+    "correct": 3,
+    "fact": "Film Marka Koterskiego wygrał festiwal w Gdyni w 2002 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Dzie%C5%84_%C5%9Bwira",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0067",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Na jakim instrumencie gra Kuba, bohater filmu „Chłopaki nie płaczą”?",
+    "answers": [
+      "Na skrzypcach",
+      "Na saksofonie",
+      "Na perkusji",
+      "Na fortepianie"
+    ],
+    "correct": 0,
+    "fact": "Grał go Maciej Stuhr, a film wyreżyserował Olaf Lubaszenko.",
+    "source": "https://pl.wikipedia.org/wiki/Ch%C5%82opaki_nie_p%C5%82acz%C4%85_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0068",
+    "category": "film",
+    "difficulty": 3,
+    "question": "Na jakiej bagnistej planecie Luke Skywalker odnajduje mistrza Yodę?",
+    "answers": [
+      "Dagobah",
+      "Endor",
+      "Tatooine",
+      "Hoth"
+    ],
+    "correct": 0,
+    "fact": "Yoda szkoli tam Luke'a w korzystaniu z Mocy.",
+    "source": "https://pl.wikipedia.org/wiki/Gwiezdne_wojny:_cz%C4%99%C5%9B%C4%87_V_%E2%80%93_Imperium_kontratakuje",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0069",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Do jakiej rasy należy Chewbacca z „Gwiezdnych wojen”?",
+    "answers": [
+      "Jawa",
+      "Wookiee",
+      "Ewok",
+      "Hutt"
+    ],
+    "correct": 1,
+    "fact": "Jest towarzyszem przemytnika Hana Solo.",
+    "source": "https://pl.wikipedia.org/wiki/Gwiezdne_wojny:_cz%C4%99%C5%9B%C4%87_IV_-_Nowa_nadzieja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0070",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Kto użycza głosu Osłu w polskiej wersji „Shreka”?",
+    "answers": [
+      "Cezary Pazura",
+      "Wojciech Malajkat",
+      "Jerzy Stuhr",
+      "Zbigniew Zamachowski"
+    ],
+    "correct": 2,
+    "fact": "W oryginale Osła mówi Eddie Murphy.",
+    "source": "https://pl.wikipedia.org/wiki/Osio%C5%82_(posta%C4%87_filmowa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0071",
+    "category": "film",
+    "difficulty": 2,
+    "question": "Która aktorka zagrała Scarlett O'Harę w „Przeminęło z wiatrem”?",
+    "answers": [
+      "Vivien Leigh",
+      "Grace Kelly",
+      "Audrey Hepburn",
+      "Marilyn Monroe"
+    ],
+    "correct": 0,
+    "fact": "Dostała za tę rolę Oscara, jednego z dziesięciu dla filmu.",
+    "source": "https://pl.wikipedia.org/wiki/Przemin%C4%99%C5%82o_z_wiatrem_(film)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "fil-0072",
+    "category": "film",
+    "difficulty": 2,
+    "question": "W którym filmie Arnold Schwarzenegger po raz pierwszy mówi „I'll be back”?",
+    "answers": [
+      "Pamięć absolutna",
+      "Commando",
+      "Predator",
+      "Terminator"
+    ],
+    "correct": 3,
+    "fact": "Kwestia zajęła 37. miejsce na liście najsłynniejszych cytatów filmowych AFI.",
+    "source": "https://pl.wikipedia.org/wiki/I%E2%80%99ll_be_back",
+    "verified": "2026-12-06"
+  }
+]
