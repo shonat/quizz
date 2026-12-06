@@ -2,7 +2,7 @@
 
 Ten plik to specyfikacja projektu dla Claude Code. Czytaj go na początku każdej sesji.
 
-Nazwa aplikacji: **TomGizz** (logo: „TOM” białe + „GIZZ” żółte). Adres i usługa zostają: `quiz.tomg.com.pl`, `quiz.service`.
+Nazwa aplikacji: **TomGizz** (logo: „TOM” białe + „GIZZ” żółte). Adres i usługa zostają: `quizz.tomg.com.pl`, `quiz.service`.
 
 ## Cel
 
@@ -18,7 +18,7 @@ Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
 
 - Serwer: Oracle Cloud (OCI), Ubuntu, nginx + certbot, DNS przez Cloudflare (domena `tomg.com.pl`).
 - Inne aplikacje na serwerze: todo (port 3000), szlak (port 8010). **Nie ruszać ich konfiguracji.**
-- Quiz: subdomena `quiz.tomg.com.pl`, aplikacja Node na porcie **3100**, nginx jako reverse proxy **z obsługą WebSocket**:
+- Quiz: subdomena `quizz.tomg.com.pl`, aplikacja Node na porcie **3100**, nginx jako reverse proxy **z obsługą WebSocket**:
   ```
   location / {
       proxy_pass http://127.0.0.1:3100;
@@ -190,7 +190,7 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 
 ## Etapy pracy
 
-1. **Szkielet** ✅: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quiz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
+1. **Szkielet** ✅: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quizz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
 2. **Podstawowa gra**: runda „Rozgrzewka” i „Kto pierwszy”, odsłonięcie, ranking, host steruje z telefonu.
 3. **Pytania**: walidator, pierwsze 600 pytań ze źródłami (paczkami po kategorii).
 4. **Pozostałe rundy**: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki.

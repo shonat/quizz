@@ -3,8 +3,8 @@
 **TomGizz** – gra imprezowa w stylu Buzz!: pytania na telewizorze, telefony jako przyciski.
 Specyfikacja i plan prac: [CLAUDE.md](CLAUDE.md).
 
-- TV: `https://quiz.tomg.com.pl/tv`
-- Telefony: `https://quiz.tomg.com.pl` (albo kod QR z telewizora)
+- TV: `https://quizz.tomg.com.pl/tv`
+- Telefony: `https://quizz.tomg.com.pl` (albo kod QR z telewizora)
 
 ## Lokalnie
 
@@ -19,7 +19,7 @@ HOST=0.0.0.0 npm start      # http://localhost:3100/tv
 ```
 cd ~ && git clone https://github.com/shonat/quizz.git && cd quizz
 bash deploy/install.sh
-sudo certbot --nginx -d quiz.tomg.com.pl
+sudo certbot --nginx -d quizz.tomg.com.pl
 ```
 
 Jeśli brakuje Node.js:

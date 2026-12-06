@@ -27,7 +27,7 @@ if [ ! -f /etc/nginx/sites-available/quiz ]; then
   sudo cp deploy/nginx-quiz.conf /etc/nginx/sites-available/quiz
   sudo ln -sf /etc/nginx/sites-available/quiz /etc/nginx/sites-enabled/quiz
   sudo nginx -t && sudo systemctl reload nginx
-  echo "Dodano nginx: quiz. Teraz certyfikat: sudo certbot --nginx -d quiz.tomg.com.pl"
+  echo "Dodano nginx: quiz. Teraz certyfikat: sudo certbot --nginx -d quizz.tomg.com.pl"
 else
   echo "Plik nginx 'quiz' już istnieje – nie zmieniam go."
 fi
