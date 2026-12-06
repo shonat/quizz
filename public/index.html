@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#1a0b45">
+<title>Quiz TV – dołącz</title>
+<link rel="stylesheet" href="/phone.css">
+</head>
+<body>
+<div id="offline" class="offline hidden">Brak połączenia, łączę ponownie…</div>
+
+<section id="s-loading" class="screen">
+  <div class="center"><div class="logo">QUIZ<span>TV</span></div><p class="muted">Łączenie…</p></div>
+</section>
+
+<section id="s-join" class="screen hidden">
+  <div class="logo small">QUIZ<span>TV</span></div>
+  <p id="welcome" class="welcome hidden"></p>
+  <button id="rejoin" class="btn btn-gold hidden"></button>
+
+  <label for="code">Kod pokoju (z telewizora)</label>
+  <input id="code" class="code-input" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD">
+
+  <label for="name">Twoje imię</label>
+  <input id="name" maxlength="16" autocomplete="nickname" placeholder="np. Tomek">
+
+  <label>Awatar</label>
+  <div id="emojis" class="emojis"></div>
+
+  <label>Kolor</label>
+  <div id="colors" class="colors"></div>
+
+  <p id="join-error" class="error hidden"></p>
+  <button id="join-btn" class="btn btn-big">Dołącz do gry</button>
+  <p class="muted device" id="device-label"></p>
+</section>
+
+<section id="s-lobby" class="screen hidden">
+  <div class="me" id="me"></div>
+  <h2 id="me-name"></h2>
+  <p class="muted" id="me-sub"></p>
+  <div id="host-box" class="host-box hidden">
+    <p>👑 Jesteś hostem: sterujesz grą z telefonu.</p>
+    <button class="btn btn-big" disabled>Start (wkrótce)</button>
+  </div>
+  <p class="muted" id="lobby-info"></p>
+  <button id="leave-btn" class="btn btn-ghost">Wyjdź z pokoju</button>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/phone.js"></script>
+</body>
+</html>

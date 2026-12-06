@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz TV</title>
+<link rel="stylesheet" href="/tv.css">
+</head>
+<body>
+<div id="offline" class="offline hidden">Łączenie z serwerem…</div>
+
+<section id="lobby" class="screen">
+  <div class="lobby-left">
+    <h1 class="logo">QUIZ<span>TV</span></h1>
+    <div class="join-box">
+      <div class="qr" id="qr"></div>
+      <div class="join-text">
+        <div class="label">Wejdź na</div>
+        <div class="addr" id="addr">…</div>
+        <div class="label">i wpisz kod</div>
+        <div class="code" id="code">····</div>
+      </div>
+    </div>
+    <p class="hint">albo zeskanuj kod QR aparatem telefonu</p>
+  </div>
+  <div class="lobby-right">
+    <h2>Gracze <span id="count">0/8</span></h2>
+    <ul class="players" id="players"></ul>
+    <p class="hint" id="lobby-hint">Czekamy na graczy…</p>
+  </div>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/tv.js"></script>
+</body>
+</html>

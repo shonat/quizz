@@ -1,0 +1,22 @@
+{
+  "name": "quiz-tv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gra imprezowa w stylu Buzz!: pytania na TV, telefony jako przyciski.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  }
+}

@@ -62,6 +62,9 @@ Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
 - Po odpowiedzi: „Odpowiedziałeś, czekaj…”, a po odsłonięciu wynik (dobrze/źle, +punkty, miejsce).
 - Pierwszy gracz zostaje **hostem**: na telefonie ma też przyciski „Start”, „Dalej”, „Pauza”, „Zakończ”.
 - Ponowne połączenie po odświeżeniu lub utracie sieci (token w localStorage) bez utraty punktów.
+- **Rozpoznawanie urządzenia**: serwer nadaje telefonowi trwały identyfikator (ciasteczko `qd` na 2 lata, kopia w localStorage). Profil urządzenia (imię, emoji, kolor) jest pamiętany w `data/profiles.json` (poza gitem) i w localStorage, więc przy kolejnej grze imię i awatar są już wpisane. Gdy token zginie, telefon proponuje „Wróć do gry jako …” po identyfikatorze urządzenia.
+- Model telefonu (np. „iPhone”, „Samsung SM-S911B”) z User-Agent i Client Hints, pokazywany małym drukiem na TV.
+- Kod pokoju wpisuje się sam z linku QR, a gdy jest tylko jeden otwarty pokój, podpowiada go telefon.
 
 ### Panel pytań (`/admin`, chroniony hasłem z `.env`)
 - Lista, wyszukiwanie i filtr po kategorii.
@@ -161,20 +164,20 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 - Etap 3 lub osobna paczka: flagi (ok. 40) i kontury (ok. 30) jako pierwsze pytania obrazkowe.
 - Etap 4: runda „Odsłanianie”.
 
-## Kategorie (propozycja, ok. 300 pytań na start)
+## Kategorie (ok. 600 pytań na start, liczby podwojone na prośbę Tomasza)
 
 | Kategoria | id | Liczba |
 |---|---|---|
-| Wiedza ogólna | ogolna | 40 |
-| Polska (historia, geografia, ciekawostki) | polska | 40 |
-| Świat i podróże | swiat | 35 |
-| Muzyka | muzyka | 35 |
-| Film i seriale | film | 35 |
-| Sport | sport | 30 |
-| Nauka i przyroda | nauka | 30 |
-| Jedzenie i kuchnia | jedzenie | 25 |
-| Technologia i gry | tech | 20 |
-| Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 10 |
+| Wiedza ogólna | ogolna | 80 |
+| Polska (historia, geografia, ciekawostki) | polska | 80 |
+| Świat i podróże | swiat | 70 |
+| Muzyka | muzyka | 70 |
+| Film i seriale | film | 70 |
+| Sport | sport | 60 |
+| Nauka i przyroda | nauka | 60 |
+| Jedzenie i kuchnia | jedzenie | 50 |
+| Technologia i gry | tech | 40 |
+| Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 20 |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
 
@@ -182,9 +185,9 @@ Na prośbę Tomasza Claude generuje **nowe paczki pytań** (np. „dodaj 50 pyta
 
 ## Etapy pracy
 
-1. **Szkielet**: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quiz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
+1. **Szkielet** ✅: Express + Socket.IO, pokoje z kodem, dołączanie z telefonu, lista graczy na TV. Wdrożenie na `quiz.tomg.com.pl` (nginx, certbot, systemd). Test na TV Bro.
 2. **Podstawowa gra**: runda „Rozgrzewka” i „Kto pierwszy”, odsłonięcie, ranking, host steruje z telefonu.
-3. **Pytania**: walidator, pierwsze 300 pytań ze źródłami (paczkami po kategorii).
+3. **Pytania**: walidator, pierwsze 600 pytań ze źródłami (paczkami po kategorii).
 4. **Pozostałe rundy**: złodziej, bomba, ryzyko, finał. Komentarze prowadzącego i dźwięki.
 5. **Panel /admin**: dodawanie i edycja pytań, import i eksport.
 6. **Szlif**: ponowne łączenie, tryb solo, podium z tytułami, testy z 8 telefonami (można symulować w kilku kartach przeglądarki).

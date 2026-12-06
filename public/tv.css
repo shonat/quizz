@@ -1,0 +1,60 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #120a2e;
+  background: linear-gradient(135deg, #1a0b45 0%, #0b1d4d 100%);
+  color: #fff;
+  font-family: "Trebuchet MS", Roboto, Arial, sans-serif;
+  font-size: 36px;
+  overflow: hidden;
+}
+.hidden { display: none !important; }
+.screen { position: absolute; top: 0; left: 0; right: 0; bottom: 0; padding: 60px 80px; }
+
+.offline {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+  background: #c62828; text-align: center; padding: 12px; font-size: 32px;
+}
+
+/* Lobby */
+#lobby { display: flex; }
+.lobby-left { width: 46%; display: flex; flex-direction: column; justify-content: center; }
+.lobby-right { width: 54%; padding-left: 60px; display: flex; flex-direction: column; justify-content: center; }
+.logo { font-size: 120px; letter-spacing: 6px; line-height: 1; margin-bottom: 50px; }
+.logo span { color: #ffd600; margin-left: 16px; }
+.join-box { display: flex; align-items: center; }
+.qr { width: 300px; height: 300px; background: #fff; border-radius: 20px; padding: 14px; flex-shrink: 0; }
+.qr svg { width: 100%; height: 100%; display: block; }
+.join-text { margin-left: 44px; }
+.label { font-size: 34px; color: #b8b5d6; }
+.addr { font-size: 46px; font-weight: bold; margin: 4px 0 18px; }
+.code {
+  font-size: 128px; font-weight: bold; letter-spacing: 18px; line-height: 1.05;
+  color: #ffd600; font-family: "Courier New", monospace;
+}
+.hint { font-size: 32px; color: #b8b5d6; margin-top: 36px; }
+
+h2 { font-size: 56px; margin-bottom: 30px; }
+h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
+
+.players { list-style: none; display: flex; flex-wrap: wrap; }
+.player {
+  width: 48%; margin: 0 2% 22px 0; height: 128px;
+  background: rgba(255,255,255,0.08); border-radius: 22px;
+  border-left: 14px solid #888;
+  display: flex; align-items: center; padding: 0 22px;
+  animation: pop 0.35s ease-out;
+}
+.player.empty { border-left-color: rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); animation: none; }
+.player.offline { opacity: 0.4; }
+.player .emoji { font-size: 72px; width: 96px; text-align: center; }
+.player .info { margin-left: 14px; overflow: hidden; }
+.player .name { font-size: 42px; font-weight: bold; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player .sub { font-size: 26px; color: #b8b5d6; white-space: nowrap; }
+.player .crown { color: #ffd600; }
+
+@keyframes pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  70% { transform: scale(1.06); opacity: 1; }
+  100% { transform: scale(1); }
+}
