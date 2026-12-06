@@ -54,10 +54,13 @@
   }
   var SILENT = silentWav();
   function voiceWanted() { return voiceAvailable && state && state.settings && state.settings.voice; }
+  function sfxWanted() { return !!(state && state.settings && state.settings.sfx !== false && window.Sfx); }
   function updateSoundHint() {
-    $('sound-hint').classList.toggle('hidden', soundOk || !voiceWanted());
+    var ready = soundOk && (!sfxWanted() || Sfx.ready());
+    $('sound-hint').classList.toggle('hidden', ready || !(voiceWanted() || sfxWanted()));
   }
   function unlockSound() {
+    if (window.Sfx) { Sfx.unlock(); setTimeout(updateSoundHint, 300); }
     if (soundOk) return;
     try {
       voice.src = SILENT;
@@ -93,8 +96,47 @@
   }
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
 
+  // ---------- efekty dźwiękowe (reakcja na zmiany stanu) ----------
+  var snd = { key: '', answered: 0, steal: '' }, bombTimer = null;
+  function sfxEvents(s) {
+    var g = s.game;
+    Sfx.enabled = sfxWanted();
+    var q = g && g.question;
+    var ticking = !!(g && g.phase === 'question' && g.bombHolderId && q && !q.reading && !g.paused);
+    if (ticking && !bombTimer) bombTimer = setInterval(function () { Sfx.play('bombtick'); }, 520);
+    if (!ticking && bombTimer) { clearInterval(bombTimer); bombTimer = null; }
+    if (!g) { snd.key = ''; return; }
+    var key = g.phase + ':' + (g.round ? g.round.index : '') + ':' + g.questionNo;
+    if (key !== snd.key) {
+      snd.key = key; snd.answered = 0; snd.steal = '';
+      if (g.phase === 'intro') Sfx.play('intro');
+      else if (g.phase === 'bet') Sfx.play('bet');
+      else if (g.phase === 'final') Sfx.play('fanfare');
+      else if (g.phase === 'reveal' && q) {
+        var res = q.results || [], anyGood = false, anyOut = false;
+        for (var i = 0; i < res.length; i++) { if (res[i].correct) anyGood = true; if (res[i].out) anyOut = true; }
+        if (q.bomb && q.bomb.exploded) {
+          if (q.bomb.passed) { Sfx.play('pass'); setTimeout(function () { Sfx.play('boom'); }, 450); } else Sfx.play('boom');
+        } else {
+          Sfx.play(anyOut ? 'out' : anyGood ? 'good' : 'bad');
+          if (q.bomb && q.bomb.passed) setTimeout(function () { Sfx.play('pass'); }, 600);
+        }
+      }
+    }
+    if (g.phase === 'question' && q) {
+      if (q.answered.length > snd.answered) Sfx.play('click');
+      snd.answered = q.answered.length;
+    }
+    if (g.phase === 'reveal' && q && q.steal) {
+      var st = q.steal.pending ? 'p' : 'd';
+      if (snd.steal === 'p' && st === 'd' && q.steal.victimId) Sfx.play('steal');
+      snd.steal = st;
+    }
+  }
+
   function render(s) {
     state = s;
+    sfxEvents(s);
     var g = s.game;
     var phase = g ? g.phase : 'lobby';
     $('pause').classList.toggle('hidden', !(g && g.paused));
@@ -161,9 +203,13 @@
     bar.style.webkitTransform = 'scaleX(' + frac + ')'; bar.style.transform = 'scaleX(' + frac + ')';
     bar.classList.toggle('low', q.remainingMs < 5000);
     clearInterval(countdown);
+    var lastSec = null;
     function tick() {
       var left = Math.max(0, end - Date.now());
-      $('timer-num').textContent = Math.ceil(left / 1000);
+      var sec = Math.ceil(left / 1000);
+      $('timer-num').textContent = sec;
+      if (!paused && left > 0 && sec <= 5 && sec !== lastSec && !(state && state.game && state.game.bombHolderId)) Sfx.play('tick');
+      lastSec = sec;
       if (left < 5000) bar.classList.add('low');
       if (!left) clearInterval(countdown);
     }

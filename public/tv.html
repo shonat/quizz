@@ -38,7 +38,7 @@
     <h2>Gracze <span id="count">0/8</span></h2>
     <ul class="players" id="players"></ul>
     <p class="settings-line" id="settings-line"></p>
-    <p class="sound-hint hidden" id="sound-hint">🔊 Naciśnij OK na pilocie (albo kliknij), żeby włączyć głos lektora</p>
+    <p class="sound-hint hidden" id="sound-hint">🔊 Naciśnij OK na pilocie (albo kliknij), żeby włączyć dźwięk</p>
     <p class="hint" id="lobby-hint">Czekamy na graczy…</p>
   </div>
 </section>
@@ -90,6 +90,7 @@
 
 <script src="/socket.io/socket.io.js"></script>
 <script>if (!window.io) Diag.show("Socket.IO", "nie wczytano /socket.io/socket.io.js");</script>
+<script src="/sfx.js"></script>
 <script src="/tv.js"></script>
 </body>
 </html>

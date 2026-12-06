@@ -254,6 +254,7 @@ function createApp(opts) {
       if (Array.isArray(data.categories)) room.settings.categories = data.categories.filter(c => known.indexOf(c) >= 0);
       if (LENGTHS[data.length]) room.settings.length = data.length;
       if (typeof data.voice === 'boolean') room.settings.voice = data.voice;
+      if (typeof data.sfx === 'boolean') room.settings.sfx = data.sfx;
       broadcast(room);
       reply(ack);
     });

@@ -123,6 +123,7 @@
   var SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
   var audioReady = false, lastSound = null;
   function unlockAudio() {
+    if (window.Sfx) Sfx.unlock();
     if (audioReady) return;
     var a = $('g-audio');
     try {
@@ -160,7 +161,9 @@
   var myAnswer = { qid: null, choice: null };
   var myBet = { key: null, pct: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
-  var stealBuzz = null, bombBuzz = null;
+  var stealBuzz = null, bombBuzz = null, introSnd = null, finalSnd = false;
+  function sfxOn(s) { return !!(window.Sfx && s.settings && s.settings.sfx !== false); }
+  document.addEventListener('click', function () { if (window.Sfx) Sfx.unlock(); });
   var LETTERS = ['A', 'B', 'C', 'D'];
   var COLORS_A = ['#1e63c4', '#f07d00', '#2e9e44', '#f5c400'];
 
@@ -240,11 +243,14 @@
     $('voice-box').classList.toggle('hidden', !voiceAvailable);
     $('voice-btn').textContent = st.voice ? '🔊 Lektor czyta pytania: TAK' : '🔇 Lektor czyta pytania: NIE';
     $('voice-btn').classList.toggle('on', !!st.voice);
+    $('sfx-btn').textContent = st.sfx !== false ? '🔔 Efekty dźwiękowe: TAK' : '🔕 Efekty dźwiękowe: NIE';
+    $('sfx-btn').classList.toggle('on', st.sfx !== false);
   }
   function sendSettings(change) {
     var st = lastState.settings;
-    var next = { categories: st.categories.slice(), length: st.length, voice: st.voice };
+    var next = { categories: st.categories.slice(), length: st.length, voice: st.voice, sfx: st.sfx !== false };
     if (change.voice) next.voice = !st.voice;
+    if (change.sfx) next.sfx = !next.sfx;
     if (change.cat) {
       var i = next.categories.indexOf(change.cat);
       if (i >= 0) next.categories.splice(i, 1); else next.categories.push(change.cat);
@@ -266,6 +272,7 @@
     if (b && b.getAttribute('data-len')) sendSettings({ len: b.getAttribute('data-len') });
   });
   $('voice-btn').addEventListener('click', function () { sendSettings({ voice: true }); });
+  $('sfx-btn').addEventListener('click', function () { sendSettings({ sfx: true }); });
   $('start-btn').addEventListener('click', function () {
     hostError('');
     vibrate(40);
@@ -319,6 +326,8 @@
     var extra = '';
 
     if (g.phase === 'intro') {
+      finalSnd = false;
+      if (remote && sfxOn(s) && introSnd !== g.round.index) { introSnd = g.round.index; Sfx.play('intro'); }
       setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc +
         (g.melt ? ' Topnienie: ' + fmt(g.melt.rate) + ' pkt/s, dobra odpowiedź: +' + fmt(g.melt.bonus) + ' pkt.' : ''));
     } else if (g.phase === 'bet') {
@@ -402,12 +411,17 @@
           extra = '<p class="g-comment">🦹 ' + esc(tn) + ' okrada: ' + esc(victim.emoji + ' ' + victim.name) + '</p>' + extra;
         }
       }
-      if (r && buzzedFor !== g.question.id) { buzzedFor = g.question.id; vibrate(r.correct ? [40, 60, 40] : 200); }
+      if (buzzedFor !== g.question.id) {
+        buzzedFor = g.question.id;
+        if (r) vibrate(r.correct ? [40, 60, 40] : 200);
+        if (remote && sfxOn(s)) Sfx.play(bm && bm.exploded ? 'boom' : r && r.out ? 'out' : r && r.correct ? 'good' : 'bad');
+      }
     } else if (g.phase === 'ranking') {
       setMsg('📊', placeOf(s, me.playerId) + '. miejsce', fmt(p.score) + ' punktów. ' + (remote ? '' : 'Patrz na ekran!'));
       if (remote) extra = scoreList(s);
     } else if (g.phase === 'final') {
       var pl = placeOf(s, me.playerId);
+      if (remote && sfxOn(s) && !finalSnd) { finalSnd = true; Sfx.play('fanfare'); }
       setMsg(pl === 1 ? '🏆' : pl === 2 ? '🥈' : pl === 3 ? '🥉' : '🎉', 'Koniec gry! ' + pl + '. miejsce', fmt(p.score) + ' punktów');
       if (remote) extra = scoreList(s) + (g.awards || []).map(function (a) {
         var ap = null;

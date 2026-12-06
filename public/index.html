@@ -75,6 +75,8 @@
       <label>Lektor</label>
       <button id="voice-btn" type="button" class="chip wide"></button>
     </div>
+    <label>Efekty dźwiękowe na ekranie gry</label>
+    <button id="sfx-btn" type="button" class="chip wide"></button>
     <p id="host-error" class="error hidden"></p>
     <button id="start-btn" class="btn btn-big">▶ Start</button>
   </div>
@@ -127,6 +129,7 @@
 <audio id="g-audio" preload="auto"></audio>
 <script src="/socket.io/socket.io.js"></script>
 <script>if (!window.io) Diag.show("Socket.IO", "nie wczytano /socket.io/socket.io.js");</script>
+<script src="/sfx.js"></script>
 <script src="/phone.js"></script>
 </body>
 </html>
