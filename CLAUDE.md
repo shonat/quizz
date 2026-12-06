@@ -29,7 +29,7 @@ Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
   }
   ```
 - Uruchamianie: usługa systemd (`quiz.service`) z automatycznym restartem.
-- Kod na GitHubie. **Autowdrażanie**: timer systemd `quiz-autodeploy.timer` co minutę robi `git fetch` i gdy `main` się zmienił, uruchamia `deploy.sh` (pull, `npm ci` tylko przy zmianie lockfile, restart). Nie restartuje w trakcie gry (`/health` → `busy`), czeka najdłużej 3 h. Ręcznie: `bash deploy.sh`.
+- Kod na GitHubie. **Autowdrażanie**: GitHub Actions (`.github/workflows/deploy.yml`) po pushu do `main` robi testy, potem SSH na serwer (sekrety `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_KEY`; klucz z wymuszoną komendą) i uruchamia `deploy/autodeploy.sh`. Zapasowo timer systemd `quiz-autodeploy.timer` co minutę. Skrypt robi `git fetch` i gdy `main` się zmienił, uruchamia `deploy.sh` (pull, `npm ci` tylko przy zmianie lockfile, restart). Nie restartuje w trakcie gry (`/health` → `busy`), czeka najdłużej 3 h. Ręcznie: `bash deploy.sh`.
 - Restart serwera kasuje pokoje (są w pamięci), dlatego autowdrażanie czeka na koniec gry.
 - Tomasz często pracuje z iPada lub telefonu (Termius, SSH/SFTP), więc polecenia mają być krótkie i do skopiowania.
 

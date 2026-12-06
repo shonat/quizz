@@ -30,9 +30,13 @@ curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-ge
 
 ## Aktualizacja
 
-Automatycznie: serwer co minutę sprawdza gałąź `main` i sam wdraża nową wersję,
-ale **nie w trakcie gry** (czeka, aż nikt nie będzie podłączony, najdłużej 3 h).
-Włączenie (raz): `cd ~/quizz && bash deploy/install-autodeploy.sh`
+Automatycznie: po każdym pushu do `main` GitHub Actions uruchamia testy, a potem łączy się
+przez SSH z serwerem i wdraża (`.github/workflows/deploy.yml`). Sekrety w repo:
+`DEPLOY_HOST` (IP serwera), `DEPLOY_USER` (`ubuntu`), `DEPLOY_KEY` (klucz prywatny), opcjonalnie `DEPLOY_PORT`.
+Klucz na serwerze ma wymuszoną komendę, więc może tylko uruchomić wdrożenie.
+
+W trakcie gry restart jest odkładany. Zapasowy timer (co minutę, wdroży po grze):
+`cd ~/quizz && bash deploy/install-autodeploy.sh`
 
 Ręcznie: `cd ~/quizz && bash deploy.sh`
 
