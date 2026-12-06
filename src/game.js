@@ -29,13 +29,13 @@ const ROUND_TYPES = {
   },
   bomb: {
     name: 'Gorący ziemniak',
-    desc: 'Dobra odpowiedź to 250 punktów. Kto ma bombę 💣 i odpowie dobrze, podaje ją dalej. Lont jest ukryty, a przy wybuchu trzymający traci 500 punktów!',
+    desc: 'Odpowiada tylko osoba z bombą 💣. Dobrze: +250 punktów i sama wybiera, komu podać bombę. Źle: bomba zostaje. Lont jest ukryty, a przy wybuchu trzymający traci 500 punktów!',
     icon: '💣',
-    limitMs: 15000,
+    limitMs: 10000,
     multi: true,
     bombPenalty: 500,
-    fuseMinMs: 15000,       // lont: łączny czas odpowiadania do wybuchu (losowo)
-    fuseMaxMs: 40000,
+    fuseMinMs: 10000,       // lont: łączny czas odpowiadania trzymających do wybuchu (losowo)
+    fuseMaxMs: 30000,
     score: (ok) => (ok ? 250 : 0)
   },
   risk: {
@@ -94,7 +94,7 @@ class Game {
     this.voice = opts.voice || null;     // lektor (src/tts.js) albo null
     this.lines = opts.hostLines || {};
     this.onChange = opts.onChange || function () {};
-    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000, stealMs: 15000, betMs: 15000 }, opts.timing || {});
+    this.timing = Object.assign({ introMs: 5000, limitScale: 1, allAnsweredDelayMs: 700, readPadMs: 500, voiceWaitMs: 3000, stealMs: 15000, betMs: 15000, passMs: 10000 }, opts.timing || {});
     this.rng = opts.rng || Math.random;
     this.timer = null;
     this.phase = 'idle';
@@ -248,6 +248,7 @@ class Game {
     const player = this.room.findById(playerId);
     if (!player) return { error: 'Nie ma takiego gracza.' };
     if (this.current.answers[playerId]) return { error: 'Odpowiedź już wysłana.' };
+    if (this.bomb && this.bomb.holderId !== playerId) return { error: 'Odpowiada tylko osoba z bombą 💣.' };
     if (this.melt && (this.melt.out[playerId] || this.meltedScore(player) <= 0)) return { error: 'Odpadasz z finału.' };
     this.current.answers[playerId] = { choice, ms: Math.max(0, this.elapsed()) };
     this.onChange();
@@ -256,6 +257,7 @@ class Game {
   }
 
   everyoneAnswered() {
+    if (this.bomb) return !!this.current.answers[this.bomb.holderId];
     const active = this.room.players.filter(p => p.connected && !(this.melt && this.melt.out[p.id]));
     return active.length > 0 && active.every(p => this.current.answers[p.id]);
   }
@@ -461,56 +463,85 @@ class Game {
     return best[Math.floor(this.rng() * best.length)].id;
   }
 
-  /** Komu podać bombę: najpierw tym bez dobrej odpowiedzi, potem najwolniejszemu. */
-  bombTarget(holderId, results) {
-    const res = {};
-    results.forEach(r => { res[r.playerId] = r; });
-    const others = this.room.players.filter(p => p.id !== holderId);
-    if (!others.length) return holderId;
-    const rank = p => {
-      const r = res[p.id];
-      if (!r) return [0, p.connected ? 1 : 2, 0];          // bez odpowiedzi (obecni przed rozłączonymi)
-      if (!r.correct) return [1, 0, -r.ms];                 // źle (szybciej źle = gorzej)
-      return [2, 0, -r.ms];                                 // dobrze, ale najwolniej
-    };
-    const sorted = others.slice().sort((a, b) => {
-      const x = rank(a), y = rank(b);
-      for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] - y[i];
-      return 0;
-    });
-    const first = rank(sorted[0]);
-    const ties = sorted.filter(p => rank(p).join() === first.join());
-    return ties[Math.floor(this.rng() * ties.length)].id;
-  }
-
-  /** Po pytaniu w rundzie bomby: lont, podanie, wybuch. Zwraca komentarz albo ''. */
+  /** Po pytaniu w rundzie bomby: wybuch, zatrzymanie albo wybór, komu podać. Zwraca komentarz. */
   bombAfterQuestion(results) {
     const c = this.current;
     const b = this.bomb;
     if (!this.room.findById(b.holderId)) b.holderId = this.bombStarter();
-    const used = Math.max(0, Math.min(this.elapsed(), c.limitMs));
-    b.fuseMs -= used;
-    const info = { fromId: b.holderId, holderId: b.holderId, passed: false, exploded: false };
-    let text = '';
+    const holder = this.room.findById(b.holderId);
     const holderRes = results.filter(r => r.playerId === b.holderId)[0];
-    // najpierw podanie (dobra odpowiedź trzymającego), potem ewentualny wybuch u nowego trzymającego
-    if (holderRes && holderRes.correct) {
-      b.holderId = this.bombTarget(b.holderId, results);
-      info.holderId = b.holderId;
-      info.passed = b.holderId !== info.fromId;
-    }
+    // lont pali się tylko, gdy trzymający odpowiada
+    const used = holderRes && holderRes.ms !== null ? holderRes.ms : Math.min(this.elapsed(), c.limitMs);
+    b.fuseMs -= Math.max(0, used);
     const last = this.qIdx + 1 >= this.round.questions.length;
-    if (c.exploded || b.fuseMs <= 0 || last) {
-      info.roundEnd = !(c.exploded || b.fuseMs <= 0);
-      this.explode(info);
-      text = pickLine(this.lines, info.roundEnd ? 'bomb_end' : 'bomb_boom', { name: info.victimName, points: info.amount }, this.rng);
-    } else if (info.passed) {
-      const from = this.room.findById(info.fromId), to = this.room.findById(info.holderId);
-      text = pickLine(this.lines, 'bomb_pass', { name: from ? from.name : '', target: to ? to.name : '' }, this.rng);
-    }
+    const info = { fromId: b.holderId, holderId: b.holderId, passed: false, exploded: false, pending: false };
     c.bomb = info;
+    if (c.exploded || b.fuseMs <= 0) {
+      info.roundEnd = last;
+      this.explode(info);
+      return pickLine(this.lines, last ? 'bomb_end' : 'bomb_boom', { name: info.victimName, points: info.amount }, this.rng);
+    }
+    const options = this.room.players.filter(p => p.id !== b.holderId)
+      .sort((x, y) => (y.connected ? 1 : 0) - (x.connected ? 1 : 0)).map(p => p.id);
+    if (holderRes && holderRes.correct && options.length) {
+      info.pending = true;
+      info.options = options;
+      info.last = last;
+      info.endsAt = Date.now() + this.timing.passMs;
+      this.setTimer(this.timing.passMs, () => this.autoPass());
+      return pickLine(this.lines, 'bomb_choose', { name: holder ? holder.name : '' }, this.rng);
+    }
+    if (last) {
+      info.roundEnd = true;
+      this.explode(info);
+      return pickLine(this.lines, 'bomb_end', { name: info.victimName, points: info.amount }, this.rng);
+    }
+    return pickLine(this.lines, 'bomb_keep', { name: holder ? holder.name : '' }, this.rng);
+  }
+
+  /** Trzymający bombę wybiera na telefonie, komu ją podać. */
+  pass(playerId, targetId) {
+    const c = this.current;
+    if (this.phase !== 'reveal' || !c || !c.bomb || !c.bomb.pending) return { error: 'Teraz nie można podać bomby.' };
+    if (c.bomb.fromId !== playerId) return { error: 'Bombę podaje ktoś inny.' };
+    if (c.bomb.options.indexOf(targetId) < 0) return { error: 'Temu graczowi nie można podać bomby.' };
+    this.doPass(targetId, false);
+    return { ok: true };
+  }
+
+  /** Czas minął albo host dał „Dalej”: bomba do losowego gracza (najpierw obecni). */
+  autoPass() {
+    const c = this.current;
+    if (this.phase !== 'reveal' || !c || !c.bomb || !c.bomb.pending) return;
+    const ids = c.bomb.options.filter(id => { const p = this.room.findById(id); return p && p.connected; });
+    const pool = ids.length ? ids : c.bomb.options;
+    this.doPass(pool[Math.floor(this.rng() * pool.length)], true);
+  }
+
+  doPass(targetId, auto) {
+    this.clearTimer();
+    const info = this.current.bomb;
+    const from = this.room.findById(info.fromId), to = this.room.findById(targetId);
+    this.bomb.holderId = targetId;
+    info.holderId = targetId;
+    info.passed = true;
+    info.pending = false;
+    info.auto = !!auto;
+    delete info.options;
+    delete info.endsAt;
+    let text;
+    if (info.last) {
+      // ostatnie pytanie rundy: bomba wybucha u tego, kto ją dostał
+      info.roundEnd = true;
+      this.explode(info);
+      text = pickLine(this.lines, 'bomb_end', { name: info.victimName, points: info.amount }, this.rng);
+    } else {
+      text = pickLine(this.lines, auto ? 'bomb_pass_auto' : 'bomb_pass', { name: from ? from.name : '', target: to ? to.name : '' }, this.rng);
+    }
+    delete info.last;
     this.updateLeader();
-    return text;
+    this.setComment(text);
+    this.onChange();
   }
 
   explode(info) {
@@ -617,6 +648,7 @@ class Game {
     if (this.phase === 'bet') { this.closeBets(); return true; }
     if (this.phase === 'reveal') {
       if (this.current.steal && this.current.steal.pending) { this.autoSteal(); return true; }
+      if (this.current.bomb && this.current.bomb.pending) { this.autoPass(); return true; }
       if (this.bomb && this.qIdx + 1 >= this.round.questions.length) this.bomb = null;
       if (this.qIdx + 1 < this.round.questions.length && !this.current.finalOver) this.nextQuestion();
       else { this.phase = 'ranking'; this.room.players.forEach(p => { p.prevScore = p.roundStartScore || 0; }); this.onChange(); }
@@ -718,7 +750,10 @@ class Game {
         }
         if (c.bomb) {
           s.question.bomb = Object.assign({}, c.bomb);
+          if (c.bomb.pending) s.question.bomb.remainingMs = Math.max(0, c.bomb.endsAt - Date.now());
           delete s.question.bomb.victimName;
+          delete s.question.bomb.endsAt;
+          delete s.question.bomb.last;
         }
         s.question.credit = q.credit || '';
         const nq = this.upcoming();

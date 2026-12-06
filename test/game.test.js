@@ -20,7 +20,7 @@ function setup(nPlayers, timing) {
   const changes = [];
   const game = new Game(room, {
     bank: bankOf(30, ['muzyka', 'sport', 'film']),
-    hostLines: { final_out: ['{name} odpada'], final_winner: ['{name} wygrywa'], final_nobody: ['nikt'], risk_allin_win: ['va banque {name}'], risk_allin_lose: ['pudło va banque {name} {points}'], bomb_pass: ['{name}→{target}'], bomb_boom: ['bum {name} {points}'], bomb_end: ['koniec {name}'], steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
+    hostLines: { final_out: ['{name} odpada'], final_winner: ['{name} wygrywa'], final_nobody: ['nikt'], risk_allin_win: ['va banque {name}'], risk_allin_lose: ['pudło va banque {name} {points}'], bomb_pass: ['{name}→{target}'], bomb_pass_auto: ['auto→{target}'], bomb_choose: ['{name} wybiera'], bomb_keep: ['{name} trzyma'], bomb_boom: ['bum {name} {points}'], bomb_end: ['koniec {name}'], steal_wait: ['{thief} kradnie'], steal: ['{thief} okrada {victim} na {points}'], steal_auto: ['auto {victim}'], steal_nobody: ['{thief} pusto'], none: ['nikt'], all: ['wszyscy'], some: ['część'], fast: ['{name} {time}'], leader: ['{name} lider'], lonely: ['{name} sam'], solo_correct: ['ok'], solo_wrong: ['źle'] },
     timing: Object.assign({ introMs: 20, limitScale: 0.01, allAnsweredDelayMs: 5 }, timing || {}),
     onChange: () => changes.push(game.phase),
     rng: Math.random
@@ -232,8 +232,8 @@ test('złodziej: nikt nie ma punktów albo nikt nie trafił', () => {
   assert.strictEqual(game.current.steal, undefined);
 });
 
-test('bomba: podanie po dobrej odpowiedzi do najsłabszego, lont ukryty', () => {
-  const { room, game } = setup(3);
+test('bomba: odpowiada tylko trzymający, po dobrej odpowiedzi sam wybiera, komu podać', () => {
+  const { room, game } = setup(3, { passMs: 5000 });
   toRound(game, 'bomb', 'long');
   const [p0, p1, p2] = room.players;
   game.bomb.holderId = p0.id;
@@ -242,22 +242,57 @@ test('bomba: podanie po dobrej odpowiedzi do najsłabszego, lont ukryty', () => 
   assert.strictEqual(pub.bombHolderId, p0.id);
   assert.ok(JSON.stringify(pub).indexOf('fuse') < 0, 'lont nie wycieka do klientów');
   const ok = game.current.correct;
-  game.answer(p0.id, ok);
-  game.answer(p1.id, ok);
-  game.answer(p2.id, (ok + 1) % 4);
+  assert.ok(game.answer(p1.id, ok).error, 'bez bomby się nie odpowiada');
+  assert.ok(game.answer(p0.id, ok).ok);
+  assert.ok(game.everyoneAnswered(), 'odpowiedź trzymającego kończy pytanie');
   game.reveal();
-  const b = game.publicState().question.bomb;
-  assert.strictEqual(b.passed, true);
-  assert.strictEqual(b.fromId, p0.id);
-  assert.strictEqual(b.holderId, p2.id, 'bomba do tego, kto odpowiedział źle');
-  assert.strictEqual(game.publicState().bombHolderId, p2.id);
   assert.strictEqual(p0.score, 250);
-  // trzymający bez dobrej odpowiedzi zatrzymuje bombę
+  assert.strictEqual(p1.score, 0);
+  let b = game.publicState().question.bomb;
+  assert.ok(b.pending);
+  assert.deepStrictEqual(b.options.slice().sort(), [p1.id, p2.id].sort());
+  assert.ok(b.remainingMs > 0);
+  assert.strictEqual(game.current.comment, 'P0 wybiera');
+  assert.ok(game.pass(p1.id, p2.id).error, 'podaje tylko trzymający');
+  assert.ok(game.pass(p0.id, p0.id).error, 'nie sobie');
+  assert.ok(game.pass(p0.id, p2.id).ok);
+  b = game.publicState().question.bomb;
+  assert.strictEqual(b.passed, true);
+  assert.strictEqual(b.pending, false);
+  assert.strictEqual(b.holderId, p2.id);
+  assert.strictEqual(game.publicState().bombHolderId, p2.id);
+  assert.strictEqual(game.current.comment, 'P0→P2');
+  assert.ok(game.pass(p0.id, p1.id).error, 'drugi raz nie');
+  // trzymający źle → bomba zostaje
   game.next();
-  game.answer(p0.id, game.current.correct);
+  game.answer(p2.id, (game.current.correct + 1) % 4);
   game.reveal();
   assert.strictEqual(game.current.bomb.passed, false);
+  assert.strictEqual(game.current.bomb.pending, false);
   assert.strictEqual(game.bomb.holderId, p2.id);
+  assert.strictEqual(game.current.comment, 'P2 trzyma');
+});
+
+test('bomba: „Dalej” i czas podają bombę losowo', async () => {
+  const { room, game } = setup(3, { passMs: 30 });
+  toRound(game, 'bomb', 'long');
+  const [p0] = room.players;
+  game.bomb.holderId = p0.id;
+  game.bomb.fuseMs = 1e9;
+  game.answer(p0.id, game.current.correct);
+  game.reveal();
+  assert.ok(game.next(), 'Dalej rozstrzyga podanie');
+  assert.strictEqual(game.phase, 'reveal');
+  assert.strictEqual(game.current.bomb.auto, true);
+  assert.notStrictEqual(game.bomb.holderId, p0.id);
+  const h = game.bomb.holderId;
+  game.next();
+  game.answer(h, game.current.correct);
+  game.reveal();
+  await wait(60);
+  assert.strictEqual(game.current.bomb.pending, false);
+  assert.notStrictEqual(game.bomb.holderId, h);
+  assert.ok(game.current.comment.indexOf('auto→') === 0);
 });
 
 test('bomba: wybuch po lontcie zabiera punkty i daje nową bombę liderowi', async () => {
@@ -281,21 +316,39 @@ test('bomba: wybuch po lontcie zabiera punkty i daje nową bombę liderowi', asy
   assert.ok(game.publicState().awards.some(a => a.title === 'Saper amator'));
 });
 
-test('bomba: na koniec rundy wybucha u trzymającego', () => {
-  const { room, game } = setup(2);
+test('bomba: na koniec rundy wybucha u trzymającego (także u tego, komu ją podano)', () => {
+  const { room, game } = setup(2, { passMs: 5000 });
   toRound(game, 'bomb');
   game.bomb.fuseMs = 1e9;
   const holder = room.findById(game.bomb.holderId);
   holder.score = 800;
   for (let i = 0; i < 2; i++) { game.reveal(); game.next(); }
   game.reveal();
-  const b = game.current.bomb;
+  let b = game.current.bomb;
   assert.ok(b.exploded && b.roundEnd);
   assert.strictEqual(holder.score, 300);
   assert.strictEqual(game.publicState().bombHolderId, undefined);
   game.next();
   assert.strictEqual(game.phase, 'ranking');
   assert.strictEqual(game.bomb, null);
+
+  // ostatnie pytanie trafione: najpierw podanie, potem wybuch u odbiorcy
+  const g2 = setup(2, { passMs: 5000 });
+  toRound(g2.game, 'bomb');
+  g2.game.bomb.fuseMs = 1e9;
+  const [a, z] = g2.room.players;
+  g2.game.bomb.holderId = a.id;
+  z.score = 700;
+  for (let i = 0; i < 2; i++) { g2.game.reveal(); g2.game.next(); }
+  g2.game.answer(a.id, g2.game.current.correct);
+  g2.game.reveal();
+  assert.ok(g2.game.current.bomb.pending && !g2.game.current.bomb.exploded);
+  g2.game.pass(a.id, z.id);
+  b = g2.game.current.bomb;
+  assert.ok(b.passed && b.exploded && b.roundEnd);
+  assert.strictEqual(b.victimId, z.id);
+  assert.strictEqual(z.score, 200);
+  assert.strictEqual(a.score, 250);
 });
 
 test('ryzyko: obstawianie przed pytaniem, wygrana i przegrana stawki', async () => {

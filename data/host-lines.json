@@ -1,5 +1,5 @@
 {
-  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach, {thief}/{victim} = złodziej/ofiara, {points} = punkty, {target} = kto dostaje bombę. Dopisuj śmiało, losujemy jeden wariant.",
+  "_info": "Teksty prowadzącego. {name} = gracz, {time} = czas w sekundach, {thief}/{victim} = złodziej/ofiara, {points} = punkty, {target} = komu podano bombę. Dopisuj śmiało, losujemy jeden wariant.",
   "none": [
     "Cisza na sali. Nikt nie trafił!",
     "Zero trafień. Pytanie wygrało z wami wszystkimi.",
@@ -64,10 +64,24 @@
     "{thief} może kraść, ale nikt nie ma jeszcze punktów. Same puste kieszenie!",
     "Nie ma kogo okraść. {thief} odchodzi z pustymi rękami."
   ],
+  "bomb_choose": [
+    "{name} trafia! Komu podać bombę?",
+    "Dobrze! {name} rozgląda się, komu wręczyć prezent.",
+    "{name} ma prawo pozbyć się bomby. Kto ją dostanie?"
+  ],
+  "bomb_keep": [
+    "Pudło! Bomba zostaje u: {name}. Tik, tak…",
+    "{name} nie trafia, więc bomba zostaje. Lont się pali!",
+    "Nie tym razem. {name} dalej trzyma bombę."
+  ],
   "bomb_pass": [
     "{name} pozbywa się bomby. Łap, {target}!",
     "Bomba leci do: {target}. {name} oddycha z ulgą.",
     "Gorący ziemniak ląduje w rękach: {target}!"
+  ],
+  "bomb_pass_auto": [
+    "Za długo! Bomba sama leci do: {target}.",
+    "Czas minął. Losujemy: bombę dostaje {target}!"
   ],
   "bomb_boom": [
     "BUM! Bomba wybucha w rękach: {name}. Minus {points} punktów!",

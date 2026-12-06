@@ -97,7 +97,7 @@
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
 
   // ---------- efekty dźwiękowe (reakcja na zmiany stanu) ----------
-  var snd = { key: '', answered: 0, steal: '' }, bombTimer = null;
+  var snd = { key: '', answered: 0, steal: '', bomb: '' }, bombTimer = null;
   function sfxEvents(s) {
     var g = s.game;
     Sfx.enabled = sfxWanted();
@@ -108,24 +108,28 @@
     if (!g) { snd.key = ''; return; }
     var key = g.phase + ':' + (g.round ? g.round.index : '') + ':' + g.questionNo;
     if (key !== snd.key) {
-      snd.key = key; snd.answered = 0; snd.steal = '';
+      snd.key = key; snd.answered = 0; snd.steal = ''; snd.bomb = '';
       if (g.phase === 'intro') Sfx.play('intro');
       else if (g.phase === 'bet') Sfx.play('bet');
       else if (g.phase === 'final') Sfx.play('fanfare');
       else if (g.phase === 'reveal' && q) {
         var res = q.results || [], anyGood = false, anyOut = false;
         for (var i = 0; i < res.length; i++) { if (res[i].correct) anyGood = true; if (res[i].out) anyOut = true; }
-        if (q.bomb && q.bomb.exploded) {
-          if (q.bomb.passed) { Sfx.play('pass'); setTimeout(function () { Sfx.play('boom'); }, 450); } else Sfx.play('boom');
-        } else {
-          Sfx.play(anyOut ? 'out' : anyGood ? 'good' : 'bad');
-          if (q.bomb && q.bomb.passed) setTimeout(function () { Sfx.play('pass'); }, 600);
-        }
+        if (q.bomb && q.bomb.exploded && !q.bomb.passed) Sfx.play('boom');
+        else Sfx.play(anyOut ? 'out' : anyGood ? 'good' : 'bad');
       }
     }
     if (g.phase === 'question' && q) {
       if (q.answered.length > snd.answered) Sfx.play('click');
       snd.answered = q.answered.length;
+    }
+    if (g.phase === 'reveal' && q && q.bomb) {
+      var bs = q.bomb.pending ? 'p' : 'd';
+      if (snd.bomb === 'p' && bs === 'd' && q.bomb.passed) {
+        Sfx.play('pass');
+        if (q.bomb.exploded) setTimeout(function () { Sfx.play('boom'); }, 450);
+      }
+      snd.bomb = bs;
     }
     if (g.phase === 'reveal' && q && q.steal) {
       var st = q.steal.pending ? 'p' : 'd';
@@ -254,13 +258,16 @@
     var q = g.question;
     var reveal = g.phase === 'reveal';
     var st = reveal && q.steal ? q.steal : null;
-    var key = 'q' + q.id + (q.reading ? 'R' : '') + (reveal ? 'r' : '') + (g.paused ? 'p' : '') + (st ? (st.pending ? 's' : 'S') : '');
+    var key = 'q' + q.id + (q.reading ? 'R' : '') + (reveal ? 'r' : '') + (g.paused ? 'p' : '') + (st ? (st.pending ? 's' : 'S') : '') +
+      (reveal && q.bomb ? (q.bomb.pending ? 'b' : 'B') : '');
     var i;
     if (shownKey !== key) {
       shownKey = key;
       lastSound = '';
       show('question');
-      $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
+      var bh = !reveal && g.bombHolderId ? playerById(s, g.bombHolderId) : null;
+      $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound +
+        (bh ? '  ·  💣 odpowiada: ' + bh.emoji + ' ' + bh.name : '');
       $('q-cat').textContent = q.categoryIcon + ' ' + q.category;
       $('q-text').textContent = q.text;
       $('q-text').classList.toggle('long', q.text.length > 90);
@@ -309,9 +316,11 @@
   function bombText(s, b) {
     var from = playerById(s, b.fromId), to = playerById(s, b.holderId), v = playerById(s, b.victimId);
     var name = function (p) { return p ? p.emoji + ' ' + p.name : ''; };
-    var t = b.passed ? '💣 ' + name(from) + ' podaje bombę: ' + name(to) : '';
-    if (b.exploded) t = (t ? t + '  ·  ' : '') + '💥 BUM! ' + name(v) + ' traci ' + fmt(b.amount) + ' pkt' +
+    if (b.pending) return '💣 ' + name(from) + ' wybiera na telefonie, komu podać bombę…';
+    var t = b.passed ? '💣 ' + name(from) + ' podaje bombę: ' + name(b.exploded ? v : to) + (b.auto ? ' (los)' : '') : '';
+    if (b.exploded) return (t ? t + '  ·  ' : '') + '💥 BUM! ' + name(v) + ' traci ' + fmt(b.amount) + ' pkt' +
       (b.roundEnd ? ' (koniec rundy)' : '  ·  nowa bomba: ' + name(to));
+    if (!t) t = '💣 Bomba zostaje u: ' + name(from);
     return t;
   }
 

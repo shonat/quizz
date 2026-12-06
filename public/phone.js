@@ -348,8 +348,11 @@
       var q = g.question;
       var done = q.answered.indexOf(me.playerId) >= 0;
       var iAmOut = g.melt && g.melt.out.indexOf(me.playerId) >= 0;
+      var bh = g.bombHolderId ? playerOf(s, g.bombHolderId) : null;
       if (iAmOut) {
         setMsg('💀', 'Odpadasz z finału', 'Kibicuj reszcie! ' + look);
+      } else if (bh && g.bombHolderId !== me.playerId) {
+        setMsg('💣', 'Odpowiada: ' + bh.emoji + ' ' + bh.name, 'Bombę ma ktoś inny, więc teraz kibicujesz. ' + look);
       } else if (q.reading) {
         setMsg('🔊', remote ? 'Lektor czyta…' : 'Słuchaj pytania…', look + 'Przyciski pojawią się po przeczytaniu.');
         if (remote) playSound('q' + q.id, q.readUrl);
@@ -369,6 +372,7 @@
       if (r && r.out) setMsg('💀', 'Odpadasz z finału!', 'Twoje punkty się roztopiły. ' + place);
       else if (g.melt && g.melt.out.indexOf(me.playerId) >= 0) setMsg('💀', 'Poza finałem', place);
       else if (r && g.melt) setMsg(r.correct ? '✅' : r.choice === null ? '⌛' : '❌', (r.correct ? 'Dobrze! ' : r.choice === null ? 'Brak odpowiedzi ' : 'Źle! ') + (r.points >= 0 ? '+' : '−') + fmt(Math.abs(r.points)), place);
+      else if (!r && g.question.bomb && g.question.bomb.fromId !== me.playerId) setMsg('👀', fmt(p.score) + ' pkt', place);
       else if (!r || r.choice === null) setMsg('⌛', 'Brak odpowiedzi' + minus, 'Czas minął. ' + place);
       else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
       else setMsg('❌', 'Źle!' + minus, 'Poprawna: ' + answerLabel(g.question, g.question.correct) + '. ' + place);
@@ -380,15 +384,29 @@
       }
       var bm = g.question.bomb;
       if (bm) {
-        var bv = playerOf(s, bm.victimId), bto = playerOf(s, bm.holderId);
-        if (bm.exploded && bm.victimId === me.playerId) {
+        var bv = playerOf(s, bm.victimId), bfrom = playerOf(s, bm.fromId);
+        var bfn = bfrom ? bfrom.emoji + ' ' + bfrom.name : '';
+        if (bm.pending && bm.fromId === me.playerId) {
+          setMsg('💣', 'Dobrze! +' + fmt(r ? r.points : 0) + '. Komu podać bombę?', 'Wybierz gracza:');
+          extra = '<div class="g-steal">' + bm.options.map(function (id) {
+            var v = playerOf(s, id);
+            return v ? '<button class="btn g-victim" type="button" data-p="' + esc(id) + '">' + esc(v.emoji + ' ' + v.name) + ' · ' + fmt(v.score) + ' pkt</button>' : '';
+          }).join('') + '</div>' + extra;
+        } else if (bm.pending) {
+          extra = '<p class="g-comment">💣 ' + esc(bfn) + ' wybiera, komu podać bombę…</p>' + extra;
+        } else if (bm.exploded && bm.victimId === me.playerId) {
           setMsg('💥', 'BUM! Bomba wybuchła u ciebie', '−' + fmt(bm.amount) + ' pkt. ' + place);
         } else {
           if (bm.passed && bm.fromId === me.playerId) extra = '<p class="g-good">💣 Bomba podana dalej. Uff!</p>' + extra;
           if (bm.exploded && bv) extra = '<p class="g-comment">💥 Bomba wybuchła u: ' + esc(bv.emoji + ' ' + bv.name) + '</p>' + extra;
+          if (bm.exploded && !bm.roundEnd && bm.holderId === me.playerId) extra = '<p class="g-comment">💣 Nowa bomba trafia do ciebie! W następnym pytaniu odpowiadasz tylko ty.</p>' + extra;
+          else if (bm.passed && bm.holderId === me.playerId) setMsg('💣', bfn + ' podaje ci bombę!', 'W następnym pytaniu odpowiadasz tylko ty. ' + place);
+          else if (bm.holderId === me.playerId && !(bm.exploded && bm.roundEnd)) extra = '<p class="g-comment">💣 Bomba nadal u ciebie. W następnym pytaniu znowu odpowiadasz.</p>' + extra;
         }
-        if (bto && bm.holderId === me.playerId && !(bm.exploded && bm.roundEnd)) extra = '<p class="g-comment">💣 Teraz ty masz bombę!</p>' + extra;
-        if (bombBuzz !== g.question.id && (bm.holderId === me.playerId || bm.victimId === me.playerId)) { bombBuzz = g.question.id; vibrate([300, 100, 300]); }
+        var bkey = g.question.id + ':' + (bm.pending ? 'p' : bm.holderId);
+        if (bombBuzz !== bkey && ((bm.pending && bm.fromId === me.playerId) || (!bm.pending && (bm.holderId === me.playerId || bm.victimId === me.playerId)))) {
+          bombBuzz = bkey; vibrate([300, 100, 300]);
+        }
       }
       var st = g.question.steal;
       if (st) {
@@ -492,6 +510,16 @@
         if (lastState) renderState(lastState);
       });
       renderState(lastState);
+      return;
+    }
+    var pb = ev.target.closest ? ev.target.closest('[data-p]') : null;
+    if (pb) {
+      vibrate(50);
+      var pbs = $('g-extra').querySelectorAll('[data-p]');
+      for (var k = 0; k < pbs.length; k++) pbs[k].disabled = true;
+      socket.emit('player:pass', { targetId: pb.getAttribute('data-p') }, function (res) {
+        if (res && res.error) { for (var j = 0; j < pbs.length; j++) pbs[j].disabled = false; }
+      });
       return;
     }
     var b = ev.target.closest ? ev.target.closest('[data-v]') : null;
