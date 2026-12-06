@@ -41,6 +41,8 @@ Ręcznie: `cd ~/quizz && bash deploy.sh`
 
 Wersja na serwerze: `curl -s localhost:3100/health`
 
+Ściąga poleceń na serwer: [POLECENIA.md](POLECENIA.md)
+
 Hasło do panelu pytań `/admin`: `cd ~/quizz && bash deploy/admin-password.sh`
 (pokazuje hasło; `… nowe` ustawia losowe, `… MojeHaslo` ustawia podane; restart niepotrzebny).
 
