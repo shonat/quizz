@@ -80,8 +80,18 @@ test('pełny przebieg lobby', async () => {
   await emit(b, 'phone:hello', {});
   assert.ok((await emit(b, 'player:join', { code: room.code, name: 'tomek' })).error);
   assert.ok((await emit(b, 'player:join', { code: 'ZZZZ', name: 'Ala' })).error);
-  const jb = await emit(b, 'player:join', { code: room.code, name: 'Ala' });
+  const jb = await emit(b, 'player:join', { code: room.code, name: 'Ala', remote: true });
   assert.ok(!jb.error);
+  assert.strictEqual(jb.state.players.find(p => p.name === 'Ala').remote, true);
+  assert.strictEqual(jb.state.players.find(p => p.name === 'Tomek').remote, false);
+
+  // Gracz przełącza tryb: zdalnie ↔ przy ekranie
+  const sw = waitFor(tv, 'room:state', s => s.players.find(p => p.name === 'Tomek' && p.remote));
+  assert.ok((await emit(a, 'player:remote', { remote: true })).ok);
+  await sw;
+  const sw2 = waitFor(tv, 'room:state', s => s.players.find(p => p.name === 'Tomek' && !p.remote));
+  await emit(a, 'player:remote', { remote: false });
+  await sw2;
 
   // Profil urządzenia jest zapamiętany
   const a2 = client(DEV(1));

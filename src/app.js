@@ -215,13 +215,22 @@ function createApp(opts) {
       const device = describeDevice(ua, data.model);
       const res = r.addPlayer({
         name: data.name, emoji: data.emoji, color: data.color,
-        deviceId, device, socketId: socket.id
+        remote: !!data.remote, deviceId, device, socketId: socket.id
       });
       if (res.error) return ack({ error: res.error });
       attachPlayer(r, res.player);
       profiles.remember(deviceId, res.player);
       broadcast(r);
       ack(playerPayload(r, res.player));
+    });
+
+    // Gracz przełącza: przy ekranie ↔ zdalnie (w lobby i w trakcie gry)
+    socket.on('player:remote', (data, ack) => {
+      if (role !== 'player' || !room || !player) return reply(ack, { error: 'Nie jesteś w grze.' });
+      player.remote = !!(data && data.remote);
+      room.touch();
+      broadcast(room);
+      reply(ack);
     });
 
     // ---------- host ----------

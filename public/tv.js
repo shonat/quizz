@@ -120,6 +120,7 @@
       var sub = p.id === s.hostId ? '<span class="crown">👑 host</span>' : '';
       if (!p.connected) sub += (sub ? ' · ' : '') + 'rozłączony';
       else if (p.device) sub += (sub ? ' · ' : '') + esc(p.device);
+      if (p.remote) sub = '🌍 zdalnie' + (sub ? ' · ' + sub : '');
       html += '<li class="player' + (p.connected ? '' : ' offline') + '" style="border-left-color:' + esc(p.color) + '">' +
         '<div class="emoji">' + esc(p.emoji) + '</div>' +
         '<div class="info"><div class="name">' + esc(p.name) + '</div><div class="sub">' + sub + '</div></div></li>';
@@ -235,7 +236,7 @@
         if (r) mark = '<div class="pts ' + (r.correct ? 'good' : 'bad') + '">' + (r.correct ? '+' + fmt(r.points) : '✗') + '</div>';
       } else if (q.answered.indexOf(p.id) >= 0) mark = '<div class="mark">✔</div>';
       html += '<li class="chip' + (p.connected ? '' : ' offline') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
-        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
+        '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc">' + fmt(p.score) + '</div></li>';
     }
     $('strip').innerHTML = html;
   }

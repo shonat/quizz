@@ -54,6 +54,7 @@ class Room {
       color: this.freeColor(info.color),
       deviceId: info.deviceId || null,
       device: info.device || '',
+      remote: !!info.remote,   // gra zdalnie: pytanie i odpowiedzi na telefonie
       connected: true,
       socketId: info.socketId || null,
       disconnectedAt: null,
@@ -100,7 +101,7 @@ class Room {
       settings: this.settings,
       players: this.players.map(p => ({
         id: p.id, name: p.name, emoji: p.emoji, color: p.color,
-        device: p.device, connected: p.connected, score: p.score, prevScore: p.prevScore || 0
+        device: p.device, remote: !!p.remote, connected: p.connected, score: p.score, prevScore: p.prevScore || 0
       })),
       game: this.game ? this.game.publicState() : null
     };

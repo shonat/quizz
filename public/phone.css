@@ -133,3 +133,36 @@ input:focus { border-color: #ffd600; }
 .hb-small:first-child { margin-right: 10px; }
 .hb-end { background: #5a2140; }
 .chip.wide { width: 100%; margin-right: 0; padding: 12px; font-size: 17px; }
+
+/* ---------- gra zdalna: pytanie i odpowiedzi na telefonie ---------- */
+.hint { font-size: 14px; margin-top: 8px; }
+.where button { font-size: 17px; padding: 14px 4px; }
+#s-lobby .where { margin-top: 4px; }
+#invite-btn { margin-top: 16px; }
+.g-where {
+  border: 2px solid #3d3380; background: transparent; color: #b8b5d6; border-radius: 16px;
+  padding: 4px 10px; font-size: 14px;
+}
+.g-where.on { border-color: #ffd600; color: #ffd600; }
+.g-q { padding: 4px 4px 12px; }
+.g-cat { color: #ffd600; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+.g-qtext { font-size: 23px; font-weight: bold; line-height: 1.3; margin-top: 6px; }
+.g-timer { height: 8px; margin-top: 12px; border-radius: 4px; background: rgba(255,255,255,0.12); overflow: hidden; }
+#g-bar { height: 100%; background: #ffd600; transform-origin: left center; }
+.abtn .atext { display: none; }
+#s-game.remote .abtn {
+  display: flex; align-items: center; text-align: left; font-size: 20px; min-height: 64px; padding: 10px 16px;
+}
+#s-game.remote .abtn b { font-size: 30px; width: 40px; flex-shrink: 0; }
+#s-game.remote .abtn .atext { display: block; }
+#s-game.remote .g-big { font-size: 64px; }
+#s-game.remote .g-title { font-size: 26px; }
+.g-extra { margin-top: 14px; text-align: left; }
+.g-extra p { margin-top: 10px; font-size: 17px; }
+.g-good { color: #9be7a5; font-weight: bold; text-align: center; }
+.g-comment { font-style: italic; text-align: center; }
+.g-fact { color: #d6d3f0; }
+.g-list { list-style: none; margin-top: 8px; }
+.g-list li { display: flex; justify-content: space-between; padding: 8px 12px; border-radius: 12px; background: rgba(255,255,255,0.06); margin-bottom: 6px; font-size: 18px; }
+.g-list li.mine { background: rgba(255,214,0,0.18); }
+.g-list b { color: #ffd600; }

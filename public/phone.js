@@ -9,7 +9,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var socket = io({ autoConnect: false });
   var me = { playerId: null, code: null };
-  var choice = { emoji: null, color: null };
+  var choice = { emoji: null, color: null, remote: false };
   var opts = { emojis: [], colors: [] };
   var model = '';
   var lastState = null;
@@ -71,6 +71,82 @@
     var c = ev.target.getAttribute('data-c');
     if (c) { choice.color = c; renderPickers(); vibrate(15); }
   });
+  function renderWhere(el, remote) {
+    var bs = el.getElementsByTagName('button');
+    for (var i = 0; i < bs.length; i++) bs[i].classList.toggle('on', (bs[i].getAttribute('data-w') === '1') === !!remote);
+  }
+  $('where').addEventListener('click', function (ev) {
+    var w = ev.target.getAttribute('data-w');
+    if (w === null) return;
+    choice.remote = w === '1';
+    renderWhere($('where'), choice.remote);
+    unlockAudio(); vibrate(15);
+  });
+  function setRemote(remote) {
+    choice.remote = remote;
+    var prof = getJSON(localStorage, KEY_PROFILE) || {};
+    prof.remote = remote;
+    setJSON(localStorage, KEY_PROFILE, prof);
+    unlockAudio(); vibrate(20);
+    if (!remote) stopAudio();
+    socket.emit('player:remote', { remote: remote }, function () {});
+  }
+  $('where-lobby').addEventListener('click', function (ev) {
+    var w = ev.target.getAttribute('data-w');
+    if (w !== null) setRemote(w === '1');
+  });
+  $('g-where').addEventListener('click', function () {
+    var p = myPlayer();
+    if (!p) return;
+    if (!p.remote && !confirm('Przełączyć na grę zdalną? Pytanie i odpowiedzi pojawią się na telefonie.')) return;
+    setRemote(!p.remote);
+  });
+  $('invite-btn').addEventListener('click', function () {
+    if (!me.code) return;
+    var url = location.origin + '/?r=' + me.code;
+    var text = 'Zagraj ze mną w TomGizz! Wybierz „🌍 Zdalnie” przy dołączaniu.';
+    function showLink(msg) {
+      $('invite-info').textContent = msg + ' ' + url;
+      $('invite-info').classList.remove('hidden');
+    }
+    if (navigator.share) {
+      navigator.share({ title: 'TomGizz', text: text, url: url }).catch(function () {});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text + ' ' + url).then(function () { showLink('Skopiowano link:'); },
+        function () { showLink('Wyślij ten link:'); });
+    } else {
+      showLink('Wyślij ten link:');
+    }
+  });
+
+  // ---------- dźwięk na telefonie (lektor dla grających zdalnie) ----------
+  var SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+  var audioReady = false, lastSound = null;
+  function unlockAudio() {
+    if (audioReady) return;
+    var a = $('g-audio');
+    try {
+      a.src = SILENT;
+      var pr = a.play();
+      audioReady = true;
+      if (pr && pr.catch) pr.catch(function () { audioReady = false; });
+    } catch (e) {}
+  }
+  function playSound(key, url) {
+    if (!url || lastSound === key) return;
+    lastSound = key;
+    var a = $('g-audio');
+    try {
+      a.src = url;
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(function () {});
+    } catch (e) {}
+  }
+  function stopAudio() {
+    try { $('g-audio').pause(); } catch (e) {}
+  }
+  document.addEventListener('click', unlockAudio, true);
+
   $('code').addEventListener('input', function () {
     this.value = this.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4);
   });
@@ -99,6 +175,11 @@
   }
 
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+  function myPlayer() {
+    var p = null;
+    if (lastState) lastState.players.forEach(function (x) { if (x.id === me.playerId) p = x; });
+    return p;
+  }
   function isHost() { return lastState && lastState.hostId === me.playerId; }
   function placeOf(s, id) {
     var list = s.players.slice().sort(function (a, b) { return b.score - a.score; });
@@ -128,6 +209,7 @@
     cats.forEach(function (c) { if (st.categories.indexOf(c.id) >= 0) names.push(c.icon + ' ' + c.name); });
     $('guest-settings').textContent = host ? '' : 'Kategorie: ' + (names.length ? names.join(', ') : 'wszystkie') +
       ' · długość: ' + ((lengths[st.length] || {}).name || '').toLowerCase();
+    renderWhere($('where-lobby'), p.remote);
     $('lobby-info').textContent = 'Jesteś w grze! Graczy: ' + s.players.length + '. ' +
       (host ? 'Gdy wszyscy dołączą, naciśnij Start.' : 'Czekamy, aż host wystartuje grę.');
   }
@@ -186,13 +268,44 @@
     $('g-sub').textContent = sub || '';
   }
 
+  // Pasek czasu na telefonie (tylko zdalnie): CSS transition do zera.
+  var timerKey = null;
+  function renderTimer(q, paused) {
+    var bar = $('g-bar');
+    var key = q.id + '|' + q.reading + '|' + paused + '|' + q.remainingMs;
+    if (timerKey === key) return;
+    timerKey = key;
+    var frac = q.limitMs ? Math.max(0, Math.min(1, q.remainingMs / q.limitMs)) : 0;
+    bar.style.transition = 'none';
+    bar.style.transform = 'scaleX(' + frac + ')';
+    if (q.reading || paused || !q.remainingMs) return;
+    bar.offsetWidth; // wymuś przeliczenie przed animacją
+    bar.style.transition = 'transform ' + q.remainingMs + 'ms linear';
+    bar.style.transform = 'scaleX(0)';
+  }
+  function answerLabel(q, c) {
+    return LETTERS[c] + (q.answers && q.answers[c] !== undefined ? ' – ' + q.answers[c] : '');
+  }
+  function scoreList(s) {
+    var list = s.players.slice().sort(function (a, b) { return b.score - a.score; });
+    return '<ol class="g-list">' + list.map(function (x) {
+      return '<li' + (x.id === me.playerId ? ' class="mine"' : '') + '><span>' + esc(x.emoji + ' ' + x.name) +
+        (x.remote ? ' 🌍' : '') + '</span><b>' + fmt(x.score) + '</b></li>';
+    }).join('') + '</ol>';
+  }
+
   function renderGame(s, p) {
     show('s-game');
     var g = s.game;
     var host = s.hostId === me.playerId;
+    var remote = !!p.remote;
     $('g-me').textContent = p.emoji + ' ' + p.name;
     $('g-score').textContent = fmt(p.score) + ' pkt';
+    $('g-where').textContent = remote ? '🌍 zdalnie' : '📺 przy ekranie';
+    $('g-where').classList.toggle('on', remote);
     var answering = false;
+    var look = remote ? '' : 'Patrz na ekran. ';
+    var extra = '';
 
     if (g.phase === 'intro') {
       setMsg(g.round.icon, 'Runda ' + (g.round.index + 1) + ': ' + g.round.name, g.round.desc);
@@ -200,14 +313,15 @@
       var q = g.question;
       var done = q.answered.indexOf(me.playerId) >= 0;
       if (q.reading) {
-        setMsg('🔊', 'Słuchaj pytania…', 'Patrz na ekran. Przyciski pojawią się po przeczytaniu.');
+        setMsg('🔊', remote ? 'Lektor czyta…' : 'Słuchaj pytania…', look + 'Przyciski pojawią się po przeczytaniu.');
+        if (remote) playSound('q' + q.id, q.readUrl);
       } else if (!done) {
         answering = !g.paused;
         if (g.paused) setMsg('⏸', 'Pauza', 'Za chwilę gramy dalej.');
       } else {
         var c = myAnswer.qid === q.id ? myAnswer.choice : null;
         setMsg(c !== null ? '<span class="g-chosen" style="background:' + COLORS_A[c] + '">' + LETTERS[c] + '</span>' : '✔',
-          'Odpowiedź wysłana!', 'Czekaj na resztę… Patrz na ekran.');
+          'Odpowiedź wysłana!', remote && c !== null ? answerLabel(q, c) : 'Czekaj na resztę… ' + look);
       }
     } else if (g.phase === 'reveal') {
       var r = null;
@@ -215,14 +329,41 @@
       var place = placeOf(s, me.playerId) + '. miejsce z ' + s.players.length;
       if (!r) setMsg('⌛', 'Brak odpowiedzi', 'Czas minął. ' + place);
       else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
-      else setMsg('❌', 'Źle!', 'Poprawna: ' + LETTERS[g.question.correct] + ' – ' + g.question.answers[g.question.correct] + '. ' + place);
+      else setMsg('❌', 'Źle!', 'Poprawna: ' + answerLabel(g.question, g.question.correct) + '. ' + place);
+      if (remote) {
+        if (r && r.correct) extra += '<p class="g-good">' + esc(answerLabel(g.question, g.question.correct)) + '</p>';
+        if (g.question.comment) extra += '<p class="g-comment">„' + esc(g.question.comment) + '”</p>';
+        if (g.question.fact) extra += '<p class="g-fact">💡 ' + esc(g.question.fact) + '</p>';
+        playSound('c' + g.question.id, g.question.commentUrl);
+      }
       if (r && buzzedFor !== g.question.id) { buzzedFor = g.question.id; vibrate(r.correct ? [40, 60, 40] : 200); }
     } else if (g.phase === 'ranking') {
-      setMsg('📊', placeOf(s, me.playerId) + '. miejsce', fmt(p.score) + ' punktów. Patrz na ekran!');
+      setMsg('📊', placeOf(s, me.playerId) + '. miejsce', fmt(p.score) + ' punktów. ' + (remote ? '' : 'Patrz na ekran!'));
+      if (remote) extra = scoreList(s);
     } else if (g.phase === 'final') {
       var pl = placeOf(s, me.playerId);
       setMsg(pl === 1 ? '🏆' : pl === 2 ? '🥈' : pl === 3 ? '🥉' : '🎉', 'Koniec gry! ' + pl + '. miejsce', fmt(p.score) + ' punktów');
+      if (remote) extra = scoreList(s) + (g.awards || []).map(function (a) {
+        var ap = null;
+        s.players.forEach(function (x) { if (x.id === a.playerId) ap = x; });
+        return ap ? '<p class="g-fact"><b>' + esc(a.title) + ':</b> ' + esc(ap.emoji + ' ' + ap.name) + '</p>' : '';
+      }).join('');
     }
+    $('g-extra').innerHTML = extra;
+
+    // treść pytania i odpowiedzi na telefonie (gra zdalna)
+    var q2 = g.question;
+    var showQ = remote && q2 && (g.phase === 'question' || g.phase === 'reveal');
+    $('g-q').classList.toggle('hidden', !showQ);
+    $('s-game').classList.toggle('remote', remote);
+    if (showQ) {
+      $('g-cat').textContent = (q2.categoryIcon || '') + ' ' + (q2.category || '');
+      $('g-qtext').textContent = q2.text;
+      $('g-timer').classList.toggle('hidden', g.phase !== 'question');
+      if (g.phase === 'question') renderTimer(q2, g.paused);
+    }
+    var texts = $('g-answer').querySelectorAll('.atext');
+    for (var k = 0; k < texts.length; k++) texts[k].textContent = remote && q2 && q2.answers ? q2.answers[k] : '';
     $('g-answer').classList.toggle('hidden', !answering);
     $('g-msg').classList.toggle('hidden', answering);
 
@@ -240,7 +381,8 @@
   }
 
   $('g-answer').addEventListener('click', function (ev) {
-    var c = ev.target.getAttribute('data-c');
+    var b = ev.target.closest ? ev.target.closest('[data-c]') : ev.target;
+    var c = b ? b.getAttribute('data-c') : null;
     if (c === null || !lastState || !lastState.game || !lastState.game.question) return;
     var qid = lastState.game.question.id;
     if (myAnswer.qid === qid) return;
@@ -253,8 +395,9 @@
     // od razu pokaż „wysłane”, nie czekając na serwer
     $('g-answer').classList.add('hidden');
     $('g-msg').classList.remove('hidden');
+    var mp = myPlayer();
     setMsg('<span class="g-chosen" style="background:' + COLORS_A[myAnswer.choice] + '">' + LETTERS[myAnswer.choice] + '</span>',
-      'Odpowiedź wysłana!', 'Czekaj na resztę… Patrz na ekran.');
+      'Odpowiedź wysłana!', mp && mp.remote ? answerLabel(lastState.game.question, myAnswer.choice) : 'Czekaj na resztę… Patrz na ekran.');
   });
 
   function hostCmd(ev) { vibrate(30); socket.emit(ev, {}, function () {}); }
@@ -273,10 +416,10 @@
     if (!name) return showError('Wpisz swoje imię.');
     showError('');
     $('join-btn').disabled = true;
-    socket.emit('player:join', { code: code, name: name, emoji: choice.emoji, color: choice.color, model: model }, function (res) {
+    socket.emit('player:join', { code: code, name: name, emoji: choice.emoji, color: choice.color, remote: choice.remote, model: model }, function (res) {
       $('join-btn').disabled = false;
       if (res.error) return showError(res.error);
-      setJSON(localStorage, KEY_PROFILE, { name: name, emoji: choice.emoji, color: choice.color });
+      setJSON(localStorage, KEY_PROFILE, { name: name, emoji: choice.emoji, color: choice.color, remote: choice.remote });
       vibrate(60);
       enterRoom(res);
     });
@@ -310,6 +453,8 @@
       if (!$('name').value) $('name').value = name;
       choice.emoji = choice.emoji || local.emoji || prof.emoji || opts.emojis[Math.floor(Math.random() * opts.emojis.length)];
       choice.color = choice.color || local.color || prof.color || null;
+      choice.remote = !!local.remote;
+      renderWhere($('where'), choice.remote);
 
       var urlCode = (location.search.match(/[?&]r=([A-Za-z]{4})/) || [])[1];
       if (!$('code').value) {

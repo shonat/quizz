@@ -48,6 +48,13 @@
   <label>Kolor</label>
   <div id="colors" class="colors"></div>
 
+  <label>Skąd grasz?</label>
+  <div id="where" class="seg where">
+    <button type="button" data-w="0" class="on">📺 Przy ekranie</button>
+    <button type="button" data-w="1">🌍 Zdalnie</button>
+  </div>
+  <p class="muted hint">Zdalnie: pytanie i odpowiedzi widzisz na telefonie, a lektor czyta z telefonu.</p>
+
   <p id="join-error" class="error hidden"></p>
   <button id="join-btn" class="btn btn-big">Dołącz do gry</button>
   <p class="muted device" id="device-label"></p>
@@ -73,24 +80,38 @@
   </div>
   <p id="guest-settings" class="muted guest-settings"></p>
   <p class="muted" id="lobby-info"></p>
+  <label>Skąd grasz?</label>
+  <div id="where-lobby" class="seg where">
+    <button type="button" data-w="0">📺 Przy ekranie</button>
+    <button type="button" data-w="1">🌍 Zdalnie</button>
+  </div>
+  <button id="invite-btn" class="btn">📤 Zaproś kogoś zdalnie</button>
+  <p id="invite-info" class="muted hint hidden"></p>
   <button id="leave-btn" class="btn btn-ghost">Wyjdź z pokoju</button>
 </section>
 
 <section id="s-game" class="screen hidden">
   <div class="g-top">
     <span id="g-me" class="g-me"></span>
+    <button id="g-where" class="g-where" type="button"></button>
     <span id="g-score" class="g-score"></span>
   </div>
+  <div id="g-q" class="g-q hidden">
+    <div id="g-cat" class="g-cat"></div>
+    <div id="g-qtext" class="g-qtext"></div>
+    <div id="g-timer" class="g-timer"><div id="g-bar"></div></div>
+  </div>
   <div id="g-answer" class="g-answer hidden">
-    <button class="abtn a0" data-c="0">A</button>
-    <button class="abtn a1" data-c="1">B</button>
-    <button class="abtn a2" data-c="2">C</button>
-    <button class="abtn a3" data-c="3">D</button>
+    <button class="abtn a0" data-c="0"><b>A</b><span class="atext"></span></button>
+    <button class="abtn a1" data-c="1"><b>B</b><span class="atext"></span></button>
+    <button class="abtn a2" data-c="2"><b>C</b><span class="atext"></span></button>
+    <button class="abtn a3" data-c="3"><b>D</b><span class="atext"></span></button>
   </div>
   <div id="g-msg" class="g-msg">
     <div id="g-big" class="g-big"></div>
     <div id="g-title" class="g-title"></div>
     <div id="g-sub" class="g-sub muted"></div>
+    <div id="g-extra" class="g-extra"></div>
   </div>
   <div id="host-bar" class="host-bar hidden">
     <button id="h-next" class="btn hb-next">Dalej ▶</button>
@@ -101,6 +122,7 @@
   </div>
 </section>
 
+<audio id="g-audio" preload="auto"></audio>
 <script src="/socket.io/socket.io.js"></script>
 <script>if (!window.io) Diag.show("Socket.IO", "nie wczytano /socket.io/socket.io.js");</script>
 <script src="/phone.js"></script>
