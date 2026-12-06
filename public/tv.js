@@ -5,6 +5,7 @@
   var socket = io({ transports: ['websocket', 'polling'] });
   var $ = function (id) { return document.getElementById(id); };
   var state = null;
+  try { localStorage.setItem('quiz.role', 'screen'); } catch (e) {}
 
   function store(key, val) {
     try { if (val === null) localStorage.removeItem(key); else localStorage.setItem(key, val); } catch (e) {}

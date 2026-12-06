@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#1a0b45">
-<title>TomGizz – dołącz</title>
+<title>TomGizz</title>
 <link rel="stylesheet" href="/phone.css">
 </head>
 <body>
@@ -12,6 +12,22 @@
 
 <section id="s-loading" class="screen">
   <div class="center"><div class="logo">TOM<span>GIZZ</span></div><p class="muted">Łączenie…</p></div>
+</section>
+
+<section id="s-choose" class="screen hidden">
+  <div class="logo">TOM<span>GIZZ</span></div>
+  <p class="muted choose-q">Co robi to urządzenie?</p>
+  <div class="choose">
+    <button id="choose-player" class="choice" type="button">
+      <span class="choice-icon">📱</span><span class="choice-title">Gram</span>
+      <span class="choice-sub">telefon jako przycisk do odpowiedzi</span>
+    </button>
+    <button id="choose-screen" class="choice" type="button">
+      <span class="choice-icon">📺</span><span class="choice-title">Ekran gry</span>
+      <span class="choice-sub">telewizor, iPad lub komputer dla wszystkich</span>
+    </button>
+  </div>
+  <p class="muted choose-note">Wybór zostanie zapamiętany na tym urządzeniu.</p>
 </section>
 
 <section id="s-join" class="screen hidden">
@@ -34,7 +50,7 @@
   <p id="join-error" class="error hidden"></p>
   <button id="join-btn" class="btn btn-big">Dołącz do gry</button>
   <p class="muted device" id="device-label"></p>
-  <p class="muted device">To ma być główny ekran gry (TV, iPad, komputer)? <a href="/tv" class="link">Otwórz ekran gry</a></p>
+  <p class="muted device"><a href="/?wybor=1" class="link">To jednak ekran gry? Zmień wybór</a></p>
 </section>
 
 <section id="s-lobby" class="screen hidden">

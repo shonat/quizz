@@ -51,6 +51,10 @@ Język gry: polski. Właściciel: Tomasz. Rozmawiamy po polsku.
 
 ## Ekrany
 
+### Strona główna (`/`): wybór roli
+
+Na `quizz.tomg.com.pl` urządzenie wybiera „📱 Gram” albo „📺 Ekran gry” (obsługa też pilotem). Wybór jest pamiętany w localStorage (`quiz.role`): gracz trafia od razu do dołączania, ekran od razu na `/tv`. Link z QR (`/?r=KOD`) i trwająca gra zawsze prowadzą do gracza. Zmiana wyboru: `/?wybor=1` (link na stronie gracza i przycisk w rogu ekranu gry).
+
 ### Ekran główny (`/tv`, alias `/ekran`)
 
 Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej przeglądarce. Cała scena jest projektowana w 1920×1080 i skalowana do okna (proporcje zachowane, bez przewijania), więc wygląda tak samo wszędzie. Na iPadzie i komputerze jest przycisk „Pełny ekran” i blokada wygaszania ekranu (Wake Lock, jeśli jest). Ograniczenia TV niżej nadal obowiązują, bo TV to najsłabsze z tych urządzeń.

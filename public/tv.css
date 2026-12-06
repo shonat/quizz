@@ -14,8 +14,9 @@ body {
   position: absolute; top: 0; left: 0; width: 1920px; height: 1080px;
   -webkit-transform-origin: 0 0; transform-origin: 0 0;
 }
+.corner { position: fixed; right: 16px; bottom: 16px; z-index: 20; }
 .fs-btn {
-  position: fixed; right: 16px; bottom: 16px; z-index: 20;
+  display: inline-block; margin-left: 10px; text-decoration: none;
   font-size: 18px; padding: 10px 16px; border-radius: 12px; border: 0;
   background: rgba(255,255,255,0.15); color: #fff; cursor: pointer;
 }

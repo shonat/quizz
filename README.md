@@ -3,8 +3,9 @@
 **TomGizz** – gra imprezowa w stylu Buzz!: pytania na telewizorze, telefony jako przyciski.
 Specyfikacja i plan prac: [CLAUDE.md](CLAUDE.md).
 
-- TV: `https://quizz.tomg.com.pl/tv`
-- Telefony: `https://quizz.tomg.com.pl` (albo kod QR z telewizora)
+Wszyscy wchodzą na `https://quizz.tomg.com.pl` i wybierają „📱 Gram” albo „📺 Ekran gry”
+(wybór jest zapamiętany na urządzeniu). Gracze mogą też po prostu zeskanować kod QR z ekranu gry.
+Bezpośrednio: ekran gry `/tv`, zmiana wyboru `/?wybor=1`.
 
 ## Lokalnie
 

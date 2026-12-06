@@ -56,3 +56,34 @@ input:focus { border-color: #ffd600; }
 .host-box { margin-top: 26px; padding: 16px; border-radius: 16px; background: rgba(255,214,0,0.1); }
 #lobby-info { margin-top: 20px; }
 .link { color: #ffd600; }
+
+/* Wybór roli urządzenia (strona główna) – działa też pilotem na TV */
+#s-choose { text-align: center; max-width: 900px; padding-top: 6vh; }
+.choose-q { font-size: 22px; margin: 18px 0 22px; }
+.choose { display: flex; flex-direction: column; }
+.choice {
+  display: block; width: 100%; margin-bottom: 16px; padding: 26px 16px; border-radius: 20px;
+  border: 3px solid #3d3380; background: rgba(255,255,255,0.07); color: #fff; cursor: pointer;
+}
+.choice:focus, .choice:hover { border-color: #ffd600; background: rgba(255,214,0,0.12); outline: none; }
+.choice-icon { display: block; font-size: 56px; }
+.choice-title { display: block; font-size: 28px; font-weight: bold; margin-top: 6px; }
+.choice-sub { display: block; font-size: 16px; color: #b8b5d6; margin-top: 4px; }
+.choose-note { margin-top: 10px; font-size: 14px; }
+@media (min-width: 700px) and (orientation: landscape) {
+  .choose { flex-direction: row; justify-content: space-between; }
+  .choice { width: 48%; padding: 40px 20px; }
+  .choice-icon { font-size: 80px; }
+  .choice-title { font-size: 36px; }
+  .choice-sub { font-size: 20px; }
+}
+@media (min-width: 1400px) and (orientation: landscape) {
+  #s-choose { max-width: 1500px; padding-top: 14vh; }
+  #s-choose .logo { font-size: 110px; }
+  .choose-q { font-size: 42px; margin: 30px 0 50px; }
+  .choice { padding: 60px 30px; border-width: 5px; border-radius: 32px; }
+  .choice-icon { font-size: 130px; }
+  .choice-title { font-size: 60px; }
+  .choice-sub { font-size: 32px; }
+  .choose-note { font-size: 28px; margin-top: 30px; }
+}

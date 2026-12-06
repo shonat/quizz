@@ -4,6 +4,7 @@
   var KEY_PROFILE = 'quiz.profile';   // { name, emoji, color }
   var KEY_SESSION = 'quiz.session';   // { code, token }
   var KEY_DEVICE = 'quiz.deviceId';
+  var KEY_ROLE = 'quiz.role';         // 'player' | 'screen' – co robi to urządzenie
 
   var $ = function (id) { return document.getElementById(id); };
   var socket = io({ transports: ['websocket', 'polling'], autoConnect: false });
@@ -42,7 +43,7 @@
 
   // ---------- ekrany ----------
   function show(id) {
-    ['s-loading', 's-join', 's-lobby'].forEach(function (s) { $(s).classList.toggle('hidden', s !== id); });
+    ['s-loading', 's-choose', 's-join', 's-lobby'].forEach(function (s) { $(s).classList.toggle('hidden', s !== id); });
   }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -172,16 +173,43 @@
   socket.on('room:state', renderState);
 
   // Model telefonu (Chrome na Androidzie podaje go przez Client Hints), potem łączymy.
-  function start() { socket.connect(); }
-  if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
-    var done = false;
-    var t = setTimeout(function () { if (!done) { done = true; start(); } }, 800);
-    navigator.userAgentData.getHighEntropyValues(['model']).then(function (v) {
-      model = (v && v.model) || '';
-    }).catch(function () {}).then(function () {
-      if (!done) { done = true; clearTimeout(t); start(); }
-    });
+  function boot() {
+    function start() { socket.connect(); }
+    if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+      var done = false;
+      var t = setTimeout(function () { if (!done) { done = true; start(); } }, 800);
+      navigator.userAgentData.getHighEntropyValues(['model']).then(function (v) {
+        model = (v && v.model) || '';
+      }).catch(function () {}).then(function () {
+        if (!done) { done = true; clearTimeout(t); start(); }
+      });
+    } else {
+      start();
+    }
+  }
+
+  // ---------- wybór: gracz czy ekran gry ----------
+  function setRole(r) { try { localStorage.setItem(KEY_ROLE, r); } catch (e) {} }
+  function getRole() { try { return localStorage.getItem(KEY_ROLE); } catch (e) { return null; } }
+
+  $('choose-player').addEventListener('click', function () {
+    setRole('player'); vibrate(30); show('s-loading'); boot();
+  });
+  $('choose-screen').addEventListener('click', function () {
+    setRole('screen'); location.href = '/tv';
+  });
+
+  var q = location.search;
+  if (/[?&]wybor=/.test(q)) {                       // „Zmień wybór”
+    setRole('');
+    show('s-choose'); $('choose-player').focus();
+  } else if (/[?&]r=/.test(q) || location.pathname === '/join' || getSession()) {
+    setRole('player'); boot();                       // z kodu QR albo gracz w trakcie gry
+  } else if (getRole() === 'player') {
+    boot();
+  } else if (getRole() === 'screen') {
+    location.replace('/tv');
   } else {
-    start();
+    show('s-choose'); $('choose-player').focus();
   }
 })();
