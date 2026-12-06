@@ -1,0 +1,770 @@
+[
+  {
+    "id": "jed-0003",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z kuchni którego kraju pochodzi sushi?",
+    "answers": [
+      "Tajlandii",
+      "Korei",
+      "Chin",
+      "Japonii"
+    ],
+    "correct": 3,
+    "fact": "Podstawą sushi jest ryż zaprawiony octem ryżowym.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_japo%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0004",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z którego kraju pochodzi paella, danie z ryżu i szafranu?",
+    "answers": [
+      "Włoch",
+      "Portugalii",
+      "Hiszpanii",
+      "Meksyku"
+    ],
+    "correct": 2,
+    "fact": "Paella to główna potrawa regionów Walencji i Murcji.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_hiszpa%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0005",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z czego robi się tofu?",
+    "answers": [
+      "Z kukurydzy",
+      "Z mleka krowiego",
+      "Z soi",
+      "Z ryżu"
+    ],
+    "correct": 2,
+    "fact": "Tofu to ścięte mleko sojowe, czyli twarożek sojowy.",
+    "source": "https://pl.wikipedia.org/wiki/Mleko_sojowe",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0006",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Kimchi, pikantna kiszona kapusta, to narodowe danie którego kraju?",
+    "answers": [
+      "Indii",
+      "Wietnamu",
+      "Korei",
+      "Japonii"
+    ],
+    "correct": 2,
+    "fact": "Koreańczycy jedzą kimchi niemal codziennie, a robią je zwykle z kapusty pekińskiej.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_korea%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0007",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z którego kraju pochodzi gulasz?",
+    "answers": [
+      "Z Czech",
+      "Z Austrii",
+      "Z Rumunii",
+      "Z Węgier"
+    ],
+    "correct": 3,
+    "fact": "Po węgiersku „gulyás” to pasterz bydła, a samo danie Węgrzy jedzą jako gęstą zupę.",
+    "source": "https://pl.wikipedia.org/wiki/Zupa_gulaszowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0008",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Fondue z roztopionego sera, w którym macza się kawałki chleba, to specjał którego kraju?",
+    "answers": [
+      "Szwajcarii",
+      "Holandii",
+      "Belgii",
+      "Austrii"
+    ],
+    "correct": 0,
+    "fact": "Do fondue używa się serów takich jak gruyère czy ementaler, z dodatkiem białego wina i czosnku.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_szwajcarska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0009",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Co jest w farszu pierogów ruskich?",
+    "answers": [
+      "Truskawki",
+      "Ziemniaki i twaróg",
+      "Mięso",
+      "Kapusta i grzyby"
+    ],
+    "correct": 1,
+    "fact": "Dawniej w biedniejszych domach farsz był tylko z ziemniaków i smalcu.",
+    "source": "https://pl.wikipedia.org/wiki/Pierogi_ruskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0010",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z jakich warzyw gotuje się barszcz czerwony?",
+    "answers": [
+      "Z czerwonej kapusty",
+      "Z pomidorów",
+      "Z rzodkiewek",
+      "Z buraków"
+    ],
+    "correct": 3,
+    "fact": "Na Wigilię barszcz zakwasza się kwasem buraczanym przygotowanym nawet dwa tygodnie wcześniej.",
+    "source": "https://pl.wikipedia.org/wiki/Barszcz_(potrawa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0011",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z czego robi się czekoladę?",
+    "answers": [
+      "Z ziaren kawy",
+      "Z karobu",
+      "Z ziaren kakaowca",
+      "Z orzechów laskowych"
+    ],
+    "correct": 2,
+    "fact": "Biała czekolada nie ma miazgi kakaowej, a z kakaowca zawiera tylko masło kakaowe.",
+    "source": "https://pl.wikipedia.org/wiki/Czekolada",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0012",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z kuchni którego kraju pochodzi pad thai, smażony makaron ryżowy?",
+    "answers": [
+      "Tajlandii",
+      "Chin",
+      "Japonii",
+      "Indii"
+    ],
+    "correct": 0,
+    "fact": "W Laosie jada się jego odmianę o nazwie pad lao.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_tajska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0013",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Kuchnia którego kraju słynie z jedzenia ślimaków, czyli „escargots”?",
+    "answers": [
+      "Szwecji",
+      "Polski",
+      "Francji",
+      "Niemiec"
+    ],
+    "correct": 2,
+    "fact": "Najsłynniejsze są ślimaki po burgundzku, z masłem, pietruszką i czosnkiem.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Alimaki_l%C4%85dowe_w_kuchni",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0014",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Fish and chips, czyli smażona ryba z frytkami, to klasyk kuchni którego kraju?",
+    "answers": [
+      "Norwegii",
+      "Wielkiej Brytanii",
+      "Kanady",
+      "Irlandii"
+    ],
+    "correct": 1,
+    "fact": "Frytki Brytyjczycy najczęściej posypują solą i polewają octem.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_angielska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0015",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "W którym mieście 11 listopada je się rogale świętomarcińskie?",
+    "answers": [
+      "W Gdańsku",
+      "W Krakowie",
+      "W Lublinie",
+      "W Poznaniu"
+    ],
+    "correct": 3,
+    "fact": "Rogal ma nadzienie z białego maku. Tylko cukiernie z certyfikatem mogą używać tej nazwy.",
+    "source": "https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0016",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z którego miasta pochodzi słynny obwarzanek?",
+    "answers": [
+      "Z Wrocławia",
+      "Z Torunia",
+      "Z Krakowa",
+      "Z Warszawy"
+    ],
+    "correct": 2,
+    "fact": "Już w 1496 roku król Jan Olbracht pozwolił go piec tylko krakowskim piekarzom.",
+    "source": "https://pl.wikipedia.org/wiki/Obwarzanek_krakowski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0017",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Co oznacza, że makaron jest ugotowany „al dente”?",
+    "answers": [
+      "Jest bardzo miękki",
+      "Jest przypalony",
+      "Jest lekko twardy, „na ząb”",
+      "Jest surowy"
+    ],
+    "correct": 2,
+    "fact": "Taki makaron stawia zębom lekki opór przy gryzieniu.",
+    "source": "https://pl.wikipedia.org/wiki/Makaron",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0018",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "W który dzień tradycyjnie je się dużo pączków i faworków?",
+    "answers": [
+      "W Wigilię",
+      "W tłusty czwartek",
+      "W Andrzejki",
+      "W Prima Aprilis"
+    ],
+    "correct": 1,
+    "fact": "To ostatni czwartek karnawału. Stąd też powiedzenie „żyć jak pączek w maśle”.",
+    "source": "https://pl.wikipedia.org/wiki/T%C5%82usty_czwartek",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0019",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z którego włoskiego miasta pochodzi pizza Margherita?",
+    "answers": [
+      "Z Neapolu",
+      "Z Mediolanu",
+      "Z Wenecji",
+      "Z Rzymu"
+    ],
+    "correct": 0,
+    "fact": "Pomidory, mozzarella i bazylia mają te same kolory co flaga Włoch.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_w%C5%82oska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0020",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z czego głównie robi się hummus?",
+    "answers": [
+      "Z bobu",
+      "Z ciecierzycy",
+      "Z fasoli",
+      "Z soczewicy"
+    ],
+    "correct": 1,
+    "fact": "Ciecierzycę miesza się z pastą sezamową tahini, oliwą, cytryną i czosnkiem.",
+    "source": "https://pl.wikipedia.org/wiki/Ciecierzyca_pospolita",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0021",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Na zakwasie z jakiej mąki gotuje się tradycyjny żur?",
+    "answers": [
+      "Kukurydzianej",
+      "Ryżowej",
+      "Żytniej",
+      "Gryczanej"
+    ],
+    "correct": 2,
+    "fact": "Zakwas robiono z razowej mąki żytniej ze skórką chleba i trzymano w cieple około tygodnia.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%BBur",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0022",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z mleka jakiego zwierzęcia robi się oscypek?",
+    "answers": [
+      "Owcy",
+      "Bawolicy",
+      "Krowy",
+      "Kozy"
+    ],
+    "correct": 0,
+    "fact": "Przy robieniu oscypków zostaje serwatka zwana żętycą, którą chętnie piją górale.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%BB%C4%99tyca",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0023",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z mleka jakiego zwierzęcia jest oryginalna włoska mozzarella di bufala?",
+    "answers": [
+      "Bawolicy",
+      "Owcy",
+      "Kozy",
+      "Wielbłądzicy"
+    ],
+    "correct": 0,
+    "fact": "Mleko bawole ma lekko orzechowy posmak.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_w%C5%82oska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0024",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Czym jest wasabi, zielona pasta podawana do sushi?",
+    "answers": [
+      "Zielonym groszkiem",
+      "Japońskim chrzanem",
+      "Wodorostem",
+      "Japońską papryką"
+    ],
+    "correct": 1,
+    "fact": "Świeże kłącze wasabi tradycyjnie ściera się na tarce ze skóry rekina.",
+    "source": "https://pl.wikipedia.org/wiki/Chrzan_japo%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0025",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z której części rośliny otrzymuje się cynamon?",
+    "answers": [
+      "Z nasion",
+      "Z korzenia",
+      "Z kory",
+      "Z kwiatów"
+    ],
+    "correct": 2,
+    "fact": "Paski kory zwijają się w trakcie suszenia w rurki, czyli laski cynamonu.",
+    "source": "https://pl.wikipedia.org/wiki/Cynamonowiec_cejlo%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0026",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Apfelstrudel, czyli strudel jabłkowy, to słynny deser kuchni którego kraju?",
+    "answers": [
+      "Szwecji",
+      "Francji",
+      "Grecji",
+      "Austrii"
+    ],
+    "correct": 3,
+    "fact": "W wiedeńskich kawiarniach podaje się go na ciepło z sosem waniliowym.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_austriacka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0027",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z kuchni którego kraju pochodzi zupa phở z makaronem ryżowym?",
+    "answers": [
+      "Indonezji",
+      "Chin",
+      "Japonii",
+      "Wietnamu"
+    ],
+    "correct": 3,
+    "fact": "Najczęściej jest wołowa (phở bò) albo z kurczakiem (phở gà).",
+    "source": "https://pl.wikipedia.org/wiki/Ph%E1%BB%9F",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0028",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Z czego, oprócz oleju, robi się klasyczny majonez?",
+    "answers": [
+      "Z białek jaj",
+      "Z mleka",
+      "Z masła",
+      "Z żółtek jaj"
+    ],
+    "correct": 3,
+    "fact": "Majonez to emulsja: olej dodaje się powoli, cienkim strumieniem.",
+    "source": "https://pl.wikipedia.org/wiki/Majonez",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0029",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Skąd pochodzi ziemniak?",
+    "answers": [
+      "Z Chin",
+      "Z Ameryki Południowej",
+      "Z Irlandii",
+      "Z Polski"
+    ],
+    "correct": 1,
+    "fact": "Ludzie w Andach uprawiali go już tysiące lat temu, a Hiszpanie przywieźli go do Europy w XVI wieku.",
+    "source": "https://pl.wikipedia.org/wiki/Ziemniak",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0030",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Czym botanicznie jest pomidor?",
+    "answers": [
+      "Łodygą",
+      "Liściem",
+      "Korzeniem",
+      "Owocem (jagodą)"
+    ],
+    "correct": 3,
+    "fact": "W kuchni i w handlu pomidor jest jednak warzywem.",
+    "source": "https://pl.wikipedia.org/wiki/Jagoda_(botanika)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0031",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Do jakich roślin należą orzeszki ziemne?",
+    "answers": [
+      "Do strączkowych, jak groch i fasola",
+      "Do palm",
+      "Do drzew orzechowych",
+      "Do zbóż"
+    ],
+    "correct": 0,
+    "fact": "Kwiaty orzachy po przekwitnięciu wciskają strąki w glebę i tam dojrzewają orzeszki.",
+    "source": "https://pl.wikipedia.org/wiki/Orzacha_podziemna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0032",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Ikrą jakich ryb jest prawdziwy czarny kawior?",
+    "answers": [
+      "Łososi",
+      "Dorszy",
+      "Śledzi",
+      "Jesiotrów"
+    ],
+    "correct": 3,
+    "fact": "Najwyżej ceni się kawior z bieługi, największego jesiotra.",
+    "source": "https://pl.wikipedia.org/wiki/Bie%C5%82uga",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0033",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Haggis, czyli owczy żołądek nadziewany podrobami i owsem, to danie którego kraju?",
+    "answers": [
+      "Irlandii",
+      "Islandii",
+      "Szkocji",
+      "Walii"
+    ],
+    "correct": 2,
+    "fact": "Je się go w Noc Burnsa, na cześć poety, który napisał „Odę do haggisa”.",
+    "source": "https://pl.wikipedia.org/wiki/Portal:Szkocja/Kuchnia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0034",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Jak nazywa się piąty smak, obok słodkiego, słonego, kwaśnego i gorzkiego?",
+    "answers": [
+      "Ostry",
+      "Cierpki",
+      "Umami",
+      "Pikantny"
+    ],
+    "correct": 2,
+    "fact": "W 1908 roku odkrył go Kikunae Ikeda, badając smak wodorostów kombu.",
+    "source": "https://pl.wikipedia.org/wiki/Glutaminian_sodu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0035",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Jaki cukier jest w mleku?",
+    "answers": [
+      "Maltoza",
+      "Laktoza",
+      "Sacharoza",
+      "Fruktoza"
+    ],
+    "correct": 1,
+    "fact": "Osoby z nietolerancją laktozy mają za mało enzymu laktazy.",
+    "source": "https://pl.wikipedia.org/wiki/Laktoza",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0036",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Które zboże zawiera gluten?",
+    "answers": [
+      "Kukurydza",
+      "Ryż",
+      "Pszenica",
+      "Gryka"
+    ],
+    "correct": 2,
+    "fact": "Osoby z celiakią nie mogą jeść pszenicy, żyta ani jęczmienia.",
+    "source": "https://pl.wikipedia.org/wiki/Celiakia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0037",
+    "category": "jedzenie",
+    "difficulty": 2,
+    "question": "Jak inaczej nazywa się faworki?",
+    "answers": [
+      "Chrust",
+      "Oponki",
+      "Racuchy",
+      "Pampuchy"
+    ],
+    "correct": 0,
+    "fact": "Słodkie, kruche wstążki z ciasta smaży się w głębokim tłuszczu i posypuje cukrem pudrem.",
+    "source": "https://pl.wikipedia.org/wiki/Faworki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0038",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z kuchni którego kraju pochodzi deser tiramisu?",
+    "answers": [
+      "Hiszpanii",
+      "Francji",
+      "Grecji",
+      "Włoch"
+    ],
+    "correct": 3,
+    "fact": "Głównym składnikiem tiramisu jest bardzo tłusty włoski ser mascarpone.",
+    "source": "https://pl.wikipedia.org/wiki/Kuchnia_w%C5%82oska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0039",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Sznycel wiedeński to panierowany kotlet z jakiego mięsa?",
+    "answers": [
+      "Z cielęciny",
+      "Z indyka",
+      "Z kurczaka",
+      "Z wieprzowiny"
+    ],
+    "correct": 0,
+    "fact": "Wersja z wieprzowiny może się nazywać tylko „sznycel po wiedeńsku”.",
+    "source": "https://pl.wikipedia.org/wiki/Sznycel_wiede%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0040",
+    "category": "jedzenie",
+    "difficulty": 1,
+    "question": "Z którego kraju pochodzi ser gouda?",
+    "answers": [
+      "Z Danii",
+      "Z Francji",
+      "Ze Szwajcarii",
+      "Z Holandii"
+    ],
+    "correct": 3,
+    "fact": "Nazwa pochodzi od miasta Gouda, ale nazwa nie jest chroniona, więc goudę robi się na całym świecie.",
+    "source": "https://pl.wikipedia.org/wiki/Gouda_(ser)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0041",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Z mleka jakiego zwierzęcia robi się francuski ser roquefort?",
+    "answers": [
+      "Kozy",
+      "Owcy",
+      "Krowy",
+      "Bawolicy"
+    ],
+    "correct": 1,
+    "fact": "Dojrzewa w naturalnych grotach w Roquefort-sur-Soulzon, gdzie rozwija się pleśń Penicillium roqueforti.",
+    "source": "https://pl.wikipedia.org/wiki/Roquefort_(ser)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0042",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Z której części kwiatu krokusa robi się szafran, najdroższą przyprawę świata?",
+    "answers": [
+      "Z cebulek",
+      "Z płatków",
+      "Z pyłku",
+      "Ze znamion słupków"
+    ],
+    "correct": 3,
+    "fact": "Na 1 kg szafranu potrzeba około 150 tysięcy kwiatów.",
+    "source": "https://pl.wikipedia.org/wiki/Szafran_(przyprawa)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0043",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Do jakiej rodziny roślin należy wanilia?",
+    "answers": [
+      "Traw",
+      "Storczykowatych",
+      "Różowatych",
+      "Bobowatych"
+    ],
+    "correct": 1,
+    "fact": "Laski wanilii to owoce pnącza, które zbiera się niedojrzałe, a potem fermentuje.",
+    "source": "https://pl.wikipedia.org/wiki/Wanilia_p%C5%82askolistna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0044",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Na czym oprócz zasmażki z masła i mąki opiera się sos beszamelowy?",
+    "answers": [
+      "Na winie",
+      "Na bulionie wołowym",
+      "Na śmietanie",
+      "Na mleku"
+    ],
+    "correct": 3,
+    "fact": "Beszamel to jeden z pięciu sosów bazowych kuchni francuskiej. Z dodatkiem sera nazywa się sosem Mornay.",
+    "source": "https://pl.wikipedia.org/wiki/Beszamel",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0045",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Czym są małe „pestki” na powierzchni truskawki?",
+    "answers": [
+      "Nasionami w miąższu",
+      "Pąkami liści",
+      "Pręcikami",
+      "Owocami (orzeszkami)"
+    ],
+    "correct": 3,
+    "fact": "Czerwona część truskawki to tylko rozrośnięte dno kwiatowe, czyli owoc pozorny.",
+    "source": "https://pl.wikipedia.org/wiki/Truskawka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0046",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Z którego kraju pochodzi kiwi?",
+    "answers": [
+      "Z Australii",
+      "Z Chin",
+      "Z Brazylii",
+      "Z Nowej Zelandii"
+    ],
+    "correct": 1,
+    "fact": "Nowa Zelandia rozsławiła owoc i w 1959 roku nazwała go „kiwifruit” od swojego ptaka.",
+    "source": "https://pl.wikipedia.org/wiki/Aktinidia_chi%C5%84ska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0047",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Co oznacza w kuchni krojenie „julienne”?",
+    "answers": [
+      "W cienkie słupki",
+      "W kostkę",
+      "W plastry",
+      "W ćwiartki"
+    ],
+    "correct": 0,
+    "fact": "Słupki mają około 5 cm długości i 2 mm grubości. Najczęściej tak kroi się marchew i seler.",
+    "source": "https://pl.wikipedia.org/wiki/Julienne_(kuchnia)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0048",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "W jakiej skali mierzy się ostrość papryczek chili?",
+    "answers": [
+      "Beauforta",
+      "Scoville’a",
+      "Mohsa",
+      "Richtera"
+    ],
+    "correct": 1,
+    "fact": "Skala pokazuje ilość kapsaicyny. Słodka papryka ma 0 jednostek, a czysta kapsaicyna około 16 milionów.",
+    "source": "https://pl.wikipedia.org/wiki/Skala_Scoville%E2%80%99a",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0049",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Z którego miasta naprawdę pochodzi gofr brukselski?",
+    "answers": [
+      "Z Gandawy",
+      "Z Antwerpii",
+      "Z Brukseli",
+      "Z Amsterdamu"
+    ],
+    "correct": 0,
+    "fact": "Cukiernik z Gandawy nazwał go „brukselskim” dla lepszej sprzedaży. W sprzedaży pojawił się w 1839 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Gofr_brukselski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "jed-0050",
+    "category": "jedzenie",
+    "difficulty": 3,
+    "question": "Czym właściwie jest roślina, na której rosną banany?",
+    "answers": [
+      "Krzewem",
+      "Drzewem",
+      "Wielką byliną zielną",
+      "Palmą"
+    ],
+    "correct": 2,
+    "fact": "„Pień” banana to pseudołodyga zbudowana z pochew liściowych, bez drewna. Sam banan botanicznie jest jagodą.",
+    "source": "https://pl.wikipedia.org/wiki/Banan_(owoc)",
+    "verified": "2026-12-06"
+  }
+]
