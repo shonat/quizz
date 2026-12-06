@@ -1,0 +1,930 @@
+[
+  {
+    "id": "nau-0003",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Która planeta jest największa w Układzie Słonecznym?",
+    "answers": [
+      "Ziemia",
+      "Neptun",
+      "Saturn",
+      "Jowisz"
+    ],
+    "correct": 3,
+    "fact": "Jowisz to gazowy olbrzym, około 318 razy masywniejszy od Ziemi.",
+    "source": "https://pl.wikipedia.org/wiki/Jowisz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0004",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Którą planetę nazywa się „Czerwoną Planetą”?",
+    "answers": [
+      "Merkurego",
+      "Wenus",
+      "Jowisza",
+      "Marsa"
+    ],
+    "correct": 3,
+    "fact": "Czerwony kolor nadają jej tlenki żelaza, czyli po prostu rdza na powierzchni.",
+    "source": "https://pl.wikipedia.org/wiki/Mars_(planeta)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0005",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Jak nazywają się dwa księżyce Marsa?",
+    "answers": [
+      "Tytan i Rea",
+      "Fobos i Deimos",
+      "Io i Europa",
+      "Charon i Nyks"
+    ],
+    "correct": 1,
+    "fact": "Nazwy pochodzą od synów Aresa, greckiego boga wojny. Odkrył je Asaph Hall w 1877 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Mars_(planeta)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0006",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Ile planet ma Układ Słoneczny od 2006 roku?",
+    "answers": [
+      "7",
+      "9",
+      "10",
+      "8"
+    ],
+    "correct": 3,
+    "fact": "W 2006 roku Międzynarodowa Unia Astronomiczna uznała Plutona za planetę karłowatą.",
+    "source": "https://pl.wikipedia.org/wiki/(134340)_Pluton",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0007",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jakim ciałem niebieskim jest Pluton od 2006 roku?",
+    "answers": [
+      "Kometą",
+      "Planetą karłowatą",
+      "Księżycem Neptuna",
+      "Planetoidą"
+    ],
+    "correct": 1,
+    "fact": "Pluton nie „oczyścił” swojej orbity z innych ciał, więc nie spełnia definicji planety.",
+    "source": "https://pl.wikipedia.org/wiki/Planeta_kar%C5%82owata",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0008",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Jaki gaz rośliny pobierają z powietrza podczas fotosyntezy?",
+    "answers": [
+      "Dwutlenek węgla",
+      "Azot",
+      "Tlen",
+      "Hel"
+    ],
+    "correct": 0,
+    "fact": "Produktami fotosyntezy są cukry i tlen, którym oddychamy.",
+    "source": "https://pl.wikipedia.org/wiki/Fotosynteza",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0009",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Jak nazywa się zielony barwnik, dzięki któremu rośliny prowadzą fotosyntezę?",
+    "answers": [
+      "Hemoglobina",
+      "Chlorofil",
+      "Karoten",
+      "Melanina"
+    ],
+    "correct": 1,
+    "fact": "To chlorofil nadaje liściom zielony kolor.",
+    "source": "https://pl.wikipedia.org/wiki/Fotosynteza",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0010",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Które zwierzę jest najszybsze na lądzie?",
+    "answers": [
+      "Gepard",
+      "Antylopa",
+      "Struś",
+      "Lew"
+    ],
+    "correct": 0,
+    "fact": "Na krótkim dystansie gepard rozpędza się do około 100 km/h w ciągu kilku sekund.",
+    "source": "https://pl.wikipedia.org/wiki/Gepard_grzywiasty",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0011",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Które ssaki potrafią naprawdę latać, machając skrzydłami?",
+    "answers": [
+      "Nietoperze",
+      "Kolibry",
+      "Lotokoty",
+      "Wiewiórki latające"
+    ],
+    "correct": 0,
+    "fact": "Skrzydła nietoperzy to przekształcone przednie kończyny z błoną między palcami. Kolibry to ptaki.",
+    "source": "https://pl.wikipedia.org/wiki/Lot_aktywny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0012",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Z ilu komór i przedsionków razem składa się serce człowieka?",
+    "answers": [
+      "6",
+      "4",
+      "2",
+      "3"
+    ],
+    "correct": 1,
+    "fact": "Serce ma dwa przedsionki i dwie komory, a między nimi są cztery zastawki.",
+    "source": "https://pl.wikipedia.org/wiki/Budowa_serca_cz%C5%82owieka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0013",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Który narząd człowieka jest największy?",
+    "answers": [
+      "Płuca",
+      "Skóra",
+      "Wątroba",
+      "Mózg"
+    ],
+    "correct": 1,
+    "fact": "Skóra dorosłego człowieka ma 1,5–2 m² powierzchni.",
+    "source": "https://pl.wikipedia.org/wiki/Sk%C3%B3ra",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0014",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Kijanka to larwa jakiego zwierzęcia?",
+    "answers": [
+      "Żaby",
+      "Jaszczurki",
+      "Ryby",
+      "Ważki"
+    ],
+    "correct": 0,
+    "fact": "Kijanka oddycha skrzelami, a podczas przeobrażenia traci ogon i skrzela i wyrastają jej nogi.",
+    "source": "https://pl.wikipedia.org/wiki/Kijanka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0015",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Gdzie dziko żyją prawie wszystkie pingwiny?",
+    "answers": [
+      "Na półkuli północnej",
+      "Na półkuli południowej",
+      "W Arktyce",
+      "W tropikalnej Afryce"
+    ],
+    "correct": 1,
+    "fact": "Jedynym wyjątkiem jest pingwin równikowy z Galapagos, który gniazduje tuż na północ od równika.",
+    "source": "https://pl.wikipedia.org/wiki/Pingwin_r%C3%B3wnikowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0016",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który gaz stanowi największą część powietrza?",
+    "answers": [
+      "Argon",
+      "Tlen",
+      "Azot",
+      "Dwutlenek węgla"
+    ],
+    "correct": 2,
+    "fact": "Suche powietrze to w około 78% azot i w 21% tlen.",
+    "source": "https://pl.wikipedia.org/wiki/Powietrze",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0017",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Kto sformułował prawo powszechnego ciążenia?",
+    "answers": [
+      "Isaac Newton",
+      "Mikołaj Kopernik",
+      "Albert Einstein",
+      "Galileusz"
+    ],
+    "correct": 0,
+    "fact": "Newton opisał je w dziele „Principia” wydanym w 1687 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Prawo_powszechnego_ci%C4%85%C5%BCenia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0018",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Kto napisał „O powstawaniu gatunków” i opisał dobór naturalny?",
+    "answers": [
+      "Isaac Newton",
+      "Grzegorz Mendel",
+      "Ludwik Pasteur",
+      "Karol Darwin"
+    ],
+    "correct": 3,
+    "fact": "Wiele dowodów Darwin zebrał podczas rejsu statkiem HMS Beagle. Książka ukazała się w 1859 roku.",
+    "source": "https://pl.wikipedia.org/wiki/O_powstawaniu_gatunk%C3%B3w",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0019",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Która gwiazda jest najbliżej Ziemi?",
+    "answers": [
+      "Słońce",
+      "Syriusz",
+      "Gwiazda Polarna",
+      "Proxima Centauri"
+    ],
+    "correct": 0,
+    "fact": "Proxima Centauri jest najbliżej Słońca, ale jej światło leci do nas ponad 4 lata.",
+    "source": "https://pl.wikipedia.org/wiki/Gwiazdy_po%C5%82o%C5%BCone_najbli%C5%BCej_Ziemi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0020",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Ile mniej więcej leci do Ziemi światło ze Słońca?",
+    "answers": [
+      "8 godzin",
+      "8 minut",
+      "8 sekund",
+      "8 dni"
+    ],
+    "correct": 1,
+    "fact": "Dokładnie to około 8 minut i 19 sekund.",
+    "source": "https://pl.wikipedia.org/wiki/Rok_%C5%9Bwietlny",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0021",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Z czego głównie są zbudowane pierścienie Saturna?",
+    "answers": [
+      "Z gazu",
+      "Z lodu",
+      "Z piasku",
+      "Z lawy"
+    ],
+    "correct": 1,
+    "fact": "Cząstki lodu i skał mają wielkość od pyłku do małego samochodu.",
+    "source": "https://pl.wikipedia.org/wiki/Pier%C5%9Bcienie_Saturna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0022",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Który minerał ma najwyższą twardość, 10 w skali Mohsa?",
+    "answers": [
+      "Kwarc",
+      "Topaz",
+      "Diament",
+      "Korund"
+    ],
+    "correct": 2,
+    "fact": "Diament można zarysować tylko innym diamentem.",
+    "source": "https://pl.wikipedia.org/wiki/Skala_twardo%C5%9Bci_Mohsa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0023",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Którą witaminę skóra wytwarza pod wpływem słońca?",
+    "answers": [
+      "A",
+      "D",
+      "C",
+      "B12"
+    ],
+    "correct": 1,
+    "fact": "Do jej produkcji potrzebne jest promieniowanie UV-B.",
+    "source": "https://pl.wikipedia.org/wiki/Witamina_D3",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0024",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Który ptak jest największy na świecie?",
+    "answers": [
+      "Kondor",
+      "Emu",
+      "Struś",
+      "Albatros"
+    ],
+    "correct": 2,
+    "fact": "Struś osiąga do 2,5 m wysokości i 150 kg masy, ale nie umie latać.",
+    "source": "https://pl.wikipedia.org/wiki/Nielot",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0025",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Liśćmi jakiego drzewa żywi się koala?",
+    "answers": [
+      "Bambusa",
+      "Akacji",
+      "Palmy",
+      "Eukaliptusa"
+    ],
+    "correct": 3,
+    "fact": "Koala zjada dziennie do 1 kg liści i z nich czerpie prawie całą wodę.",
+    "source": "https://pl.wikipedia.org/wiki/Koala_australijski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0026",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Co jest głównym pokarmem pandy wielkiej?",
+    "answers": [
+      "Ryby",
+      "Trawa morska",
+      "Bambus",
+      "Owoce"
+    ],
+    "correct": 2,
+    "fact": "Panda zjada dziennie nawet ponad 12 kg bambusa, a trawi tylko niewielką jego część.",
+    "source": "https://pl.wikipedia.org/wiki/Panda_wielka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0027",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Czym oddychają ryby?",
+    "answers": [
+      "Płucami",
+      "Tylko skórą",
+      "Płetwami",
+      "Skrzelami"
+    ],
+    "correct": 3,
+    "fact": "Krew w skrzelach płynie w przeciwną stronę niż woda, dzięki czemu ryba pobiera więcej tlenu.",
+    "source": "https://pl.wikipedia.org/wiki/Skrzela_(anatomia)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0028",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Jakim gazem napełnia się balony, żeby same unosiły się do góry?",
+    "answers": [
+      "Tlenem",
+      "Dwutlenkiem węgla",
+      "Helem",
+      "Azotem"
+    ],
+    "correct": 2,
+    "fact": "Hel jest lżejszy od powietrza i nie pali się, w odróżnieniu od wodoru.",
+    "source": "https://pl.wikipedia.org/wiki/Hel_(pierwiastek)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0029",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Ile nóg razem ze szczypcami ma homar?",
+    "answers": [
+      "8",
+      "12",
+      "10",
+      "6"
+    ],
+    "correct": 2,
+    "fact": "Homar należy do dziesięcionogów, tak jak kraby i raki. Pierwsza para odnóży zmieniła się w szczypce.",
+    "source": "https://pl.wikipedia.org/wiki/Dziesi%C4%99cionogi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0030",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jaki symbol chemiczny ma żelazo?",
+    "answers": [
+      "Zn",
+      "Ir",
+      "Ż",
+      "Fe"
+    ],
+    "correct": 3,
+    "fact": "Fe to skrót od łacińskiego „ferrum”.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%BBelazo",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0031",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jak nazywa się samiec pszczoły miodnej?",
+    "answers": [
+      "Czerw",
+      "Truteń",
+      "Szerszeń",
+      "Trzmiel"
+    ],
+    "correct": 1,
+    "fact": "Trutnie nie pracują w ulu. Jesienią robotnice wyganiają je na zewnątrz.",
+    "source": "https://pl.wikipedia.org/wiki/Trute%C5%84",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0032",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "W jakich jednostkach mierzy się siłę?",
+    "answers": [
+      "W paskalach",
+      "W dżulach",
+      "W niutonach",
+      "W watach"
+    ],
+    "correct": 2,
+    "fact": "Siła 1 niutona nadaje masie 1 kg przyspieszenie 1 m/s².",
+    "source": "https://pl.wikipedia.org/wiki/Niuton",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0033",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Ile w przybliżeniu wynosi prędkość światła w próżni?",
+    "answers": [
+      "30 000 km/h",
+      "3 mln km/s",
+      "300 000 km/s",
+      "300 km/s"
+    ],
+    "correct": 2,
+    "fact": "Dokładnie 299 792 458 m/s. Od 1983 roku tą wartością definiuje się metr.",
+    "source": "https://pl.wikipedia.org/wiki/Pr%C4%99dko%C5%9B%C4%87_%C5%9Bwiat%C5%82a",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0034",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Którzy uczeni w 1953 roku opisali budowę DNA jako podwójną helisę?",
+    "answers": [
+      "Bohr i Heisenberg",
+      "Curie i Becquerel",
+      "Watson i Crick",
+      "Pasteur i Koch"
+    ],
+    "correct": 2,
+    "fact": "Korzystali ze zdjęć rentgenowskich Rosalind Franklin. W 1962 roku dostali za to Nagrodę Nobla.",
+    "source": "https://pl.wikipedia.org/wiki/Podw%C3%B3jna_helisa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0035",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Na jakiej roślinie Grzegorz Mendel badał dziedziczenie cech?",
+    "answers": [
+      "Na róży",
+      "Na grochu",
+      "Na ziemniaku",
+      "Na pszenicy"
+    ],
+    "correct": 1,
+    "fact": "Mendel opublikował swoje wyniki w 1866 roku, ale docenili je dopiero badacze w 1900 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Prawa_Mendla",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0036",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Ile chromosomów ma zwykle komórka człowieka?",
+    "answers": [
+      "23",
+      "64",
+      "48",
+      "46"
+    ],
+    "correct": 3,
+    "fact": "To 23 pary: 22 pary autosomów i para chromosomów płci.",
+    "source": "https://pl.wikipedia.org/wiki/Chromosomy_p%C5%82ci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0037",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Gdzie w ciele człowieka jest najmniejsza kość, strzemiączko?",
+    "answers": [
+      "W krtani",
+      "W uchu",
+      "W nosie",
+      "W palcu u stopy"
+    ],
+    "correct": 1,
+    "fact": "Strzemiączko ma około 3 mm długości i razem z młoteczkiem i kowadełkiem przenosi drgania do ucha wewnętrznego.",
+    "source": "https://pl.wikipedia.org/wiki/Strzemi%C4%85czko",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0038",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który narząd wytwarza żółć?",
+    "answers": [
+      "Trzustka",
+      "Pęcherzyk żółciowy",
+      "Wątroba",
+      "Śledziona"
+    ],
+    "correct": 2,
+    "fact": "Pęcherzyk żółciowy tylko ją przechowuje i zagęszcza. Wątroba wytwarza do 1,5 litra żółci na dobę.",
+    "source": "https://pl.wikipedia.org/wiki/P%C4%99cherzyk_%C5%BC%C3%B3%C5%82ciowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0039",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który pierwiastek ma symbol Na?",
+    "answers": [
+      "Neon",
+      "Sód",
+      "Azot",
+      "Nikiel"
+    ],
+    "correct": 1,
+    "fact": "Na to skrót od łacińskiego „natrium”. Sód reaguje z wodą gwałtownie, czasem wybuchowo.",
+    "source": "https://pl.wikipedia.org/wiki/S%C3%B3d",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0040",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jakie pH ma czysta woda w temperaturze 25 °C?",
+    "answers": [
+      "14",
+      "7",
+      "0",
+      "10"
+    ],
+    "correct": 1,
+    "fact": "pH poniżej 7 oznacza odczyn kwaśny, a powyżej 7 zasadowy.",
+    "source": "https://pl.wikipedia.org/wiki/Skala_pH",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0041",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który metal jest ciekły w temperaturze pokojowej?",
+    "answers": [
+      "Cyna",
+      "Ołów",
+      "Rtęć",
+      "Glin"
+    ],
+    "correct": 2,
+    "fact": "Rtęć krzepnie dopiero w temperaturze −38,83 °C.",
+    "source": "https://pl.wikipedia.org/wiki/Rt%C4%99%C4%87",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0042",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "W jakich jednostkach mierzy się moc?",
+    "answers": [
+      "W amperach",
+      "W watach",
+      "W woltach",
+      "W niutonach"
+    ],
+    "correct": 1,
+    "fact": "Nazwa pochodzi od Jamesa Watta, wynalazcy, który udoskonalił maszynę parową.",
+    "source": "https://pl.wikipedia.org/wiki/Moc",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0043",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Dlaczego w kosmicznej próżni nie słychać wybuchów?",
+    "answers": [
+      "Przeszkadza promieniowanie Słońca",
+      "Dźwięk potrzebuje ośrodka, np. powietrza",
+      "Dźwięk jest tam za szybki",
+      "W kosmosie jest za zimno"
+    ],
+    "correct": 1,
+    "fact": "Dźwięk to drgania cząsteczek ośrodka, a światło może biec przez próżnię.",
+    "source": "https://pl.wikipedia.org/wiki/D%C5%BAwi%C4%99k",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0044",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który uczony miał zawołać „Heureka!” podczas kąpieli?",
+    "answers": [
+      "Euklides",
+      "Arystoteles",
+      "Archimedes",
+      "Pitagoras"
+    ],
+    "correct": 2,
+    "fact": "„Heureka” znaczy po grecku „znalazłem”. Archimedes sformułował prawo wyporu.",
+    "source": "https://pl.wikipedia.org/wiki/Heureka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0045",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Jak nazywał się pierwszy sztuczny satelita Ziemi, wystrzelony w 1957 roku?",
+    "answers": [
+      "Wostok 1",
+      "Sputnik 1",
+      "Explorer 1",
+      "Apollo 1"
+    ],
+    "correct": 1,
+    "fact": "Sputnik 1 krążył wokół Ziemi 92 doby. Miesiąc później w Sputniku 2 poleciała suczka Łajka.",
+    "source": "https://pl.wikipedia.org/wiki/Sztuczny_satelita",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0046",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Do którego królestwa organizmów należą grzyby?",
+    "answers": [
+      "Do bakterii",
+      "Do roślin",
+      "Do osobnego królestwa grzybów",
+      "Do zwierząt"
+    ],
+    "correct": 2,
+    "fact": "Dawniej zaliczano je do roślin, ale w ścianach komórek mają chitynę, a nie celulozę.",
+    "source": "https://pl.wikipedia.org/wiki/Mykologia",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0047",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Która część komórki wytwarza najwięcej energii w postaci ATP?",
+    "answers": [
+      "Rybosom",
+      "Wakuola",
+      "Jądro komórkowe",
+      "Mitochondrium"
+    ],
+    "correct": 3,
+    "fact": "Mitochondria mogą zajmować nawet jedną czwartą objętości komórki.",
+    "source": "https://pl.wikipedia.org/wiki/Fosforylacja_oksydacyjna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0048",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Co mierzy skala Richtera?",
+    "answers": [
+      "Twardość minerałów",
+      "Siłę trzęsień ziemi",
+      "Kwasowość roztworów",
+      "Siłę wiatru"
+    ],
+    "correct": 1,
+    "fact": "Skalę opracowali w 1935 roku Charles Richter i Beno Gutenberg. Jest logarytmiczna.",
+    "source": "https://pl.wikipedia.org/wiki/Skala_Richtera",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0049",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Ile razy mniejsza niż na Ziemi jest siła ciążenia na Księżycu?",
+    "answers": [
+      "Około 2 razy",
+      "Około 100 razy",
+      "Około 6 razy",
+      "Około 20 razy"
+    ],
+    "correct": 2,
+    "fact": "Przyspieszenie grawitacyjne na Księżycu to 1,62 m/s², a na Ziemi około 9,81 m/s².",
+    "source": "https://pl.wikipedia.org/wiki/Przyspieszenie_grawitacyjne",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0050",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Ile stopni Celsjusza wynosi zero bezwzględne (0 K)?",
+    "answers": [
+      "−173,15 °C",
+      "−100 °C",
+      "−459,67 °C",
+      "−273,15 °C"
+    ],
+    "correct": 3,
+    "fact": "To najniższa możliwa temperatura. −459,67 to ta sama wartość, ale w stopniach Fahrenheita.",
+    "source": "https://pl.wikipedia.org/wiki/Zero_bezwzgl%C4%99dne",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0051",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Który astronom w 1610 roku zobaczył przez lunetę cztery największe księżyce Jowisza?",
+    "answers": [
+      "Isaac Newton",
+      "Mikołaj Kopernik",
+      "Jan Kepler",
+      "Galileusz"
+    ],
+    "correct": 3,
+    "fact": "Io, Europę, Ganimedesa i Kallisto nazywamy dziś księżycami galileuszowymi.",
+    "source": "https://pl.wikipedia.org/wiki/Galileuszowe_ksi%C4%99%C5%BCyce_Jowisza",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0052",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Która planeta ma najgorętszą powierzchnię w Układzie Słonecznym?",
+    "answers": [
+      "Merkury",
+      "Jowisz",
+      "Wenus",
+      "Mars"
+    ],
+    "correct": 2,
+    "fact": "Choć Merkury jest bliżej Słońca, Wenus jest gorętsza dzięki gęstej atmosferze z CO₂: około 460 °C.",
+    "source": "https://pl.wikipedia.org/wiki/Atmosfera_Wenus",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0053",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Czego dotyczy metoda polskiego chemika Jana Czochralskiego, używana do produkcji krzemu do elektroniki?",
+    "answers": [
+      "Rafinacji ropy",
+      "Oczyszczania wody",
+      "Hodowli monokryształów",
+      "Produkcji szkła"
+    ],
+    "correct": 2,
+    "fact": "Kryształ powoli wyciąga się z roztopionego materiału. Tak powstaje krzem do układów scalonych.",
+    "source": "https://pl.wikipedia.org/wiki/Metoda_Czochralskiego",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0054",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Jakie słowo wprowadził do nauki polski biochemik Kazimierz Funk?",
+    "answers": [
+      "Białko",
+      "Enzym",
+      "Witamina",
+      "Hormon"
+    ],
+    "correct": 2,
+    "fact": "Nazwa łączy łacińskie „vita” (życie) i „amina”. Funk wydzielił witaminę B1 z otrąb ryżowych.",
+    "source": "https://pl.wikipedia.org/wiki/Kazimierz_Funk",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0055",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Co ile mniej więcej lat powraca w pobliże Ziemi kometa Halleya?",
+    "answers": [
+      "500",
+      "76",
+      "150",
+      "12"
+    ],
+    "correct": 1,
+    "fact": "Edmond Halley w 1705 roku jako pierwszy zauważył, że to ta sama, regularnie wracająca kometa.",
+    "source": "https://pl.wikipedia.org/wiki/Kometa_Halleya",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0056",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Kto w 1796 roku przeprowadził pierwsze szczepienie przeciw ospie, używając krowianki?",
+    "answers": [
+      "Aleksander Fleming",
+      "Robert Koch",
+      "Ludwik Pasteur",
+      "Edward Jenner"
+    ],
+    "correct": 3,
+    "fact": "Ospa prawdziwa jako pierwsza choroba została całkowicie wyeliminowana: WHO ogłosiła to w 1980 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Krowianka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0057",
+    "category": "nauka",
+    "difficulty": 3,
+    "question": "Przeciwko jakiej chorobie Ludwik Pasteur stworzył szczepionkę, podaną w 1885 roku pogryzionemu chłopcu?",
+    "answers": [
+      "Ospie",
+      "Polio",
+      "Wściekliźnie",
+      "Gruźlicy"
+    ],
+    "correct": 2,
+    "fact": "Od nazwiska Pasteura pochodzi też słowo „pasteryzacja”.",
+    "source": "https://pl.wikipedia.org/wiki/W%C5%9Bcieklizna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0058",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Jak nazywa się stadium rozwoju motyla między gąsienicą a dorosłym owadem?",
+    "answers": [
+      "Kijanka",
+      "Nimfa",
+      "Poczwarka",
+      "Larwa"
+    ],
+    "correct": 2,
+    "fact": "Takie przeobrażenie z poczwarką nazywa się przeobrażeniem zupełnym.",
+    "source": "https://pl.wikipedia.org/wiki/Poczwarka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0059",
+    "category": "nauka",
+    "difficulty": 1,
+    "question": "Do jakiej grupy zwierząt należą delfiny?",
+    "answers": [
+      "Płazów",
+      "Ryb",
+      "Ssaków",
+      "Gadów"
+    ],
+    "correct": 2,
+    "fact": "Delfiny oddychają powietrzem i muszą regularnie wynurzać się na powierzchnię.",
+    "source": "https://pl.wikipedia.org/wiki/Walenie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "nau-0060",
+    "category": "nauka",
+    "difficulty": 2,
+    "question": "Który ptak potrafi latać do tyłu?",
+    "answers": [
+      "Koliber",
+      "Jaskółka",
+      "Wróbel",
+      "Sokół"
+    ],
+    "correct": 0,
+    "fact": "Kolibry potrafią też zawisnąć w miejscu, machając skrzydłami nawet 90 razy na sekundę.",
+    "source": "https://pl.wikipedia.org/wiki/Kolibrowate",
+    "verified": "2026-12-06"
+  }
+]
