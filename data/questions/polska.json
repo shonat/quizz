@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "pol-0004",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Ile województw ma Polska od 1999 roku?",
+    "answers": [
+      "18",
+      "12",
+      "16",
+      "49"
+    ],
+    "correct": 2,
+    "fact": "Przed reformą z 1999 roku województw było 49.",
+    "source": "https://pl.wikipedia.org/wiki/Reforma_administracyjna_w_Polsce_(1999)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0005",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto napisał słowa „Mazurka Dąbrowskiego”?",
+    "answers": [
+      "Adam Mickiewicz",
+      "Juliusz Słowacki",
+      "Henryk Dąbrowski",
+      "Józef Wybicki"
+    ],
+    "correct": 3,
+    "fact": "Wybicki napisał pieśń w 1797 r. we włoskim Reggio nell'Emilia.",
+    "source": "https://pl.wikipedia.org/wiki/Hymn_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0006",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym roku „Mazurek Dąbrowskiego” został hymnem państwowym?",
+    "answers": [
+      "1797",
+      "1927",
+      "1945",
+      "1918"
+    ],
+    "correct": 1,
+    "fact": "Pieśń powstała 130 lat wcześniej, dla Legionów Polskich we Włoszech.",
+    "source": "https://pl.wikipedia.org/wiki/Hymn_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0007",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto był pierwszym koronowanym królem Polski?",
+    "answers": [
+      "Władysław Łokietek",
+      "Kazimierz Wielki",
+      "Bolesław Chrobry",
+      "Mieszko I"
+    ],
+    "correct": 2,
+    "fact": "Koronował się w 1025 roku, kilka tygodni przed śmiercią.",
+    "source": "https://pl.wikipedia.org/wiki/Boles%C5%82aw_I_Chrobry",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0008",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "W którym roku odbyła się bitwa pod Grunwaldem?",
+    "answers": [
+      "1525",
+      "1410",
+      "1385",
+      "1683"
+    ],
+    "correct": 1,
+    "fact": "W bitwie zginął wielki mistrz krzyżacki Ulrich von Jungingen.",
+    "source": "https://pl.wikipedia.org/wiki/Wielka_wojna_z_zakonem_krzy%C5%BCackim",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0009",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "W którym roku uchwalono Konstytucję 3 maja?",
+    "answers": [
+      "1815",
+      "1830",
+      "1791",
+      "1772"
+    ],
+    "correct": 2,
+    "fact": "Uważa się ją za pierwszą nowoczesną konstytucję w Europie.",
+    "source": "https://pl.wikipedia.org/wiki/Konstytucja_3_maja",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0010",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W jakim mieście urodził się Mikołaj Kopernik?",
+    "answers": [
+      "Kraków",
+      "Gdańsk",
+      "Frombork",
+      "Toruń"
+    ],
+    "correct": 3,
+    "fact": "Zmarł we Fromborku, gdzie pracował jako kanonik.",
+    "source": "https://pl.wikipedia.org/wiki/Miko%C5%82aj_Kopernik",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0011",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Ile Nagród Nobla zdobyła Maria Skłodowska-Curie?",
+    "answers": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct": 1,
+    "fact": "Dostała Nobla z fizyki (1903) i z chemii (1911).",
+    "source": "https://pl.wikipedia.org/wiki/Maria_Sk%C5%82odowska-Curie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0012",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który pierwiastek Maria Skłodowska-Curie nazwała na cześć Polski?",
+    "answers": [
+      "Rad",
+      "Pluton",
+      "Polon",
+      "Lantan"
+    ],
+    "correct": 2,
+    "fact": "Polon i rad odkryła razem z mężem w 1898 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Maria_Sk%C5%82odowska-Curie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0013",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które jezioro jest największe w Polsce?",
+    "answers": [
+      "Mamry",
+      "Gopło",
+      "Hańcza",
+      "Śniardwy"
+    ],
+    "correct": 3,
+    "fact": "Drugie są Mamry, też na Mazurach.",
+    "source": "https://pl.wikipedia.org/wiki/Pojezierze_Mazurskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0014",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Które jezioro jest najgłębsze w Polsce?",
+    "answers": [
+      "Wigry",
+      "Hańcza",
+      "Śniardwy",
+      "Morskie Oko"
+    ],
+    "correct": 1,
+    "fact": "Ma ponad 100 metrów głębokości i leży na Suwalszczyźnie.",
+    "source": "https://pl.wikipedia.org/wiki/Ha%C5%84cza_(jezioro)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0015",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Jak nazywa się najwyższy szczyt Karkonoszy?",
+    "answers": [
+      "Szrenica",
+      "Babia Góra",
+      "Śnieżnik",
+      "Śnieżka"
+    ],
+    "correct": 3,
+    "fact": "Śnieżka leży na granicy polsko-czeskiej i ma ok. 1603 m.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Anie%C5%BCka",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0016",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Jaka rzeka przepływa przez Pustynię Błędowską?",
+    "answers": [
+      "Nida",
+      "Warta",
+      "Biała Przemsza",
+      "Pilica"
+    ],
+    "correct": 2,
+    "fact": "Pustynia ma niecałe 10 km długości i ok. 4 km szerokości.",
+    "source": "https://pl.wikipedia.org/wiki/Pustynia_B%C5%82%C4%99dowska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0017",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jakie słynne miejsce pod Krakowem było na pierwszej liście UNESCO w 1978 roku?",
+    "answers": [
+      "Zamek w Malborku",
+      "Ojcowski Park Narodowy",
+      "Kopalnia soli w Wieliczce",
+      "Wawel"
+    ],
+    "correct": 2,
+    "fact": "Do wpisu dołączono później kopalnię w Bochni i zamek żupny.",
+    "source": "https://pl.wikipedia.org/wiki/Kopalnia_Soli_%E2%80%9EWieliczka%E2%80%9D",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0018",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym mieście stoi największy pod względem powierzchni zamek świata, dawna siedziba krzyżaków?",
+    "answers": [
+      "Toruń",
+      "Kwidzyn",
+      "Gniew",
+      "Malbork"
+    ],
+    "correct": 3,
+    "fact": "Zbudowano go z około 16 milionów cegieł.",
+    "source": "https://pl.wikipedia.org/wiki/Zamek_w_Malborku",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0019",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Co przedstawia herb Warszawy?",
+    "answers": [
+      "Syrenkę",
+      "Smoka",
+      "Gryfa",
+      "Niedźwiedzia"
+    ],
+    "correct": 0,
+    "fact": "Syrenka trzyma tarczę i uniesioną szablę.",
+    "source": "https://pl.wikipedia.org/wiki/Herb_Warszawy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0020",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jakie zwierzęta trykają się w południe na wieży ratusza w Poznaniu?",
+    "answers": [
+      "Koziołki",
+      "Byki",
+      "Barany",
+      "Jelenie"
+    ],
+    "correct": 0,
+    "fact": "Obecny mechanizm z koziołkami działa od 1993 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Kozio%C5%82ki_pozna%C5%84skie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0021",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "W którym mieście można spotkać na ulicach setki figurek krasnali?",
+    "answers": [
+      "Lublin",
+      "Wrocław",
+      "Kraków",
+      "Łódź"
+    ],
+    "correct": 1,
+    "fact": "Pierwszych pięć figurek ustawiono w 2005 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Wroc%C5%82awskie_krasnale",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0022",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym mieście stoi słynna Fontanna Neptuna?",
+    "answers": [
+      "Kołobrzeg",
+      "Gdańsk",
+      "Szczecin",
+      "Gdynia"
+    ],
+    "correct": 1,
+    "fact": "Stoi na Długim Targu przed Dworem Artusa od XVII wieku.",
+    "source": "https://pl.wikipedia.org/wiki/Fontanna_Neptuna_w_Gda%C5%84sku",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0023",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jakie zwierzę jest największym ssakiem lądowym Europy?",
+    "answers": [
+      "Jeleń",
+      "Łoś",
+      "Niedźwiedź brunatny",
+      "Żubr"
+    ],
+    "correct": 3,
+    "fact": "Symbolem Puszczy Białowieskiej jest właśnie żubr.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%BBubr_europejski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0024",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto nazywa się pierwszą stolicą Polski?",
+    "answers": [
+      "Gniezno",
+      "Poznań",
+      "Kraków",
+      "Płock"
+    ],
+    "correct": 0,
+    "fact": "Tu w 1025 r. koronował się Bolesław Chrobry.",
+    "source": "https://pl.wikipedia.org/wiki/Historia_Gniezna",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0025",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "W którym roku zawarto unię lubelską, która utworzyła Rzeczpospolitą Obojga Narodów?",
+    "answers": [
+      "1385",
+      "1569",
+      "1505",
+      "1410"
+    ],
+    "correct": 1,
+    "fact": "Unia połączyła Koronę Polską i Wielkie Księstwo Litewskie.",
+    "source": "https://pl.wikipedia.org/wiki/Unia_polsko-litewska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0026",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który król dowodził w bitwie pod Wiedniem w 1683 roku?",
+    "answers": [
+      "Władysław IV",
+      "Stefan Batory",
+      "Zygmunt III Waza",
+      "Jan III Sobieski"
+    ],
+    "correct": 3,
+    "fact": "Decydującą szarżę poprowadziła polska husaria.",
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Wiedniem",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0027",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym roku nastąpił trzeci, ostatni rozbiór Polski?",
+    "answers": [
+      "1793",
+      "1795",
+      "1815",
+      "1772"
+    ],
+    "correct": 1,
+    "fact": "Po nim ostatni król Stanisław August Poniatowski abdykował.",
+    "source": "https://pl.wikipedia.org/wiki/III_rozbi%C3%B3r_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0028",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Którego dnia obchodzimy Narodowe Święto Niepodległości?",
+    "answers": [
+      "15 sierpnia",
+      "11 listopada",
+      "3 maja",
+      "1 września"
+    ],
+    "correct": 1,
+    "fact": "Upamiętnia odzyskanie niepodległości w 1918 roku po 123 latach.",
+    "source": "https://pl.wikipedia.org/wiki/Narodowe_%C5%9Awi%C4%99to_Niepodleg%C5%82o%C5%9Bci",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0029",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Z iloma państwami Polska graniczy na lądzie?",
+    "answers": [
+      "8",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 3,
+    "fact": "Najdłuższa jest granica z Czechami, najkrótsza z Litwą.",
+    "source": "https://pl.wikipedia.org/wiki/Granice_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0030",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Z którym państwem Polska ma najdłuższą granicę?",
+    "answers": [
+      "Z Czechami",
+      "Z Niemcami",
+      "Z Ukrainą",
+      "Ze Słowacją"
+    ],
+    "correct": 0,
+    "fact": "Granica z Czechami ma prawie 800 km.",
+    "source": "https://pl.wikipedia.org/wiki/Granica_polsko-czeska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0031",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które województwo jest największe pod względem powierzchni?",
+    "answers": [
+      "Mazowieckie",
+      "Wielkopolskie",
+      "Lubelskie",
+      "Warmińsko-mazurskie"
+    ],
+    "correct": 0,
+    "fact": "Zajmuje ponad 11% powierzchni Polski.",
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo_mazowieckie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0032",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Które województwo jest najmniejsze pod względem powierzchni?",
+    "answers": [
+      "Lubuskie",
+      "Świętokrzyskie",
+      "Śląskie",
+      "Opolskie"
+    ],
+    "correct": 3,
+    "fact": "Ma około 9,4 tys. km² powierzchni.",
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo_opolskie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0033",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który król założył w 1364 roku uczelnię w Krakowie (dziś Uniwersytet Jagielloński)?",
+    "answers": [
+      "Władysław Jagiełło",
+      "Kazimierz Wielki",
+      "Zygmunt Stary",
+      "Bolesław Chrobry"
+    ],
+    "correct": 1,
+    "fact": "Jagiełło z królową Jadwigą odnowili uczelnię w 1400 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Uniwersytet_Jagiello%C5%84ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0034",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto napisał powieść „Solaris”?",
+    "answers": [
+      "Sławomir Mrożek",
+      "Janusz Zajdel",
+      "Andrzej Sapkowski",
+      "Stanisław Lem"
+    ],
+    "correct": 3,
+    "fact": "Powieść przetłumaczono na ponad 40 języków.",
+    "source": "https://pl.wikipedia.org/wiki/Solaris_(powie%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0035",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Który polski pisarz dostał literacką Nagrodę Nobla w 1905 roku?",
+    "answers": [
+      "Henryk Sienkiewicz",
+      "Bolesław Prus",
+      "Władysław Reymont",
+      "Stefan Żeromski"
+    ],
+    "correct": 0,
+    "fact": "Jego najczęściej tłumaczona powieść to „Quo vadis”.",
+    "source": "https://pl.wikipedia.org/wiki/Laureaci_Nagrody_Nobla_w_dziedzinie_literatury",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0036",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Która polska poetka otrzymała Nagrodę Nobla w 1996 roku?",
+    "answers": [
+      "Maria Pawlikowska-Jasnorzewska",
+      "Agnieszka Osiecka",
+      "Wisława Szymborska",
+      "Halina Poświatowska"
+    ],
+    "correct": 2,
+    "fact": "O nagrodzie dowiedziała się w Zakopanem.",
+    "source": "https://pl.wikipedia.org/wiki/Wis%C5%82awa_Szymborska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0037",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Za jaką powieść Władysław Reymont dostał Nagrodę Nobla?",
+    "answers": [
+      "„Ziemia obiecana”",
+      "„Przedwiośnie”",
+      "„Chłopi”",
+      "„Lalka”"
+    ],
+    "correct": 2,
+    "fact": "Powieść ma cztery tomy: Jesień, Zimę, Wiosnę i Lato.",
+    "source": "https://pl.wikipedia.org/wiki/Ch%C5%82opi_(powie%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0038",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto napisał „Lalkę”?",
+    "answers": [
+      "Henryk Sienkiewicz",
+      "Eliza Orzeszkowa",
+      "Bolesław Prus",
+      "Stefan Żeromski"
+    ],
+    "correct": 2,
+    "fact": "Głównym bohaterem jest kupiec Stanisław Wokulski.",
+    "source": "https://pl.wikipedia.org/wiki/Lalka_(powie%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0039",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Kto napisał „Pana Tadeusza”?",
+    "answers": [
+      "Juliusz Słowacki",
+      "Cyprian Kamil Norwid",
+      "Adam Mickiewicz",
+      "Henryk Sienkiewicz"
+    ],
+    "correct": 2,
+    "fact": "Pierwsze wydanie ukazało się w Paryżu w 1834 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Pan_Tadeusz",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0040",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto namalował obraz „Bitwa pod Grunwaldem”?",
+    "answers": [
+      "Jan Matejko",
+      "Jacek Malczewski",
+      "Wojciech Kossak",
+      "Józef Chełmoński"
+    ],
+    "correct": 0,
+    "fact": "Płótno ma prawie 10 metrów szerokości.",
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Grunwaldem_(obraz_Jana_Matejki)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0041",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Wrocław?",
+    "answers": [
+      "Wartą",
+      "Wisłą",
+      "Bugiem",
+      "Odrą"
+    ],
+    "correct": 3,
+    "fact": "Wrocław ma kilkadziesiąt kilometrów odnóg i kanałów Odry.",
+    "source": "https://pl.wikipedia.org/wiki/Rzeki_we_Wroc%C5%82awiu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0042",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Którą polską placówkę 1 września 1939 r. ostrzelał pancernik „Schleswig-Holstein”?",
+    "answers": [
+      "Westerplatte",
+      "Hel",
+      "Oksywie",
+      "Wieluń"
+    ],
+    "correct": 0,
+    "fact": "Obrona placówki trwała 7 dni.",
+    "source": "https://pl.wikipedia.org/wiki/Obrona_Westerplatte",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0043",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który polski matematyk jako pierwszy złamał szyfr Enigmy?",
+    "answers": [
+      "Marian Rejewski",
+      "Hugo Steinhaus",
+      "Wacław Sierpiński",
+      "Stefan Banach"
+    ],
+    "correct": 0,
+    "fact": "Pracował razem z Jerzym Różyckim i Henrykiem Zygalskim.",
+    "source": "https://pl.wikipedia.org/wiki/%C5%81amanie_szyfru_Enigmy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0044",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Gdzie Tadeusz Kościuszko złożył przysięgę, rozpoczynając insurekcję w 1794 roku?",
+    "answers": [
+      "Na Rynku w Krakowie",
+      "Na Wawelu",
+      "Na Zamku Królewskim w Warszawie",
+      "W Racławicach"
+    ],
+    "correct": 0,
+    "fact": "Przysięga odbyła się 24 marca 1794 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Insurekcja_ko%C5%9Bciuszkowska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0045",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "W którym mieście stoi Pałac Kultury i Nauki?",
+    "answers": [
+      "Kraków",
+      "Katowice",
+      "Warszawa",
+      "Łódź"
+    ],
+    "correct": 2,
+    "fact": "Zbudowano go w latach 1952–1955, z iglicą ma ok. 237 m.",
+    "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Kultury_i_Nauki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0046",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Jakie są proporcje flagi Polski?",
+    "answers": [
+      "3:5",
+      "1:2",
+      "5:8",
+      "2:3"
+    ],
+    "correct": 2,
+    "fact": "Biały pas jest u góry, czerwony u dołu.",
+    "source": "https://pl.wikipedia.org/wiki/Flaga_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0047",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jak nazywa się hala targowa na środku Rynku Głównego w Krakowie?",
+    "answers": [
+      "Kanonicza",
+      "Collegium Maius",
+      "Sukiennice",
+      "Barbakan"
+    ],
+    "correct": 2,
+    "fact": "Na piętrze mieści się galeria sztuki polskiej XIX wieku.",
+    "source": "https://pl.wikipedia.org/wiki/Sukiennice_w_Krakowie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0048",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Z jakiej budowli co godzinę grany jest w Krakowie hejnał?",
+    "answers": [
+      "Z wieży kościoła Mariackiego",
+      "Z wieży ratuszowej",
+      "Z Barbakanu",
+      "Z Wawelu"
+    ],
+    "correct": 0,
+    "fact": "Według legendy melodia urywa się, bo trębacza trafiła tatarska strzała.",
+    "source": "https://pl.wikipedia.org/wiki/Hejna%C5%82_mariacki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0049",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "W którym mieście jest najdłuższe drewniane molo w Europie?",
+    "answers": [
+      "Międzyzdroje",
+      "Kołobrzeg",
+      "Gdynia",
+      "Sopot"
+    ],
+    "correct": 3,
+    "fact": "Molo ma ponad 500 metrów długości.",
+    "source": "https://pl.wikipedia.org/wiki/Molo_w_Sopocie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0050",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto był pierwszym Polakiem w kosmosie?",
+    "answers": [
+      "Mirosław Hermaszewski",
+      "Zenon Jankowski",
+      "Jerzy Kukuczka",
+      "Sławosz Uznański"
+    ],
+    "correct": 0,
+    "fact": "Poleciał w 1978 roku statkiem Sojuz 30.",
+    "source": "https://pl.wikipedia.org/wiki/Lista_pierwszych_astronaut%C3%B3w_wed%C5%82ug_obywatelstwa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0051",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Kto skonstruował lampę naftową?",
+    "answers": [
+      "Jan Szczepanik",
+      "Ignacy Łukasiewicz",
+      "Kazimierz Prószyński",
+      "Mikołaj Kopernik"
+    ],
+    "correct": 1,
+    "fact": "Pierwsza lampa zaświeciła w 1853 roku w aptece we Lwowie.",
+    "source": "https://pl.wikipedia.org/wiki/Lampa_naftowa",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0052",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "O którym królu mówi się, że „zastał Polskę drewnianą, a zostawił murowaną”?",
+    "answers": [
+      "Kazimierz Wielki",
+      "Bolesław Chrobry",
+      "Zygmunt Stary",
+      "Stefan Batory"
+    ],
+    "correct": 0,
+    "fact": "Za jego panowania ufortyfikowano kilkadziesiąt zamków.",
+    "source": "https://pl.wikipedia.org/wiki/Kazimierz_III_Wielki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0053",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Który król ufundował słynny dzwon Zygmunt na Wawelu?",
+    "answers": [
+      "Zygmunt I Stary",
+      "Zygmunt III Waza",
+      "Zygmunt II August",
+      "Kazimierz Jagiellończyk"
+    ],
+    "correct": 0,
+    "fact": "Dzwon odlano w 1520 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Dzwon_Zygmunt",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0054",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Koło którego miasta rośnie Krzywy Las z dziwnie wygiętymi sosnami?",
+    "answers": [
+      "Sandomierz",
+      "Zakopane",
+      "Łeba",
+      "Gryfino"
+    ],
+    "correct": 3,
+    "fact": "Sosny są wygięte pod kątem ok. 90° tuż nad ziemią.",
+    "source": "https://pl.wikipedia.org/wiki/Krzywy_Las_(pomnik_przyrody)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0055",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym parku narodowym są słynne ruchome wydmy koło Łeby?",
+    "answers": [
+      "Wolińskim",
+      "Kampinoskim",
+      "Biebrzańskim",
+      "Słowińskim"
+    ],
+    "correct": 3,
+    "fact": "Najwyższa z ruchomych wydm to Wydma Łącka.",
+    "source": "https://pl.wikipedia.org/wiki/S%C5%82owi%C5%84ski_Park_Narodowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0056",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "W której dolinie leży Morskie Oko?",
+    "answers": [
+      "Dolinie Chochołowskiej",
+      "Dolinie Rybiego Potoku",
+      "Dolinie Pięciu Stawów Polskich",
+      "Dolinie Kościeliskiej"
+    ],
+    "correct": 1,
+    "fact": "To największe jezioro w Tatrach, ma ok. 35 ha.",
+    "source": "https://pl.wikipedia.org/wiki/Dolina_Rybiego_Potoku",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0057",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Ile mniej więcej kilometrów długości ma Mierzeja Helska?",
+    "answers": [
+      "70 km",
+      "120 km",
+      "10 km",
+      "35 km"
+    ],
+    "correct": 3,
+    "fact": "W najwęższym miejscu ma tylko ok. 175 m szerokości.",
+    "source": "https://pl.wikipedia.org/wiki/Mierzeja_Helska",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0058",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jak nazywa się jaskinia w Krakowie, w której według legendy mieszkał smok?",
+    "answers": [
+      "Jaskinia Raj",
+      "Jaskinia Łokietka",
+      "Smocza Grota",
+      "Smocza Jama"
+    ],
+    "correct": 3,
+    "fact": "Przy wyjściu stoi rzeźba smoka z 1972 roku, która zieje ogniem.",
+    "source": "https://pl.wikipedia.org/wiki/Smocza_Jama_(Krak%C3%B3w)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0059",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Z jakiego miasta słyną tradycyjne pierniki?",
+    "answers": [
+      "Kalisz",
+      "Płock",
+      "Gniezno",
+      "Toruń"
+    ],
+    "correct": 3,
+    "fact": "Pierwsza wzmianka o toruńskich piernikach pochodzi z 1380 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Pierniki_toru%C5%84skie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0060",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Na jaki szczyt wjeżdża kolej linowa z Kuźnic w Zakopanem?",
+    "answers": [
+      "Rysy",
+      "Giewont",
+      "Gubałówka",
+      "Kasprowy Wierch"
+    ],
+    "correct": 3,
+    "fact": "Kolej otwarto w 1936 roku, budowa trwała ok. 7 miesięcy.",
+    "source": "https://pl.wikipedia.org/wiki/Kolej_linowa_na_Kasprowy_Wierch",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0061",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który król przeniósł dwór królewski z Krakowa do Warszawy?",
+    "answers": [
+      "Zygmunt III Waza",
+      "Władysław Jagiełło",
+      "Jan III Sobieski",
+      "Stefan Batory"
+    ],
+    "correct": 0,
+    "fact": "Przeprowadzka zaczęła się w 1596 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Stolica_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0062",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Kogo przedstawia posąg na kolumnie na placu Zamkowym w Warszawie?",
+    "answers": [
+      "Zygmunta III Wazę",
+      "Jana III Sobieskiego",
+      "Kazimierza Wielkiego",
+      "Bolesława Chrobrego"
+    ],
+    "correct": 0,
+    "fact": "To najstarszy świecki pomnik Warszawy, z 1644 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Kolumna_Zygmunta_III_Wazy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0063",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "O której godzinie wybuchło powstanie warszawskie, czyli w „godzinie W”?",
+    "answers": [
+      "5:00",
+      "12:00",
+      "17:00",
+      "21:00"
+    ],
+    "correct": 2,
+    "fact": "Powstanie zaczęło się 1 sierpnia 1944 roku i trwało 63 dni.",
+    "source": "https://pl.wikipedia.org/wiki/Godzina_%E2%80%9EW%E2%80%9D",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0064",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Kto jest pierwszym historycznie potwierdzonym władcą Polski?",
+    "answers": [
+      "Mieszko I",
+      "Piast Kołodziej",
+      "Bolesław Chrobry",
+      "Popiel"
+    ],
+    "correct": 0,
+    "fact": "Panował mniej więcej w latach 960–992.",
+    "source": "https://pl.wikipedia.org/wiki/Piastowie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0065",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Jaki jest najwyższy szczyt polskich Bieszczadów?",
+    "answers": [
+      "Połonina Wetlińska",
+      "Tarnica",
+      "Halicz",
+      "Babia Góra"
+    ],
+    "correct": 1,
+    "fact": "Tarnica ma 1346 m n.p.m.",
+    "source": "https://pl.wikipedia.org/wiki/Bieszczady_Zachodnie",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0066",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Który park narodowy jest największy w Polsce?",
+    "answers": [
+      "Kampinoski",
+      "Białowieski",
+      "Biebrzański",
+      "Tatrzański"
+    ],
+    "correct": 2,
+    "fact": "Chroni ogromne torfowiska, żyje tam najwięcej łosi w Polsce.",
+    "source": "https://pl.wikipedia.org/wiki/Biebrza%C5%84ski_Park_Narodowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0067",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Na stokach której góry ma źródła Wisła?",
+    "answers": [
+      "Skrzycznego",
+      "Baraniej Góry",
+      "Babiej Góry",
+      "Śnieżki"
+    ],
+    "correct": 1,
+    "fact": "Wisła to najdłuższa rzeka Polski.",
+    "source": "https://pl.wikipedia.org/wiki/Wis%C5%82a",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0068",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto założył hetman Jan Zamoyski jako renesansowe „miasto idealne”?",
+    "answers": [
+      "Kazimierz Dolny",
+      "Zakopane",
+      "Sandomierz",
+      "Zamość"
+    ],
+    "correct": 3,
+    "fact": "Stare Miasto w Zamościu jest na liście UNESCO od 1992 roku.",
+    "source": "https://pl.wikipedia.org/wiki/Stare_Miasto_(Zamo%C5%9B%C4%87)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0069",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Czym słynie Kanał Elbląski?",
+    "answers": [
+      "Zamarza tylko co 10 lat",
+      "Statki jadą po lądzie na wózkach",
+      "Jest najgłębszym kanałem świata",
+      "Płynie pod górę bez śluz"
+    ],
+    "correct": 1,
+    "fact": "Wózki ciągnięte są linami napędzanymi kołem wodnym.",
+    "source": "https://pl.wikipedia.org/wiki/Kana%C5%82_Elbl%C4%85ski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0070",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "W którym mieście stoi Hala Stulecia wpisana na listę UNESCO?",
+    "answers": [
+      "Poznań",
+      "Wrocław",
+      "Katowice",
+      "Łódź"
+    ],
+    "correct": 1,
+    "fact": "Zaprojektował ją Max Berg, zbudowano ją w latach 1911–1913.",
+    "source": "https://pl.wikipedia.org/wiki/Hala_Stulecia_we_Wroc%C5%82awiu",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0071",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "W jakim parku narodowym stoi skała Maczuga Herkulesa?",
+    "answers": [
+      "Ojcowskim",
+      "Tatrzańskim",
+      "Gór Stołowych",
+      "Pienińskim"
+    ],
+    "correct": 0,
+    "fact": "Stoi tuż przy zamku Pieskowa Skała.",
+    "source": "https://pl.wikipedia.org/wiki/Ojcowski_Park_Narodowy",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0072",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Ilu starym złotym odpowiadał 1 nowy złoty po denominacji w 1995 roku?",
+    "answers": [
+      "1000",
+      "10 000",
+      "1 000 000",
+      "100"
+    ],
+    "correct": 1,
+    "fact": "Przez dwa lata obowiązywały równolegle stare i nowe złote.",
+    "source": "https://pl.wikipedia.org/wiki/Denominacja_z%C5%82otego_w_1995_roku",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0073",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Co zapoczątkował w 1138 roku testament Bolesława Krzywoustego?",
+    "answers": [
+      "Unię z Litwą",
+      "Rozbicie dzielnicowe",
+      "Pierwszą koronację",
+      "Chrzest Polski"
+    ],
+    "correct": 1,
+    "fact": "Kraków był stolicą dzielnicy senioralnej.",
+    "source": "https://pl.wikipedia.org/wiki/Testament_Boles%C5%82awa_Krzywoustego",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0074",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Pod jaką drugą nazwą znany jest krakowski Lajkonik?",
+    "answers": [
+      "Rumak Mariacki",
+      "Koń Kazimierski",
+      "Konik Zwierzyniecki",
+      "Konik Wawelski"
+    ],
+    "correct": 2,
+    "fact": "Co roku przechodzi w pochodzie, zbierając od kupców „haracz”.",
+    "source": "https://pl.wikipedia.org/wiki/Lajkonik_(ujednoznacznienie)",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0075",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Czym jest bursztyn bałtycki?",
+    "answers": [
+      "Zastygłym miodem",
+      "Skamieniałym koralowcem",
+      "Skamieniałą żywicą drzew",
+      "Rodzajem kwarcu"
+    ],
+    "correct": 2,
+    "fact": "Nazywa się go „bałtyckim złotem”.",
+    "source": "https://pl.wikipedia.org/wiki/Bursztyn_ba%C5%82tycki",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0076",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Przy jakim placu w Łodzi zaczyna się ulica Piotrkowska?",
+    "answers": [
+      "Placu Zamkowym",
+      "Placu Wolności",
+      "Placu Solnym",
+      "Placu Grunwaldzkim"
+    ],
+    "correct": 1,
+    "fact": "Biegnie prosto ok. 4 km aż do placu Niepodległości.",
+    "source": "https://pl.wikipedia.org/wiki/Ulica_Piotrkowska_w_%C5%81odzi",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0077",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Co przedstawia godło Polski?",
+    "answers": [
+      "Złotego lwa",
+      "Białego żubra",
+      "Czarnego orła",
+      "Białego orła w koronie"
+    ],
+    "correct": 3,
+    "fact": "Biało-czerwone barwy flagi wywodzą się od białego orła na czerwonym polu.",
+    "source": "https://pl.wikipedia.org/wiki/God%C5%82o_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0078",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto nazywa się „zimową stolicą Polski”?",
+    "answers": [
+      "Wisła",
+      "Szczyrk",
+      "Zakopane",
+      "Karpacz"
+    ],
+    "correct": 2,
+    "fact": "W 1939 roku odbyły się tu narciarskie mistrzostwa świata.",
+    "source": "https://pl.wikipedia.org/wiki/Stolica_Polski",
+    "verified": "2026-12-06"
+  },
+  {
+    "id": "pol-0079",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Jakiego koloru jest dolny pas flagi Polski?",
+    "answers": [
+      "Czerwonego",
+      "Białego",
+      "Niebieskiego",
+      "Żółtego"
+    ],
+    "correct": 0,
+    "fact": "Oba pasy mają tę samą szerokość.",
+    "source": "https://pl.wikipedia.org/wiki/Flaga_Polski",
+    "verified": "2026-12-06"
+  }
+]
