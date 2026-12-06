@@ -48,8 +48,8 @@ jobs:
             PORT="${DEPLOY_PORT:-22}"
             if [ "$PORT" = "22" ]; then H="$DEPLOY_HOST"; else H="[$DEPLOY_HOST]:$PORT"; fi
             printf '%s\n' "$DEPLOY_KNOWN_HOSTS" | tr -d '\r' \
-              | grep -oE '(ssh-[a-z0-9-]+|ecdsa-sha2-[a-z0-9-]+) [A-Za-z0-9+/=]+' \
-              | sed "s|^|$H |" > ~/.ssh/known_hosts
+              | grep -oE '(ssh-ed25519|ssh-rsa|ecdsa-sha2-nistp(256|384|521))[[:space:]]*AAAA[A-Za-z0-9+/=]+' \
+              | sed -E "s/^(ssh-ed25519|ssh-rsa|ecdsa-sha2-nistp(256|384|521))[[:space:]]*/$H \\1 /" > ~/.ssh/known_hosts
             N=$(wc -l < ~/.ssh/known_hosts)
             echo "Znane klucze serwera: $N"
             if [ "$N" -gt 0 ]; then
