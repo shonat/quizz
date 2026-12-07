@@ -462,6 +462,9 @@
     if (showQ) {
       $('g-cat').textContent = (q2.categoryIcon || '') + ' ' + (q2.category || '');
       $('g-qtext').textContent = q2.text;
+      var qi = $('g-qimg');
+      if (q2.image) { var src = '/img/' + q2.image; if (qi.getAttribute('src') !== src) qi.setAttribute('src', src); }
+      qi.classList.toggle('hidden', !q2.image);
       $('g-timer').classList.toggle('hidden', g.phase !== 'question');
       if (g.phase === 'question') renderTimer(q2, g.paused);
     }

@@ -250,6 +250,8 @@
         '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów (najwyżej ' + fmt(b.maxStake || 1000) + ')</div>';
       $('q-text').classList.remove('long');
       $('q-img').classList.add('hidden');
+      $('q-body').classList.remove('has-img');
+      $('question').classList.remove('has-img-q');
       $('answers').innerHTML = '';
       $('reveal-box').classList.add('hidden');
       $('timer').classList.remove('hidden');
@@ -284,6 +286,8 @@
       $('q-text').classList.toggle('long', q.text.length > 90);
       if (q.image) { $('q-img').src = '/img/' + q.image; $('q-img').classList.remove('hidden'); }
       else $('q-img').classList.add('hidden');
+      $('q-body').classList.toggle('has-img', !!q.image);
+      $('question').classList.toggle('has-img-q', !!q.image);
       var html = '';
       for (i = 0; i < 4 && q.answers; i++) {
         var img = q.answerImages && q.answerImages[i] ? '<img src="/img/' + esc(q.answerImages[i]) + '" alt="">' : '';

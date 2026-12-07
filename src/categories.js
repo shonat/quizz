@@ -10,7 +10,8 @@ const CATEGORIES = [
   { id: 'nauka', name: 'Nauka i przyroda', icon: '🔬' },
   { id: 'jedzenie', name: 'Jedzenie i kuchnia', icon: '🍝' },
   { id: 'tech', name: 'Technologia i gry', icon: '🎮' },
-  { id: 'dziwne', name: 'Dziwne, ale prawdziwe', icon: '🤯' }
+  { id: 'dziwne', name: 'Dziwne, ale prawdziwe', icon: '🤯' },
+  { id: 'flagi', name: 'Flagi i mapy', icon: '🚩' }
 ];
 const BY_ID = {};
 CATEGORIES.forEach(c => { BY_ID[c.id] = c; });

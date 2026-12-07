@@ -1,0 +1,4214 @@
+[
+  {
+    "id": "fla-dz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/dz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Maroko",
+      "Algieria",
+      "Libia",
+      "Somalia"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ao",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ao.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mozambik",
+      "Liberia",
+      "Komory",
+      "Angola"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bj.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Benin",
+      "Nigeria",
+      "Angola",
+      "Mauritius"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Uganda",
+      "Sudan Południowy",
+      "Botswana",
+      "Ghana"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bf",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bf.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Zambia",
+      "Maroko",
+      "Senegal",
+      "Burkina Faso"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bi",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bi.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Egipt",
+      "Burundi",
+      "Wybrzeże Kości Słoniowej",
+      "Wyspy Świętego Tomasza i Książęca"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/cv.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gwinea",
+      "Republika Zielonego Przylądka",
+      "Czad",
+      "Kongo"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cm",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/cm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sudan Południowy",
+      "Dżibuti",
+      "Kamerun",
+      "Ghana"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cf",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/cf.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Uganda",
+      "Erytrea",
+      "Republika Środkowoafrykańska",
+      "Eswatini"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-td",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/td.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Seszele",
+      "Rwanda",
+      "Somalia",
+      "Czad"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-km",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/km.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Komory",
+      "Egipt",
+      "Kongo",
+      "Madagaskar"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/cg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sierra Leone",
+      "Kongo",
+      "Komory",
+      "Lesotho"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/cd.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gwinea Równikowa",
+      "Republika Zielonego Przylądka",
+      "Demokratyczna Republika Konga",
+      "Tunezja"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ci",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ci.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Somalia",
+      "Sudan Południowy",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Wybrzeże Kości Słoniowej"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-dj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/dj.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Lesotho",
+      "Tanzania",
+      "Dżibuti",
+      "Erytrea"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-eg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/eg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sudan Południowy",
+      "Erytrea",
+      "Libia",
+      "Egipt"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gq",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gq.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Republika Środkowoafrykańska",
+      "Czad",
+      "Gwinea Równikowa",
+      "Komory"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-er",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/er.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Niger",
+      "Erytrea",
+      "Sudan",
+      "Algieria"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Botswana",
+      "Etiopia",
+      "Eswatini",
+      "Tanzania"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-et",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/et.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mali",
+      "Etiopia",
+      "Ghana",
+      "Angola"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ga",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ga.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gabon",
+      "Republika Zielonego Przylądka",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Sierra Leone"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Libia",
+      "Gambia",
+      "Uganda",
+      "Komory"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gh",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/gh.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sudan Południowy",
+      "Maroko",
+      "Ghana",
+      "Gambia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Togo",
+      "Gwinea",
+      "Namibia",
+      "Wyspy Świętego Tomasza i Książęca"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wyspy Świętego Tomasza i Książęca",
+      "Gwinea Bissau",
+      "Libia",
+      "Eswatini"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ke",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ke.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kenia",
+      "Madagaskar",
+      "Rwanda",
+      "Wybrzeże Kości Słoniowej"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ls",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ls.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Lesotho",
+      "Namibia",
+      "Rwanda",
+      "Tunezja"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/lr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Egipt",
+      "Liberia",
+      "Sudan Południowy",
+      "Malawi"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ly",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ly.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gambia",
+      "Libia",
+      "Tanzania",
+      "Niger"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Madagaskar",
+      "Seszele",
+      "Zimbabwe",
+      "Sudan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Malawi",
+      "Komory",
+      "Republika Środkowoafrykańska",
+      "Etiopia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ml",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ml.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mali",
+      "Rwanda",
+      "Republika Południowej Afryki",
+      "Gwinea Bissau"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mali",
+      "Rwanda",
+      "Burkina Faso",
+      "Mauretania"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mu",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mu.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mauritius",
+      "Malawi",
+      "Niger",
+      "Lesotho"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ma",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ma.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gwinea Równikowa",
+      "Uganda",
+      "Maroko",
+      "Komory"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Uganda",
+      "Egipt",
+      "Mozambik",
+      "Etiopia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-na",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/na.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Komory",
+      "Namibia",
+      "Algieria",
+      "Togo"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ne",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ne.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Burundi",
+      "Sudan Południowy",
+      "Eswatini",
+      "Niger"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ng",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ng.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Angola",
+      "Zambia",
+      "Sudan",
+      "Nigeria"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-rw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/rw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gwinea Bissau",
+      "Uganda",
+      "Benin",
+      "Rwanda"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-st",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/st.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Czad",
+      "Algieria",
+      "Mozambik",
+      "Wyspy Świętego Tomasza i Książęca"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Maroko",
+      "Senegal",
+      "Burundi",
+      "Tanzania"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sc.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Maroko",
+      "Seszele",
+      "Egipt",
+      "Namibia"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sl",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sl.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sierra Leone",
+      "Algieria",
+      "Mauretania",
+      "Zambia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-so",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/so.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nigeria",
+      "Komory",
+      "Burkina Faso",
+      "Somalia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-za",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/za.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Komory",
+      "Republika Południowej Afryki",
+      "Maroko",
+      "Egipt"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ss",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ss.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Togo",
+      "Sudan Południowy",
+      "Burundi",
+      "Lesotho"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sd.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Ghana",
+      "Gwinea Bissau",
+      "Republika Zielonego Przylądka",
+      "Sudan"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/tz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Republika Zielonego Przylądka",
+      "Tanzania",
+      "Seszele",
+      "Algieria"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/tg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Burkina Faso",
+      "Egipt",
+      "Togo",
+      "Etiopia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/tn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Tunezja",
+      "Republika Zielonego Przylądka",
+      "Republika Południowej Afryki",
+      "Kongo"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ug",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ug.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Komory",
+      "Uganda",
+      "Nigeria",
+      "Liberia"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-zm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/zm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Seszele",
+      "Burundi",
+      "Mozambik",
+      "Zambia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-zw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/zw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kamerun",
+      "Eswatini",
+      "Zimbabwe",
+      "Sierra Leone"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-af",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/af.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kambodża",
+      "Sri Lanka",
+      "Afganistan",
+      "Tadżykistan"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-am",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/am.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Armenia",
+      "Uzbekistan",
+      "Kirgistan",
+      "Azerbejdżan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-az",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/az.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mongolia",
+      "Kirgistan",
+      "Azerbejdżan",
+      "Timor Wschodni"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bh.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bahrajn",
+      "Oman",
+      "Bhutan",
+      "Sri Lanka"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bd.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bangladesz",
+      "Jordania",
+      "Iran",
+      "Tajlandia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bt",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Jordania",
+      "Bhutan",
+      "Kazachstan",
+      "Katar"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Brunei",
+      "Filipiny",
+      "Singapur",
+      "Bahrajn"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/kh.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bhutan",
+      "Tadżykistan",
+      "Kambodża",
+      "Sri Lanka"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cn",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/cn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Indonezja",
+      "Jordania",
+      "Chiny",
+      "Mongolia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/cy.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Cypr",
+      "Nepal",
+      "Bahrajn",
+      "Armenia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ge",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ge.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gruzja",
+      "Korea Północna",
+      "Afganistan",
+      "Irak"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-in",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/in.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Turkmenistan",
+      "Filipiny",
+      "Indie",
+      "Irak"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-id",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/id.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wietnam",
+      "Indie",
+      "Arabia Saudyjska",
+      "Indonezja"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ir",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ir.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Malediwy",
+      "Turcja",
+      "Iran",
+      "Syria"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-iq",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/iq.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Irak",
+      "Brunei",
+      "Jordania",
+      "Uzbekistan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-il",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/il.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Syria",
+      "Katar",
+      "Izrael",
+      "Malediwy"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-jp",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/jp.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Singapur",
+      "Korea Południowa",
+      "Japonia",
+      "Indie"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-jo",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/jo.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mjanma (Birma)",
+      "Gruzja",
+      "Jordania",
+      "Mongolia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/kz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kazachstan",
+      "Pakistan",
+      "Laos",
+      "Jemen"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kw",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/kw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kuwejt",
+      "Bahrajn",
+      "Afganistan",
+      "Irak"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/kg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Turcja",
+      "Kirgistan",
+      "Wietnam",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-la",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/la.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Laos",
+      "Timor Wschodni",
+      "Jemen",
+      "Indie"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lb",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/lb.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Brunei",
+      "Filipiny",
+      "Liban",
+      "Turkmenistan"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-my",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/my.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Laos",
+      "Malezja",
+      "Jemen",
+      "Brunei"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mv.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Malediwy",
+      "Jordania",
+      "Tajlandia",
+      "Iran"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/mn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Brunei",
+      "Armenia",
+      "Wietnam",
+      "Mongolia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mongolia",
+      "Mjanma (Birma)",
+      "Oman",
+      "Filipiny"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-np",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/np.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nepal",
+      "Izrael",
+      "Japonia",
+      "Tadżykistan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kp",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/kp.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Sri Lanka",
+      "Irak",
+      "Korea Północna",
+      "Timor Wschodni"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-om",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/om.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mjanma (Birma)",
+      "Tadżykistan",
+      "Japonia",
+      "Oman"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/pk.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Uzbekistan",
+      "Pakistan",
+      "Kazachstan",
+      "Indonezja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ph",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ph.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Zjednoczone Emiraty Arabskie",
+      "Kambodża",
+      "Filipiny",
+      "Izrael"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-qa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/qa.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Indonezja",
+      "Kuwejt",
+      "Mjanma (Birma)",
+      "Katar"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sa.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kambodża",
+      "Japonia",
+      "Indonezja",
+      "Arabia Saudyjska"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Katar",
+      "Chiny",
+      "Tajlandia",
+      "Singapur"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/kr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Korea Południowa",
+      "Liban",
+      "Pakistan",
+      "Tadżykistan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/lk.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bahrajn",
+      "Sri Lanka",
+      "Kazachstan",
+      "Turcja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sy.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Malediwy",
+      "Zjednoczone Emiraty Arabskie",
+      "Syria",
+      "Mongolia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/tj.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Afganistan",
+      "Iran",
+      "Tadżykistan",
+      "Syria"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-th",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/th.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Azerbejdżan",
+      "Timor Wschodni",
+      "Tajlandia",
+      "Sri Lanka"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tl",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/tl.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Azerbejdżan",
+      "Japonia",
+      "Timor Wschodni",
+      "Pakistan"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/tr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Turkmenistan",
+      "Kambodża",
+      "Jordania",
+      "Turcja"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/tm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Turkmenistan",
+      "Korea Południowa",
+      "Oman",
+      "Mongolia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ae",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ae.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Zjednoczone Emiraty Arabskie",
+      "Korea Północna",
+      "Bhutan",
+      "Tadżykistan"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-uz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/uz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Korea Północna",
+      "Jordania",
+      "Uzbekistan",
+      "Laos"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-vn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/vn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wietnam",
+      "Afganistan",
+      "Bangladesz",
+      "Irak"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ye",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ye.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Uzbekistan",
+      "Jemen",
+      "Tadżykistan",
+      "Iran"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-al",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/al.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Albania",
+      "Grecja",
+      "Andora",
+      "Francja"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ad",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ad.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wielka Brytania",
+      "Andora",
+      "Liechtenstein",
+      "Słowacja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-at",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/at.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Austria",
+      "Liechtenstein",
+      "Węgry",
+      "Mołdawia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-by",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/by.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Norwegia",
+      "Francja",
+      "Grecja",
+      "Białoruś"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-be",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/be.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Monako",
+      "Malta",
+      "Finlandia",
+      "Belgia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ba",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ba.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Austria",
+      "Bośnia i Hercegowina",
+      "Andora",
+      "Macedonia Północna"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/bg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Łotwa",
+      "Bułgaria",
+      "Watykan",
+      "Monako"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-hr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/hr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mołdawia",
+      "Irlandia",
+      "Islandia",
+      "Chorwacja"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cz",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/cz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Austria",
+      "Norwegia",
+      "Czechy",
+      "Irlandia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-dk",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/dk.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Islandia",
+      "Belgia",
+      "Dania",
+      "Liechtenstein"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ee",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ee.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Irlandia",
+      "Estonia",
+      "Holandia",
+      "Albania"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-fi",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/fi.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Albania",
+      "Finlandia",
+      "Andora",
+      "Luksemburg"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-fr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/fr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Litwa",
+      "Francja",
+      "Finlandia",
+      "Rosja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-de",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/de.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Albania",
+      "Łotwa",
+      "Norwegia",
+      "Niemcy"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/gr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Niemcy",
+      "Monako",
+      "Grecja",
+      "Węgry"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-hu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/hu.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Włochy",
+      "Węgry",
+      "Holandia",
+      "Bośnia i Hercegowina"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-is",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/is.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Belgia",
+      "Węgry",
+      "Islandia",
+      "Mołdawia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ie",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ie.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wielka Brytania",
+      "Czechy",
+      "Albania",
+      "Irlandia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-it",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/it.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Norwegia",
+      "Włochy",
+      "Bułgaria",
+      "Macedonia Północna"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lv",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/lv.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Łotwa",
+      "Finlandia",
+      "Serbia",
+      "Włochy"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-li",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/li.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Islandia",
+      "Portugalia",
+      "Litwa",
+      "Liechtenstein"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/lt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Litwa",
+      "Polska",
+      "Islandia",
+      "Węgry"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/lu.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Francja",
+      "Irlandia",
+      "Czechy",
+      "Luksemburg"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/mt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Włochy",
+      "Macedonia Północna",
+      "Malta",
+      "Austria"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-md",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/md.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Słowenia",
+      "Mołdawia",
+      "Finlandia",
+      "Irlandia"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mc",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/mc.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Monako",
+      "Serbia",
+      "Estonia",
+      "San Marino"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-me",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/me.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Francja",
+      "Czarnogóra",
+      "Polska",
+      "Słowacja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-nl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/nl.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Holandia",
+      "Estonia",
+      "Włochy",
+      "Francja"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/mk.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bośnia i Hercegowina",
+      "Chorwacja",
+      "Węgry",
+      "Macedonia Północna"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-no",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/no.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Finlandia",
+      "Norwegia",
+      "Macedonia Północna",
+      "Wielka Brytania"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/pl.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wielka Brytania",
+      "Polska",
+      "Bułgaria",
+      "Andora"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pt",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/pt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Słowacja",
+      "Portugalia",
+      "Szwajcaria",
+      "Hiszpania"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ro",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ro.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Grecja",
+      "Rumunia",
+      "San Marino",
+      "Słowacja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ru",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ru.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Grecja",
+      "Hiszpania",
+      "Włochy",
+      "Rosja"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sm",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "San Marino",
+      "Ukraina",
+      "Liechtenstein",
+      "Włochy"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-rs",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/rs.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Portugalia",
+      "Mołdawia",
+      "Czechy",
+      "Serbia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/sk.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Andora",
+      "Bułgaria",
+      "Słowacja",
+      "Islandia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-si",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/si.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Niemcy",
+      "Austria",
+      "Mołdawia",
+      "Słowenia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-es",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/es.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Hiszpania",
+      "Czechy",
+      "San Marino",
+      "Słowenia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-se",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/se.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Szwecja",
+      "Finlandia",
+      "Hiszpania",
+      "Rumunia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ch",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ch.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mołdawia",
+      "Słowenia",
+      "Szwajcaria",
+      "Irlandia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ua",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ua.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Włochy",
+      "Ukraina",
+      "Bośnia i Hercegowina",
+      "Niemcy"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gb",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/gb.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Węgry",
+      "Wielka Brytania",
+      "Ukraina",
+      "Szwecja"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-va",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/va.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Bułgaria",
+      "Chorwacja",
+      "Albania",
+      "Watykan"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ag",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ag.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Antigua i Barbuda",
+      "Brazylia",
+      "Bahamy",
+      "Kanada"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ar",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ar.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Peru",
+      "Saint Lucia",
+      "Argentyna",
+      "Kuba"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bs",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/bs.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Grenada",
+      "Saint Lucia",
+      "Saint Vincent i Grenadyny",
+      "Bahamy"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bb",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/bb.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Peru",
+      "Barbados",
+      "Honduras",
+      "Paragwaj"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/bz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Honduras",
+      "Trynidad i Tobago",
+      "Belize",
+      "Chile"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-bo",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/bo.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Boliwia",
+      "Gujana",
+      "Bahamy",
+      "Urugwaj"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-br",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/br.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Brazylia",
+      "Dominika",
+      "Peru",
+      "Nikaragua"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ca",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/ca.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kanada",
+      "Honduras",
+      "Saint Kitts i Nevis",
+      "Saint Vincent i Grenadyny"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cl",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/cl.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gujana",
+      "Chile",
+      "Bahamy",
+      "Dominikana"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-co",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/co.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Saint Vincent i Grenadyny",
+      "Honduras",
+      "Paragwaj",
+      "Kolumbia"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cr",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/cr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kostaryka",
+      "Saint Vincent i Grenadyny",
+      "Antigua i Barbuda",
+      "Trynidad i Tobago"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-cu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/cu.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kuba",
+      "Gwatemala",
+      "Gujana",
+      "Saint Lucia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-dm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/dm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Dominika",
+      "Grenada",
+      "Brazylia",
+      "Salwador"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-do",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/do.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Dominikana",
+      "Urugwaj",
+      "Kolumbia",
+      "Salwador"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ec",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ec.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Jamajka",
+      "Peru",
+      "Ekwador",
+      "Honduras"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sv.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Meksyk",
+      "Salwador",
+      "Kostaryka",
+      "Gujana"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gd.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Grenada",
+      "Peru",
+      "Bahamy",
+      "Argentyna"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gt",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Dominika",
+      "Gwatemala",
+      "Wenezuela",
+      "Urugwaj"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-gy",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/gy.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wenezuela",
+      "Gujana",
+      "Kuba",
+      "Urugwaj"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ht",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ht.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nikaragua",
+      "Kuba",
+      "Haiti",
+      "Panama"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-hn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/hn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Meksyk",
+      "Honduras",
+      "Dominikana",
+      "Paragwaj"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-jm",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/jm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kanada",
+      "Peru",
+      "Jamajka",
+      "Panama"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mx",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/mx.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Jamajka",
+      "Gujana",
+      "Kuba",
+      "Meksyk"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ni",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ni.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nikaragua",
+      "Grenada",
+      "Kostaryka",
+      "Saint Lucia"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/pa.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Salwador",
+      "Antigua i Barbuda",
+      "Panama",
+      "Kolumbia"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-py",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/py.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Belize",
+      "Argentyna",
+      "Bahamy",
+      "Paragwaj"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pe",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/pe.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Dominika",
+      "Kostaryka",
+      "Trynidad i Tobago",
+      "Peru"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/kn.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kolumbia",
+      "Saint Kitts i Nevis",
+      "Kuba",
+      "Salwador"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-lc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/lc.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Brazylia",
+      "Wenezuela",
+      "Saint Lucia",
+      "Honduras"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-vc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/vc.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gwatemala",
+      "Saint Vincent i Grenadyny",
+      "Panama",
+      "Argentyna"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kuba",
+      "Barbados",
+      "Paragwaj",
+      "Surinam"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/tt.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Kanada",
+      "Argentyna",
+      "Trynidad i Tobago",
+      "Paragwaj"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-us",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/us.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Peru",
+      "Kostaryka",
+      "Haiti"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-uy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/uy.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Chile",
+      "Jamajka",
+      "Urugwaj",
+      "Panama"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ve",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/ve.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Gujana",
+      "Honduras",
+      "Wenezuela",
+      "Argentyna"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-au",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "flags/au.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Australia",
+      "Palau",
+      "Wyspy Salomona",
+      "Papua-Nowa Gwinea"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-fj",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/fj.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Mikronezja",
+      "Wyspy Marshalla",
+      "Nauru",
+      "Fidżi"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ki",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ki.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nowa Zelandia",
+      "Kiribati",
+      "Vanuatu",
+      "Wyspy Salomona"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-mh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/mh.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Wyspy Marshalla",
+      "Samoa",
+      "Tuvalu",
+      "Palau"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-fm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/fm.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Tonga",
+      "Fidżi",
+      "Palau",
+      "Mikronezja"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-nr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/nr.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Palau",
+      "Tuvalu",
+      "Fidżi",
+      "Nauru"
+    ],
+    "correct": 3,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-nz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "flags/nz.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nowa Zelandia",
+      "Nauru",
+      "Fidżi",
+      "Palau"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/pw.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Palau",
+      "Nowa Zelandia",
+      "Mikronezja",
+      "Kiribati"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-pg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/pg.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Tonga",
+      "Papua-Nowa Gwinea",
+      "Tuvalu",
+      "Nauru"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-ws",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/ws.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Australia",
+      "Fidżi",
+      "Samoa",
+      "Nauru"
+    ],
+    "correct": 2,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-sb",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/sb.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nauru",
+      "Wyspy Salomona",
+      "Australia",
+      "Tuvalu"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-to",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/to.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Palau",
+      "Tonga",
+      "Tuvalu",
+      "Papua-Nowa Gwinea"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-tv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/tv.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Tuvalu",
+      "Mikronezja",
+      "Palau",
+      "Papua-Nowa Gwinea"
+    ],
+    "correct": 0,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-vu",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "flags/vu.svg",
+    "question": "Jakiego państwa to flaga?",
+    "answers": [
+      "Nowa Zelandia",
+      "Vanuatu",
+      "Fidżi",
+      "Nauru"
+    ],
+    "correct": 1,
+    "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-pl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/pl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Grecja",
+      "Niemcy",
+      "Mołdawia",
+      "Polska"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-it",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/it.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Albania",
+      "Włochy",
+      "Bośnia i Hercegowina",
+      "Czechy"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-fr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/fr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "San Marino",
+      "Rumunia",
+      "Francja",
+      "Bułgaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-es",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/es.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Hiszpania",
+      "Serbia",
+      "Niemcy",
+      "Ukraina"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-gb",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/gb.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wielka Brytania",
+      "Malta",
+      "Węgry",
+      "Dania"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-us",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/us.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Saint Kitts i Nevis",
+      "Peru",
+      "Grenada"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-au",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/au.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Samoa",
+      "Wyspy Marshalla",
+      "Papua-Nowa Gwinea",
+      "Australia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-jp",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/jp.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Bhutan",
+      "Wietnam",
+      "Indie",
+      "Japonia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-de",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/de.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Islandia",
+      "Mołdawia",
+      "Niemcy",
+      "Portugalia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-cl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/cl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Bahamy",
+      "Chile",
+      "Saint Kitts i Nevis",
+      "Trynidad i Tobago"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-br",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/br.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Brazylia",
+      "Jamajka",
+      "Dominika",
+      "Honduras"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-is",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/is.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Francja",
+      "Łotwa",
+      "Islandia",
+      "Polska"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-no",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/no.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Rosja",
+      "Norwegia",
+      "Austria",
+      "Polska"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-se",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/se.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irlandia",
+      "Szwecja",
+      "Ukraina",
+      "Litwa"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-fi",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/fi.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Białoruś",
+      "Mołdawia",
+      "Albania",
+      "Finlandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-dk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/dk.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Czechy",
+      "Macedonia Północna",
+      "Dania",
+      "Monako"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-ie",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ie.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Islandia",
+      "Andora",
+      "Bułgaria",
+      "Irlandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-pt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/pt.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Portugalia",
+      "Watykan",
+      "Białoruś",
+      "Belgia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-gr",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/gr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Szwecja",
+      "Hiszpania",
+      "Szwajcaria",
+      "Grecja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-hr",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/hr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Litwa",
+      "Watykan",
+      "Chorwacja",
+      "Szwajcaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-cz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/cz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Portugalia",
+      "Czechy",
+      "Holandia",
+      "Bułgaria"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-at",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/at.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Austria",
+      "Norwegia",
+      "Belgia",
+      "Szwajcaria"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-ch",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ch.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Watykan",
+      "Monako",
+      "Austria",
+      "Szwajcaria"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-hu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/hu.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irlandia",
+      "Węgry",
+      "Wielka Brytania",
+      "Andora"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-nl",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/nl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Holandia",
+      "Chorwacja",
+      "Słowenia",
+      "Islandia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-tr",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/tr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kambodża",
+      "Korea Północna",
+      "Turcja",
+      "Turkmenistan"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-ca",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ca.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wenezuela",
+      "Dominikana",
+      "Kanada",
+      "Peru"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-mx",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/mx.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Honduras",
+      "Meksyk",
+      "Kuba",
+      "Gwatemala"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-cu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/cu.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kuba",
+      "Barbados",
+      "Saint Vincent i Grenadyny",
+      "Haiti"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-nz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/nz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Tonga",
+      "Tuvalu",
+      "Fidżi",
+      "Nowa Zelandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-ph",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ph.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Timor Wschodni",
+      "Filipiny",
+      "Mongolia",
+      "Uzbekistan"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-vn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/vn.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wietnam",
+      "Bahrajn",
+      "Turcja",
+      "Cypr"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-mg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/mg.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Zambia",
+      "Madagaskar",
+      "Sudan",
+      "Malawi"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-lk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/lk.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Sri Lanka",
+      "Japonia",
+      "Mongolia",
+      "Brunei"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-za",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/za.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Namibia",
+      "Republika Południowej Afryki",
+      "Algieria",
+      "Zambia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-jm",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/jm.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Surinam",
+      "Belize",
+      "Barbados",
+      "Jamajka"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-id",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/id.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Japonia",
+      "Azerbejdżan",
+      "Timor Wschodni",
+      "Indonezja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-mn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/mn.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irak",
+      "Mongolia",
+      "Katar",
+      "Nepal"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-kz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/kz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kazachstan",
+      "Tajlandia",
+      "Turkmenistan",
+      "Bangladesz"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-kontur-pe",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/pe.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Argentyna",
+      "Peru",
+      "Trynidad i Tobago",
+      "Grenada"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  }
+]
