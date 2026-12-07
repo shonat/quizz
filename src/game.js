@@ -128,6 +128,8 @@ class Game {
     const len = { perRound: perRoundOf(settings) };
     const cats = Array.isArray(settings.categories) ? settings.categories : [];
     let plan = planFor(this.room.players.length);
+    // „Odsłanianie” jest opcją hosta (domyślnie wyłączona)
+    if (!settings.uncover) plan = plan.filter(t => t !== 'uncover');
     // „Odsłanianie”: osobno pytania z obrazkiem; gdy w wybranych kategoriach ich nie ma, runda odpada
     const groups = {};
     const imgQs = plan.indexOf('uncover') >= 0 ? this.bank.pick(len.perRound, cats, this.rng, { filter: isUncoverable, groups }) : [];

@@ -193,7 +193,8 @@
     var per = st.perRound || (lengths[st.length] || {}).perRound || 5;
     var len = lengths[st.length] || { name: 'Własna', perRound: per };
     $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
-      'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length, st.categories) + ' po ' + len.perRound + ' pyt.)' +
+      'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length, st.categories, st.uncover) + ' po ' + len.perRound + ' pyt.)' +
+      (st.uncover ? '<br>🧩 Z rundą „Odsłanianie”' : '') +
       (voiceAvailable ? '<br>Lektor: <b>' + (st.voice ? 'włączony 🔊' : 'wyłączony') + '</b>' : '');
     $('lobby-hint').textContent = s.players.length === 0 ? 'Czekamy na graczy…' :
       'Host (👑) wybiera ustawienia i startuje grę z telefonu.';
@@ -352,14 +353,14 @@
     renderStrip(s, g);
   }
 
-  /** Liczba rund: „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
-  function roundCount(n, selected) {
+  /** Liczba rund: „Odsłanianie” (opcja hosta) odpada też, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
+  function roundCount(n, selected, uncover) {
     var r = n > 1 ? roundCounts.multi : roundCounts.solo;
     var imgs = cats.some(function (c) { return c.images > 0 && (!selected || !selected.length || selected.indexOf(c.id) >= 0); });
-    return imgs ? r : r - 1;
+    return imgs && uncover ? r : r - 1;
   }
-  function roundsText(n, selected) {
-    var r = roundCount(n, selected);
+  function roundsText(n, selected, uncover) {
+    var r = roundCount(n, selected, uncover);
     return r + (r >= 2 && r <= 4 ? ' rundy' : ' rund');
   }
 

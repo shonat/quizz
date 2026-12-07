@@ -229,11 +229,11 @@
   }
 
   // ---------- ustawienia hosta ----------
-  /** Liczba rund: „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
-  function roundCount(n, selected) {
+  /** Liczba rund: „Odsłanianie” (opcja hosta) odpada też, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
+  function roundCount(n, selected, uncover) {
     var r = n > 1 ? roundCounts.multi : roundCounts.solo;
     var imgs = cats.some(function (c) { return c.images > 0 && (!selected || !selected.length || selected.indexOf(c.id) >= 0); });
-    return imgs ? r : r - 1;
+    return imgs && uncover ? r : r - 1;
   }
   var PER_MIN = 1, PER_MAX = 15;
   function perOf(st) { return st && st.perRound ? st.perRound : ((lengths[st && st.length] || {}).perRound || 5); }
@@ -248,7 +248,7 @@
         esc(lengths[k].name) + '<br><small>' + lengths[k].perRound + ' na rundę</small></button>';
     });
     $('len-list').innerHTML = html;
-    var per = perOf(st), rc = roundCount(nPlayers, st.categories);
+    var per = perOf(st), rc = roundCount(nPlayers, st.categories, st.uncover);
     if (document.activeElement !== $('per-input')) $('per-input').value = per;
     $('per-minus').disabled = per <= PER_MIN;
     $('per-plus').disabled = per >= PER_MAX;
@@ -258,12 +258,15 @@
     $('voice-btn').classList.toggle('on', !!st.voice);
     $('sfx-btn').textContent = st.sfx !== false ? '🔔 Efekty dźwiękowe: TAK' : '🔕 Efekty dźwiękowe: NIE';
     $('sfx-btn').classList.toggle('on', st.sfx !== false);
+    $('uncover-btn').textContent = st.uncover ? '🧩 Runda „Odsłanianie”: TAK' : '🧩 Runda „Odsłanianie”: NIE';
+    $('uncover-btn').classList.toggle('on', !!st.uncover);
   }
   function sendSettings(change) {
     var st = lastState.settings;
-    var next = { categories: st.categories.slice(), perRound: perOf(st), voice: st.voice, sfx: st.sfx !== false };
+    var next = { categories: st.categories.slice(), perRound: perOf(st), voice: st.voice, sfx: st.sfx !== false, uncover: !!st.uncover };
     if (change.voice) next.voice = !st.voice;
     if (change.sfx) next.sfx = !next.sfx;
+    if (change.uncover) next.uncover = !next.uncover;
     if (change.cat) {
       var i = next.categories.indexOf(change.cat);
       if (i >= 0) next.categories.splice(i, 1); else next.categories.push(change.cat);
@@ -295,6 +298,7 @@
   $('per-input').addEventListener('keydown', function (ev) { if (ev.keyCode === 13) $('per-input').blur(); });
   $('voice-btn').addEventListener('click', function () { sendSettings({ voice: true }); });
   $('sfx-btn').addEventListener('click', function () { sendSettings({ sfx: true }); });
+  $('uncover-btn').addEventListener('click', function () { sendSettings({ uncover: true }); });
   $('start-btn').addEventListener('click', function () {
     hostError('');
     vibrate(40);

@@ -269,6 +269,7 @@ function createApp(opts) {
       }
       if (typeof data.voice === 'boolean') room.settings.voice = data.voice;
       if (typeof data.sfx === 'boolean') room.settings.sfx = data.sfx;
+      if (typeof data.uncover === 'boolean') room.settings.uncover = data.uncover;
       broadcast(room);
       reply(ack);
     });

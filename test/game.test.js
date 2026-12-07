@@ -208,7 +208,7 @@ test('odsłanianie: tylko pytania z obrazkiem, bez nich runda odpada', () => {
     qs.push({ id: 'o' + i, group: 'g' + i, category: 'flagi', answerImages: ['a', 'b', 'c', 'd'], question: 'Wskaż ' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
   }
   game.bank = new QuestionBank(qs);
-  game.start({ length: 'short', categories: [] });
+  game.start({ length: 'short', uncover: true, categories: [] });
   const types = game.rounds.map(r => r.type);
   assert.deepStrictEqual(types, ['warmup', 'fastest', 'uncover', 'steal', 'bomb', 'risk', 'final']);
   const unc = game.rounds[2].questions;
@@ -218,8 +218,11 @@ test('odsłanianie: tylko pytania z obrazkiem, bez nich runda odpada', () => {
   const rest = [].concat.apply([], game.rounds.filter(r => r.type !== 'uncover').map(r => r.questions));
   assert.ok(rest.every(q => !groups.has(q.group)), 'ta sama flaga nie wraca w innej rundzie');
   game.stop();
-  game.start({ length: 'short', categories: ['muzyka'] });
+  game.start({ length: 'short', uncover: true, categories: ['muzyka'] });
   assert.ok(game.rounds.every(r => r.type !== 'uncover'));
+  game.stop();
+  game.start({ length: 'short', categories: [] });
+  assert.ok(game.rounds.every(r => r.type !== 'uncover'), 'bez opcji hosta nie ma Odsłaniania');
   game.stop();
 });
 
@@ -234,7 +237,7 @@ test('odsłanianie: pytania z noUncover (mapy) nie są zakrywane', () => {
 test('odsłanianie: kafelki w stanie pytania', async () => {
   const { game } = setup(1);
   game.bank = new QuestionBank([{ id: 'f1', category: 'flagi', image: 'flags/cl.svg', question: 'Flaga?', answers: ['a', 'b', 'c', 'd'], correct: 0 }]);
-  game.start({ length: 'short', categories: [] });
+  game.start({ length: 'short', uncover: true, categories: [] });
   assert.strictEqual(game.round.type, 'uncover');
   for (let i = 0; i < 50 && game.phase !== 'question'; i++) await wait(10);
   const t = game.publicState().question.tiles;
