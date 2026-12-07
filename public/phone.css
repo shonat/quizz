@@ -101,6 +101,16 @@ input:focus { border-color: #ffd600; }
 .seg button { flex: 1; padding: 12px 4px; border: 2px solid #3d3380; background: transparent; color: #fff; font-size: 16px; }
 .seg button:first-child { border-radius: 14px 0 0 14px; }
 .seg button:last-child { border-radius: 0 14px 14px 0; }
+.stepper { display: flex; margin-top: 10px; }
+.stepper button { width: 64px; font-size: 30px; font-weight: bold; border: 2px solid #3d3380; background: #2a2266; color: #fff; padding: 6px 0; }
+.stepper button:first-child { border-radius: 14px 0 0 14px; }
+.stepper button:last-child { border-radius: 0 14px 14px 0; }
+.stepper input {
+  flex: 1; min-width: 0; text-align: center; font-size: 26px; font-weight: bold; color: #fff; background: transparent;
+  border: 2px solid #3d3380; border-left: 0; border-right: 0; border-radius: 0; -moz-appearance: textfield;
+}
+.stepper input::-webkit-outer-spin-button, .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.per-total { margin: 8px 0 0; font-size: 15px; text-align: center; }
 .seg button.on { background: #ffd600; color: #1a0b45; font-weight: bold; border-color: #ffd600; }
 .guest-settings { margin-top: 18px; }
 

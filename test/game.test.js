@@ -547,3 +547,20 @@ test('finał: odpadnięty nie może odpowiadać i nie blokuje odsłonięcia', as
   await wait(30);
   assert.strictEqual(game.phase, 'reveal');
 });
+
+test('liczba pytań na rundę: wpisana przez hosta (1–15)', () => {
+  const { perRoundOf, lengthKeyOf } = require('../src/game');
+  assert.strictEqual(perRoundOf({ perRound: 9 }), 9);
+  assert.strictEqual(perRoundOf({ perRound: 0 }), 1);
+  assert.strictEqual(perRoundOf({ perRound: 99 }), 15);
+  assert.strictEqual(perRoundOf({ length: 'long' }), 7);
+  assert.strictEqual(perRoundOf({}), 5);
+  assert.strictEqual(lengthKeyOf(3), 'short');
+  assert.strictEqual(lengthKeyOf(4), 'custom');
+  const { game } = setup(2);
+  game.bank = bankOf(60, ['muzyka', 'sport', 'film']);
+  game.start({ perRound: 2, categories: [] });
+  assert.ok(game.rounds.every(r => r.questions.length === 2));
+  assert.strictEqual(game.settings.perRound, 2);
+  game.stop();
+});

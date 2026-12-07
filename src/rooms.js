@@ -14,7 +14,7 @@ class Room {
     this.code = code;
     this.tvToken = token();
     this.game = null;
-    this.settings = { categories: [], length: 'normal', voice: true, sfx: true };
+    this.settings = { categories: [], length: 'normal', perRound: 5, voice: true, sfx: true };
     this.players = []; // kolejność dołączania
     this.hostId = null;
     this.tvSockets = new Set();

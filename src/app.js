@@ -9,7 +9,7 @@ const { RoomManager, COLORS, EMOJIS } = require('./rooms');
 const { describeDevice } = require('./device');
 const { ProfileStore } = require('./profiles');
 const { QuestionBank } = require('./questions');
-const { Game, LENGTHS, planFor } = require('./game');
+const { Game, LENGTHS, planFor, perRoundOf, lengthKeyOf } = require('./game');
 const { Tts } = require('./tts');
 const { createAdmin } = require('./admin');
 
@@ -261,7 +261,12 @@ function createApp(opts) {
       data = data || {};
       const known = bank.categories().map(c => c.id);
       if (Array.isArray(data.categories)) room.settings.categories = data.categories.filter(c => known.indexOf(c) >= 0);
-      if (LENGTHS[data.length]) room.settings.length = data.length;
+      // liczba pytań na rundę: wpisana (1–15) albo z gotowej długości
+      if (data.perRound !== undefined || LENGTHS[data.length]) {
+        const per = perRoundOf(data.perRound !== undefined ? { perRound: Number(data.perRound) } : { length: data.length });
+        room.settings.perRound = per;
+        room.settings.length = lengthKeyOf(per);
+      }
       if (typeof data.voice === 'boolean') room.settings.voice = data.voice;
       if (typeof data.sfx === 'boolean') room.settings.sfx = data.sfx;
       broadcast(room);

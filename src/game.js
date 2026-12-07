@@ -74,6 +74,17 @@ const LENGTHS = {
   normal: { name: 'Średnia', perRound: 5 },
   long: { name: 'Długa', perRound: 7 }
 };
+const PER_ROUND_MIN = 1, PER_ROUND_MAX = 15;
+/** Liczba pytań na rundę: wpisana przez hosta (1–15) albo z gotowej długości. */
+function perRoundOf(settings) {
+  const n = Number(settings && settings.perRound);
+  if (Number.isInteger(n)) return Math.max(PER_ROUND_MIN, Math.min(PER_ROUND_MAX, n));
+  return (LENGTHS[settings && settings.length] || LENGTHS.normal).perRound;
+}
+/** Nazwa długości: „Krótka/Średnia/Długa”, gdy liczba pasuje, inaczej „custom”. */
+function lengthKeyOf(perRound) {
+  return Object.keys(LENGTHS).filter(k => LENGTHS[k].perRound === perRound)[0] || 'custom';
+}
 const ROUND_PLAN = ['warmup', 'fastest', 'uncover', 'steal', 'bomb', 'risk', 'final'];
 /** Rundy dla danej liczby graczy (solo bez rund „multi”). */
 function planFor(nPlayers) { return ROUND_PLAN.filter(t => !(nPlayers < 2 && ROUND_TYPES[t].multi)); }
@@ -114,7 +125,7 @@ class Game {
   // ---------- start ----------
   start(settings) {
     settings = settings || {};
-    const len = LENGTHS[settings.length] || LENGTHS.normal;
+    const len = { perRound: perRoundOf(settings) };
     const cats = Array.isArray(settings.categories) ? settings.categories : [];
     let plan = planFor(this.room.players.length);
     // „Odsłanianie”: osobno pytania z obrazkiem; gdy w wybranych kategoriach ich nie ma, runda odpada
@@ -135,7 +146,7 @@ class Game {
       return r;
     }).filter(r => r.questions.length);
     const allQs = [].concat.apply([], this.rounds.map(r => r.questions));
-    this.settings = { length: settings.length || 'normal', categories: cats, voice: settings.voice !== false };
+    this.settings = { length: lengthKeyOf(len.perRound), perRound: len.perRound, categories: cats, voice: settings.voice !== false };
     if (this.voiceOn()) {
       // nagrania pytań po kolei (pierwsze pytanie będzie gotowe w trakcie wstępu rundy)
       // kolejność: 2 pierwsze pytania, stałe komentarze (raz na serwer), reszta pytań
@@ -820,4 +831,4 @@ class Game {
   }
 }
 
-module.exports = { Game, ROUND_TYPES, LENGTHS, ROUND_PLAN, BET_STEPS, planFor, plural };
+module.exports = { Game, ROUND_TYPES, LENGTHS, PER_ROUND_MIN, PER_ROUND_MAX, perRoundOf, lengthKeyOf, ROUND_PLAN, BET_STEPS, planFor, plural };

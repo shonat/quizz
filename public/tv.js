@@ -190,7 +190,8 @@
     var st = s.settings || {};
     var catNames = [];
     for (i = 0; i < cats.length; i++) if ((st.categories || []).indexOf(cats[i].id) >= 0) catNames.push(cats[i].icon + ' ' + cats[i].name);
-    var len = lengths[st.length] || { name: '', perRound: 0 };
+    var per = st.perRound || (lengths[st.length] || {}).perRound || 5;
+    var len = lengths[st.length] || { name: 'Własna', perRound: per };
     $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
       'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length, st.categories) + ' po ' + len.perRound + ' pyt.)' +
       (voiceAvailable ? '<br>Lektor: <b>' + (st.voice ? 'włączony 🔊' : 'wyłączony') + '</b>' : '');

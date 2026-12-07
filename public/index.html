@@ -69,8 +69,14 @@
     <p>👑 Jesteś hostem: ustawiasz grę i nią sterujesz.</p>
     <label>Kategorie (nic nie zaznaczone = wszystkie)</label>
     <div id="cat-list" class="chips"></div>
-    <label>Długość gry</label>
+    <label>Długość gry (pytań na rundę)</label>
     <div id="len-list" class="seg"></div>
+    <div class="stepper">
+      <button type="button" id="per-minus" aria-label="Mniej">−</button>
+      <input id="per-input" type="number" min="1" max="15" inputmode="numeric" pattern="[0-9]*" aria-label="Pytań na rundę">
+      <button type="button" id="per-plus" aria-label="Więcej">+</button>
+    </div>
+    <p id="per-total" class="muted per-total"></p>
     <div id="voice-box" class="hidden">
       <label>Lektor</label>
       <button id="voice-btn" type="button" class="chip wide"></button>

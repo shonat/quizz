@@ -222,7 +222,7 @@
     var names = [];
     cats.forEach(function (c) { if (st.categories.indexOf(c.id) >= 0) names.push(c.icon + ' ' + c.name); });
     $('guest-settings').textContent = host ? '' : 'Kategorie: ' + (names.length ? names.join(', ') : 'wszystkie') +
-      ' · długość: ' + ((lengths[st.length] || {}).name || '').toLowerCase();
+      ' · pytań na rundę: ' + perOf(st);
     renderWhere($('where-lobby'), p.remote);
     $('lobby-info').textContent = 'Jesteś w grze! Graczy: ' + s.players.length + '. ' +
       (host ? 'Gdy wszyscy dołączą, naciśnij Start.' : 'Czekamy, aż host wystartuje grę.');
@@ -235,6 +235,8 @@
     var imgs = cats.some(function (c) { return c.images > 0 && (!selected || !selected.length || selected.indexOf(c.id) >= 0); });
     return imgs ? r : r - 1;
   }
+  var PER_MIN = 1, PER_MAX = 15;
+  function perOf(st) { return st && st.perRound ? st.perRound : ((lengths[st && st.length] || {}).perRound || 5); }
   function renderSettings(st, nPlayers) {
     $('cat-list').innerHTML = cats.map(function (c) {
       return '<button type="button" class="chip' + (st.categories.indexOf(c.id) >= 0 ? ' on' : '') + '" data-cat="' + c.id + '">' +
@@ -242,10 +244,15 @@
     }).join('');
     var html = '';
     Object.keys(lengths).forEach(function (k) {
-      html += '<button type="button" data-len="' + k + '" class="' + (st.length === k ? 'on' : '') + '">' +
-        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * roundCount(nPlayers, st.categories)) + ' pyt.</small></button>';
+      html += '<button type="button" data-len="' + k + '" class="' + (perOf(st) === lengths[k].perRound ? 'on' : '') + '">' +
+        esc(lengths[k].name) + '<br><small>' + lengths[k].perRound + ' na rundę</small></button>';
     });
     $('len-list').innerHTML = html;
+    var per = perOf(st), rc = roundCount(nPlayers, st.categories);
+    if (document.activeElement !== $('per-input')) $('per-input').value = per;
+    $('per-minus').disabled = per <= PER_MIN;
+    $('per-plus').disabled = per >= PER_MAX;
+    $('per-total').textContent = rc + (rc >= 2 && rc <= 4 ? ' rundy' : ' rund') + ' × ' + per + ' = ' + rc * per + ' pytań';
     $('voice-box').classList.toggle('hidden', !voiceAvailable);
     $('voice-btn').textContent = st.voice ? '🔊 Lektor czyta pytania: TAK' : '🔇 Lektor czyta pytania: NIE';
     $('voice-btn').classList.toggle('on', !!st.voice);
@@ -254,14 +261,15 @@
   }
   function sendSettings(change) {
     var st = lastState.settings;
-    var next = { categories: st.categories.slice(), length: st.length, voice: st.voice, sfx: st.sfx !== false };
+    var next = { categories: st.categories.slice(), perRound: perOf(st), voice: st.voice, sfx: st.sfx !== false };
     if (change.voice) next.voice = !st.voice;
     if (change.sfx) next.sfx = !next.sfx;
     if (change.cat) {
       var i = next.categories.indexOf(change.cat);
       if (i >= 0) next.categories.splice(i, 1); else next.categories.push(change.cat);
     }
-    if (change.len) next.length = change.len;
+    if (change.len) next.perRound = lengths[change.len].perRound;
+    if (change.per !== undefined) next.perRound = Math.max(PER_MIN, Math.min(PER_MAX, change.per));
     vibrate(15);
     socket.emit('host:settings', next, function (res) { if (res && res.error) hostError(res.error); });
   }
@@ -277,6 +285,14 @@
     var b = ev.target.closest ? ev.target.closest('[data-len]') : ev.target;
     if (b && b.getAttribute('data-len')) sendSettings({ len: b.getAttribute('data-len') });
   });
+  $('per-minus').addEventListener('click', function () { sendSettings({ per: perOf(lastState.settings) - 1 }); });
+  $('per-plus').addEventListener('click', function () { sendSettings({ per: perOf(lastState.settings) + 1 }); });
+  $('per-input').addEventListener('change', function () {
+    var n = parseInt($('per-input').value, 10);
+    if (isNaN(n)) { $('per-input').value = perOf(lastState.settings); return; }
+    sendSettings({ per: n });
+  });
+  $('per-input').addEventListener('keydown', function (ev) { if (ev.keyCode === 13) $('per-input').blur(); });
   $('voice-btn').addEventListener('click', function () { sendSettings({ voice: true }); });
   $('sfx-btn').addEventListener('click', function () { sendSettings({ sfx: true }); });
   $('start-btn').addEventListener('click', function () {

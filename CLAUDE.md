@@ -89,7 +89,7 @@ Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej prz
 
 Zasady dla graczy są na stronie `/zasady` (`public/zasady.html`, link w lobby telefonu i adres na TV). **Każda zmiana zasad = zmiana tutaj, na `/zasady` i w opisie rundy (`desc` w `src/game.js`).**
 
-Kolejność rund (`ROUND_PLAN` w `src/game.js`). Przy 1 graczu (solo) pomijamy rundy oznaczone „2+”, więc jest 5 rund zamiast 7. „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem (lobby liczy rundy z tym uwzględnieniem). Długość gry (`LENGTHS`): krótka 3, średnia 5, długa 7 pytań na rundę. Każda runda zaczyna się ekranem wstępu z opisem (5 s).
+Kolejność rund (`ROUND_PLAN` w `src/game.js`). Przy 1 graczu (solo) pomijamy rundy oznaczone „2+”, więc jest 5 rund zamiast 7. „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem (lobby liczy rundy z tym uwzględnieniem). Długość gry (`LENGTHS`): krótka 3, średnia 5, długa 7 pytań na rundę, albo host wpisuje własną liczbę 1–15 (`settings.perRound`; pole z −/+ na telefonie, TV pokazuje „Własna”). Każda runda zaczyna się ekranem wstępu z opisem (5 s).
 
 1. **🔥 Rozgrzewka** (`warmup`): dobra odpowiedź = 500 pkt, czas 20 s.
 2. **⚡ Kto pierwszy, ten lepszy** (`fastest`): 1000 → 200 pkt liniowo od czasu odpowiedzi, czas 15 s.
