@@ -1,0 +1,865 @@
+[
+  {
+    "id": "swi-nb-pl",
+    "group": "sasiedzi-pl",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Które z tych państw NIE ma granicy lądowej z Polską?",
+    "answers": [
+      "Węgry",
+      "Ukraina",
+      "Niemcy",
+      "Słowacja"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (7): Białoruś, Czechy, Litwa, Niemcy, Rosja, Słowacja, Ukraina.",
+    "source": "https://pl.wikipedia.org/wiki/Polska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-pl",
+    "group": "sasiedzi-pl",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw ma granicę lądową z Polską?",
+    "answers": [
+      "Słowenia",
+      "Dania",
+      "Litwa",
+      "Łotwa"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Polska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-de",
+    "group": "sasiedzi-de",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Które z tych państw NIE ma granicy lądowej z Niemcami?",
+    "answers": [
+      "Luksemburg",
+      "Francja",
+      "Liechtenstein",
+      "Dania"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (9): Austria, Belgia, Czechy, Dania, Francja, Holandia, Luksemburg, Polska, Szwajcaria.",
+    "source": "https://pl.wikipedia.org/wiki/Niemcy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-de",
+    "group": "sasiedzi-de",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw ma granicę lądową z Niemcami?",
+    "answers": [
+      "Monako",
+      "Słowacja",
+      "Holandia",
+      "Chorwacja"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Niemcy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-cz",
+    "group": "sasiedzi-cz",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Które z tych państw NIE ma granicy lądowej z Czechami?",
+    "answers": [
+      "Słowenia",
+      "Słowacja",
+      "Polska",
+      "Austria"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (4): Austria, Niemcy, Polska, Słowacja.",
+    "source": "https://pl.wikipedia.org/wiki/Czechy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-sk",
+    "group": "sasiedzi-sk",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Które z tych państw NIE ma granicy lądowej ze Słowacją?",
+    "answers": [
+      "Ukraina",
+      "Węgry",
+      "Rumunia",
+      "Polska"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (5): Austria, Czechy, Polska, Ukraina, Węgry.",
+    "source": "https://pl.wikipedia.org/wiki/S%C5%82owacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-sk",
+    "group": "sasiedzi-sk",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw ma granicę lądową ze Słowacją?",
+    "answers": [
+      "Austria",
+      "Bośnia i Hercegowina",
+      "Czarnogóra",
+      "Słowenia"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/S%C5%82owacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-at",
+    "group": "sasiedzi-at",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Austrią?",
+    "answers": [
+      "Bośnia i Hercegowina",
+      "Włochy",
+      "Czechy",
+      "Szwajcaria"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (8): Czechy, Liechtenstein, Niemcy, Słowacja, Słowenia, Szwajcaria, Węgry, Włochy.",
+    "source": "https://pl.wikipedia.org/wiki/Austria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-at",
+    "group": "sasiedzi-at",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Austrią?",
+    "answers": [
+      "Chorwacja",
+      "San Marino",
+      "Słowenia",
+      "Watykan"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Austria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ch",
+    "group": "sasiedzi-ch",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej ze Szwajcarią?",
+    "answers": [
+      "Liechtenstein",
+      "Niemcy",
+      "Austria",
+      "San Marino"
+    ],
+    "correct": 3,
+    "fact": "Sąsiedzi na lądzie (5): Austria, Francja, Liechtenstein, Niemcy, Włochy.",
+    "source": "https://pl.wikipedia.org/wiki/Szwajcaria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-ch",
+    "group": "sasiedzi-ch",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową ze Szwajcarią?",
+    "answers": [
+      "Chorwacja",
+      "Słowenia",
+      "Francja",
+      "Luksemburg"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Szwajcaria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-hu",
+    "group": "sasiedzi-hu",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Węgrami?",
+    "answers": [
+      "Rumunia",
+      "Ukraina",
+      "Słowenia",
+      "Czechy"
+    ],
+    "correct": 3,
+    "fact": "Sąsiedzi na lądzie (7): Austria, Chorwacja, Rumunia, Serbia, Słowacja, Słowenia, Ukraina.",
+    "source": "https://pl.wikipedia.org/wiki/W%C4%99gry",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-hu",
+    "group": "sasiedzi-hu",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Węgrami?",
+    "answers": [
+      "Macedonia Północna",
+      "Chorwacja",
+      "Bułgaria",
+      "Polska"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/W%C4%99gry",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-it",
+    "group": "sasiedzi-it",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Włochami?",
+    "answers": [
+      "Szwajcaria",
+      "Chorwacja",
+      "Francja",
+      "San Marino"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (6): Austria, Francja, San Marino, Słowenia, Szwajcaria, Watykan.",
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82ochy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-it",
+    "group": "sasiedzi-it",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Włochami?",
+    "answers": [
+      "Albania",
+      "Czarnogóra",
+      "Bośnia i Hercegowina",
+      "Watykan"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82ochy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-fr",
+    "group": "sasiedzi-fr",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Francją?",
+    "answers": [
+      "San Marino",
+      "Niemcy",
+      "Hiszpania",
+      "Belgia"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (8): Andora, Belgia, Hiszpania, Luksemburg, Monako, Niemcy, Szwajcaria, Włochy.",
+    "source": "https://pl.wikipedia.org/wiki/Francja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-fr",
+    "group": "sasiedzi-fr",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Francją?",
+    "answers": [
+      "Szwajcaria",
+      "Słowenia",
+      "Wielka Brytania",
+      "Liechtenstein"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Francja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-be",
+    "group": "sasiedzi-be",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Belgią?",
+    "answers": [
+      "Niemcy",
+      "Luksemburg",
+      "Holandia",
+      "Liechtenstein"
+    ],
+    "correct": 3,
+    "fact": "Sąsiedzi na lądzie (4): Francja, Holandia, Luksemburg, Niemcy.",
+    "source": "https://pl.wikipedia.org/wiki/Belgia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-lt",
+    "group": "sasiedzi-lt",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Litwą?",
+    "answers": [
+      "Szwecja",
+      "Rosja",
+      "Polska",
+      "Łotwa"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (4): Białoruś, Łotwa, Polska, Rosja.",
+    "source": "https://pl.wikipedia.org/wiki/Litwa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-by",
+    "group": "sasiedzi-by",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Białorusią?",
+    "answers": [
+      "Słowacja",
+      "Litwa",
+      "Polska",
+      "Łotwa"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (5): Litwa, Łotwa, Polska, Rosja, Ukraina.",
+    "source": "https://pl.wikipedia.org/wiki/Bia%C5%82oru%C5%9B",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-by",
+    "group": "sasiedzi-by",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Białorusią?",
+    "answers": [
+      "Węgry",
+      "Ukraina",
+      "Rumunia",
+      "Mołdawia"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bia%C5%82oru%C5%9B",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ua",
+    "group": "sasiedzi-ua",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Ukrainą?",
+    "answers": [
+      "Rumunia",
+      "Mołdawia",
+      "Węgry",
+      "Łotwa"
+    ],
+    "correct": 3,
+    "fact": "Sąsiedzi na lądzie (7): Białoruś, Mołdawia, Polska, Rosja, Rumunia, Słowacja, Węgry.",
+    "source": "https://pl.wikipedia.org/wiki/Ukraina",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-ua",
+    "group": "sasiedzi-ua",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Ukrainą?",
+    "answers": [
+      "Turcja",
+      "Bułgaria",
+      "Serbia",
+      "Słowacja"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Ukraina",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ro",
+    "group": "sasiedzi-ro",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Rumunią?",
+    "answers": [
+      "Macedonia Północna",
+      "Mołdawia",
+      "Węgry",
+      "Serbia"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (5): Bułgaria, Mołdawia, Serbia, Ukraina, Węgry.",
+    "source": "https://pl.wikipedia.org/wiki/Rumunia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-ro",
+    "group": "sasiedzi-ro",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Rumunią?",
+    "answers": [
+      "Bułgaria",
+      "Albania",
+      "Czarnogóra",
+      "Chorwacja"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Rumunia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-bg",
+    "group": "sasiedzi-bg",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Bułgarią?",
+    "answers": [
+      "Grecja",
+      "Turcja",
+      "Czarnogóra",
+      "Macedonia Północna"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (5): Grecja, Macedonia Północna, Rumunia, Serbia, Turcja.",
+    "source": "https://pl.wikipedia.org/wiki/Bu%C5%82garia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-bg",
+    "group": "sasiedzi-bg",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Bułgarią?",
+    "answers": [
+      "Rumunia",
+      "Bośnia i Hercegowina",
+      "Mołdawia",
+      "Albania"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Bu%C5%82garia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-gr",
+    "group": "sasiedzi-gr",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Grecją?",
+    "answers": [
+      "Macedonia Północna",
+      "Serbia",
+      "Turcja",
+      "Bułgaria"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (4): Albania, Bułgaria, Macedonia Północna, Turcja.",
+    "source": "https://pl.wikipedia.org/wiki/Grecja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-hr",
+    "group": "sasiedzi-hr",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Chorwacją?",
+    "answers": [
+      "Włochy",
+      "Węgry",
+      "Słowenia",
+      "Bośnia i Hercegowina"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (5): Bośnia i Hercegowina, Czarnogóra, Serbia, Słowenia, Węgry.",
+    "source": "https://pl.wikipedia.org/wiki/Chorwacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-hr",
+    "group": "sasiedzi-hr",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Chorwacją?",
+    "answers": [
+      "Watykan",
+      "Czechy",
+      "Serbia",
+      "Słowacja"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Chorwacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-si",
+    "group": "sasiedzi-si",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej ze Słowenią?",
+    "answers": [
+      "Austria",
+      "Węgry",
+      "San Marino",
+      "Chorwacja"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (4): Austria, Chorwacja, Węgry, Włochy.",
+    "source": "https://pl.wikipedia.org/wiki/S%C5%82owenia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-fi",
+    "group": "sasiedzi-fi",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Finlandią?",
+    "answers": [
+      "Rosja",
+      "Łotwa",
+      "Szwecja",
+      "Norwegia"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (3): Norwegia, Rosja, Szwecja.",
+    "source": "https://pl.wikipedia.org/wiki/Finlandia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-br",
+    "group": "sasiedzi-br",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Brazylią?",
+    "answers": [
+      "Urugwaj",
+      "Peru",
+      "Chile",
+      "Surinam"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (9): Argentyna, Boliwia, Gujana, Kolumbia, Paragwaj, Peru, Surinam, Urugwaj, Wenezuela.",
+    "source": "https://pl.wikipedia.org/wiki/Brazylia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-br",
+    "group": "sasiedzi-br",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Brazylią?",
+    "answers": [
+      "Ekwador",
+      "Kostaryka",
+      "Haiti",
+      "Paragwaj"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Brazylia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ar",
+    "group": "sasiedzi-ar",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Argentyną?",
+    "answers": [
+      "Paragwaj",
+      "Peru",
+      "Brazylia",
+      "Urugwaj"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (5): Boliwia, Brazylia, Chile, Paragwaj, Urugwaj.",
+    "source": "https://pl.wikipedia.org/wiki/Argentyna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-ar",
+    "group": "sasiedzi-ar",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Argentyną?",
+    "answers": [
+      "Wenezuela",
+      "Surinam",
+      "Boliwia",
+      "Gujana"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Argentyna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-mx",
+    "group": "sasiedzi-mx",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Meksykiem?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Belize",
+      "Nikaragua",
+      "Gwatemala"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (3): Belize, Gwatemala, Stany Zjednoczone.",
+    "source": "https://pl.wikipedia.org/wiki/Meksyk",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-tr",
+    "group": "sasiedzi-tr",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw NIE ma granicy lądowej z Turcją?",
+    "answers": [
+      "Azerbejdżan",
+      "Bułgaria",
+      "Syria",
+      "Mołdawia"
+    ],
+    "correct": 3,
+    "fact": "Sąsiedzi na lądzie (8): Armenia, Azerbejdżan, Bułgaria, Grecja, Gruzja, Irak, Iran, Syria.",
+    "source": "https://pl.wikipedia.org/wiki/Turcja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-tr",
+    "group": "sasiedzi-tr",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Turcją?",
+    "answers": [
+      "Jordania",
+      "Armenia",
+      "Liban",
+      "Ukraina"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Turcja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-kz",
+    "group": "sasiedzi-kz",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Kazachstanem?",
+    "answers": [
+      "Azerbejdżan",
+      "Uzbekistan",
+      "Chiny",
+      "Turkmenistan"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (5): Chiny, Kirgistan, Rosja, Turkmenistan, Uzbekistan.",
+    "source": "https://pl.wikipedia.org/wiki/Kazachstan",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-kz",
+    "group": "sasiedzi-kz",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Kazachstanem?",
+    "answers": [
+      "Gruzja",
+      "Kirgistan",
+      "Tadżykistan",
+      "Pakistan"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Kazachstan",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-pe",
+    "group": "sasiedzi-pe",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Peru?",
+    "answers": [
+      "Brazylia",
+      "Ekwador",
+      "Kostaryka",
+      "Chile"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (5): Boliwia, Brazylia, Chile, Ekwador, Kolumbia.",
+    "source": "https://pl.wikipedia.org/wiki/Peru",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-pe",
+    "group": "sasiedzi-pe",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Peru?",
+    "answers": [
+      "Gujana",
+      "Kolumbia",
+      "Panama",
+      "Wenezuela"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Peru",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-tz",
+    "group": "sasiedzi-tz",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Tanzanią?",
+    "answers": [
+      "Demokratyczna Republika Konga",
+      "Sudan Południowy",
+      "Zambia",
+      "Kenia"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (8): Burundi, Demokratyczna Republika Konga, Kenia, Malawi, Mozambik, Rwanda, Uganda, Zambia.",
+    "source": "https://pl.wikipedia.org/wiki/Tanzania",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-tz",
+    "group": "sasiedzi-tz",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Tanzanią?",
+    "answers": [
+      "Botswana",
+      "Zimbabwe",
+      "Republika Środkowoafrykańska",
+      "Mozambik"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Tanzania",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ng",
+    "group": "sasiedzi-ng",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Nigerią?",
+    "answers": [
+      "Kamerun",
+      "Gwinea Równikowa",
+      "Niger",
+      "Benin"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (4): Benin, Czad, Kamerun, Niger.",
+    "source": "https://pl.wikipedia.org/wiki/Nigeria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-ir",
+    "group": "sasiedzi-ir",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Iranem?",
+    "answers": [
+      "Katar",
+      "Pakistan",
+      "Irak",
+      "Azerbejdżan"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (7): Afganistan, Armenia, Azerbejdżan, Irak, Pakistan, Turcja, Turkmenistan.",
+    "source": "https://pl.wikipedia.org/wiki/Iran",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-ir",
+    "group": "sasiedzi-ir",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Iranem?",
+    "answers": [
+      "Arabia Saudyjska",
+      "Gruzja",
+      "Armenia",
+      "Oman"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Iran",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-th",
+    "group": "sasiedzi-th",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Tajlandią?",
+    "answers": [
+      "Bangladesz",
+      "Malezja",
+      "Mjanma (Birma)",
+      "Kambodża"
+    ],
+    "correct": 0,
+    "fact": "Sąsiedzi na lądzie (4): Kambodża, Laos, Malezja, Mjanma (Birma).",
+    "source": "https://pl.wikipedia.org/wiki/Tajlandia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-la",
+    "group": "sasiedzi-la",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Laosem?",
+    "answers": [
+      "Kambodża",
+      "Wietnam",
+      "Bangladesz",
+      "Tajlandia"
+    ],
+    "correct": 2,
+    "fact": "Sąsiedzi na lądzie (5): Chiny, Kambodża, Mjanma (Birma), Tajlandia, Wietnam.",
+    "source": "https://pl.wikipedia.org/wiki/Laos",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nbo-la",
+    "group": "sasiedzi-la",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw ma granicę lądową z Laosem?",
+    "answers": [
+      "Malezja",
+      "Sri Lanka",
+      "Chiny",
+      "Brunei"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Laos",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-nb-vn",
+    "group": "sasiedzi-vn",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE ma granicy lądowej z Wietnamem?",
+    "answers": [
+      "Laos",
+      "Brunei",
+      "Kambodża",
+      "Chiny"
+    ],
+    "correct": 1,
+    "fact": "Sąsiedzi na lądzie (3): Chiny, Kambodża, Laos.",
+    "source": "https://pl.wikipedia.org/wiki/Wietnam",
+    "verified": "2026-12-07"
+  }
+]
