@@ -9,19 +9,13 @@
 const fs = require('fs');
 const path = require('path');
 
+const { REGIONS, NAME_FIX, rng, hash, shuffle } = require('./countries');
+
 const ROOT = path.join(__dirname, '..');
 const VERIFIED = '2026-12-07';
 const FLAG_SOURCE = 'https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata';
 const NE_SOURCE = 'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/';
 
-// 193 państwa członkowskie ONZ według regionów + Watykan (bez państw o spornym uznaniu)
-const REGIONS = {
-  afryka: 'DZ AO BJ BW BF BI CV CM CF TD KM CG CD CI DJ EG GQ ER SZ ET GA GM GH GN GW KE LS LR LY MG MW ML MR MU MA MZ NA NE NG RW ST SN SC SL SO ZA SS SD TZ TG TN UG ZM ZW',
-  azja: 'AF AM AZ BH BD BT BN KH CN CY GE IN ID IR IQ IL JP JO KZ KW KG LA LB MY MV MN MM NP KP OM PK PH QA SA SG KR LK SY TJ TH TL TR TM AE UZ VN YE',
-  europa: 'AL AD AT BY BE BA BG HR CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO RU SM RS SK SI ES SE CH UA GB VA',
-  ameryka: 'AG AR BS BB BZ BO BR CA CL CO CR CU DM DO EC SV GD GT GY HT HN JM MX NI PA PY PE KN LC VC SR TT US UY VE',
-  oceania: 'AU FJ KI MH FM NR NZ PW PG WS SB TO TV VU'
-};
 
 // Flagi łatwe do pomylenia na TV: nigdy razem jako odpowiedzi
 const LOOKALIKE = [
@@ -43,15 +37,7 @@ const CONTOURS = {
   PH: 2, VN: 2, MG: 2, LK: 2, ZA: 2, JM: 2, ID: 3, MN: 3, KZ: 3, PE: 3
 };
 
-// Nazwy bardziej znane niż w CLDR
-const NAME_FIX = { ZA: 'Republika Południowej Afryki', MM: 'Mjanma (Birma)', FM: 'Mikronezja' };
 
-function rng(seed) {
-  let s = seed >>> 0;
-  return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
-}
-function hash(str) { let h = 2166136261; for (const ch of str) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; }
-function shuffle(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 async function main() {
   const countries = require('i18n-iso-countries');

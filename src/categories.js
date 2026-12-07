@@ -12,7 +12,8 @@ const CATEGORIES = [
   { id: 'tech', name: 'Technologia i gry', icon: '🎮' },
   { id: 'dziwne', name: 'Dziwne, ale prawdziwe', icon: '🤯' },
   { id: 'flagi', name: 'Flagi', icon: '🚩' },
-  { id: 'kontury', name: 'Kontury państw', icon: '🗺️' }
+  { id: 'kontury', name: 'Kontury państw', icon: '🗺️' },
+  { id: 'stolice', name: 'Stolice państw', icon: '🏛️' }
 ];
 const BY_ID = {};
 CATEGORIES.forEach(c => { BY_ID[c.id] = c; });

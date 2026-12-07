@@ -1,21 +1,5 @@
 [
   {
-    "id": "swi-0002",
-    "category": "swiat",
-    "difficulty": 1,
-    "question": "Jakie miasto jest stolicą Australii?",
-    "answers": [
-      "Canberra",
-      "Sydney",
-      "Melbourne",
-      "Perth"
-    ],
-    "correct": 0,
-    "fact": "Wybrano ją w 1909 roku jako kompromis między Sydney a Melbourne.",
-    "source": "https://pl.wikipedia.org/wiki/Australijskie_Terytorium_Sto%C5%82eczne",
-    "verified": "2026-12-06"
-  },
-  {
     "id": "swi-0003",
     "category": "swiat",
     "difficulty": 2,
@@ -192,22 +176,6 @@
     "verified": "2026-12-06"
   },
   {
-    "id": "swi-0014",
-    "category": "swiat",
-    "difficulty": 1,
-    "question": "Jakie miasto jest stolicą Turcji?",
-    "answers": [
-      "Antalya",
-      "Ankara",
-      "Stambuł",
-      "Izmir"
-    ],
-    "correct": 1,
-    "fact": "Stolicę przeniesiono ze Stambułu do Ankary w 1923 roku.",
-    "source": "https://pl.wikipedia.org/wiki/Turcja",
-    "verified": "2026-12-06"
-  },
-  {
     "id": "swi-0015",
     "category": "swiat",
     "difficulty": 1,
@@ -237,38 +205,6 @@
     "correct": 1,
     "fact": "Leży w dolinie Haukadalur.",
     "source": "https://pl.wikipedia.org/wiki/Islandia",
-    "verified": "2026-12-06"
-  },
-  {
-    "id": "swi-0017",
-    "category": "swiat",
-    "difficulty": 2,
-    "question": "Jakie miasto jest stolicą Nowej Zelandii?",
-    "answers": [
-      "Queenstown",
-      "Wellington",
-      "Auckland",
-      "Christchurch"
-    ],
-    "correct": 1,
-    "fact": "Największym miastem kraju jest Auckland.",
-    "source": "https://pl.wikipedia.org/wiki/Nowa_Zelandia",
-    "verified": "2026-12-06"
-  },
-  {
-    "id": "swi-0018",
-    "category": "swiat",
-    "difficulty": 2,
-    "question": "Jakie miasto jest stolicą Brazylii?",
-    "answers": [
-      "Rio de Janeiro",
-      "Salvador",
-      "Brasília",
-      "São Paulo"
-    ],
-    "correct": 2,
-    "fact": "Zbudowano ją od podstaw, stolicą jest od 1960 roku.",
-    "source": "https://pl.wikipedia.org/wiki/Brazylia",
     "verified": "2026-12-06"
   },
   {
@@ -640,22 +576,6 @@
     "verified": "2026-12-06"
   },
   {
-    "id": "swi-0042",
-    "category": "swiat",
-    "difficulty": 1,
-    "question": "Jakie miasto jest stolicą Kanady?",
-    "answers": [
-      "Vancouver",
-      "Toronto",
-      "Montreal",
-      "Ottawa"
-    ],
-    "correct": 3,
-    "fact": "Największym miastem Kanady jest Toronto.",
-    "source": "https://pl.wikipedia.org/wiki/Miasta_w_Kanadzie",
-    "verified": "2026-12-06"
-  },
-  {
     "id": "swi-0043",
     "category": "swiat",
     "difficulty": 1,
@@ -880,22 +800,6 @@
     "verified": "2026-12-06"
   },
   {
-    "id": "swi-0057",
-    "category": "swiat",
-    "difficulty": 2,
-    "question": "Jakie miasto jest stolicą Indii?",
-    "answers": [
-      "Mumbaj",
-      "Bangalore",
-      "Nowe Delhi",
-      "Kalkuta"
-    ],
-    "correct": 2,
-    "fact": "Wcześniej stolicą Indii Brytyjskich była Kalkuta.",
-    "source": "https://pl.wikipedia.org/wiki/Terytorium_Sto%C5%82eczne_Delhi",
-    "verified": "2026-12-06"
-  },
-  {
     "id": "swi-0058",
     "category": "swiat",
     "difficulty": 2,
@@ -1005,22 +909,6 @@
     "correct": 3,
     "fact": "Miejscowa nazwa Mosi-oa-Tunya znaczy „dym, który grzmi”.",
     "source": "https://pl.wikipedia.org/wiki/Wodospady_Wiktorii",
-    "verified": "2026-12-06"
-  },
-  {
-    "id": "swi-0065",
-    "category": "swiat",
-    "difficulty": 3,
-    "question": "Jakie miasto jest stolicą Malty?",
-    "answers": [
-      "Valletta",
-      "Mdina",
-      "Birgu",
-      "Sliema"
-    ],
-    "correct": 0,
-    "fact": "Miasto zbudowali joannici po wielkim oblężeniu w 1565 roku.",
-    "source": "https://pl.wikipedia.org/wiki/Pa%C5%84stwo_Malta",
     "verified": "2026-12-06"
   },
   {
@@ -1217,6 +1105,7 @@
   },
   {
     "id": "swi-0078",
+    "group": "stolica-ma",
     "category": "swiat",
     "difficulty": 3,
     "question": "Które miasto jest stolicą Maroka?",
@@ -1233,6 +1122,7 @@
   },
   {
     "id": "swi-0079",
+    "group": "stolica-pt",
     "category": "swiat",
     "difficulty": 1,
     "question": "Stolicą którego kraju jest Lizbona?",
@@ -1249,6 +1139,7 @@
   },
   {
     "id": "swi-0080",
+    "group": "stolica-ke",
     "category": "swiat",
     "difficulty": 2,
     "question": "Które miasto jest stolicą Kenii?",

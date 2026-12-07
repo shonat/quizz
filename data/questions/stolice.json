@@ -1,0 +1,2818 @@
+[
+  {
+    "id": "sto-dz",
+    "group": "stolica-dz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Algierii?",
+    "answers": [
+      "Algier",
+      "Victoria",
+      "Harare",
+      "Kinszasa"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ao",
+    "group": "stolica-ao",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Angoli?",
+    "answers": [
+      "Tunis",
+      "Windhuk",
+      "Libreville",
+      "Luanda"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bj",
+    "group": "stolica-bj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Beninu?",
+    "answers": [
+      "Porto-Novo",
+      "Rabat",
+      "Chartum",
+      "Jamusukro"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą władz jest Kotonu."
+  },
+  {
+    "id": "sto-bw",
+    "group": "stolica-bw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Botswany?",
+    "answers": [
+      "Gitega",
+      "Gaborone",
+      "Lilongwe",
+      "Nawakszut"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bf",
+    "group": "stolica-bf",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Burkiny Faso?",
+    "answers": [
+      "Wagadugu",
+      "Nairobi",
+      "Gitega",
+      "Asmara"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bi",
+    "group": "stolica-bi",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Burundi?",
+    "answers": [
+      "Kair",
+      "Victoria",
+      "Gitega",
+      "Tunis"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Bużumbura."
+  },
+  {
+    "id": "sto-cv",
+    "group": "stolica-cv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Republiki Zielonego Przylądka?",
+    "answers": [
+      "Libreville",
+      "Praia",
+      "Monrovia",
+      "Maseru"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cm",
+    "group": "stolica-cm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Kamerunu?",
+    "answers": [
+      "Trypolis",
+      "Dodoma",
+      "Jaunde",
+      "Monrovia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cf",
+    "group": "stolica-cf",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Republiki Środkowoafrykańskiej?",
+    "answers": [
+      "Praia",
+      "Jaunde",
+      "Maseru",
+      "Bangi"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-td",
+    "group": "stolica-td",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Czadu?",
+    "answers": [
+      "Porto-Novo",
+      "Ndżamena",
+      "Kampala",
+      "Kinszasa"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-km",
+    "group": "stolica-km",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Komorów?",
+    "answers": [
+      "Moroni",
+      "Abudża",
+      "Dodoma",
+      "Mbabane"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cg",
+    "group": "stolica-cg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Konga?",
+    "answers": [
+      "Brazzaville",
+      "Maputo",
+      "Pretoria",
+      "Mogadiszu"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cd",
+    "group": "stolica-cd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Demokratycznej Republiki Konga?",
+    "answers": [
+      "Kigali",
+      "Kinszasa",
+      "Gitega",
+      "Harare"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ci",
+    "group": "stolica-ci",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Wybrzeża Kości Słoniowej?",
+    "answers": [
+      "Ndżamena",
+      "Jamusukro",
+      "Bandżul",
+      "Brazzaville"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Abidżan."
+  },
+  {
+    "id": "sto-eg",
+    "group": "stolica-eg",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Egiptu?",
+    "answers": [
+      "Kair",
+      "Victoria",
+      "Abudża",
+      "Lomé"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-er",
+    "group": "stolica-er",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Erytrei?",
+    "answers": [
+      "Kampala",
+      "Harare",
+      "Asmara",
+      "Porto-Novo"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sz",
+    "group": "stolica-sz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Eswatini?",
+    "answers": [
+      "Moroni",
+      "Rabat",
+      "Pretoria",
+      "Mbabane"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Król i parlament mają siedzibę w Lobambie."
+  },
+  {
+    "id": "sto-et",
+    "group": "stolica-et",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Etiopii?",
+    "answers": [
+      "Libreville",
+      "Mogadiszu",
+      "Addis Abeba",
+      "Bangi"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ga",
+    "group": "stolica-ga",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Gabonu?",
+    "answers": [
+      "Bandżul",
+      "Kigali",
+      "Addis Abeba",
+      "Libreville"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gm",
+    "group": "stolica-gm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Gambii?",
+    "answers": [
+      "Jaunde",
+      "Dakar",
+      "Kair",
+      "Bandżul"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gh",
+    "group": "stolica-gh",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Ghany?",
+    "answers": [
+      "Luanda",
+      "Tunis",
+      "Porto-Novo",
+      "Akra"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gn",
+    "group": "stolica-gn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Gwinei?",
+    "answers": [
+      "Kampala",
+      "Asmara",
+      "Windhuk",
+      "Konakry"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gw",
+    "group": "stolica-gw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Gwinei Bissau?",
+    "answers": [
+      "Moroni",
+      "Bissau",
+      "Lusaka",
+      "Mbabane"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ke",
+    "group": "stolica-ke",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kenii?",
+    "answers": [
+      "Mbabane",
+      "Victoria",
+      "Kampala",
+      "Nairobi"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ls",
+    "group": "stolica-ls",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Lesotho?",
+    "answers": [
+      "Windhuk",
+      "Wagadugu",
+      "Nawakszut",
+      "Maseru"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lr",
+    "group": "stolica-lr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Liberii?",
+    "answers": [
+      "Windhuk",
+      "Bangi",
+      "Niamey",
+      "Monrovia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ly",
+    "group": "stolica-ly",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Libii?",
+    "answers": [
+      "Algier",
+      "Moroni",
+      "Ndżamena",
+      "Trypolis"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mg",
+    "group": "stolica-mg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Madagaskaru?",
+    "answers": [
+      "Bamako",
+      "Bangi",
+      "São Tomé",
+      "Antananarywa"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mw",
+    "group": "stolica-mw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Malawi?",
+    "answers": [
+      "Lilongwe",
+      "Trypolis",
+      "Brazzaville",
+      "Kair"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ml",
+    "group": "stolica-ml",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mali?",
+    "answers": [
+      "Bamako",
+      "São Tomé",
+      "Ndżamena",
+      "Dodoma"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mr",
+    "group": "stolica-mr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mauretanii?",
+    "answers": [
+      "Nawakszut",
+      "Kigali",
+      "Dakar",
+      "Libreville"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mu",
+    "group": "stolica-mu",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mauritiusu?",
+    "answers": [
+      "Abudża",
+      "Antananarywa",
+      "Addis Abeba",
+      "Port Louis"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ma",
+    "group": "stolica-ma",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Maroka?",
+    "answers": [
+      "Rabat",
+      "Pretoria",
+      "Abudża",
+      "Moroni"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mz",
+    "group": "stolica-mz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mozambiku?",
+    "answers": [
+      "Chartum",
+      "Niamey",
+      "Trypolis",
+      "Maputo"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-na",
+    "group": "stolica-na",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Namibii?",
+    "answers": [
+      "Kampala",
+      "Rabat",
+      "Porto-Novo",
+      "Windhuk"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ne",
+    "group": "stolica-ne",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Nigru?",
+    "answers": [
+      "Mbabane",
+      "Niamey",
+      "Wagadugu",
+      "Maputo"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ng",
+    "group": "stolica-ng",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Nigerii?",
+    "answers": [
+      "Maputo",
+      "Algier",
+      "Abudża",
+      "Port Louis"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-rw",
+    "group": "stolica-rw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Rwandy?",
+    "answers": [
+      "Wagadugu",
+      "Dakar",
+      "Abudża",
+      "Kigali"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-st",
+    "group": "stolica-st",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Wysp Świętego Tomasza i Książęcej?",
+    "answers": [
+      "Akra",
+      "Maseru",
+      "São Tomé",
+      "Chartum"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sn",
+    "group": "stolica-sn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Senegalu?",
+    "answers": [
+      "Trypolis",
+      "Algier",
+      "Port Louis",
+      "Dakar"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sc",
+    "group": "stolica-sc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Seszeli?",
+    "answers": [
+      "Kinszasa",
+      "Windhuk",
+      "Victoria",
+      "Kair"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sl",
+    "group": "stolica-sl",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Sierra Leone?",
+    "answers": [
+      "Asmara",
+      "Freetown",
+      "Bamako",
+      "Dakar"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-so",
+    "group": "stolica-so",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Somalii?",
+    "answers": [
+      "Harare",
+      "Niamey",
+      "Mogadiszu",
+      "Trypolis"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-za",
+    "group": "stolica-za",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Republiki Południowej Afryki?",
+    "answers": [
+      "Chartum",
+      "Maputo",
+      "Pretoria",
+      "Wagadugu"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ss",
+    "group": "stolica-ss",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Sudanu Południowego?",
+    "answers": [
+      "Dżuba",
+      "Antananarywa",
+      "Bandżul",
+      "Kampala"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sd",
+    "group": "stolica-sd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Sudanu?",
+    "answers": [
+      "Tunis",
+      "Jamusukro",
+      "Bangi",
+      "Chartum"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tz",
+    "group": "stolica-tz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Tanzanii?",
+    "answers": [
+      "Antananarywa",
+      "Dodoma",
+      "Lomé",
+      "Tunis"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Dar es Salaam."
+  },
+  {
+    "id": "sto-tg",
+    "group": "stolica-tg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Togo?",
+    "answers": [
+      "Trypolis",
+      "Mbabane",
+      "Kinszasa",
+      "Lomé"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tn",
+    "group": "stolica-tn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Tunezji?",
+    "answers": [
+      "Libreville",
+      "Tunis",
+      "Port Louis",
+      "Mbabane"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ug",
+    "group": "stolica-ug",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Ugandy?",
+    "answers": [
+      "Bissau",
+      "São Tomé",
+      "Monrovia",
+      "Kampala"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-zm",
+    "group": "stolica-zm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Zambii?",
+    "answers": [
+      "Lusaka",
+      "Pretoria",
+      "Harare",
+      "Addis Abeba"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-zw",
+    "group": "stolica-zw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Zimbabwe?",
+    "answers": [
+      "Monrovia",
+      "Niamey",
+      "Asmara",
+      "Harare"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-af",
+    "group": "stolica-af",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Afganistanu?",
+    "answers": [
+      "Kabul",
+      "Ułan Bator",
+      "Baku",
+      "Rijad"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-am",
+    "group": "stolica-am",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Armenii?",
+    "answers": [
+      "Nowe Delhi",
+      "Dhaka",
+      "Ułan Bator",
+      "Erywań"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-az",
+    "group": "stolica-az",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Azerbejdżanu?",
+    "answers": [
+      "Baku",
+      "Amman",
+      "Kabul",
+      "Damaszek"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bh",
+    "group": "stolica-bh",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Bahrajnu?",
+    "answers": [
+      "Duszanbe",
+      "Katmandu",
+      "Aszchabad",
+      "Manama"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bd",
+    "group": "stolica-bd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Bangladeszu?",
+    "answers": [
+      "Thimphu",
+      "Dhaka",
+      "Bandar Seri Begawan",
+      "Ułan Bator"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bt",
+    "group": "stolica-bt",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Bhutanu?",
+    "answers": [
+      "Thimphu",
+      "Maskat",
+      "Doha",
+      "Nowe Delhi"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bn",
+    "group": "stolica-bn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Brunei?",
+    "answers": [
+      "Sana",
+      "Male",
+      "Baku",
+      "Bandar Seri Begawan"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kh",
+    "group": "stolica-kh",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Kambodży?",
+    "answers": [
+      "Bagdad",
+      "Ułan Bator",
+      "Phnom Penh",
+      "Manama"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cn",
+    "group": "stolica-cn",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Chin?",
+    "answers": [
+      "Pekin",
+      "Sana",
+      "Rijad",
+      "Astana"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cy",
+    "group": "stolica-cy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Cypru?",
+    "answers": [
+      "Nikozja",
+      "Islamabad",
+      "Astana",
+      "Kabul"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ge",
+    "group": "stolica-ge",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Gruzji?",
+    "answers": [
+      "Doha",
+      "Pekin",
+      "Baku",
+      "Tbilisi"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-in",
+    "group": "stolica-in",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Indii?",
+    "answers": [
+      "Manama",
+      "Nikozja",
+      "Bandar Seri Begawan",
+      "Nowe Delhi"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Wcześniej stolicą Indii Brytyjskich była Kalkuta."
+  },
+  {
+    "id": "sto-ir",
+    "group": "stolica-ir",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Iranu?",
+    "answers": [
+      "Manila",
+      "Teheran",
+      "Erywań",
+      "Male"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-iq",
+    "group": "stolica-iq",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Iraku?",
+    "answers": [
+      "Teheran",
+      "Tbilisi",
+      "Bagdad",
+      "Biszkek"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-jp",
+    "group": "stolica-jp",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Japonii?",
+    "answers": [
+      "Sana",
+      "Seul",
+      "Tokio",
+      "Hanoi"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-jo",
+    "group": "stolica-jo",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Jordanii?",
+    "answers": [
+      "Amman",
+      "Erywań",
+      "Doha",
+      "Sana"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kz",
+    "group": "stolica-kz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kazachstanu?",
+    "answers": [
+      "Phnom Penh",
+      "Pjongjang",
+      "Astana",
+      "Baku"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kg",
+    "group": "stolica-kg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Kirgistanu?",
+    "answers": [
+      "Ankara",
+      "Bangkok",
+      "Biszkek",
+      "Bejrut"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-la",
+    "group": "stolica-la",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Laosu?",
+    "answers": [
+      "Maskat",
+      "Wientian",
+      "Aszchabad",
+      "Phnom Penh"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lb",
+    "group": "stolica-lb",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Libanu?",
+    "answers": [
+      "Bejrut",
+      "Kuala Lumpur",
+      "Phnom Penh",
+      "Maskat"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-my",
+    "group": "stolica-my",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Malezji?",
+    "answers": [
+      "Thimphu",
+      "Islamabad",
+      "Kuala Lumpur",
+      "Seul"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Putrajaya."
+  },
+  {
+    "id": "sto-mv",
+    "group": "stolica-mv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Malediwów?",
+    "answers": [
+      "Male",
+      "Phnom Penh",
+      "Seul",
+      "Nowe Delhi"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mn",
+    "group": "stolica-mn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Mongolii?",
+    "answers": [
+      "Ułan Bator",
+      "Manama",
+      "Duszanbe",
+      "Teheran"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mm",
+    "group": "stolica-mm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mjanmy (Birmy)?",
+    "answers": [
+      "Hanoi",
+      "Naypyidaw",
+      "Katmandu",
+      "Phnom Penh"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-np",
+    "group": "stolica-np",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Nepalu?",
+    "answers": [
+      "Bagdad",
+      "Katmandu",
+      "Rijad",
+      "Erywań"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kp",
+    "group": "stolica-kp",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Korei Północnej?",
+    "answers": [
+      "Pjongjang",
+      "Damaszek",
+      "Duszanbe",
+      "Erywań"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-om",
+    "group": "stolica-om",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Omanu?",
+    "answers": [
+      "Dili",
+      "Maskat",
+      "Seul",
+      "Biszkek"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-pk",
+    "group": "stolica-pk",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Pakistanu?",
+    "answers": [
+      "Islamabad",
+      "Bandar Seri Begawan",
+      "Rijad",
+      "Astana"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ph",
+    "group": "stolica-ph",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Filipin?",
+    "answers": [
+      "Sana",
+      "Manila",
+      "Kabul",
+      "Hanoi"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-qa",
+    "group": "stolica-qa",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kataru?",
+    "answers": [
+      "Sri Dźajawardanapura Kotte",
+      "Astana",
+      "Baku",
+      "Doha"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sa",
+    "group": "stolica-sa",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Arabii Saudyjskiej?",
+    "answers": [
+      "Erywań",
+      "Sana",
+      "Nowe Delhi",
+      "Rijad"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kr",
+    "group": "stolica-kr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Korei Południowej?",
+    "answers": [
+      "Sri Dźajawardanapura Kotte",
+      "Abu Zabi",
+      "Seul",
+      "Damaszek"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lk",
+    "group": "stolica-lk",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Sri Lanki?",
+    "answers": [
+      "Maskat",
+      "Tokio",
+      "Hanoi",
+      "Sri Dźajawardanapura Kotte"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Kolombo."
+  },
+  {
+    "id": "sto-sy",
+    "group": "stolica-sy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Syrii?",
+    "answers": [
+      "Damaszek",
+      "Baku",
+      "Dhaka",
+      "Amman"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tj",
+    "group": "stolica-tj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Tadżykistanu?",
+    "answers": [
+      "Islamabad",
+      "Nowe Delhi",
+      "Ankara",
+      "Duszanbe"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-th",
+    "group": "stolica-th",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Tajlandii?",
+    "answers": [
+      "Kabul",
+      "Bangkok",
+      "Manila",
+      "Bandar Seri Begawan"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tl",
+    "group": "stolica-tl",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Timoru Wschodniego?",
+    "answers": [
+      "Tokio",
+      "Dili",
+      "Manama",
+      "Doha"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tr",
+    "group": "stolica-tr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Turcji?",
+    "answers": [
+      "Biszkek",
+      "Ankara",
+      "Manama",
+      "Baku"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Stolicę przeniesiono ze Stambułu do Ankary w 1923 roku."
+  },
+  {
+    "id": "sto-tm",
+    "group": "stolica-tm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Turkmenistanu?",
+    "answers": [
+      "Aszchabad",
+      "Male",
+      "Dhaka",
+      "Maskat"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ae",
+    "group": "stolica-ae",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Zjednoczonych Emiratów Arabskich?",
+    "answers": [
+      "Erywań",
+      "Abu Zabi",
+      "Taszkent",
+      "Kabul"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-uz",
+    "group": "stolica-uz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Uzbekistanu?",
+    "answers": [
+      "Taszkent",
+      "Wientian",
+      "Islamabad",
+      "Ankara"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-vn",
+    "group": "stolica-vn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Wietnamu?",
+    "answers": [
+      "Duszanbe",
+      "Hanoi",
+      "Sana",
+      "Teheran"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ye",
+    "group": "stolica-ye",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Jemenu?",
+    "answers": [
+      "Manila",
+      "Nikozja",
+      "Katmandu",
+      "Sana"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-al",
+    "group": "stolica-al",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Albanii?",
+    "answers": [
+      "Podgorica",
+      "Lublana",
+      "Tirana",
+      "Rzym"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-at",
+    "group": "stolica-at",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Austrii?",
+    "answers": [
+      "Wiedeń",
+      "Kopenhaga",
+      "Lizbona",
+      "Budapeszt"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-by",
+    "group": "stolica-by",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Białorusi?",
+    "answers": [
+      "Zagrzeb",
+      "Mińsk",
+      "Moskwa",
+      "Praga"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-be",
+    "group": "stolica-be",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Belgii?",
+    "answers": [
+      "Berlin",
+      "Ateny",
+      "Bruksela",
+      "Londyn"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ba",
+    "group": "stolica-ba",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Bośni i Hercegowiny?",
+    "answers": [
+      "Bukareszt",
+      "Sarajewo",
+      "Paryż",
+      "Belgrad"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bg",
+    "group": "stolica-bg",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Bułgarii?",
+    "answers": [
+      "Lublana",
+      "Berno",
+      "Sofia",
+      "Madryt"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-hr",
+    "group": "stolica-hr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Chorwacji?",
+    "answers": [
+      "Bukareszt",
+      "Zagrzeb",
+      "Lublana",
+      "Ryga"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cz",
+    "group": "stolica-cz",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Czech?",
+    "answers": [
+      "Kopenhaga",
+      "Praga",
+      "Sofia",
+      "Belgrad"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-dk",
+    "group": "stolica-dk",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Danii?",
+    "answers": [
+      "Bratysława",
+      "Berno",
+      "Budapeszt",
+      "Kopenhaga"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ee",
+    "group": "stolica-ee",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Estonii?",
+    "answers": [
+      "Moskwa",
+      "Podgorica",
+      "Berlin",
+      "Tallinn"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-fi",
+    "group": "stolica-fi",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Finlandii?",
+    "answers": [
+      "Lizbona",
+      "Madryt",
+      "Helsinki",
+      "Rzym"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-fr",
+    "group": "stolica-fr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Francji?",
+    "answers": [
+      "Praga",
+      "Kiszyniów",
+      "Bukareszt",
+      "Paryż"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-de",
+    "group": "stolica-de",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Niemiec?",
+    "answers": [
+      "Podgorica",
+      "Tallinn",
+      "Warszawa",
+      "Berlin"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gr",
+    "group": "stolica-gr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Grecji?",
+    "answers": [
+      "Warszawa",
+      "Kopenhaga",
+      "Ateny",
+      "Vaduz"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-hu",
+    "group": "stolica-hu",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Węgier?",
+    "answers": [
+      "Budapeszt",
+      "Rzym",
+      "Moskwa",
+      "Bratysława"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-is",
+    "group": "stolica-is",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Islandii?",
+    "answers": [
+      "Tallinn",
+      "Zagrzeb",
+      "Reykjavík",
+      "Sztokholm"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ie",
+    "group": "stolica-ie",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Irlandii?",
+    "answers": [
+      "Wiedeń",
+      "Tallinn",
+      "Madryt",
+      "Dublin"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-it",
+    "group": "stolica-it",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Włoch?",
+    "answers": [
+      "Bratysława",
+      "Ateny",
+      "Rzym",
+      "Dublin"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lv",
+    "group": "stolica-lv",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Łotwy?",
+    "answers": [
+      "Rzym",
+      "Ryga",
+      "Belgrad",
+      "Praga"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-li",
+    "group": "stolica-li",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Liechtensteinu?",
+    "answers": [
+      "Vaduz",
+      "Ryga",
+      "Kopenhaga",
+      "Sofia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lt",
+    "group": "stolica-lt",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Litwy?",
+    "answers": [
+      "Wilno",
+      "Kiszyniów",
+      "Ateny",
+      "Bruksela"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-mt",
+    "group": "stolica-mt",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Malty?",
+    "answers": [
+      "Sarajewo",
+      "Valletta",
+      "Kijów",
+      "Bratysława"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Miasto zbudowali joannici po wielkim oblężeniu w 1565 roku."
+  },
+  {
+    "id": "sto-md",
+    "group": "stolica-md",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Mołdawii?",
+    "answers": [
+      "Vaduz",
+      "Lublana",
+      "Kiszyniów",
+      "Wilno"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-me",
+    "group": "stolica-me",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Czarnogóry?",
+    "answers": [
+      "Lublana",
+      "Amsterdam",
+      "Podgorica",
+      "Kopenhaga"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-nl",
+    "group": "stolica-nl",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Holandii?",
+    "answers": [
+      "Wilno",
+      "Warszawa",
+      "Bruksela",
+      "Amsterdam"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Rząd ma siedzibę w Hadze."
+  },
+  {
+    "id": "sto-mk",
+    "group": "stolica-mk",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Macedonii Północnej?",
+    "answers": [
+      "Sztokholm",
+      "Wiedeń",
+      "Skopje",
+      "Amsterdam"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-no",
+    "group": "stolica-no",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Norwegii?",
+    "answers": [
+      "Bruksela",
+      "Mińsk",
+      "Oslo",
+      "Berno"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-pl",
+    "group": "stolica-pl",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Polski?",
+    "answers": [
+      "Mińsk",
+      "Warszawa",
+      "Kiszyniów",
+      "Lublana"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-pt",
+    "group": "stolica-pt",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Portugalii?",
+    "answers": [
+      "Bratysława",
+      "Wilno",
+      "Bruksela",
+      "Lizbona"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ro",
+    "group": "stolica-ro",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Rumunii?",
+    "answers": [
+      "Tirana",
+      "Bukareszt",
+      "Madryt",
+      "Paryż"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ru",
+    "group": "stolica-ru",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Rosji?",
+    "answers": [
+      "Vaduz",
+      "Bruksela",
+      "Moskwa",
+      "Kijów"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-rs",
+    "group": "stolica-rs",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Serbii?",
+    "answers": [
+      "Lublana",
+      "Londyn",
+      "Belgrad",
+      "Zagrzeb"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sk",
+    "group": "stolica-sk",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Słowacji?",
+    "answers": [
+      "Helsinki",
+      "Bratysława",
+      "Praga",
+      "Belgrad"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-si",
+    "group": "stolica-si",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Słowenii?",
+    "answers": [
+      "Rzym",
+      "Lublana",
+      "Oslo",
+      "Madryt"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-es",
+    "group": "stolica-es",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Hiszpanii?",
+    "answers": [
+      "Warszawa",
+      "Madryt",
+      "Tirana",
+      "Wilno"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-se",
+    "group": "stolica-se",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Szwecji?",
+    "answers": [
+      "Sztokholm",
+      "Budapeszt",
+      "Sofia",
+      "Bukareszt"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ch",
+    "group": "stolica-ch",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Szwajcarii?",
+    "answers": [
+      "Skopje",
+      "Ryga",
+      "Berno",
+      "Oslo"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ua",
+    "group": "stolica-ua",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Ukrainy?",
+    "answers": [
+      "Kijów",
+      "Valletta",
+      "Ateny",
+      "Rzym"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gb",
+    "group": "stolica-gb",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Wielkiej Brytanii?",
+    "answers": [
+      "Londyn",
+      "Budapeszt",
+      "Helsinki",
+      "Sarajewo"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ag",
+    "group": "stolica-ag",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Antigui i Barbudy?",
+    "answers": [
+      "Santiago",
+      "Saint John’s",
+      "Buenos Aires",
+      "Caracas"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ar",
+    "group": "stolica-ar",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Argentyny?",
+    "answers": [
+      "Managua",
+      "Basseterre",
+      "Buenos Aires",
+      "Port-au-Prince"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bs",
+    "group": "stolica-bs",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Bahamów?",
+    "answers": [
+      "Brasília",
+      "Tegucigalpa",
+      "San José",
+      "Nassau"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bb",
+    "group": "stolica-bb",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Barbadosu?",
+    "answers": [
+      "Sucre",
+      "Bridgetown",
+      "Montevideo",
+      "Paramaribo"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bz",
+    "group": "stolica-bz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Belize?",
+    "answers": [
+      "Santiago",
+      "Port-of-Spain",
+      "Belmopan",
+      "Kingston"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-bo",
+    "group": "stolica-bo",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Boliwii?",
+    "answers": [
+      "Buenos Aires",
+      "Sucre",
+      "Kingston",
+      "Tegucigalpa"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Rząd i parlament mają siedzibę w La Paz."
+  },
+  {
+    "id": "sto-br",
+    "group": "stolica-br",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Brazylii?",
+    "answers": [
+      "San José",
+      "Saint John’s",
+      "Sucre",
+      "Brasília"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Zbudowano ją od podstaw, stolicą jest od 1960 roku."
+  },
+  {
+    "id": "sto-ca",
+    "group": "stolica-ca",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kanady?",
+    "answers": [
+      "Belmopan",
+      "Brasília",
+      "Ottawa",
+      "Lima"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Największym miastem Kanady jest Toronto."
+  },
+  {
+    "id": "sto-cl",
+    "group": "stolica-cl",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Chile?",
+    "answers": [
+      "Managua",
+      "Roseau",
+      "Santiago",
+      "Port-of-Spain"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-co",
+    "group": "stolica-co",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kolumbii?",
+    "answers": [
+      "Asunción",
+      "Port-au-Prince",
+      "Bogota",
+      "Port-of-Spain"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cr",
+    "group": "stolica-cr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kostaryki?",
+    "answers": [
+      "San José",
+      "Kingston",
+      "Bridgetown",
+      "Saint George’s"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-cu",
+    "group": "stolica-cu",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Kuby?",
+    "answers": [
+      "Lima",
+      "Sucre",
+      "Brasília",
+      "Hawana"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-dm",
+    "group": "stolica-dm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Dominiki?",
+    "answers": [
+      "Saint John’s",
+      "Roseau",
+      "Lima",
+      "Asunción"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-do",
+    "group": "stolica-do",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Dominikany?",
+    "answers": [
+      "Santo Domingo",
+      "Basseterre",
+      "Port-of-Spain",
+      "Castries"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ec",
+    "group": "stolica-ec",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Ekwadoru?",
+    "answers": [
+      "Asunción",
+      "Quito",
+      "Buenos Aires",
+      "San Salvador"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sv",
+    "group": "stolica-sv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Salwadoru?",
+    "answers": [
+      "Managua",
+      "Saint John’s",
+      "Hawana",
+      "San Salvador"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gd",
+    "group": "stolica-gd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Grenady?",
+    "answers": [
+      "Bridgetown",
+      "Santo Domingo",
+      "Saint George’s",
+      "Waszyngton"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-gy",
+    "group": "stolica-gy",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Gujany?",
+    "answers": [
+      "Paramaribo",
+      "Georgetown",
+      "Caracas",
+      "Kingstown"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ht",
+    "group": "stolica-ht",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Haiti?",
+    "answers": [
+      "San Salvador",
+      "Castries",
+      "Port-au-Prince",
+      "Bogota"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-hn",
+    "group": "stolica-hn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Hondurasu?",
+    "answers": [
+      "Buenos Aires",
+      "Santiago",
+      "Nassau",
+      "Tegucigalpa"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-jm",
+    "group": "stolica-jm",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Jamajki?",
+    "answers": [
+      "Kingston",
+      "Roseau",
+      "Ottawa",
+      "Port-of-Spain"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ni",
+    "group": "stolica-ni",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Nikaragui?",
+    "answers": [
+      "Kingston",
+      "Managua",
+      "San Salvador",
+      "Kingstown"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-py",
+    "group": "stolica-py",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Paragwaju?",
+    "answers": [
+      "Santiago",
+      "Asunción",
+      "Paramaribo",
+      "Kingstown"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-pe",
+    "group": "stolica-pe",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Peru?",
+    "answers": [
+      "Kingston",
+      "Lima",
+      "Georgetown",
+      "Asunción"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-kn",
+    "group": "stolica-kn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Saint Kitts i Nevisu?",
+    "answers": [
+      "Roseau",
+      "Ottawa",
+      "Georgetown",
+      "Basseterre"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-lc",
+    "group": "stolica-lc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Saint Lucia?",
+    "answers": [
+      "Castries",
+      "Basseterre",
+      "Buenos Aires",
+      "Georgetown"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-vc",
+    "group": "stolica-vc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Saint Vincent i Grenadyn?",
+    "answers": [
+      "Kingstown",
+      "Ottawa",
+      "Castries",
+      "Bridgetown"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sr",
+    "group": "stolica-sr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Surinamu?",
+    "answers": [
+      "Paramaribo",
+      "Managua",
+      "Saint John’s",
+      "San Salvador"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-tt",
+    "group": "stolica-tt",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Trynidadu i Tobago?",
+    "answers": [
+      "Sucre",
+      "Montevideo",
+      "Ottawa",
+      "Port-of-Spain"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-us",
+    "group": "stolica-us",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Jakie miasto jest stolicą Stanów Zjednoczonych?",
+    "answers": [
+      "Waszyngton",
+      "San José",
+      "Montevideo",
+      "Basseterre"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-uy",
+    "group": "stolica-uy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Urugwaju?",
+    "answers": [
+      "Saint George’s",
+      "Montevideo",
+      "Santo Domingo",
+      "Bridgetown"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ve",
+    "group": "stolica-ve",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Wenezueli?",
+    "answers": [
+      "Hawana",
+      "Asunción",
+      "Belmopan",
+      "Caracas"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-au",
+    "group": "stolica-au",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Australii?",
+    "answers": [
+      "Palikir",
+      "Honiara",
+      "Port Moresby",
+      "Canberra"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Wybrano ją w 1909 roku jako kompromis między Sydney a Melbourne."
+  },
+  {
+    "id": "sto-fj",
+    "group": "stolica-fj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Fidżi?",
+    "answers": [
+      "Wellington",
+      "Palikir",
+      "Suva",
+      "Apia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-fm",
+    "group": "stolica-fm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Mikronezji?",
+    "answers": [
+      "Palikir",
+      "Canberra",
+      "Port Vila",
+      "Port Moresby"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-nz",
+    "group": "stolica-nz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Jakie miasto jest stolicą Nowej Zelandii?",
+    "answers": [
+      "Canberra",
+      "Palikir",
+      "Apia",
+      "Wellington"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Największym miastem kraju jest Auckland."
+  },
+  {
+    "id": "sto-pg",
+    "group": "stolica-pg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Papui-Nowej Gwinei?",
+    "answers": [
+      "Honiara",
+      "Suva",
+      "Port Moresby",
+      "Wellington"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-ws",
+    "group": "stolica-ws",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Samoa?",
+    "answers": [
+      "Apia",
+      "Wellington",
+      "Palikir",
+      "Port Moresby"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-sb",
+    "group": "stolica-sb",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Wysp Salomona?",
+    "answers": [
+      "Honiara",
+      "Apia",
+      "Port Vila",
+      "Suva"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-to",
+    "group": "stolica-to",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Tonga?",
+    "answers": [
+      "Port Vila",
+      "Nuku’alofa",
+      "Honiara",
+      "Suva"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-vu",
+    "group": "stolica-vu",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Jakie miasto jest stolicą Vanuatu?",
+    "answers": [
+      "Palikir",
+      "Apia",
+      "Wellington",
+      "Port Vila"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  }
+]

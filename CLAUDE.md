@@ -188,6 +188,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 ### Kolejność
 - Etap 2: ekran pytania na TV od razu obsługuje opcjonalne `image`, żeby nie przerabiać go później.
 - Etap 3 ✅: dwie kategorie: „🚩 Flagi” (`flagi`, `data/questions/flagi.json`) i „🗺️ Kontury państw” (`kontury`, `data/questions/kontury.json`). Flagi wszystkich 193 państw ONZ + Watykan (bez Palestyny i Kosowa, „bez polityki”) i 40 konturów państw bez spornych granic. Wszystko generuje `npm run build:images` (deterministycznie): flagi z pakietu `flag-icons` (rysunki MIT, same flagi to domena publiczna) zmniejszone przez svgo → `public/img/flags/`, kontury z `world-atlas` (Natural Earth, domena publiczna) → `public/img/kontury/`, polskie nazwy z `i18n-iso-countries` (CLDR, poprawki w `NAME_FIX`). Odwrotne pytania („Wskaż flagę: Chile”, `answerImages` z 4 flagami): nazwy pod flagami serwer wysyła dopiero przy odsłonięciu, a gracz zdalny ma flagi na przyciskach. Pole `group` łączy pytania o tę samą flagę w obie strony, więc nie trafiają do jednej gry. Błędne odpowiedzi: państwa z tego samego regionu, bez podobnych flag razem (grupy `LOOKALIKE`). Trudność: listy `EASY`/`MEDIUM` w skrypcie, reszta trudne. Pakiety są tylko w `devDependencies`.
+- Stolice ✅: kategoria „🏛️ Stolice państw” (`stolice`, `data/questions/stolice.json`) generowana przez `npm run build:capitals` (`scripts/build-capitals.js`). Nazwy stolic i dopełniacz nazw państw („stolicą Polski”) pochodzą z urzędowego wykazu KSNG 2023 (`CAPITALS` w `scripts/countries.js`, źródło w polu `source`). Błędne odpowiedzi to stolice innych państw z regionu. Pominięte (`SKIP`): Izrael (polityka), Kiribati, Wyspy Marshalla, Tuvalu, Palau, Nauru (różne lub brak stolicy), Indonezja i Gwinea Równikowa (przenoszą stolicę) oraz państwa, których stolica nazywa się tak samo jak one. Przy kilku państwach ciekawostka o siedzibie rządu (z uwag KSNG). Pytania o stolice w innych kategoriach mają pole `group`, więc nie trafią do gry razem z tym samym pytaniem ze „Stolic”. Dane wspólne generatorów (regiony, nazwy, losowanie) są w `scripts/countries.js`.
 - Etap 4 ✅: runda „🧩 Odsłanianie” (opis w „Rundy”).
 
 ## Kategorie (ok. 640 pytań na start, liczby podwojone na prośbę Tomasza)
@@ -196,7 +197,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 |---|---|---|
 | Wiedza ogólna | ogolna | 80 |
 | Polska (historia, geografia, ciekawostki) | polska | 80 |
-| Świat i podróże | swiat | 80 |
+| Świat i podróże | swiat | 73 (7 pytań o stolice przeniesione do „Stolic”) |
 | Muzyka | muzyka | 80 |
 | Film i seriale | film | 80 |
 | Sport | sport | 80 |
@@ -206,6 +207,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 | Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 20 |
 | Flagi (pytania obrazkowe) | flagi | 388 (194 „Jakiego państwa to flaga?” + 194 „Wskaż flagę: …”) |
 | Kontury państw (pytania obrazkowe) | kontury | 40 |
+| Stolice państw | stolice | 175 |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
 
