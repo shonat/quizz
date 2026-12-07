@@ -1,0 +1,788 @@
+[
+  {
+    "id": "pol-woj-ds",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/ds.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Opolskie",
+      "Dolnośląskie",
+      "Warmińsko-mazurskie",
+      "Mazowieckie"
+    ],
+    "correct": 1,
+    "fact": "Stolica: Wrocław.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-ds",
+    "group": "woj-ds",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa dolnośląskiego?",
+    "answers": [
+      "Gorzów Wielkopolski",
+      "Katowice",
+      "Wrocław",
+      "Kielce"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-ds",
+    "group": "woj-ds",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Wrocław?",
+    "answers": [
+      "Wielkopolskie",
+      "Dolnośląskie",
+      "Świętokrzyskie",
+      "Lubelskie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-kp",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "image",
+    "image": "wojewodztwa/kp.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Śląskie",
+      "Opolskie",
+      "Lubelskie",
+      "Kujawsko-pomorskie"
+    ],
+    "correct": 3,
+    "fact": "Stolica: Bydgoszcz (wojewoda), Toruń (sejmik).",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-kp",
+    "group": "woj-kp",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Gdzie ma siedzibę wojewoda województwa kujawsko-pomorskiego?",
+    "answers": [
+      "Warszawa",
+      "Toruń",
+      "Bydgoszcz",
+      "Białystok"
+    ],
+    "correct": 2,
+    "fact": "Sejmik województwa i marszałek mają siedzibę w mieście Toruń.",
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-lu",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/lu.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Lubelskie",
+      "Dolnośląskie",
+      "Podkarpackie",
+      "Małopolskie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Lublin.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-lu",
+    "group": "woj-lu",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa lubelskiego?",
+    "answers": [
+      "Kielce",
+      "Lublin",
+      "Wrocław",
+      "Poznań"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-lu",
+    "group": "woj-lu",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Lublin?",
+    "answers": [
+      "Warmińsko-mazurskie",
+      "Podkarpackie",
+      "Łódzkie",
+      "Lubelskie"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-lb",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "image",
+    "image": "wojewodztwa/lb.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Zachodniopomorskie",
+      "Lubuskie",
+      "Podlaskie",
+      "Łódzkie"
+    ],
+    "correct": 1,
+    "fact": "Stolica: Gorzów Wielkopolski (wojewoda), Zielona Góra (sejmik).",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-lb",
+    "group": "woj-lb",
+    "category": "polska",
+    "difficulty": 3,
+    "question": "Gdzie ma siedzibę wojewoda województwa lubuskiego?",
+    "answers": [
+      "Warszawa",
+      "Gorzów Wielkopolski",
+      "Kraków",
+      "Zielona Góra"
+    ],
+    "correct": 1,
+    "fact": "Sejmik województwa i marszałek mają siedzibę w mieście Zielona Góra.",
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-ld",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/ld.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Dolnośląskie",
+      "Podkarpackie",
+      "Małopolskie",
+      "Łódzkie"
+    ],
+    "correct": 3,
+    "fact": "Stolica: Łódź.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-ld",
+    "group": "woj-ld",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa łódzkiego?",
+    "answers": [
+      "Gdańsk",
+      "Olsztyn",
+      "Szczecin",
+      "Łódź"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-ld",
+    "group": "woj-ld",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Łódź?",
+    "answers": [
+      "Lubelskie",
+      "Śląskie",
+      "Łódzkie",
+      "Małopolskie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-ma",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/ma.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Małopolskie",
+      "Śląskie",
+      "Warmińsko-mazurskie",
+      "Opolskie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Kraków.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-ma",
+    "group": "woj-ma",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa małopolskiego?",
+    "answers": [
+      "Szczecin",
+      "Poznań",
+      "Kraków",
+      "Olsztyn"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-ma",
+    "group": "woj-ma",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Kraków?",
+    "answers": [
+      "Zachodniopomorskie",
+      "Świętokrzyskie",
+      "Małopolskie",
+      "Podkarpackie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-mz",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/mz.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Łódzkie",
+      "Zachodniopomorskie",
+      "Małopolskie",
+      "Mazowieckie"
+    ],
+    "correct": 3,
+    "fact": "Stolica: Warszawa.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-mz",
+    "group": "woj-mz",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa mazowieckiego?",
+    "answers": [
+      "Warszawa",
+      "Białystok",
+      "Rzeszów",
+      "Bydgoszcz"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-mz",
+    "group": "woj-mz",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Warszawa?",
+    "answers": [
+      "Śląskie",
+      "Mazowieckie",
+      "Podlaskie",
+      "Małopolskie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-op",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "image",
+    "image": "wojewodztwa/op.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Opolskie",
+      "Mazowieckie",
+      "Dolnośląskie",
+      "Podlaskie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Opole.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-op",
+    "group": "woj-op",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa opolskiego?",
+    "answers": [
+      "Opole",
+      "Wrocław",
+      "Łódź",
+      "Bydgoszcz"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-op",
+    "group": "woj-op",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Opole?",
+    "answers": [
+      "Podkarpackie",
+      "Świętokrzyskie",
+      "Opolskie",
+      "Zachodniopomorskie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-pk",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/pk.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Podkarpackie",
+      "Pomorskie",
+      "Mazowieckie",
+      "Lubelskie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Rzeszów.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-pk",
+    "group": "woj-pk",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą województwa podkarpackiego?",
+    "answers": [
+      "Gorzów Wielkopolski",
+      "Rzeszów",
+      "Katowice",
+      "Kielce"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-pk",
+    "group": "woj-pk",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Stolicą którego województwa jest Rzeszów?",
+    "answers": [
+      "Wielkopolskie",
+      "Małopolskie",
+      "Warmińsko-mazurskie",
+      "Podkarpackie"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-pd",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/pd.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Łódzkie",
+      "Świętokrzyskie",
+      "Lubuskie",
+      "Podlaskie"
+    ],
+    "correct": 3,
+    "fact": "Stolica: Białystok.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-pd",
+    "group": "woj-pd",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą województwa podlaskiego?",
+    "answers": [
+      "Białystok",
+      "Szczecin",
+      "Poznań",
+      "Rzeszów"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-pd",
+    "group": "woj-pd",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Stolicą którego województwa jest Białystok?",
+    "answers": [
+      "Lubelskie",
+      "Dolnośląskie",
+      "Podlaskie",
+      "Wielkopolskie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-pm",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/pm.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Pomorskie",
+      "Podlaskie",
+      "Wielkopolskie",
+      "Mazowieckie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Gdańsk.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-pm",
+    "group": "woj-pm",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa pomorskiego?",
+    "answers": [
+      "Białystok",
+      "Wrocław",
+      "Gdańsk",
+      "Warszawa"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-pm",
+    "group": "woj-pm",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Gdańsk?",
+    "answers": [
+      "Zachodniopomorskie",
+      "Łódzkie",
+      "Pomorskie",
+      "Śląskie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-sl",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/sl.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Lubuskie",
+      "Podkarpackie",
+      "Pomorskie",
+      "Śląskie"
+    ],
+    "correct": 3,
+    "fact": "Stolica: Katowice.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-sl",
+    "group": "woj-sl",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa śląskiego?",
+    "answers": [
+      "Lublin",
+      "Katowice",
+      "Bydgoszcz",
+      "Szczecin"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-sl",
+    "group": "woj-sl",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Katowice?",
+    "answers": [
+      "Podkarpackie",
+      "Zachodniopomorskie",
+      "Śląskie",
+      "Pomorskie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-sk",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "image",
+    "image": "wojewodztwa/sk.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Łódzkie",
+      "Świętokrzyskie",
+      "Podlaskie",
+      "Lubuskie"
+    ],
+    "correct": 1,
+    "fact": "Stolica: Kielce.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-sk",
+    "group": "woj-sk",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą województwa świętokrzyskiego?",
+    "answers": [
+      "Kielce",
+      "Rzeszów",
+      "Bydgoszcz",
+      "Kraków"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-sk",
+    "group": "woj-sk",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Stolicą którego województwa jest Kielce?",
+    "answers": [
+      "Małopolskie",
+      "Świętokrzyskie",
+      "Warmińsko-mazurskie",
+      "Łódzkie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-wn",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/wn.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Mazowieckie",
+      "Warmińsko-mazurskie",
+      "Podlaskie",
+      "Małopolskie"
+    ],
+    "correct": 1,
+    "fact": "Stolica: Olsztyn.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-wn",
+    "group": "woj-wn",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Które miasto jest stolicą województwa warmińsko-mazurskiego?",
+    "answers": [
+      "Lublin",
+      "Wrocław",
+      "Poznań",
+      "Olsztyn"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-wn",
+    "group": "woj-wn",
+    "category": "polska",
+    "difficulty": 2,
+    "question": "Stolicą którego województwa jest Olsztyn?",
+    "answers": [
+      "Podkarpackie",
+      "Warmińsko-mazurskie",
+      "Podlaskie",
+      "Dolnośląskie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-wp",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "image",
+    "image": "wojewodztwa/wp.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Śląskie",
+      "Podlaskie",
+      "Wielkopolskie",
+      "Świętokrzyskie"
+    ],
+    "correct": 2,
+    "fact": "Stolica: Poznań.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-wp",
+    "group": "woj-wp",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa wielkopolskiego?",
+    "answers": [
+      "Kielce",
+      "Poznań",
+      "Opole",
+      "Olsztyn"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-wp",
+    "group": "woj-wp",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Poznań?",
+    "answers": [
+      "Pomorskie",
+      "Wielkopolskie",
+      "Podkarpackie",
+      "Lubelskie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-woj-zp",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "image",
+    "image": "wojewodztwa/zp.svg",
+    "question": "Które województwo zaznaczono na mapie?",
+    "answers": [
+      "Zachodniopomorskie",
+      "Podkarpackie",
+      "Kujawsko-pomorskie",
+      "Lubelskie"
+    ],
+    "correct": 0,
+    "fact": "Stolica: Szczecin.",
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojs-zp",
+    "group": "woj-zp",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Które miasto jest stolicą województwa zachodniopomorskiego?",
+    "answers": [
+      "Rzeszów",
+      "Kielce",
+      "Opole",
+      "Szczecin"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "pol-wojo-zp",
+    "group": "woj-zp",
+    "category": "polska",
+    "difficulty": 1,
+    "question": "Stolicą którego województwa jest Szczecin?",
+    "answers": [
+      "Łódzkie",
+      "Mazowieckie",
+      "Podlaskie",
+      "Zachodniopomorskie"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojew%C3%B3dztwo",
+    "verified": "2026-12-07"
+  }
+]

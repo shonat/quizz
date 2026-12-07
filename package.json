@@ -9,7 +9,8 @@
     "test": "node scripts/validate.js && node --test --test-timeout=20000 test/*.test.js",
     "validate": "node scripts/validate.js",
     "build:images": "node scripts/build-image-questions.js",
-    "build:capitals": "node scripts/build-capitals.js"
+    "build:capitals": "node scripts/build-capitals.js",
+    "build:poland": "node scripts/build-poland.js"
   },
   "engines": {
     "node": ">=18"
