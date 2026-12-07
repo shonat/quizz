@@ -50,6 +50,34 @@ test('bank: losowanie z kategorii, bez powtórek i z przeplataniem', () => {
   assert.deepStrictEqual(bank.categories().map(c => c.id).sort(), ['film', 'muzyka', 'sport']);
 });
 
+test('bank: pytania z tej samej grupy (flaga w obie strony) nie trafiają do jednej gry', () => {
+  const qs = [];
+  for (let i = 0; i < 10; i++) {
+    qs.push({ id: 'a' + i, group: 'g' + i, category: 'flagi', question: 'A' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
+    qs.push({ id: 'b' + i, group: 'g' + i, category: 'flagi', question: 'B' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
+  }
+  const out = new QuestionBank(qs).pick(20, []);
+  assert.strictEqual(out.length, 10);
+  assert.strictEqual(new Set(out.map(q => q.group)).size, 10);
+});
+
+test('odpowiedzi-obrazki: nazwy ukryte do odsłonięcia', async () => {
+  const { room, game } = setup(1);
+  game.bank = new QuestionBank([{ id: 'fla-o-cl', category: 'flagi', question: 'Wskaż flagę: Chile', answers: ['Chile', 'Peru', 'Kuba', 'Haiti'],
+    answerImages: ['flags/cl.svg', 'flags/pe.svg', 'flags/cu.svg', 'flags/ht.svg'], correct: 0 }]);
+  assert.ok(game.start({ length: 'short', categories: [] }).ok);
+  for (let i = 0; i < 50 && game.phase !== 'question'; i++) await wait(10);
+  let q = game.publicState().question;
+  assert.deepStrictEqual(q.answers, ['', '', '', '']);
+  assert.strictEqual(q.answerImages.length, 4);
+  game.answer(room.players[0].id, 0);
+  for (let i = 0; i < 50 && game.phase !== 'reveal'; i++) await wait(10);
+  q = game.publicState().question;
+  assert.ok(q.answers.indexOf('Chile') >= 0);
+  assert.strictEqual(q.answerImages[q.answers.indexOf('Chile')], 'flags/cl.svg');
+  game.stop && game.stop();
+});
+
 test('pełna gra: intro → pytania → odsłonięcie → ranking → finał', async () => {
   const { room, game } = setup(2);
   assert.ok(game.start({ length: 'short', categories: [] }).ok);

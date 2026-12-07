@@ -252,6 +252,7 @@
       $('q-img').classList.add('hidden');
       $('q-body').classList.remove('has-img');
       $('question').classList.remove('has-img-q');
+      $('question').classList.remove('ans-img-q');
       $('answers').innerHTML = '';
       $('reveal-box').classList.add('hidden');
       $('timer').classList.remove('hidden');
@@ -288,6 +289,7 @@
       else $('q-img').classList.add('hidden');
       $('q-body').classList.toggle('has-img', !!q.image);
       $('question').classList.toggle('has-img-q', !!q.image);
+      $('question').classList.toggle('ans-img-q', !!q.answerImages);
       var html = '';
       for (i = 0; i < 4 && q.answers; i++) {
         var img = q.answerImages && q.answerImages[i] ? '<img src="/img/' + esc(q.answerImages[i]) + '" alt="">' : '';
@@ -312,7 +314,7 @@
           var r = q.results[i], p = playerById(s, r.playerId);
           if (p && r.choice !== null) $('who' + r.choice).textContent += p.emoji;
         }
-        if (g.nextImage) { var pre = new Image(); pre.src = '/img/' + g.nextImage; }
+        (g.nextImages || []).forEach(function (src) { var pre = new Image(); pre.src = '/img/' + src; });
       } else {
         startTimer(q, g.paused || q.reading);
         if (q.reading) $('timer-num').textContent = '🔊';

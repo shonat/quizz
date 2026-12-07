@@ -114,6 +114,11 @@ h2 span { color: #b8b5d6; font-size: 44px; margin-left: 12px; }
 .q-body.has-img { height: 370px; margin: 14px 0; }
 .has-img-q .ans { height: 104px; margin-bottom: 14px; }
 .has-img-q .ans .badge { top: 12px; }
+/* odpowiedzi-flagi: wysokie kafelki z dużym obrazkiem, nazwa dopiero po odsłonięciu */
+.ans-img-q .q-body { height: 150px; margin: 10px 0; }
+.ans-img-q .ans { height: 214px; margin-bottom: 14px; }
+.ans-img-q .ans .badge { top: 67px; }
+.ans-img-q .ans img { max-height: 180px; max-width: 280px; margin-right: 34px; border-radius: 10px; }
 
 .answers { display: flex; flex-wrap: wrap; justify-content: space-between; }
 .ans {

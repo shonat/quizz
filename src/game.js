@@ -728,7 +728,8 @@ class Game {
         id: q.id,
         category: cat.name, categoryIcon: cat.icon,
         text: q.question,
-        answers: c.reading ? null : c.order.map(i => q.answers[i]),
+        // przy odpowiedziach-obrazkach nazwy są ukryte aż do odsłonięcia (inaczej zdradzałyby odpowiedź)
+        answers: c.reading ? null : c.order.map(i => q.answerImages && this.phase !== 'reveal' ? '' : q.answers[i]),
         answerImages: q.answerImages && !c.reading ? c.order.map(i => q.answerImages[i]) : null,
         reading: !!c.reading,
         readUrl: c.readUrl || null,
@@ -758,7 +759,7 @@ class Game {
         }
         s.question.credit = q.credit || '';
         const nq = this.upcoming();
-        s.nextImage = nq && nq.image ? nq.image : null;
+        s.nextImages = nq ? [].concat(nq.image ? [nq.image] : [], nq.answerImages || []) : [];
       }
     }
     if (this.phase === 'ranking' || this.phase === 'final') {

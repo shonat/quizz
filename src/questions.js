@@ -97,10 +97,16 @@ class QuestionBank {
     // Po kolei z każdej kategorii – równe proporcje i brak dwóch z tej samej kategorii pod rząd.
     const out = [];
     let keys = shuffle(Object.keys(byCat), rng);
+    // group: pytania o to samo (np. flaga Chile w obie strony) nie trafiają do jednej gry
+    const groups = {};
     while (out.length < n && keys.length) {
       for (const k of keys) {
         if (out.length >= n) break;
-        if (byCat[k].length) out.push(byCat[k].shift());
+        while (byCat[k].length && byCat[k][0].group && groups[byCat[k][0].group]) byCat[k].shift();
+        if (!byCat[k].length) continue;
+        const q = byCat[k].shift();
+        if (q.group) groups[q.group] = true;
+        out.push(q);
       }
       keys = keys.filter(k => byCat[k].length);
     }

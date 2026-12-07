@@ -1,6 +1,7 @@
 [
   {
     "id": "fla-dz",
+    "group": "flaga-dz",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -19,6 +20,7 @@
   },
   {
     "id": "fla-ao",
+    "group": "flaga-ao",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -37,6 +39,7 @@
   },
   {
     "id": "fla-bj",
+    "group": "flaga-bj",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -55,6 +58,7 @@
   },
   {
     "id": "fla-bw",
+    "group": "flaga-bw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -73,6 +77,7 @@
   },
   {
     "id": "fla-bf",
+    "group": "flaga-bf",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -91,6 +96,7 @@
   },
   {
     "id": "fla-bi",
+    "group": "flaga-bi",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -109,6 +115,7 @@
   },
   {
     "id": "fla-cv",
+    "group": "flaga-cv",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -127,6 +134,7 @@
   },
   {
     "id": "fla-cm",
+    "group": "flaga-cm",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -145,6 +153,7 @@
   },
   {
     "id": "fla-cf",
+    "group": "flaga-cf",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -163,6 +172,7 @@
   },
   {
     "id": "fla-td",
+    "group": "flaga-td",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -181,6 +191,7 @@
   },
   {
     "id": "fla-km",
+    "group": "flaga-km",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -199,6 +210,7 @@
   },
   {
     "id": "fla-cg",
+    "group": "flaga-cg",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -217,6 +229,7 @@
   },
   {
     "id": "fla-cd",
+    "group": "flaga-cd",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -235,6 +248,7 @@
   },
   {
     "id": "fla-ci",
+    "group": "flaga-ci",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -253,6 +267,7 @@
   },
   {
     "id": "fla-dj",
+    "group": "flaga-dj",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -271,6 +286,7 @@
   },
   {
     "id": "fla-eg",
+    "group": "flaga-eg",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -289,6 +305,7 @@
   },
   {
     "id": "fla-gq",
+    "group": "flaga-gq",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -307,6 +324,7 @@
   },
   {
     "id": "fla-er",
+    "group": "flaga-er",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -325,6 +343,7 @@
   },
   {
     "id": "fla-sz",
+    "group": "flaga-sz",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -343,6 +362,7 @@
   },
   {
     "id": "fla-et",
+    "group": "flaga-et",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -361,6 +381,7 @@
   },
   {
     "id": "fla-ga",
+    "group": "flaga-ga",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -379,6 +400,7 @@
   },
   {
     "id": "fla-gm",
+    "group": "flaga-gm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -397,6 +419,7 @@
   },
   {
     "id": "fla-gh",
+    "group": "flaga-gh",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -415,6 +438,7 @@
   },
   {
     "id": "fla-gn",
+    "group": "flaga-gn",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -433,6 +457,7 @@
   },
   {
     "id": "fla-gw",
+    "group": "flaga-gw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -451,6 +476,7 @@
   },
   {
     "id": "fla-ke",
+    "group": "flaga-ke",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -469,6 +495,7 @@
   },
   {
     "id": "fla-ls",
+    "group": "flaga-ls",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -487,6 +514,7 @@
   },
   {
     "id": "fla-lr",
+    "group": "flaga-lr",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -505,6 +533,7 @@
   },
   {
     "id": "fla-ly",
+    "group": "flaga-ly",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -523,6 +552,7 @@
   },
   {
     "id": "fla-mg",
+    "group": "flaga-mg",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -541,6 +571,7 @@
   },
   {
     "id": "fla-mw",
+    "group": "flaga-mw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -559,6 +590,7 @@
   },
   {
     "id": "fla-ml",
+    "group": "flaga-ml",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -577,6 +609,7 @@
   },
   {
     "id": "fla-mr",
+    "group": "flaga-mr",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -595,6 +628,7 @@
   },
   {
     "id": "fla-mu",
+    "group": "flaga-mu",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -613,6 +647,7 @@
   },
   {
     "id": "fla-ma",
+    "group": "flaga-ma",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -631,6 +666,7 @@
   },
   {
     "id": "fla-mz",
+    "group": "flaga-mz",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -649,6 +685,7 @@
   },
   {
     "id": "fla-na",
+    "group": "flaga-na",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -667,6 +704,7 @@
   },
   {
     "id": "fla-ne",
+    "group": "flaga-ne",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -685,6 +723,7 @@
   },
   {
     "id": "fla-ng",
+    "group": "flaga-ng",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -703,6 +742,7 @@
   },
   {
     "id": "fla-rw",
+    "group": "flaga-rw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -721,6 +761,7 @@
   },
   {
     "id": "fla-st",
+    "group": "flaga-st",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -739,6 +780,7 @@
   },
   {
     "id": "fla-sn",
+    "group": "flaga-sn",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -757,6 +799,7 @@
   },
   {
     "id": "fla-sc",
+    "group": "flaga-sc",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -775,6 +818,7 @@
   },
   {
     "id": "fla-sl",
+    "group": "flaga-sl",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -793,6 +837,7 @@
   },
   {
     "id": "fla-so",
+    "group": "flaga-so",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -811,6 +856,7 @@
   },
   {
     "id": "fla-za",
+    "group": "flaga-za",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -829,6 +875,7 @@
   },
   {
     "id": "fla-ss",
+    "group": "flaga-ss",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -847,6 +894,7 @@
   },
   {
     "id": "fla-sd",
+    "group": "flaga-sd",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -865,6 +913,7 @@
   },
   {
     "id": "fla-tz",
+    "group": "flaga-tz",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -883,6 +932,7 @@
   },
   {
     "id": "fla-tg",
+    "group": "flaga-tg",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -901,6 +951,7 @@
   },
   {
     "id": "fla-tn",
+    "group": "flaga-tn",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -919,6 +970,7 @@
   },
   {
     "id": "fla-ug",
+    "group": "flaga-ug",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -937,6 +989,7 @@
   },
   {
     "id": "fla-zm",
+    "group": "flaga-zm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -955,6 +1008,7 @@
   },
   {
     "id": "fla-zw",
+    "group": "flaga-zw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -973,6 +1027,7 @@
   },
   {
     "id": "fla-af",
+    "group": "flaga-af",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -991,6 +1046,7 @@
   },
   {
     "id": "fla-am",
+    "group": "flaga-am",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1009,6 +1065,7 @@
   },
   {
     "id": "fla-az",
+    "group": "flaga-az",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1027,6 +1084,7 @@
   },
   {
     "id": "fla-bh",
+    "group": "flaga-bh",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1045,6 +1103,7 @@
   },
   {
     "id": "fla-bd",
+    "group": "flaga-bd",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1063,6 +1122,7 @@
   },
   {
     "id": "fla-bt",
+    "group": "flaga-bt",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1081,6 +1141,7 @@
   },
   {
     "id": "fla-bn",
+    "group": "flaga-bn",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1099,6 +1160,7 @@
   },
   {
     "id": "fla-kh",
+    "group": "flaga-kh",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1117,6 +1179,7 @@
   },
   {
     "id": "fla-cn",
+    "group": "flaga-cn",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1135,6 +1198,7 @@
   },
   {
     "id": "fla-cy",
+    "group": "flaga-cy",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1153,6 +1217,7 @@
   },
   {
     "id": "fla-ge",
+    "group": "flaga-ge",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1171,6 +1236,7 @@
   },
   {
     "id": "fla-in",
+    "group": "flaga-in",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1189,6 +1255,7 @@
   },
   {
     "id": "fla-id",
+    "group": "flaga-id",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1207,6 +1274,7 @@
   },
   {
     "id": "fla-ir",
+    "group": "flaga-ir",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1225,6 +1293,7 @@
   },
   {
     "id": "fla-iq",
+    "group": "flaga-iq",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1243,6 +1312,7 @@
   },
   {
     "id": "fla-il",
+    "group": "flaga-il",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1261,6 +1331,7 @@
   },
   {
     "id": "fla-jp",
+    "group": "flaga-jp",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1279,6 +1350,7 @@
   },
   {
     "id": "fla-jo",
+    "group": "flaga-jo",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1297,6 +1369,7 @@
   },
   {
     "id": "fla-kz",
+    "group": "flaga-kz",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1315,6 +1388,7 @@
   },
   {
     "id": "fla-kw",
+    "group": "flaga-kw",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1333,6 +1407,7 @@
   },
   {
     "id": "fla-kg",
+    "group": "flaga-kg",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1351,6 +1426,7 @@
   },
   {
     "id": "fla-la",
+    "group": "flaga-la",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1369,6 +1445,7 @@
   },
   {
     "id": "fla-lb",
+    "group": "flaga-lb",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1387,6 +1464,7 @@
   },
   {
     "id": "fla-my",
+    "group": "flaga-my",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1405,6 +1483,7 @@
   },
   {
     "id": "fla-mv",
+    "group": "flaga-mv",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1423,6 +1502,7 @@
   },
   {
     "id": "fla-mn",
+    "group": "flaga-mn",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1441,6 +1521,7 @@
   },
   {
     "id": "fla-mm",
+    "group": "flaga-mm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1459,6 +1540,7 @@
   },
   {
     "id": "fla-np",
+    "group": "flaga-np",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1477,6 +1559,7 @@
   },
   {
     "id": "fla-kp",
+    "group": "flaga-kp",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1495,6 +1578,7 @@
   },
   {
     "id": "fla-om",
+    "group": "flaga-om",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1513,6 +1597,7 @@
   },
   {
     "id": "fla-pk",
+    "group": "flaga-pk",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1531,6 +1616,7 @@
   },
   {
     "id": "fla-ph",
+    "group": "flaga-ph",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1549,6 +1635,7 @@
   },
   {
     "id": "fla-qa",
+    "group": "flaga-qa",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1567,6 +1654,7 @@
   },
   {
     "id": "fla-sa",
+    "group": "flaga-sa",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1585,6 +1673,7 @@
   },
   {
     "id": "fla-sg",
+    "group": "flaga-sg",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1603,6 +1692,7 @@
   },
   {
     "id": "fla-kr",
+    "group": "flaga-kr",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1621,6 +1711,7 @@
   },
   {
     "id": "fla-lk",
+    "group": "flaga-lk",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1639,6 +1730,7 @@
   },
   {
     "id": "fla-sy",
+    "group": "flaga-sy",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1657,6 +1749,7 @@
   },
   {
     "id": "fla-tj",
+    "group": "flaga-tj",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1675,6 +1768,7 @@
   },
   {
     "id": "fla-th",
+    "group": "flaga-th",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1693,6 +1787,7 @@
   },
   {
     "id": "fla-tl",
+    "group": "flaga-tl",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1711,6 +1806,7 @@
   },
   {
     "id": "fla-tr",
+    "group": "flaga-tr",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1729,6 +1825,7 @@
   },
   {
     "id": "fla-tm",
+    "group": "flaga-tm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1747,6 +1844,7 @@
   },
   {
     "id": "fla-ae",
+    "group": "flaga-ae",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1765,6 +1863,7 @@
   },
   {
     "id": "fla-uz",
+    "group": "flaga-uz",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1783,6 +1882,7 @@
   },
   {
     "id": "fla-vn",
+    "group": "flaga-vn",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1801,6 +1901,7 @@
   },
   {
     "id": "fla-ye",
+    "group": "flaga-ye",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -1819,6 +1920,7 @@
   },
   {
     "id": "fla-al",
+    "group": "flaga-al",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1837,6 +1939,7 @@
   },
   {
     "id": "fla-ad",
+    "group": "flaga-ad",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1855,6 +1958,7 @@
   },
   {
     "id": "fla-at",
+    "group": "flaga-at",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1873,6 +1977,7 @@
   },
   {
     "id": "fla-by",
+    "group": "flaga-by",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1891,6 +1996,7 @@
   },
   {
     "id": "fla-be",
+    "group": "flaga-be",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1909,6 +2015,7 @@
   },
   {
     "id": "fla-ba",
+    "group": "flaga-ba",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1927,6 +2034,7 @@
   },
   {
     "id": "fla-bg",
+    "group": "flaga-bg",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -1945,6 +2053,7 @@
   },
   {
     "id": "fla-hr",
+    "group": "flaga-hr",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1963,6 +2072,7 @@
   },
   {
     "id": "fla-cz",
+    "group": "flaga-cz",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1981,6 +2091,7 @@
   },
   {
     "id": "fla-dk",
+    "group": "flaga-dk",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -1999,6 +2110,7 @@
   },
   {
     "id": "fla-ee",
+    "group": "flaga-ee",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2017,6 +2129,7 @@
   },
   {
     "id": "fla-fi",
+    "group": "flaga-fi",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2035,6 +2148,7 @@
   },
   {
     "id": "fla-fr",
+    "group": "flaga-fr",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2053,6 +2167,7 @@
   },
   {
     "id": "fla-de",
+    "group": "flaga-de",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2071,6 +2186,7 @@
   },
   {
     "id": "fla-gr",
+    "group": "flaga-gr",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2089,6 +2205,7 @@
   },
   {
     "id": "fla-hu",
+    "group": "flaga-hu",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2107,6 +2224,7 @@
   },
   {
     "id": "fla-is",
+    "group": "flaga-is",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2125,6 +2243,7 @@
   },
   {
     "id": "fla-ie",
+    "group": "flaga-ie",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2143,6 +2262,7 @@
   },
   {
     "id": "fla-it",
+    "group": "flaga-it",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2161,6 +2281,7 @@
   },
   {
     "id": "fla-lv",
+    "group": "flaga-lv",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2179,6 +2300,7 @@
   },
   {
     "id": "fla-li",
+    "group": "flaga-li",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2197,6 +2319,7 @@
   },
   {
     "id": "fla-lt",
+    "group": "flaga-lt",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2215,6 +2338,7 @@
   },
   {
     "id": "fla-lu",
+    "group": "flaga-lu",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2233,6 +2357,7 @@
   },
   {
     "id": "fla-mt",
+    "group": "flaga-mt",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2251,6 +2376,7 @@
   },
   {
     "id": "fla-md",
+    "group": "flaga-md",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2269,6 +2395,7 @@
   },
   {
     "id": "fla-mc",
+    "group": "flaga-mc",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2287,6 +2414,7 @@
   },
   {
     "id": "fla-me",
+    "group": "flaga-me",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2305,6 +2433,7 @@
   },
   {
     "id": "fla-nl",
+    "group": "flaga-nl",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2323,6 +2452,7 @@
   },
   {
     "id": "fla-mk",
+    "group": "flaga-mk",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2341,6 +2471,7 @@
   },
   {
     "id": "fla-no",
+    "group": "flaga-no",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2359,6 +2490,7 @@
   },
   {
     "id": "fla-pl",
+    "group": "flaga-pl",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2377,6 +2509,7 @@
   },
   {
     "id": "fla-pt",
+    "group": "flaga-pt",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2395,6 +2528,7 @@
   },
   {
     "id": "fla-ro",
+    "group": "flaga-ro",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2413,6 +2547,7 @@
   },
   {
     "id": "fla-ru",
+    "group": "flaga-ru",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2431,6 +2566,7 @@
   },
   {
     "id": "fla-sm",
+    "group": "flaga-sm",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2449,6 +2585,7 @@
   },
   {
     "id": "fla-rs",
+    "group": "flaga-rs",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2467,6 +2604,7 @@
   },
   {
     "id": "fla-sk",
+    "group": "flaga-sk",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2485,6 +2623,7 @@
   },
   {
     "id": "fla-si",
+    "group": "flaga-si",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2503,6 +2642,7 @@
   },
   {
     "id": "fla-es",
+    "group": "flaga-es",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2521,6 +2661,7 @@
   },
   {
     "id": "fla-se",
+    "group": "flaga-se",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2539,6 +2680,7 @@
   },
   {
     "id": "fla-ch",
+    "group": "flaga-ch",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2557,6 +2699,7 @@
   },
   {
     "id": "fla-ua",
+    "group": "flaga-ua",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2575,6 +2718,7 @@
   },
   {
     "id": "fla-gb",
+    "group": "flaga-gb",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2593,6 +2737,7 @@
   },
   {
     "id": "fla-va",
+    "group": "flaga-va",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2611,6 +2756,7 @@
   },
   {
     "id": "fla-ag",
+    "group": "flaga-ag",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2629,6 +2775,7 @@
   },
   {
     "id": "fla-ar",
+    "group": "flaga-ar",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2647,6 +2794,7 @@
   },
   {
     "id": "fla-bs",
+    "group": "flaga-bs",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2665,6 +2813,7 @@
   },
   {
     "id": "fla-bb",
+    "group": "flaga-bb",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2683,6 +2832,7 @@
   },
   {
     "id": "fla-bz",
+    "group": "flaga-bz",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2701,6 +2851,7 @@
   },
   {
     "id": "fla-bo",
+    "group": "flaga-bo",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2719,6 +2870,7 @@
   },
   {
     "id": "fla-br",
+    "group": "flaga-br",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2737,6 +2889,7 @@
   },
   {
     "id": "fla-ca",
+    "group": "flaga-ca",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -2755,6 +2908,7 @@
   },
   {
     "id": "fla-cl",
+    "group": "flaga-cl",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2773,6 +2927,7 @@
   },
   {
     "id": "fla-co",
+    "group": "flaga-co",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2791,6 +2946,7 @@
   },
   {
     "id": "fla-cr",
+    "group": "flaga-cr",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2809,6 +2965,7 @@
   },
   {
     "id": "fla-cu",
+    "group": "flaga-cu",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2827,6 +2984,7 @@
   },
   {
     "id": "fla-dm",
+    "group": "flaga-dm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2845,6 +3003,7 @@
   },
   {
     "id": "fla-do",
+    "group": "flaga-do",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2863,6 +3022,7 @@
   },
   {
     "id": "fla-ec",
+    "group": "flaga-ec",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2881,6 +3041,7 @@
   },
   {
     "id": "fla-sv",
+    "group": "flaga-sv",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2899,6 +3060,7 @@
   },
   {
     "id": "fla-gd",
+    "group": "flaga-gd",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2917,6 +3079,7 @@
   },
   {
     "id": "fla-gt",
+    "group": "flaga-gt",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2935,6 +3098,7 @@
   },
   {
     "id": "fla-gy",
+    "group": "flaga-gy",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2953,6 +3117,7 @@
   },
   {
     "id": "fla-ht",
+    "group": "flaga-ht",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -2971,6 +3136,7 @@
   },
   {
     "id": "fla-hn",
+    "group": "flaga-hn",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -2989,6 +3155,7 @@
   },
   {
     "id": "fla-jm",
+    "group": "flaga-jm",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -3007,6 +3174,7 @@
   },
   {
     "id": "fla-mx",
+    "group": "flaga-mx",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -3025,6 +3193,7 @@
   },
   {
     "id": "fla-ni",
+    "group": "flaga-ni",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3043,6 +3212,7 @@
   },
   {
     "id": "fla-pa",
+    "group": "flaga-pa",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3061,6 +3231,7 @@
   },
   {
     "id": "fla-py",
+    "group": "flaga-py",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3079,6 +3250,7 @@
   },
   {
     "id": "fla-pe",
+    "group": "flaga-pe",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3097,6 +3269,7 @@
   },
   {
     "id": "fla-kn",
+    "group": "flaga-kn",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3115,6 +3288,7 @@
   },
   {
     "id": "fla-lc",
+    "group": "flaga-lc",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3133,6 +3307,7 @@
   },
   {
     "id": "fla-vc",
+    "group": "flaga-vc",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3151,6 +3326,7 @@
   },
   {
     "id": "fla-sr",
+    "group": "flaga-sr",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3169,6 +3345,7 @@
   },
   {
     "id": "fla-tt",
+    "group": "flaga-tt",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3187,6 +3364,7 @@
   },
   {
     "id": "fla-us",
+    "group": "flaga-us",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -3205,6 +3383,7 @@
   },
   {
     "id": "fla-uy",
+    "group": "flaga-uy",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3223,6 +3402,7 @@
   },
   {
     "id": "fla-ve",
+    "group": "flaga-ve",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3241,6 +3421,7 @@
   },
   {
     "id": "fla-au",
+    "group": "flaga-au",
     "category": "flagi",
     "difficulty": 1,
     "type": "image",
@@ -3259,6 +3440,7 @@
   },
   {
     "id": "fla-fj",
+    "group": "flaga-fj",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3277,6 +3459,7 @@
   },
   {
     "id": "fla-ki",
+    "group": "flaga-ki",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3295,6 +3478,7 @@
   },
   {
     "id": "fla-mh",
+    "group": "flaga-mh",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3313,6 +3497,7 @@
   },
   {
     "id": "fla-fm",
+    "group": "flaga-fm",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3331,6 +3516,7 @@
   },
   {
     "id": "fla-nr",
+    "group": "flaga-nr",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3349,6 +3535,7 @@
   },
   {
     "id": "fla-nz",
+    "group": "flaga-nz",
     "category": "flagi",
     "difficulty": 2,
     "type": "image",
@@ -3367,6 +3554,7 @@
   },
   {
     "id": "fla-pw",
+    "group": "flaga-pw",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3385,6 +3573,7 @@
   },
   {
     "id": "fla-pg",
+    "group": "flaga-pg",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3403,6 +3592,7 @@
   },
   {
     "id": "fla-ws",
+    "group": "flaga-ws",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3421,6 +3611,7 @@
   },
   {
     "id": "fla-sb",
+    "group": "flaga-sb",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3439,6 +3630,7 @@
   },
   {
     "id": "fla-to",
+    "group": "flaga-to",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3457,6 +3649,7 @@
   },
   {
     "id": "fla-tv",
+    "group": "flaga-tv",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3475,6 +3668,7 @@
   },
   {
     "id": "fla-vu",
+    "group": "flaga-vu",
     "category": "flagi",
     "difficulty": 3,
     "type": "image",
@@ -3488,6 +3682,4662 @@
     ],
     "correct": 1,
     "credit": "Rysunek: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-dz",
+    "group": "flaga-dz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Algieria",
+    "answers": [
+      "Czad",
+      "Algieria",
+      "Gambia",
+      "Zambia"
+    ],
+    "answerImages": [
+      "flags/td.svg",
+      "flags/dz.svg",
+      "flags/gm.svg",
+      "flags/zm.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ao",
+    "group": "flaga-ao",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Angola",
+    "answers": [
+      "Rwanda",
+      "Somalia",
+      "Namibia",
+      "Angola"
+    ],
+    "answerImages": [
+      "flags/rw.svg",
+      "flags/so.svg",
+      "flags/na.svg",
+      "flags/ao.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bj",
+    "group": "flaga-bj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Benin",
+    "answers": [
+      "Etiopia",
+      "Benin",
+      "Uganda",
+      "Mali"
+    ],
+    "answerImages": [
+      "flags/et.svg",
+      "flags/bj.svg",
+      "flags/ug.svg",
+      "flags/ml.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bw",
+    "group": "flaga-bw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Botswana",
+    "answers": [
+      "Sudan Południowy",
+      "Senegal",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Botswana"
+    ],
+    "answerImages": [
+      "flags/ss.svg",
+      "flags/sn.svg",
+      "flags/st.svg",
+      "flags/bw.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bf",
+    "group": "flaga-bf",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Burkina Faso",
+    "answers": [
+      "Burkina Faso",
+      "Zambia",
+      "Somalia",
+      "Benin"
+    ],
+    "answerImages": [
+      "flags/bf.svg",
+      "flags/zm.svg",
+      "flags/so.svg",
+      "flags/bj.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bi",
+    "group": "flaga-bi",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Burundi",
+    "answers": [
+      "Gwinea Równikowa",
+      "Etiopia",
+      "Burundi",
+      "Liberia"
+    ],
+    "answerImages": [
+      "flags/gq.svg",
+      "flags/et.svg",
+      "flags/bi.svg",
+      "flags/lr.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cv",
+    "group": "flaga-cv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Republika Zielonego Przylądka",
+    "answers": [
+      "Rwanda",
+      "Czad",
+      "Republika Zielonego Przylądka",
+      "Demokratyczna Republika Konga"
+    ],
+    "answerImages": [
+      "flags/rw.svg",
+      "flags/td.svg",
+      "flags/cv.svg",
+      "flags/cd.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cm",
+    "group": "flaga-cm",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kamerun",
+    "answers": [
+      "Madagaskar",
+      "Burundi",
+      "Dżibuti",
+      "Kamerun"
+    ],
+    "answerImages": [
+      "flags/mg.svg",
+      "flags/bi.svg",
+      "flags/dj.svg",
+      "flags/cm.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cf",
+    "group": "flaga-cf",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Republika Środkowoafrykańska",
+    "answers": [
+      "Erytrea",
+      "Mozambik",
+      "Kongo",
+      "Republika Środkowoafrykańska"
+    ],
+    "answerImages": [
+      "flags/er.svg",
+      "flags/mz.svg",
+      "flags/cg.svg",
+      "flags/cf.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-td",
+    "group": "flaga-td",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Czad",
+    "answers": [
+      "Czad",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Egipt",
+      "Somalia"
+    ],
+    "answerImages": [
+      "flags/td.svg",
+      "flags/st.svg",
+      "flags/eg.svg",
+      "flags/so.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-km",
+    "group": "flaga-km",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Komory",
+    "answers": [
+      "Malawi",
+      "Komory",
+      "Dżibuti",
+      "Tunezja"
+    ],
+    "answerImages": [
+      "flags/mw.svg",
+      "flags/km.svg",
+      "flags/dj.svg",
+      "flags/tn.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cg",
+    "group": "flaga-cg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Kongo",
+    "answers": [
+      "Kongo",
+      "Erytrea",
+      "Gwinea Równikowa",
+      "Sudan"
+    ],
+    "answerImages": [
+      "flags/cg.svg",
+      "flags/er.svg",
+      "flags/gq.svg",
+      "flags/sd.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cd",
+    "group": "flaga-cd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Demokratyczna Republika Konga",
+    "answers": [
+      "Demokratyczna Republika Konga",
+      "Republika Zielonego Przylądka",
+      "Mozambik",
+      "Namibia"
+    ],
+    "answerImages": [
+      "flags/cd.svg",
+      "flags/cv.svg",
+      "flags/mz.svg",
+      "flags/na.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ci",
+    "group": "flaga-ci",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Wybrzeże Kości Słoniowej",
+    "answers": [
+      "Tanzania",
+      "Komory",
+      "Ghana",
+      "Wybrzeże Kości Słoniowej"
+    ],
+    "answerImages": [
+      "flags/tz.svg",
+      "flags/km.svg",
+      "flags/gh.svg",
+      "flags/ci.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-dj",
+    "group": "flaga-dj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Dżibuti",
+    "answers": [
+      "Lesotho",
+      "Ghana",
+      "Dżibuti",
+      "Kongo"
+    ],
+    "answerImages": [
+      "flags/ls.svg",
+      "flags/gh.svg",
+      "flags/dj.svg",
+      "flags/cg.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-eg",
+    "group": "flaga-eg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Egipt",
+    "answers": [
+      "Uganda",
+      "Egipt",
+      "Tunezja",
+      "Kenia"
+    ],
+    "answerImages": [
+      "flags/ug.svg",
+      "flags/eg.svg",
+      "flags/tn.svg",
+      "flags/ke.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gq",
+    "group": "flaga-gq",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gwinea Równikowa",
+    "answers": [
+      "Gwinea Równikowa",
+      "Malawi",
+      "Republika Południowej Afryki",
+      "Togo"
+    ],
+    "answerImages": [
+      "flags/gq.svg",
+      "flags/mw.svg",
+      "flags/za.svg",
+      "flags/tg.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-er",
+    "group": "flaga-er",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Erytrea",
+    "answers": [
+      "Erytrea",
+      "Demokratyczna Republika Konga",
+      "Gabon",
+      "Etiopia"
+    ],
+    "answerImages": [
+      "flags/er.svg",
+      "flags/cd.svg",
+      "flags/ga.svg",
+      "flags/et.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sz",
+    "group": "flaga-sz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Eswatini",
+    "answers": [
+      "Etiopia",
+      "Niger",
+      "Eswatini",
+      "Burundi"
+    ],
+    "answerImages": [
+      "flags/et.svg",
+      "flags/ne.svg",
+      "flags/sz.svg",
+      "flags/bi.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-et",
+    "group": "flaga-et",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Etiopia",
+    "answers": [
+      "Etiopia",
+      "Namibia",
+      "Niger",
+      "Botswana"
+    ],
+    "answerImages": [
+      "flags/et.svg",
+      "flags/na.svg",
+      "flags/ne.svg",
+      "flags/bw.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ga",
+    "group": "flaga-ga",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gabon",
+    "answers": [
+      "Gabon",
+      "Zambia",
+      "Tunezja",
+      "Burundi"
+    ],
+    "answerImages": [
+      "flags/ga.svg",
+      "flags/zm.svg",
+      "flags/tn.svg",
+      "flags/bi.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gm",
+    "group": "flaga-gm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gambia",
+    "answers": [
+      "Komory",
+      "Gambia",
+      "Erytrea",
+      "Maroko"
+    ],
+    "answerImages": [
+      "flags/km.svg",
+      "flags/gm.svg",
+      "flags/er.svg",
+      "flags/ma.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gh",
+    "group": "flaga-gh",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Ghana",
+    "answers": [
+      "Gwinea",
+      "Benin",
+      "Ghana",
+      "Czad"
+    ],
+    "answerImages": [
+      "flags/gn.svg",
+      "flags/bj.svg",
+      "flags/gh.svg",
+      "flags/td.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gn",
+    "group": "flaga-gn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gwinea",
+    "answers": [
+      "Malawi",
+      "Gambia",
+      "Gwinea",
+      "Mauretania"
+    ],
+    "answerImages": [
+      "flags/mw.svg",
+      "flags/gm.svg",
+      "flags/gn.svg",
+      "flags/mr.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gw",
+    "group": "flaga-gw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gwinea Bissau",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Gwinea Równikowa",
+      "Gwinea Bissau",
+      "Etiopia"
+    ],
+    "answerImages": [
+      "flags/ci.svg",
+      "flags/gq.svg",
+      "flags/gw.svg",
+      "flags/et.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ke",
+    "group": "flaga-ke",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kenia",
+    "answers": [
+      "Dżibuti",
+      "Algieria",
+      "Kenia",
+      "Komory"
+    ],
+    "answerImages": [
+      "flags/dj.svg",
+      "flags/dz.svg",
+      "flags/ke.svg",
+      "flags/km.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ls",
+    "group": "flaga-ls",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Lesotho",
+    "answers": [
+      "Lesotho",
+      "Ghana",
+      "Demokratyczna Republika Konga",
+      "Algieria"
+    ],
+    "answerImages": [
+      "flags/ls.svg",
+      "flags/gh.svg",
+      "flags/cd.svg",
+      "flags/dz.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lr",
+    "group": "flaga-lr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Liberia",
+    "answers": [
+      "Gambia",
+      "Etiopia",
+      "Liberia",
+      "Nigeria"
+    ],
+    "answerImages": [
+      "flags/gm.svg",
+      "flags/et.svg",
+      "flags/lr.svg",
+      "flags/ng.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ly",
+    "group": "flaga-ly",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Libia",
+    "answers": [
+      "Tanzania",
+      "Gambia",
+      "Kenia",
+      "Libia"
+    ],
+    "answerImages": [
+      "flags/tz.svg",
+      "flags/gm.svg",
+      "flags/ke.svg",
+      "flags/ly.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mg",
+    "group": "flaga-mg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Madagaskar",
+    "answers": [
+      "Madagaskar",
+      "Kenia",
+      "Uganda",
+      "Eswatini"
+    ],
+    "answerImages": [
+      "flags/mg.svg",
+      "flags/ke.svg",
+      "flags/ug.svg",
+      "flags/sz.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mw",
+    "group": "flaga-mw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Malawi",
+    "answers": [
+      "Malawi",
+      "Gambia",
+      "Burundi",
+      "Zambia"
+    ],
+    "answerImages": [
+      "flags/mw.svg",
+      "flags/gm.svg",
+      "flags/bi.svg",
+      "flags/zm.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ml",
+    "group": "flaga-ml",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mali",
+    "answers": [
+      "Mali",
+      "Malawi",
+      "Sudan Południowy",
+      "Tunezja"
+    ],
+    "answerImages": [
+      "flags/ml.svg",
+      "flags/mw.svg",
+      "flags/ss.svg",
+      "flags/tn.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mr",
+    "group": "flaga-mr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mauretania",
+    "answers": [
+      "Mauretania",
+      "Burundi",
+      "Libia",
+      "Angola"
+    ],
+    "answerImages": [
+      "flags/mr.svg",
+      "flags/bi.svg",
+      "flags/ly.svg",
+      "flags/ao.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mu",
+    "group": "flaga-mu",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mauritius",
+    "answers": [
+      "Kenia",
+      "Ghana",
+      "Niger",
+      "Mauritius"
+    ],
+    "answerImages": [
+      "flags/ke.svg",
+      "flags/gh.svg",
+      "flags/ne.svg",
+      "flags/mu.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ma",
+    "group": "flaga-ma",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Maroko",
+    "answers": [
+      "Maroko",
+      "Gwinea Bissau",
+      "Etiopia",
+      "Nigeria"
+    ],
+    "answerImages": [
+      "flags/ma.svg",
+      "flags/gw.svg",
+      "flags/et.svg",
+      "flags/ng.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mz",
+    "group": "flaga-mz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mozambik",
+    "answers": [
+      "Tanzania",
+      "Eswatini",
+      "Demokratyczna Republika Konga",
+      "Mozambik"
+    ],
+    "answerImages": [
+      "flags/tz.svg",
+      "flags/sz.svg",
+      "flags/cd.svg",
+      "flags/mz.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-na",
+    "group": "flaga-na",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Namibia",
+    "answers": [
+      "Niger",
+      "Namibia",
+      "Botswana",
+      "Sierra Leone"
+    ],
+    "answerImages": [
+      "flags/ne.svg",
+      "flags/na.svg",
+      "flags/bw.svg",
+      "flags/sl.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ne",
+    "group": "flaga-ne",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Niger",
+    "answers": [
+      "Niger",
+      "Mali",
+      "Tanzania",
+      "Demokratyczna Republika Konga"
+    ],
+    "answerImages": [
+      "flags/ne.svg",
+      "flags/ml.svg",
+      "flags/tz.svg",
+      "flags/cd.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ng",
+    "group": "flaga-ng",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Nigeria",
+    "answers": [
+      "Nigeria",
+      "Lesotho",
+      "Republika Środkowoafrykańska",
+      "Botswana"
+    ],
+    "answerImages": [
+      "flags/ng.svg",
+      "flags/ls.svg",
+      "flags/cf.svg",
+      "flags/bw.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-rw",
+    "group": "flaga-rw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Rwanda",
+    "answers": [
+      "Liberia",
+      "Burundi",
+      "Rwanda",
+      "Sudan"
+    ],
+    "answerImages": [
+      "flags/lr.svg",
+      "flags/bi.svg",
+      "flags/rw.svg",
+      "flags/sd.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-st",
+    "group": "flaga-st",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Wyspy Świętego Tomasza i Książęca",
+    "answers": [
+      "Sudan",
+      "Kamerun",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Gwinea Bissau"
+    ],
+    "answerImages": [
+      "flags/sd.svg",
+      "flags/cm.svg",
+      "flags/st.svg",
+      "flags/gw.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sn",
+    "group": "flaga-sn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Senegal",
+    "answers": [
+      "Dżibuti",
+      "Sierra Leone",
+      "Senegal",
+      "Gabon"
+    ],
+    "answerImages": [
+      "flags/dj.svg",
+      "flags/sl.svg",
+      "flags/sn.svg",
+      "flags/ga.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sc",
+    "group": "flaga-sc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Seszele",
+    "answers": [
+      "Erytrea",
+      "Republika Środkowoafrykańska",
+      "Seszele",
+      "Malawi"
+    ],
+    "answerImages": [
+      "flags/er.svg",
+      "flags/cf.svg",
+      "flags/sc.svg",
+      "flags/mw.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sl",
+    "group": "flaga-sl",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Sierra Leone",
+    "answers": [
+      "Sierra Leone",
+      "Algieria",
+      "Erytrea",
+      "Gabon"
+    ],
+    "answerImages": [
+      "flags/sl.svg",
+      "flags/dz.svg",
+      "flags/er.svg",
+      "flags/ga.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-so",
+    "group": "flaga-so",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Somalia",
+    "answers": [
+      "Zimbabwe",
+      "Somalia",
+      "Ghana",
+      "Togo"
+    ],
+    "answerImages": [
+      "flags/zw.svg",
+      "flags/so.svg",
+      "flags/gh.svg",
+      "flags/tg.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-za",
+    "group": "flaga-za",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Republika Południowej Afryki",
+    "answers": [
+      "Republika Południowej Afryki",
+      "Mauritius",
+      "Eswatini",
+      "Wybrzeże Kości Słoniowej"
+    ],
+    "answerImages": [
+      "flags/za.svg",
+      "flags/mu.svg",
+      "flags/sz.svg",
+      "flags/ci.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ss",
+    "group": "flaga-ss",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Sudan Południowy",
+    "answers": [
+      "Mauritius",
+      "Sudan Południowy",
+      "Maroko",
+      "Togo"
+    ],
+    "answerImages": [
+      "flags/mu.svg",
+      "flags/ss.svg",
+      "flags/ma.svg",
+      "flags/tg.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sd",
+    "group": "flaga-sd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Sudan",
+    "answers": [
+      "Sudan",
+      "Nigeria",
+      "Burkina Faso",
+      "Sierra Leone"
+    ],
+    "answerImages": [
+      "flags/sd.svg",
+      "flags/ng.svg",
+      "flags/bf.svg",
+      "flags/sl.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tz",
+    "group": "flaga-tz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Tanzania",
+    "answers": [
+      "Komory",
+      "Tanzania",
+      "Ghana",
+      "Eswatini"
+    ],
+    "answerImages": [
+      "flags/km.svg",
+      "flags/tz.svg",
+      "flags/gh.svg",
+      "flags/sz.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tg",
+    "group": "flaga-tg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Togo",
+    "answers": [
+      "Seszele",
+      "Etiopia",
+      "Togo",
+      "Kenia"
+    ],
+    "answerImages": [
+      "flags/sc.svg",
+      "flags/et.svg",
+      "flags/tg.svg",
+      "flags/ke.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tn",
+    "group": "flaga-tn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Tunezja",
+    "answers": [
+      "Gwinea Równikowa",
+      "Mauritius",
+      "Ghana",
+      "Tunezja"
+    ],
+    "answerImages": [
+      "flags/gq.svg",
+      "flags/mu.svg",
+      "flags/gh.svg",
+      "flags/tn.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ug",
+    "group": "flaga-ug",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Uganda",
+    "answers": [
+      "Uganda",
+      "Niger",
+      "Liberia",
+      "Zimbabwe"
+    ],
+    "answerImages": [
+      "flags/ug.svg",
+      "flags/ne.svg",
+      "flags/lr.svg",
+      "flags/zw.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-zm",
+    "group": "flaga-zm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Zambia",
+    "answers": [
+      "Algieria",
+      "Zambia",
+      "Gwinea Równikowa",
+      "Kongo"
+    ],
+    "answerImages": [
+      "flags/dz.svg",
+      "flags/zm.svg",
+      "flags/gq.svg",
+      "flags/cg.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-zw",
+    "group": "flaga-zw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Zimbabwe",
+    "answers": [
+      "Republika Zielonego Przylądka",
+      "Zimbabwe",
+      "Gambia",
+      "Erytrea"
+    ],
+    "answerImages": [
+      "flags/cv.svg",
+      "flags/zw.svg",
+      "flags/gm.svg",
+      "flags/er.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-af",
+    "group": "flaga-af",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Afganistan",
+    "answers": [
+      "Malediwy",
+      "Afganistan",
+      "Izrael",
+      "Cypr"
+    ],
+    "answerImages": [
+      "flags/mv.svg",
+      "flags/af.svg",
+      "flags/il.svg",
+      "flags/cy.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-am",
+    "group": "flaga-am",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Armenia",
+    "answers": [
+      "Armenia",
+      "Oman",
+      "Zjednoczone Emiraty Arabskie",
+      "Bhutan"
+    ],
+    "answerImages": [
+      "flags/am.svg",
+      "flags/om.svg",
+      "flags/ae.svg",
+      "flags/bt.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-az",
+    "group": "flaga-az",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Azerbejdżan",
+    "answers": [
+      "Liban",
+      "Azerbejdżan",
+      "Nepal",
+      "Izrael"
+    ],
+    "answerImages": [
+      "flags/lb.svg",
+      "flags/az.svg",
+      "flags/np.svg",
+      "flags/il.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bh",
+    "group": "flaga-bh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Bahrajn",
+    "answers": [
+      "Brunei",
+      "Bahrajn",
+      "Indonezja",
+      "Malezja"
+    ],
+    "answerImages": [
+      "flags/bn.svg",
+      "flags/bh.svg",
+      "flags/id.svg",
+      "flags/my.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bd",
+    "group": "flaga-bd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Bangladesz",
+    "answers": [
+      "Jordania",
+      "Bangladesz",
+      "Tadżykistan",
+      "Korea Północna"
+    ],
+    "answerImages": [
+      "flags/jo.svg",
+      "flags/bd.svg",
+      "flags/tj.svg",
+      "flags/kp.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bt",
+    "group": "flaga-bt",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Bhutan",
+    "answers": [
+      "Brunei",
+      "Bhutan",
+      "Katar",
+      "Indonezja"
+    ],
+    "answerImages": [
+      "flags/bn.svg",
+      "flags/bt.svg",
+      "flags/qa.svg",
+      "flags/id.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bn",
+    "group": "flaga-bn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Brunei",
+    "answers": [
+      "Brunei",
+      "Jordania",
+      "Oman",
+      "Liban"
+    ],
+    "answerImages": [
+      "flags/bn.svg",
+      "flags/jo.svg",
+      "flags/om.svg",
+      "flags/lb.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kh",
+    "group": "flaga-kh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Kambodża",
+    "answers": [
+      "Sri Lanka",
+      "Azerbejdżan",
+      "Kambodża",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "answerImages": [
+      "flags/lk.svg",
+      "flags/az.svg",
+      "flags/kh.svg",
+      "flags/ae.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cn",
+    "group": "flaga-cn",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Chiny",
+    "answers": [
+      "Jemen",
+      "Kuwejt",
+      "Chiny",
+      "Indonezja"
+    ],
+    "answerImages": [
+      "flags/ye.svg",
+      "flags/kw.svg",
+      "flags/cn.svg",
+      "flags/id.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cy",
+    "group": "flaga-cy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Cypr",
+    "answers": [
+      "Cypr",
+      "Malezja",
+      "Japonia",
+      "Oman"
+    ],
+    "answerImages": [
+      "flags/cy.svg",
+      "flags/my.svg",
+      "flags/jp.svg",
+      "flags/om.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ge",
+    "group": "flaga-ge",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Gruzja",
+    "answers": [
+      "Arabia Saudyjska",
+      "Bahrajn",
+      "Gruzja",
+      "Syria"
+    ],
+    "answerImages": [
+      "flags/sa.svg",
+      "flags/bh.svg",
+      "flags/ge.svg",
+      "flags/sy.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-in",
+    "group": "flaga-in",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Indie",
+    "answers": [
+      "Irak",
+      "Katar",
+      "Indie",
+      "Singapur"
+    ],
+    "answerImages": [
+      "flags/iq.svg",
+      "flags/qa.svg",
+      "flags/in.svg",
+      "flags/sg.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-id",
+    "group": "flaga-id",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Indonezja",
+    "answers": [
+      "Iran",
+      "Oman",
+      "Indonezja",
+      "Kirgistan"
+    ],
+    "answerImages": [
+      "flags/ir.svg",
+      "flags/om.svg",
+      "flags/id.svg",
+      "flags/kg.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ir",
+    "group": "flaga-ir",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Iran",
+    "answers": [
+      "Kuwejt",
+      "Kirgistan",
+      "Iran",
+      "Japonia"
+    ],
+    "answerImages": [
+      "flags/kw.svg",
+      "flags/kg.svg",
+      "flags/ir.svg",
+      "flags/jp.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-iq",
+    "group": "flaga-iq",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Irak",
+    "answers": [
+      "Irak",
+      "Jordania",
+      "Brunei",
+      "Turkmenistan"
+    ],
+    "answerImages": [
+      "flags/iq.svg",
+      "flags/jo.svg",
+      "flags/bn.svg",
+      "flags/tm.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-il",
+    "group": "flaga-il",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Izrael",
+    "answers": [
+      "Jemen",
+      "Indie",
+      "Izrael",
+      "Mongolia"
+    ],
+    "answerImages": [
+      "flags/ye.svg",
+      "flags/in.svg",
+      "flags/il.svg",
+      "flags/mn.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-jp",
+    "group": "flaga-jp",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Japonia",
+    "answers": [
+      "Kazachstan",
+      "Tajlandia",
+      "Japonia",
+      "Sri Lanka"
+    ],
+    "answerImages": [
+      "flags/kz.svg",
+      "flags/th.svg",
+      "flags/jp.svg",
+      "flags/lk.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-jo",
+    "group": "flaga-jo",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Jordania",
+    "answers": [
+      "Jordania",
+      "Uzbekistan",
+      "Laos",
+      "Singapur"
+    ],
+    "answerImages": [
+      "flags/jo.svg",
+      "flags/uz.svg",
+      "flags/la.svg",
+      "flags/sg.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kz",
+    "group": "flaga-kz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kazachstan",
+    "answers": [
+      "Indonezja",
+      "Bangladesz",
+      "Nepal",
+      "Kazachstan"
+    ],
+    "answerImages": [
+      "flags/id.svg",
+      "flags/bd.svg",
+      "flags/np.svg",
+      "flags/kz.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kw",
+    "group": "flaga-kw",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kuwejt",
+    "answers": [
+      "Liban",
+      "Malediwy",
+      "Armenia",
+      "Kuwejt"
+    ],
+    "answerImages": [
+      "flags/lb.svg",
+      "flags/mv.svg",
+      "flags/am.svg",
+      "flags/kw.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kg",
+    "group": "flaga-kg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Kirgistan",
+    "answers": [
+      "Malediwy",
+      "Kirgistan",
+      "Arabia Saudyjska",
+      "Kazachstan"
+    ],
+    "answerImages": [
+      "flags/mv.svg",
+      "flags/kg.svg",
+      "flags/sa.svg",
+      "flags/kz.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-la",
+    "group": "flaga-la",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Laos",
+    "answers": [
+      "Nepal",
+      "Korea Południowa",
+      "Kambodża",
+      "Laos"
+    ],
+    "answerImages": [
+      "flags/np.svg",
+      "flags/kr.svg",
+      "flags/kh.svg",
+      "flags/la.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lb",
+    "group": "flaga-lb",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Liban",
+    "answers": [
+      "Korea Północna",
+      "Singapur",
+      "Jordania",
+      "Liban"
+    ],
+    "answerImages": [
+      "flags/kp.svg",
+      "flags/sg.svg",
+      "flags/jo.svg",
+      "flags/lb.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-my",
+    "group": "flaga-my",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Malezja",
+    "answers": [
+      "Korea Południowa",
+      "Malezja",
+      "Korea Północna",
+      "Armenia"
+    ],
+    "answerImages": [
+      "flags/kr.svg",
+      "flags/my.svg",
+      "flags/kp.svg",
+      "flags/am.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mv",
+    "group": "flaga-mv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Malediwy",
+    "answers": [
+      "Kuwejt",
+      "Malediwy",
+      "Turcja",
+      "Syria"
+    ],
+    "answerImages": [
+      "flags/kw.svg",
+      "flags/mv.svg",
+      "flags/tr.svg",
+      "flags/sy.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mn",
+    "group": "flaga-mn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Mongolia",
+    "answers": [
+      "Nepal",
+      "Iran",
+      "Gruzja",
+      "Mongolia"
+    ],
+    "answerImages": [
+      "flags/np.svg",
+      "flags/ir.svg",
+      "flags/ge.svg",
+      "flags/mn.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mm",
+    "group": "flaga-mm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mjanma (Birma)",
+    "answers": [
+      "Kuwejt",
+      "Timor Wschodni",
+      "Bhutan",
+      "Mjanma (Birma)"
+    ],
+    "answerImages": [
+      "flags/kw.svg",
+      "flags/tl.svg",
+      "flags/bt.svg",
+      "flags/mm.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-np",
+    "group": "flaga-np",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Nepal",
+    "answers": [
+      "Indonezja",
+      "Nepal",
+      "Bangladesz",
+      "Timor Wschodni"
+    ],
+    "answerImages": [
+      "flags/id.svg",
+      "flags/np.svg",
+      "flags/bd.svg",
+      "flags/tl.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kp",
+    "group": "flaga-kp",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Korea Północna",
+    "answers": [
+      "Malediwy",
+      "Izrael",
+      "Korea Północna",
+      "Tajlandia"
+    ],
+    "answerImages": [
+      "flags/mv.svg",
+      "flags/il.svg",
+      "flags/kp.svg",
+      "flags/th.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-om",
+    "group": "flaga-om",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Oman",
+    "answers": [
+      "Korea Południowa",
+      "Bangladesz",
+      "Timor Wschodni",
+      "Oman"
+    ],
+    "answerImages": [
+      "flags/kr.svg",
+      "flags/bd.svg",
+      "flags/tl.svg",
+      "flags/om.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pk",
+    "group": "flaga-pk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Pakistan",
+    "answers": [
+      "Cypr",
+      "Korea Południowa",
+      "Pakistan",
+      "Kazachstan"
+    ],
+    "answerImages": [
+      "flags/cy.svg",
+      "flags/kr.svg",
+      "flags/pk.svg",
+      "flags/kz.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ph",
+    "group": "flaga-ph",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Filipiny",
+    "answers": [
+      "Filipiny",
+      "Timor Wschodni",
+      "Kirgistan",
+      "Malediwy"
+    ],
+    "answerImages": [
+      "flags/ph.svg",
+      "flags/tl.svg",
+      "flags/kg.svg",
+      "flags/mv.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-qa",
+    "group": "flaga-qa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Katar",
+    "answers": [
+      "Liban",
+      "Nepal",
+      "Jemen",
+      "Katar"
+    ],
+    "answerImages": [
+      "flags/lb.svg",
+      "flags/np.svg",
+      "flags/ye.svg",
+      "flags/qa.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sa",
+    "group": "flaga-sa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Arabia Saudyjska",
+    "answers": [
+      "Katar",
+      "Malediwy",
+      "Mongolia",
+      "Arabia Saudyjska"
+    ],
+    "answerImages": [
+      "flags/qa.svg",
+      "flags/mv.svg",
+      "flags/mn.svg",
+      "flags/sa.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sg",
+    "group": "flaga-sg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Singapur",
+    "answers": [
+      "Korea Północna",
+      "Liban",
+      "Japonia",
+      "Singapur"
+    ],
+    "answerImages": [
+      "flags/kp.svg",
+      "flags/lb.svg",
+      "flags/jp.svg",
+      "flags/sg.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kr",
+    "group": "flaga-kr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Korea Południowa",
+    "answers": [
+      "Korea Południowa",
+      "Kambodża",
+      "Malediwy",
+      "Izrael"
+    ],
+    "answerImages": [
+      "flags/kr.svg",
+      "flags/kh.svg",
+      "flags/mv.svg",
+      "flags/il.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lk",
+    "group": "flaga-lk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Sri Lanka",
+    "answers": [
+      "Korea Północna",
+      "Sri Lanka",
+      "Azerbejdżan",
+      "Malezja"
+    ],
+    "answerImages": [
+      "flags/kp.svg",
+      "flags/lk.svg",
+      "flags/az.svg",
+      "flags/my.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sy",
+    "group": "flaga-sy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Syria",
+    "answers": [
+      "Korea Południowa",
+      "Syria",
+      "Afganistan",
+      "Chiny"
+    ],
+    "answerImages": [
+      "flags/kr.svg",
+      "flags/sy.svg",
+      "flags/af.svg",
+      "flags/cn.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tj",
+    "group": "flaga-tj",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Tadżykistan",
+    "answers": [
+      "Tadżykistan",
+      "Mjanma (Birma)",
+      "Armenia",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "answerImages": [
+      "flags/tj.svg",
+      "flags/mm.svg",
+      "flags/am.svg",
+      "flags/ae.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-th",
+    "group": "flaga-th",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Tajlandia",
+    "answers": [
+      "Armenia",
+      "Tajlandia",
+      "Izrael",
+      "Syria"
+    ],
+    "answerImages": [
+      "flags/am.svg",
+      "flags/th.svg",
+      "flags/il.svg",
+      "flags/sy.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tl",
+    "group": "flaga-tl",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Timor Wschodni",
+    "answers": [
+      "Liban",
+      "Timor Wschodni",
+      "Bahrajn",
+      "Bangladesz"
+    ],
+    "answerImages": [
+      "flags/lb.svg",
+      "flags/tl.svg",
+      "flags/bh.svg",
+      "flags/bd.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tr",
+    "group": "flaga-tr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Turcja",
+    "answers": [
+      "Pakistan",
+      "Iran",
+      "Turcja",
+      "Liban"
+    ],
+    "answerImages": [
+      "flags/pk.svg",
+      "flags/ir.svg",
+      "flags/tr.svg",
+      "flags/lb.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tm",
+    "group": "flaga-tm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Turkmenistan",
+    "answers": [
+      "Turkmenistan",
+      "Japonia",
+      "Afganistan",
+      "Filipiny"
+    ],
+    "answerImages": [
+      "flags/tm.svg",
+      "flags/jp.svg",
+      "flags/af.svg",
+      "flags/ph.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ae",
+    "group": "flaga-ae",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Zjednoczone Emiraty Arabskie",
+    "answers": [
+      "Zjednoczone Emiraty Arabskie",
+      "Indie",
+      "Timor Wschodni",
+      "Wietnam"
+    ],
+    "answerImages": [
+      "flags/ae.svg",
+      "flags/in.svg",
+      "flags/tl.svg",
+      "flags/vn.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-uz",
+    "group": "flaga-uz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Uzbekistan",
+    "answers": [
+      "Indonezja",
+      "Uzbekistan",
+      "Malezja",
+      "Izrael"
+    ],
+    "answerImages": [
+      "flags/id.svg",
+      "flags/uz.svg",
+      "flags/my.svg",
+      "flags/il.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-vn",
+    "group": "flaga-vn",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Wietnam",
+    "answers": [
+      "Chiny",
+      "Singapur",
+      "Wietnam",
+      "Kirgistan"
+    ],
+    "answerImages": [
+      "flags/cn.svg",
+      "flags/sg.svg",
+      "flags/vn.svg",
+      "flags/kg.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ye",
+    "group": "flaga-ye",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Jemen",
+    "answers": [
+      "Pakistan",
+      "Jemen",
+      "Indie",
+      "Mongolia"
+    ],
+    "answerImages": [
+      "flags/pk.svg",
+      "flags/ye.svg",
+      "flags/in.svg",
+      "flags/mn.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-al",
+    "group": "flaga-al",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Albania",
+    "answers": [
+      "Serbia",
+      "Albania",
+      "San Marino",
+      "Belgia"
+    ],
+    "answerImages": [
+      "flags/rs.svg",
+      "flags/al.svg",
+      "flags/sm.svg",
+      "flags/be.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ad",
+    "group": "flaga-ad",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Andora",
+    "answers": [
+      "Słowacja",
+      "Andora",
+      "Hiszpania",
+      "Islandia"
+    ],
+    "answerImages": [
+      "flags/sk.svg",
+      "flags/ad.svg",
+      "flags/es.svg",
+      "flags/is.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-at",
+    "group": "flaga-at",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Austria",
+    "answers": [
+      "Austria",
+      "Włochy",
+      "Malta",
+      "Holandia"
+    ],
+    "answerImages": [
+      "flags/at.svg",
+      "flags/it.svg",
+      "flags/mt.svg",
+      "flags/nl.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-by",
+    "group": "flaga-by",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Białoruś",
+    "answers": [
+      "Holandia",
+      "Bośnia i Hercegowina",
+      "Białoruś",
+      "Niemcy"
+    ],
+    "answerImages": [
+      "flags/nl.svg",
+      "flags/ba.svg",
+      "flags/by.svg",
+      "flags/de.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-be",
+    "group": "flaga-be",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Belgia",
+    "answers": [
+      "Bułgaria",
+      "Łotwa",
+      "Belgia",
+      "Hiszpania"
+    ],
+    "answerImages": [
+      "flags/bg.svg",
+      "flags/lv.svg",
+      "flags/be.svg",
+      "flags/es.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ba",
+    "group": "flaga-ba",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Bośnia i Hercegowina",
+    "answers": [
+      "Słowacja",
+      "Łotwa",
+      "Bośnia i Hercegowina",
+      "Ukraina"
+    ],
+    "answerImages": [
+      "flags/sk.svg",
+      "flags/lv.svg",
+      "flags/ba.svg",
+      "flags/ua.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bg",
+    "group": "flaga-bg",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Bułgaria",
+    "answers": [
+      "Finlandia",
+      "Dania",
+      "Norwegia",
+      "Bułgaria"
+    ],
+    "answerImages": [
+      "flags/fi.svg",
+      "flags/dk.svg",
+      "flags/no.svg",
+      "flags/bg.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-hr",
+    "group": "flaga-hr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Chorwacja",
+    "answers": [
+      "Francja",
+      "Chorwacja",
+      "Macedonia Północna",
+      "Austria"
+    ],
+    "answerImages": [
+      "flags/fr.svg",
+      "flags/hr.svg",
+      "flags/mk.svg",
+      "flags/at.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cz",
+    "group": "flaga-cz",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Czechy",
+    "answers": [
+      "Luksemburg",
+      "Malta",
+      "Czechy",
+      "Portugalia"
+    ],
+    "answerImages": [
+      "flags/lu.svg",
+      "flags/mt.svg",
+      "flags/cz.svg",
+      "flags/pt.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-dk",
+    "group": "flaga-dk",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Dania",
+    "answers": [
+      "Polska",
+      "Watykan",
+      "Litwa",
+      "Dania"
+    ],
+    "answerImages": [
+      "flags/pl.svg",
+      "flags/va.svg",
+      "flags/lt.svg",
+      "flags/dk.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ee",
+    "group": "flaga-ee",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Estonia",
+    "answers": [
+      "Litwa",
+      "Estonia",
+      "Szwajcaria",
+      "Grecja"
+    ],
+    "answerImages": [
+      "flags/lt.svg",
+      "flags/ee.svg",
+      "flags/ch.svg",
+      "flags/gr.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-fi",
+    "group": "flaga-fi",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Finlandia",
+    "answers": [
+      "Szwecja",
+      "Norwegia",
+      "Finlandia",
+      "Węgry"
+    ],
+    "answerImages": [
+      "flags/se.svg",
+      "flags/no.svg",
+      "flags/fi.svg",
+      "flags/hu.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-fr",
+    "group": "flaga-fr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Francja",
+    "answers": [
+      "Francja",
+      "Norwegia",
+      "Portugalia",
+      "Irlandia"
+    ],
+    "answerImages": [
+      "flags/fr.svg",
+      "flags/no.svg",
+      "flags/pt.svg",
+      "flags/ie.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-de",
+    "group": "flaga-de",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Niemcy",
+    "answers": [
+      "Wielka Brytania",
+      "Bułgaria",
+      "Niemcy",
+      "Estonia"
+    ],
+    "answerImages": [
+      "flags/gb.svg",
+      "flags/bg.svg",
+      "flags/de.svg",
+      "flags/ee.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gr",
+    "group": "flaga-gr",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Grecja",
+    "answers": [
+      "Grecja",
+      "Belgia",
+      "Dania",
+      "Litwa"
+    ],
+    "answerImages": [
+      "flags/gr.svg",
+      "flags/be.svg",
+      "flags/dk.svg",
+      "flags/lt.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-hu",
+    "group": "flaga-hu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Węgry",
+    "answers": [
+      "Andora",
+      "Grecja",
+      "Węgry",
+      "Dania"
+    ],
+    "answerImages": [
+      "flags/ad.svg",
+      "flags/gr.svg",
+      "flags/hu.svg",
+      "flags/dk.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-is",
+    "group": "flaga-is",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Islandia",
+    "answers": [
+      "Holandia",
+      "Malta",
+      "Macedonia Północna",
+      "Islandia"
+    ],
+    "answerImages": [
+      "flags/nl.svg",
+      "flags/mt.svg",
+      "flags/mk.svg",
+      "flags/is.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ie",
+    "group": "flaga-ie",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Irlandia",
+    "answers": [
+      "Rumunia",
+      "Malta",
+      "Ukraina",
+      "Irlandia"
+    ],
+    "answerImages": [
+      "flags/ro.svg",
+      "flags/mt.svg",
+      "flags/ua.svg",
+      "flags/ie.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-it",
+    "group": "flaga-it",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Włochy",
+    "answers": [
+      "Francja",
+      "Wielka Brytania",
+      "Belgia",
+      "Włochy"
+    ],
+    "answerImages": [
+      "flags/fr.svg",
+      "flags/gb.svg",
+      "flags/be.svg",
+      "flags/it.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lv",
+    "group": "flaga-lv",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Łotwa",
+    "answers": [
+      "Francja",
+      "Rosja",
+      "Łotwa",
+      "Czechy"
+    ],
+    "answerImages": [
+      "flags/fr.svg",
+      "flags/ru.svg",
+      "flags/lv.svg",
+      "flags/cz.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-li",
+    "group": "flaga-li",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Liechtenstein",
+    "answers": [
+      "Niemcy",
+      "Dania",
+      "Liechtenstein",
+      "Słowacja"
+    ],
+    "answerImages": [
+      "flags/de.svg",
+      "flags/dk.svg",
+      "flags/li.svg",
+      "flags/sk.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lt",
+    "group": "flaga-lt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Litwa",
+    "answers": [
+      "Węgry",
+      "Litwa",
+      "Finlandia",
+      "San Marino"
+    ],
+    "answerImages": [
+      "flags/hu.svg",
+      "flags/lt.svg",
+      "flags/fi.svg",
+      "flags/sm.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lu",
+    "group": "flaga-lu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Luksemburg",
+    "answers": [
+      "Islandia",
+      "Watykan",
+      "Portugalia",
+      "Luksemburg"
+    ],
+    "answerImages": [
+      "flags/is.svg",
+      "flags/va.svg",
+      "flags/pt.svg",
+      "flags/lu.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mt",
+    "group": "flaga-mt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Malta",
+    "answers": [
+      "Szwecja",
+      "Malta",
+      "Rosja",
+      "Austria"
+    ],
+    "answerImages": [
+      "flags/se.svg",
+      "flags/mt.svg",
+      "flags/ru.svg",
+      "flags/at.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-md",
+    "group": "flaga-md",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Mołdawia",
+    "answers": [
+      "Mołdawia",
+      "Szwajcaria",
+      "Bułgaria",
+      "Grecja"
+    ],
+    "answerImages": [
+      "flags/md.svg",
+      "flags/ch.svg",
+      "flags/bg.svg",
+      "flags/gr.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mc",
+    "group": "flaga-mc",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Monako",
+    "answers": [
+      "Monako",
+      "Łotwa",
+      "Rosja",
+      "Irlandia"
+    ],
+    "answerImages": [
+      "flags/mc.svg",
+      "flags/lv.svg",
+      "flags/ru.svg",
+      "flags/ie.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-me",
+    "group": "flaga-me",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Czarnogóra",
+    "answers": [
+      "Szwajcaria",
+      "Portugalia",
+      "Chorwacja",
+      "Czarnogóra"
+    ],
+    "answerImages": [
+      "flags/ch.svg",
+      "flags/pt.svg",
+      "flags/hr.svg",
+      "flags/me.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-nl",
+    "group": "flaga-nl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Holandia",
+    "answers": [
+      "Francja",
+      "Holandia",
+      "Hiszpania",
+      "Łotwa"
+    ],
+    "answerImages": [
+      "flags/fr.svg",
+      "flags/nl.svg",
+      "flags/es.svg",
+      "flags/lv.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mk",
+    "group": "flaga-mk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Macedonia Północna",
+    "answers": [
+      "Macedonia Północna",
+      "Bułgaria",
+      "Niemcy",
+      "San Marino"
+    ],
+    "answerImages": [
+      "flags/mk.svg",
+      "flags/bg.svg",
+      "flags/de.svg",
+      "flags/sm.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-no",
+    "group": "flaga-no",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Norwegia",
+    "answers": [
+      "Norwegia",
+      "Liechtenstein",
+      "Estonia",
+      "Litwa"
+    ],
+    "answerImages": [
+      "flags/no.svg",
+      "flags/li.svg",
+      "flags/ee.svg",
+      "flags/lt.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pl",
+    "group": "flaga-pl",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Polska",
+    "answers": [
+      "Polska",
+      "Portugalia",
+      "Liechtenstein",
+      "Wielka Brytania"
+    ],
+    "answerImages": [
+      "flags/pl.svg",
+      "flags/pt.svg",
+      "flags/li.svg",
+      "flags/gb.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pt",
+    "group": "flaga-pt",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Portugalia",
+    "answers": [
+      "Szwecja",
+      "Ukraina",
+      "Niemcy",
+      "Portugalia"
+    ],
+    "answerImages": [
+      "flags/se.svg",
+      "flags/ua.svg",
+      "flags/de.svg",
+      "flags/pt.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ro",
+    "group": "flaga-ro",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Rumunia",
+    "answers": [
+      "Albania",
+      "Islandia",
+      "Rumunia",
+      "San Marino"
+    ],
+    "answerImages": [
+      "flags/al.svg",
+      "flags/is.svg",
+      "flags/ro.svg",
+      "flags/sm.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ru",
+    "group": "flaga-ru",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Rosja",
+    "answers": [
+      "Czechy",
+      "Polska",
+      "Rosja",
+      "Portugalia"
+    ],
+    "answerImages": [
+      "flags/cz.svg",
+      "flags/pl.svg",
+      "flags/ru.svg",
+      "flags/pt.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sm",
+    "group": "flaga-sm",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: San Marino",
+    "answers": [
+      "Bułgaria",
+      "San Marino",
+      "Islandia",
+      "Grecja"
+    ],
+    "answerImages": [
+      "flags/bg.svg",
+      "flags/sm.svg",
+      "flags/is.svg",
+      "flags/gr.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-rs",
+    "group": "flaga-rs",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Serbia",
+    "answers": [
+      "Serbia",
+      "Ukraina",
+      "Łotwa",
+      "Watykan"
+    ],
+    "answerImages": [
+      "flags/rs.svg",
+      "flags/ua.svg",
+      "flags/lv.svg",
+      "flags/va.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sk",
+    "group": "flaga-sk",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Słowacja",
+    "answers": [
+      "Słowacja",
+      "Mołdawia",
+      "Czechy",
+      "Szwecja"
+    ],
+    "answerImages": [
+      "flags/sk.svg",
+      "flags/md.svg",
+      "flags/cz.svg",
+      "flags/se.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-si",
+    "group": "flaga-si",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Słowenia",
+    "answers": [
+      "Szwajcaria",
+      "Słowenia",
+      "Grecja",
+      "Monako"
+    ],
+    "answerImages": [
+      "flags/ch.svg",
+      "flags/si.svg",
+      "flags/gr.svg",
+      "flags/mc.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-es",
+    "group": "flaga-es",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Hiszpania",
+    "answers": [
+      "Islandia",
+      "Finlandia",
+      "Hiszpania",
+      "Bośnia i Hercegowina"
+    ],
+    "answerImages": [
+      "flags/is.svg",
+      "flags/fi.svg",
+      "flags/es.svg",
+      "flags/ba.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-se",
+    "group": "flaga-se",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Szwecja",
+    "answers": [
+      "Grecja",
+      "Szwecja",
+      "Finlandia",
+      "Holandia"
+    ],
+    "answerImages": [
+      "flags/gr.svg",
+      "flags/se.svg",
+      "flags/fi.svg",
+      "flags/nl.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ch",
+    "group": "flaga-ch",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Szwajcaria",
+    "answers": [
+      "Szwajcaria",
+      "Andora",
+      "Węgry",
+      "Liechtenstein"
+    ],
+    "answerImages": [
+      "flags/ch.svg",
+      "flags/ad.svg",
+      "flags/hu.svg",
+      "flags/li.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ua",
+    "group": "flaga-ua",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Ukraina",
+    "answers": [
+      "Ukraina",
+      "Serbia",
+      "Finlandia",
+      "Węgry"
+    ],
+    "answerImages": [
+      "flags/ua.svg",
+      "flags/rs.svg",
+      "flags/fi.svg",
+      "flags/hu.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gb",
+    "group": "flaga-gb",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Wielka Brytania",
+    "answers": [
+      "Wielka Brytania",
+      "Chorwacja",
+      "Czechy",
+      "Albania"
+    ],
+    "answerImages": [
+      "flags/gb.svg",
+      "flags/hr.svg",
+      "flags/cz.svg",
+      "flags/al.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-va",
+    "group": "flaga-va",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Watykan",
+    "answers": [
+      "Belgia",
+      "Watykan",
+      "Rosja",
+      "Wielka Brytania"
+    ],
+    "answerImages": [
+      "flags/be.svg",
+      "flags/va.svg",
+      "flags/ru.svg",
+      "flags/gb.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ag",
+    "group": "flaga-ag",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Antigua i Barbuda",
+    "answers": [
+      "Antigua i Barbuda",
+      "Jamajka",
+      "Gujana",
+      "Argentyna"
+    ],
+    "answerImages": [
+      "flags/ag.svg",
+      "flags/jm.svg",
+      "flags/gy.svg",
+      "flags/ar.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ar",
+    "group": "flaga-ar",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Argentyna",
+    "answers": [
+      "Surinam",
+      "Bahamy",
+      "Argentyna",
+      "Meksyk"
+    ],
+    "answerImages": [
+      "flags/sr.svg",
+      "flags/bs.svg",
+      "flags/ar.svg",
+      "flags/mx.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bs",
+    "group": "flaga-bs",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Bahamy",
+    "answers": [
+      "Bahamy",
+      "Surinam",
+      "Meksyk",
+      "Paragwaj"
+    ],
+    "answerImages": [
+      "flags/bs.svg",
+      "flags/sr.svg",
+      "flags/mx.svg",
+      "flags/py.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bb",
+    "group": "flaga-bb",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Barbados",
+    "answers": [
+      "Barbados",
+      "Grenada",
+      "Nikaragua",
+      "Kostaryka"
+    ],
+    "answerImages": [
+      "flags/bb.svg",
+      "flags/gd.svg",
+      "flags/ni.svg",
+      "flags/cr.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bz",
+    "group": "flaga-bz",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Belize",
+    "answers": [
+      "Trynidad i Tobago",
+      "Wenezuela",
+      "Belize",
+      "Grenada"
+    ],
+    "answerImages": [
+      "flags/tt.svg",
+      "flags/ve.svg",
+      "flags/bz.svg",
+      "flags/gd.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-bo",
+    "group": "flaga-bo",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Boliwia",
+    "answers": [
+      "Boliwia",
+      "Urugwaj",
+      "Brazylia",
+      "Meksyk"
+    ],
+    "answerImages": [
+      "flags/bo.svg",
+      "flags/uy.svg",
+      "flags/br.svg",
+      "flags/mx.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-br",
+    "group": "flaga-br",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Brazylia",
+    "answers": [
+      "Brazylia",
+      "Kanada",
+      "Chile",
+      "Bahamy"
+    ],
+    "answerImages": [
+      "flags/br.svg",
+      "flags/ca.svg",
+      "flags/cl.svg",
+      "flags/bs.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ca",
+    "group": "flaga-ca",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Kanada",
+    "answers": [
+      "Trynidad i Tobago",
+      "Kanada",
+      "Peru",
+      "Jamajka"
+    ],
+    "answerImages": [
+      "flags/tt.svg",
+      "flags/ca.svg",
+      "flags/pe.svg",
+      "flags/jm.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cl",
+    "group": "flaga-cl",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Chile",
+    "answers": [
+      "Honduras",
+      "Chile",
+      "Urugwaj",
+      "Jamajka"
+    ],
+    "answerImages": [
+      "flags/hn.svg",
+      "flags/cl.svg",
+      "flags/uy.svg",
+      "flags/jm.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-co",
+    "group": "flaga-co",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kolumbia",
+    "answers": [
+      "Dominikana",
+      "Panama",
+      "Kolumbia",
+      "Urugwaj"
+    ],
+    "answerImages": [
+      "flags/do.svg",
+      "flags/pa.svg",
+      "flags/co.svg",
+      "flags/uy.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cr",
+    "group": "flaga-cr",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kostaryka",
+    "answers": [
+      "Kolumbia",
+      "Kostaryka",
+      "Argentyna",
+      "Surinam"
+    ],
+    "answerImages": [
+      "flags/co.svg",
+      "flags/cr.svg",
+      "flags/ar.svg",
+      "flags/sr.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-cu",
+    "group": "flaga-cu",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Kuba",
+    "answers": [
+      "Stany Zjednoczone",
+      "Kuba",
+      "Chile",
+      "Wenezuela"
+    ],
+    "answerImages": [
+      "flags/us.svg",
+      "flags/cu.svg",
+      "flags/cl.svg",
+      "flags/ve.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-dm",
+    "group": "flaga-dm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Dominika",
+    "answers": [
+      "Dominika",
+      "Meksyk",
+      "Panama",
+      "Kuba"
+    ],
+    "answerImages": [
+      "flags/dm.svg",
+      "flags/mx.svg",
+      "flags/pa.svg",
+      "flags/cu.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-do",
+    "group": "flaga-do",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Dominikana",
+    "answers": [
+      "Brazylia",
+      "Salwador",
+      "Dominikana",
+      "Chile"
+    ],
+    "answerImages": [
+      "flags/br.svg",
+      "flags/sv.svg",
+      "flags/do.svg",
+      "flags/cl.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ec",
+    "group": "flaga-ec",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Ekwador",
+    "answers": [
+      "Salwador",
+      "Brazylia",
+      "Ekwador",
+      "Boliwia"
+    ],
+    "answerImages": [
+      "flags/sv.svg",
+      "flags/br.svg",
+      "flags/ec.svg",
+      "flags/bo.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sv",
+    "group": "flaga-sv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Salwador",
+    "answers": [
+      "Kuba",
+      "Meksyk",
+      "Antigua i Barbuda",
+      "Salwador"
+    ],
+    "answerImages": [
+      "flags/cu.svg",
+      "flags/mx.svg",
+      "flags/ag.svg",
+      "flags/sv.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gd",
+    "group": "flaga-gd",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Grenada",
+    "answers": [
+      "Haiti",
+      "Grenada",
+      "Nikaragua",
+      "Kostaryka"
+    ],
+    "answerImages": [
+      "flags/ht.svg",
+      "flags/gd.svg",
+      "flags/ni.svg",
+      "flags/cr.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gt",
+    "group": "flaga-gt",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gwatemala",
+    "answers": [
+      "Salwador",
+      "Paragwaj",
+      "Gujana",
+      "Gwatemala"
+    ],
+    "answerImages": [
+      "flags/sv.svg",
+      "flags/py.svg",
+      "flags/gy.svg",
+      "flags/gt.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-gy",
+    "group": "flaga-gy",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Gujana",
+    "answers": [
+      "Gujana",
+      "Dominika",
+      "Chile",
+      "Argentyna"
+    ],
+    "answerImages": [
+      "flags/gy.svg",
+      "flags/dm.svg",
+      "flags/cl.svg",
+      "flags/ar.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ht",
+    "group": "flaga-ht",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Haiti",
+    "answers": [
+      "Stany Zjednoczone",
+      "Salwador",
+      "Haiti",
+      "Saint Lucia"
+    ],
+    "answerImages": [
+      "flags/us.svg",
+      "flags/sv.svg",
+      "flags/ht.svg",
+      "flags/lc.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-hn",
+    "group": "flaga-hn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Honduras",
+    "answers": [
+      "Grenada",
+      "Surinam",
+      "Honduras",
+      "Dominikana"
+    ],
+    "answerImages": [
+      "flags/gd.svg",
+      "flags/sr.svg",
+      "flags/hn.svg",
+      "flags/do.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-jm",
+    "group": "flaga-jm",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Jamajka",
+    "answers": [
+      "Jamajka",
+      "Dominika",
+      "Ekwador",
+      "Bahamy"
+    ],
+    "answerImages": [
+      "flags/jm.svg",
+      "flags/dm.svg",
+      "flags/ec.svg",
+      "flags/bs.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mx",
+    "group": "flaga-mx",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Meksyk",
+    "answers": [
+      "Honduras",
+      "Gwatemala",
+      "Meksyk",
+      "Wenezuela"
+    ],
+    "answerImages": [
+      "flags/hn.svg",
+      "flags/gt.svg",
+      "flags/mx.svg",
+      "flags/ve.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ni",
+    "group": "flaga-ni",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Nikaragua",
+    "answers": [
+      "Nikaragua",
+      "Kuba",
+      "Dominika",
+      "Kostaryka"
+    ],
+    "answerImages": [
+      "flags/ni.svg",
+      "flags/cu.svg",
+      "flags/dm.svg",
+      "flags/cr.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pa",
+    "group": "flaga-pa",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Panama",
+    "answers": [
+      "Haiti",
+      "Saint Vincent i Grenadyny",
+      "Panama",
+      "Kolumbia"
+    ],
+    "answerImages": [
+      "flags/ht.svg",
+      "flags/vc.svg",
+      "flags/pa.svg",
+      "flags/co.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-py",
+    "group": "flaga-py",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Paragwaj",
+    "answers": [
+      "Ekwador",
+      "Boliwia",
+      "Chile",
+      "Paragwaj"
+    ],
+    "answerImages": [
+      "flags/ec.svg",
+      "flags/bo.svg",
+      "flags/cl.svg",
+      "flags/py.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pe",
+    "group": "flaga-pe",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Peru",
+    "answers": [
+      "Chile",
+      "Trynidad i Tobago",
+      "Peru",
+      "Meksyk"
+    ],
+    "answerImages": [
+      "flags/cl.svg",
+      "flags/tt.svg",
+      "flags/pe.svg",
+      "flags/mx.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-kn",
+    "group": "flaga-kn",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Saint Kitts i Nevis",
+    "answers": [
+      "Antigua i Barbuda",
+      "Saint Kitts i Nevis",
+      "Dominika",
+      "Ekwador"
+    ],
+    "answerImages": [
+      "flags/ag.svg",
+      "flags/kn.svg",
+      "flags/dm.svg",
+      "flags/ec.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-lc",
+    "group": "flaga-lc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Saint Lucia",
+    "answers": [
+      "Honduras",
+      "Kostaryka",
+      "Peru",
+      "Saint Lucia"
+    ],
+    "answerImages": [
+      "flags/hn.svg",
+      "flags/cr.svg",
+      "flags/pe.svg",
+      "flags/lc.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-vc",
+    "group": "flaga-vc",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Saint Vincent i Grenadyny",
+    "answers": [
+      "Honduras",
+      "Saint Vincent i Grenadyny",
+      "Argentyna",
+      "Jamajka"
+    ],
+    "answerImages": [
+      "flags/hn.svg",
+      "flags/vc.svg",
+      "flags/ar.svg",
+      "flags/jm.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sr",
+    "group": "flaga-sr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Surinam",
+    "answers": [
+      "Kuba",
+      "Bahamy",
+      "Dominika",
+      "Surinam"
+    ],
+    "answerImages": [
+      "flags/cu.svg",
+      "flags/bs.svg",
+      "flags/dm.svg",
+      "flags/sr.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tt",
+    "group": "flaga-tt",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Trynidad i Tobago",
+    "answers": [
+      "Dominika",
+      "Trynidad i Tobago",
+      "Kostaryka",
+      "Gwatemala"
+    ],
+    "answerImages": [
+      "flags/dm.svg",
+      "flags/tt.svg",
+      "flags/cr.svg",
+      "flags/gt.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-us",
+    "group": "flaga-us",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Stany Zjednoczone",
+    "answers": [
+      "Wenezuela",
+      "Bahamy",
+      "Saint Vincent i Grenadyny",
+      "Stany Zjednoczone"
+    ],
+    "answerImages": [
+      "flags/ve.svg",
+      "flags/bs.svg",
+      "flags/vc.svg",
+      "flags/us.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-uy",
+    "group": "flaga-uy",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Urugwaj",
+    "answers": [
+      "Surinam",
+      "Kanada",
+      "Urugwaj",
+      "Stany Zjednoczone"
+    ],
+    "answerImages": [
+      "flags/sr.svg",
+      "flags/ca.svg",
+      "flags/uy.svg",
+      "flags/us.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ve",
+    "group": "flaga-ve",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Wenezuela",
+    "answers": [
+      "Stany Zjednoczone",
+      "Brazylia",
+      "Peru",
+      "Wenezuela"
+    ],
+    "answerImages": [
+      "flags/us.svg",
+      "flags/br.svg",
+      "flags/pe.svg",
+      "flags/ve.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-au",
+    "group": "flaga-au",
+    "category": "flagi",
+    "difficulty": 1,
+    "type": "image",
+    "question": "Wskaż flagę: Australia",
+    "answers": [
+      "Vanuatu",
+      "Tuvalu",
+      "Australia",
+      "Fidżi"
+    ],
+    "answerImages": [
+      "flags/vu.svg",
+      "flags/tv.svg",
+      "flags/au.svg",
+      "flags/fj.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-fj",
+    "group": "flaga-fj",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Fidżi",
+    "answers": [
+      "Fidżi",
+      "Wyspy Salomona",
+      "Kiribati",
+      "Tuvalu"
+    ],
+    "answerImages": [
+      "flags/fj.svg",
+      "flags/sb.svg",
+      "flags/ki.svg",
+      "flags/tv.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ki",
+    "group": "flaga-ki",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Kiribati",
+    "answers": [
+      "Palau",
+      "Fidżi",
+      "Nowa Zelandia",
+      "Kiribati"
+    ],
+    "answerImages": [
+      "flags/pw.svg",
+      "flags/fj.svg",
+      "flags/nz.svg",
+      "flags/ki.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-mh",
+    "group": "flaga-mh",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Wyspy Marshalla",
+    "answers": [
+      "Wyspy Marshalla",
+      "Papua-Nowa Gwinea",
+      "Tonga",
+      "Fidżi"
+    ],
+    "answerImages": [
+      "flags/mh.svg",
+      "flags/pg.svg",
+      "flags/to.svg",
+      "flags/fj.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-fm",
+    "group": "flaga-fm",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Mikronezja",
+    "answers": [
+      "Fidżi",
+      "Mikronezja",
+      "Nowa Zelandia",
+      "Tonga"
+    ],
+    "answerImages": [
+      "flags/fj.svg",
+      "flags/fm.svg",
+      "flags/nz.svg",
+      "flags/to.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-nr",
+    "group": "flaga-nr",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Nauru",
+    "answers": [
+      "Nauru",
+      "Kiribati",
+      "Australia",
+      "Wyspy Marshalla"
+    ],
+    "answerImages": [
+      "flags/nr.svg",
+      "flags/ki.svg",
+      "flags/au.svg",
+      "flags/mh.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-nz",
+    "group": "flaga-nz",
+    "category": "flagi",
+    "difficulty": 2,
+    "type": "image",
+    "question": "Wskaż flagę: Nowa Zelandia",
+    "answers": [
+      "Tuvalu",
+      "Palau",
+      "Vanuatu",
+      "Nowa Zelandia"
+    ],
+    "answerImages": [
+      "flags/tv.svg",
+      "flags/pw.svg",
+      "flags/vu.svg",
+      "flags/nz.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pw",
+    "group": "flaga-pw",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Palau",
+    "answers": [
+      "Mikronezja",
+      "Papua-Nowa Gwinea",
+      "Palau",
+      "Vanuatu"
+    ],
+    "answerImages": [
+      "flags/fm.svg",
+      "flags/pg.svg",
+      "flags/pw.svg",
+      "flags/vu.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-pg",
+    "group": "flaga-pg",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Papua-Nowa Gwinea",
+    "answers": [
+      "Kiribati",
+      "Nauru",
+      "Papua-Nowa Gwinea",
+      "Tuvalu"
+    ],
+    "answerImages": [
+      "flags/ki.svg",
+      "flags/nr.svg",
+      "flags/pg.svg",
+      "flags/tv.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-ws",
+    "group": "flaga-ws",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Samoa",
+    "answers": [
+      "Nowa Zelandia",
+      "Papua-Nowa Gwinea",
+      "Fidżi",
+      "Samoa"
+    ],
+    "answerImages": [
+      "flags/nz.svg",
+      "flags/pg.svg",
+      "flags/fj.svg",
+      "flags/ws.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-sb",
+    "group": "flaga-sb",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Wyspy Salomona",
+    "answers": [
+      "Fidżi",
+      "Wyspy Salomona",
+      "Nauru",
+      "Vanuatu"
+    ],
+    "answerImages": [
+      "flags/fj.svg",
+      "flags/sb.svg",
+      "flags/nr.svg",
+      "flags/vu.svg"
+    ],
+    "correct": 1,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-to",
+    "group": "flaga-to",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Tonga",
+    "answers": [
+      "Australia",
+      "Samoa",
+      "Tonga",
+      "Vanuatu"
+    ],
+    "answerImages": [
+      "flags/au.svg",
+      "flags/ws.svg",
+      "flags/to.svg",
+      "flags/vu.svg"
+    ],
+    "correct": 2,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-tv",
+    "group": "flaga-tv",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Tuvalu",
+    "answers": [
+      "Nowa Zelandia",
+      "Fidżi",
+      "Palau",
+      "Tuvalu"
+    ],
+    "answerImages": [
+      "flags/nz.svg",
+      "flags/fj.svg",
+      "flags/pw.svg",
+      "flags/tv.svg"
+    ],
+    "correct": 3,
+    "credit": "Rysunki: flag-icons (MIT)",
+    "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fla-o-vu",
+    "group": "flaga-vu",
+    "category": "flagi",
+    "difficulty": 3,
+    "type": "image",
+    "question": "Wskaż flagę: Vanuatu",
+    "answers": [
+      "Vanuatu",
+      "Papua-Nowa Gwinea",
+      "Tonga",
+      "Kiribati"
+    ],
+    "answerImages": [
+      "flags/vu.svg",
+      "flags/pg.svg",
+      "flags/to.svg",
+      "flags/ki.svg"
+    ],
+    "correct": 0,
+    "credit": "Rysunki: flag-icons (MIT)",
     "source": "https://pl.wikipedia.org/wiki/Flagi_pa%C5%84stw_%C5%9Bwiata",
     "verified": "2026-12-07"
   }

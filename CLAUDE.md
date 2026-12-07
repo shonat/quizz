@@ -186,7 +186,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 
 ### Kolejność
 - Etap 2: ekran pytania na TV od razu obsługuje opcjonalne `image`, żeby nie przerabiać go później.
-- Etap 3 ✅: dwie kategorie: „🚩 Flagi” (`flagi`, `data/questions/flagi.json`) i „🗺️ Kontury państw” (`kontury`, `data/questions/kontury.json`). Flagi wszystkich 193 państw ONZ + Watykan (bez Palestyny i Kosowa, „bez polityki”) i 40 konturów państw bez spornych granic. Wszystko generuje `npm run build:images` (deterministycznie): flagi z pakietu `flag-icons` (rysunki MIT, same flagi to domena publiczna) zmniejszone przez svgo → `public/img/flags/`, kontury z `world-atlas` (Natural Earth, domena publiczna) → `public/img/kontury/`, polskie nazwy z `i18n-iso-countries` (CLDR, poprawki w `NAME_FIX`). Błędne odpowiedzi: państwa z tego samego regionu, bez podobnych flag razem (grupy `LOOKALIKE`). Trudność: listy `EASY`/`MEDIUM` w skrypcie, reszta trudne. Pakiety są tylko w `devDependencies`.
+- Etap 3 ✅: dwie kategorie: „🚩 Flagi” (`flagi`, `data/questions/flagi.json`) i „🗺️ Kontury państw” (`kontury`, `data/questions/kontury.json`). Flagi wszystkich 193 państw ONZ + Watykan (bez Palestyny i Kosowa, „bez polityki”) i 40 konturów państw bez spornych granic. Wszystko generuje `npm run build:images` (deterministycznie): flagi z pakietu `flag-icons` (rysunki MIT, same flagi to domena publiczna) zmniejszone przez svgo → `public/img/flags/`, kontury z `world-atlas` (Natural Earth, domena publiczna) → `public/img/kontury/`, polskie nazwy z `i18n-iso-countries` (CLDR, poprawki w `NAME_FIX`). Odwrotne pytania („Wskaż flagę: Chile”, `answerImages` z 4 flagami): nazwy pod flagami serwer wysyła dopiero przy odsłonięciu, a gracz zdalny ma flagi na przyciskach. Pole `group` łączy pytania o tę samą flagę w obie strony, więc nie trafiają do jednej gry. Błędne odpowiedzi: państwa z tego samego regionu, bez podobnych flag razem (grupy `LOOKALIKE`). Trudność: listy `EASY`/`MEDIUM` w skrypcie, reszta trudne. Pakiety są tylko w `devDependencies`.
 - Etap 4: runda „Odsłanianie”.
 
 ## Kategorie (ok. 640 pytań na start, liczby podwojone na prośbę Tomasza)
@@ -203,7 +203,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 | Jedzenie i kuchnia | jedzenie | 50 |
 | Technologia i gry | tech | 40 |
 | Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 20 |
-| Flagi (pytania obrazkowe) | flagi | 194 |
+| Flagi (pytania obrazkowe) | flagi | 388 (194 „Jakiego państwa to flaga?” + 194 „Wskaż flagę: …”) |
 | Kontury państw (pytania obrazkowe) | kontury | 40 |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.

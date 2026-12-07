@@ -97,6 +97,7 @@ async function main() {
     const a = makeAnswers(c, 'flag-' + c);
     questions.push({
       id: 'fla-' + c.toLowerCase(),
+      group: 'flaga-' + c.toLowerCase(),
       category: 'flagi',
       difficulty: EASY.indexOf(c) >= 0 ? 1 : MEDIUM.indexOf(c) >= 0 ? 2 : 3,
       type: 'image',
@@ -105,6 +106,25 @@ async function main() {
       answers: a.answers,
       correct: a.correct,
       credit: 'Rysunek: flag-icons (MIT)',
+      source: FLAG_SOURCE,
+      verified: VERIFIED
+    });
+  }
+  // odwrotne: nazwa państwa, 4 flagi do wyboru (nazwy pod flagami dopiero po odsłonięciu)
+  for (const c of all) {
+    const r = rng(hash('oflag-' + c));
+    const opts = shuffle([c].concat(distractors(c, r)), r);
+    questions.push({
+      id: 'fla-o-' + c.toLowerCase(),
+      group: 'flaga-' + c.toLowerCase(),
+      category: 'flagi',
+      difficulty: EASY.indexOf(c) >= 0 ? 1 : MEDIUM.indexOf(c) >= 0 ? 2 : 3,
+      type: 'image',
+      question: 'Wskaż flagę: ' + name(c),
+      answers: opts.map(name),
+      answerImages: opts.map(o => 'flags/' + o.toLowerCase() + '.svg'),
+      correct: opts.indexOf(c),
+      credit: 'Rysunki: flag-icons (MIT)',
       source: FLAG_SOURCE,
       verified: VERIFIED
     });

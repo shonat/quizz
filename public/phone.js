@@ -302,7 +302,7 @@
     bar.style.transform = 'scaleX(0)';
   }
   function answerLabel(q, c) {
-    return LETTERS[c] + (q.answers && q.answers[c] !== undefined ? ' – ' + q.answers[c] : '');
+    return LETTERS[c] + (q.answers && q.answers[c] ? ' – ' + q.answers[c] : '');
   }
   function scoreList(s) {
     var list = s.players.slice().sort(function (a, b) { return b.score - a.score; });
@@ -469,7 +469,12 @@
       if (g.phase === 'question') renderTimer(q2, g.paused);
     }
     var texts = $('g-answer').querySelectorAll('.atext');
-    for (var k = 0; k < texts.length; k++) texts[k].textContent = remote && q2 && q2.answers ? q2.answers[k] : '';
+    for (var k = 0; k < texts.length; k++) {
+      var aimg = remote && q2 && q2.answerImages ? q2.answerImages[k] : '';
+      if (aimg) { if (texts[k].getAttribute('data-img') !== aimg) texts[k].innerHTML = '<img src="/img/' + esc(aimg) + '" alt="">'; }
+      else texts[k].textContent = remote && q2 && q2.answers ? q2.answers[k] : '';
+      texts[k].setAttribute('data-img', aimg);
+    }
     $('g-answer').classList.toggle('hidden', !answering);
     $('g-msg').classList.toggle('hidden', answering);
 
