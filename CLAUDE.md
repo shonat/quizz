@@ -199,7 +199,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 |---|---|---|
 | Wiedza ogólna | ogolna | 80 |
 | Polska (historia, geografia, ciekawostki) | polska | 80 + 46 o województwach (`polska-wojewodztwa.json`) |
-| Świat i podróże | swiat | 73 + 52 o sąsiadach (`swiat-sasiedzi.json`) |
+| Świat i podróże | swiat | 73 + 52 o sąsiadach (`swiat-sasiedzi.json`) + 33 o rzekach, górach i jeziorach (`swiat-geografia.json`) |
 | Muzyka | muzyka | 80 |
 | Film i seriale | film | 80 |
 | Sport | sport | 80 |

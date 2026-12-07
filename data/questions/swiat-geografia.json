@@ -1,0 +1,503 @@
+[
+  {
+    "id": "swi-geo-01",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Londyn?",
+    "answers": [
+      "Tamizą",
+      "Sekwaną",
+      "Tybrem",
+      "Renem"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Londyn",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-02",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Paryż?",
+    "answers": [
+      "Rodanem",
+      "Sekwaną",
+      "Loarą",
+      "Tamizą"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Pary%C5%BC",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-03",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Rzym?",
+    "answers": [
+      "Arno",
+      "Dunajem",
+      "Tybrem",
+      "Padem"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Rzym",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-04",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Kair?",
+    "answers": [
+      "Eufratem",
+      "Nigrem",
+      "Kongiem",
+      "Nilem"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kair",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-05",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką rzeką leży Bagdad?",
+    "answers": [
+      "Eufratem",
+      "Indusem",
+      "Nilem",
+      "Tygrysem"
+    ],
+    "correct": 3,
+    "fact": "Leży w miejscu, gdzie Tygrys najbardziej zbliża się do Eufratu.",
+    "source": "https://pl.wikipedia.org/wiki/Bagdad",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-06",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką rzeką leży Florencja?",
+    "answers": [
+      "Arno",
+      "Padem",
+      "Tybrem",
+      "Adygą"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Florencja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-07",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad jaką rzeką leży Wiedeń?",
+    "answers": [
+      "Murą",
+      "Innem",
+      "Dunajem",
+      "Drawą"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wiede%C5%84",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-08",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką rzeką leży Nowy Orlean?",
+    "answers": [
+      "Hudsonem",
+      "Kolorado",
+      "Missisipi",
+      "Missouri"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Nowy_Orlean",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-09",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do jakiego morza uchodzi Dunaj?",
+    "answers": [
+      "Bałtyckiego",
+      "Adriatyckiego",
+      "Czarnego",
+      "Śródziemnego"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Dunaj",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-10",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Do jakiego zbiornika uchodzi Wołga?",
+    "answers": [
+      "Morza Białego",
+      "Morza Czarnego",
+      "Morza Azowskiego",
+      "Morza Kaspijskiego"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wo%C5%82ga",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-11",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym państwie ma źródła Ren?",
+    "answers": [
+      "Francja",
+      "Austria",
+      "Szwajcaria",
+      "Niemcy"
+    ],
+    "correct": 2,
+    "fact": "Wypływa z jeziora Toma w Alpach Szwajcarskich.",
+    "source": "https://pl.wikipedia.org/wiki/Ren",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-12",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Do jakiej zatoki uchodzi Ganges?",
+    "answers": [
+      "Tonkińskiej",
+      "Bengalskiej",
+      "Perskiej",
+      "Adeńskiej"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Ganges",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-13",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Przez które państwo płynie Jangcy?",
+    "answers": [
+      "Chiny",
+      "Indie",
+      "Wietnam",
+      "Mongolia"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Jangcy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-14",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W jakich górach leży Mount Everest?",
+    "answers": [
+      "Karakorum",
+      "Hindukuszu",
+      "Andach",
+      "Himalajach"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Mount_Everest",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-15",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym państwie leży Kilimandżaro?",
+    "answers": [
+      "Etiopia",
+      "Kenia",
+      "Tanzania",
+      "Uganda"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Kilimand%C5%BCaro",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-16",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Na jakiej wyspie leży wulkan Etna?",
+    "answers": [
+      "Korsyce",
+      "Sycylii",
+      "Sardynii",
+      "Krecie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Etna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-17",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Nad zatoką którego miasta wznosi się Wezuwiusz?",
+    "answers": [
+      "Bari",
+      "Rzymu",
+      "Palermo",
+      "Neapolu"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wezuwiusz",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-18",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W jakich górach leży Matterhorn?",
+    "answers": [
+      "Karpatach",
+      "Alpach",
+      "Apeninach",
+      "Pirenejach"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Matterhorn",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-19",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych państw leży w Pirenejach?",
+    "answers": [
+      "Monako",
+      "San Marino",
+      "Liechtenstein",
+      "Andora"
+    ],
+    "correct": 3,
+    "fact": "Pireneje leżą na pograniczu Francji i Hiszpanii.",
+    "source": "https://pl.wikipedia.org/wiki/Pireneje",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-20",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "Na którym kontynencie leżą Andy?",
+    "answers": [
+      "Azji",
+      "Afryce",
+      "Ameryce Południowej",
+      "Ameryce Północnej"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Andy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-21",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W którym państwie leży góra Olimp, siedziba bogów z mitów?",
+    "answers": [
+      "Cypr",
+      "Grecja",
+      "Turcja",
+      "Włochy"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Olimp",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-22",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W jakich górach leży Elbrus?",
+    "answers": [
+      "Kaukazie",
+      "Tienszanie",
+      "Uralu",
+      "Ałtaju"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Elbrus",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-23",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na jakim archipelagu leży wulkan Kilauea?",
+    "answers": [
+      "Wyspach Kanaryjskich",
+      "Azorach",
+      "Galapagos",
+      "Hawajach"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kilauea",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-24",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad którym miastem wznosi się Góra Stołowa?",
+    "answers": [
+      "Kapsztadem",
+      "Johannesburgiem",
+      "Durbanem",
+      "Pretorią"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/G%C3%B3ra_Sto%C5%82owa_(Po%C5%82udniowa_Afryka)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-25",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na granicy których państw leży jezioro Titicaca?",
+    "answers": [
+      "Chile i Boliwii",
+      "Peru i Boliwii",
+      "Peru i Ekwadoru",
+      "Argentyny i Chile"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Titicaca",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-26",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Na granicy których państw leży Jezioro Genewskie?",
+    "answers": [
+      "Szwajcarii i Francji",
+      "Francji i Włoch",
+      "Szwajcarii i Włoch",
+      "Szwajcarii i Niemiec"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Jezioro_Genewskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-27",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Które z tych państw NIE leży nad Jeziorem Wiktorii?",
+    "answers": [
+      "Tanzania",
+      "Kenia",
+      "Rwanda",
+      "Uganda"
+    ],
+    "correct": 2,
+    "fact": "Jego wody dzielą między siebie Kenia, Uganda i Tanzania.",
+    "source": "https://pl.wikipedia.org/wiki/Jezioro_Wiktorii",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-28",
+    "category": "swiat",
+    "difficulty": 1,
+    "question": "W której części Wielkiej Brytanii leży jezioro Loch Ness?",
+    "answers": [
+      "Irlandii Północnej",
+      "Walii",
+      "Anglii",
+      "Szkocji"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Loch_Ness",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-29",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "W którym państwie leży jezioro Garda?",
+    "answers": [
+      "Szwajcaria",
+      "Słowenia",
+      "Austria",
+      "Włochy"
+    ],
+    "correct": 3,
+    "fact": "To największe jezioro Włoch.",
+    "source": "https://pl.wikipedia.org/wiki/Lago_di_Garda",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-30",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Które z tych jezior NIE należy do Wielkich Jezior Ameryki Północnej?",
+    "answers": [
+      "Winnipeg",
+      "Erie",
+      "Huron",
+      "Ontario"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wielkie_Jeziora",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-31",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "W którym państwie Mekong uchodzi do morza?",
+    "answers": [
+      "Mjanma",
+      "Tajlandia",
+      "Wietnam",
+      "Malezja"
+    ],
+    "correct": 2,
+    "fact": "Płynie też przez Laos, Tajlandię i Kambodżę.",
+    "source": "https://pl.wikipedia.org/wiki/Mekong",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-32",
+    "category": "swiat",
+    "difficulty": 3,
+    "question": "Jaka rzeka przepływa przez Bangkok?",
+    "answers": [
+      "Jangcy",
+      "Menam",
+      "Mekong",
+      "Irawadi"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bangkok",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "swi-geo-33",
+    "category": "swiat",
+    "difficulty": 2,
+    "question": "Nad jaką rzeką leży Lizbona?",
+    "answers": [
+      "Ebro",
+      "Duero",
+      "Gwadalkiwirem",
+      "Tagiem"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Lizbona",
+    "verified": "2026-12-07"
+  }
+]
