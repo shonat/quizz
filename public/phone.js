@@ -336,12 +336,12 @@
       var myPct = myBet.key === betKey(g) ? myBet.pct : null;
       if (mine || myPct !== null) {
         setMsg('🎲', 'Obstawione' + (myPct !== null ? ': ' + myPct + '%' : '!'),
-          (myPct !== null ? 'Stawka: ' + fmt(Math.round(p.score * myPct / 100)) + ' pkt. ' : '') + 'Czekaj na pytanie… ' + look);
+          (myPct !== null ? 'Stawka: ' + fmt(Math.min(g.bet.maxStake || 1e9, Math.round(p.score * myPct / 100))) + ' pkt. ' : '') + 'Czekaj na pytanie… ' + look);
       } else {
-        setMsg('🎲', 'Ile ryzykujesz?', 'Następne pytanie: ' + bt.categoryIcon + ' ' + bt.category + '. Masz ' + fmt(p.score) + ' pkt.');
+        setMsg('🎲', 'Ile ryzykujesz?', 'Następne pytanie: ' + bt.categoryIcon + ' ' + bt.category + '. Masz ' + fmt(p.score) + ' pkt, stawka najwyżej ' + fmt(bt.maxStake || 0) + '.');
         extra = '<div class="g-bets">' + bt.steps.map(function (pct) {
           return '<button class="btn g-betbtn" type="button" data-bet="' + pct + '"><b>' + (pct === 100 ? 'Va banque!' : pct + '%') + '</b> · ' +
-            fmt(Math.round(p.score * pct / 100)) + ' pkt</button>';
+            fmt(Math.min(bt.maxStake || 1e9, Math.round(p.score * pct / 100))) + ' pkt</button>';
         }).join('') + '</div>';
       }
     } else if (g.phase === 'question') {

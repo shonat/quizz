@@ -392,6 +392,23 @@ test('ryzyko: obstawianie przed pytaniem, wygrana i przegrana stawki', async () 
   assert.strictEqual(p2.score, 400, '0% i brak odpowiedzi: bez zmian');
 });
 
+test('ryzyko: stawka najwyżej 1000 pkt', () => {
+  const { room, game } = setup(2);
+  toRound(game, 'risk');
+  const [p0, p1] = room.players;
+  p0.score = 5000; p1.score = 800;
+  game.placeBet(p0.id, 100);
+  game.placeBet(p1.id, 100);
+  game.closeBets();
+  assert.strictEqual(game.current.stakes[p0.id].stake, 1000);
+  assert.strictEqual(game.current.stakes[p1.id].stake, 800);
+  game.answer(p0.id, game.current.correct);
+  game.answer(p1.id, (game.current.correct + 1) % 4);
+  game.reveal();
+  assert.strictEqual(p0.score, 6100);
+  assert.strictEqual(p1.score, 0);
+});
+
 test('ryzyko: brak odpowiedzi traci stawkę, wszyscy obstawili = start pytania', async () => {
   const { room, game } = setup(2, { betMs: 5000 });
   toRound(game, 'risk');

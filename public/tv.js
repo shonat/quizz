@@ -247,7 +247,7 @@
       $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
       $('q-cat').textContent = '';
       $('q-text').innerHTML = '🎲 Ile ryzykujecie?<div class="bet-cat">Kategoria: ' + esc(b.categoryIcon + ' ' + b.category) + '</div>' +
-        '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów</div>';
+        '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów (najwyżej ' + fmt(b.maxStake || 1000) + ')</div>';
       $('q-text').classList.remove('long');
       $('q-img').classList.add('hidden');
       $('answers').innerHTML = '';
@@ -373,7 +373,7 @@
       html += '<li class="chip' + (p.connected ? '' : ' offline') + (isOut ? ' out' : '') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
         '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc"' +
         (melting ? ' data-melt="' + p.score + '"' : '') + '>' + fmt(p.score) +
-        (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + q.stakes[p.id].pct + '%</span>' : '') + '</div></li>';
+        (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + fmt(q.stakes[p.id].stake) + '</span>' : '') + '</div></li>';
     }
     $('strip').innerHTML = html;
     meltTick(g);

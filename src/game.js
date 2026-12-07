@@ -40,10 +40,11 @@ const ROUND_TYPES = {
   },
   risk: {
     name: 'Ryzyko',
-    desc: 'Przed pytaniem widzisz tylko kategorię i obstawiasz 0–100% swoich punktów. Dobrze: wygrywasz stawkę + 100. Źle: tracisz stawkę!',
+    desc: 'Przed pytaniem widzisz tylko kategorię i obstawiasz 0–100% swoich punktów (najwyżej 1000). Dobrze: wygrywasz stawkę + 100. Źle: tracisz stawkę!',
     icon: '🎲',
     limitMs: 20000,
     bet: true,
+    maxStake: 1000,          // stawka najwyżej 1000 pkt, żeby jedna runda nie rozstrzygała gry
     score: (ok) => (ok ? 100 : 0)
   },
   final: {
@@ -432,7 +433,7 @@ class Game {
     c.stakes = {};
     this.room.players.forEach(p => {
       const pct = c.bets[p.id] !== undefined ? c.bets[p.id] : 0;
-      c.stakes[p.id] = { pct, stake: Math.round(Math.max(0, p.score) * pct / 100) };
+      c.stakes[p.id] = { pct, stake: Math.min(this.roundType.maxStake, Math.round(Math.max(0, p.score) * pct / 100)) };
     });
     this.askQuestion();
   }
@@ -714,7 +715,7 @@ class Game {
       const c = this.current;
       const cat = categoryInfo(c.q.category);
       s.bet = {
-        category: cat.name, categoryIcon: cat.icon, steps: BET_STEPS,
+        category: cat.name, categoryIcon: cat.icon, steps: BET_STEPS, maxStake: this.roundType.maxStake,
         remainingMs: Math.max(0, c.betEndsAt - Date.now()), limitMs: this.timing.betMs,
         done: Object.keys(c.bets)
       };
