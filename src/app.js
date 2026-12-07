@@ -312,7 +312,7 @@ function createApp(opts) {
 
     socket.on('player:bet', (data, ack) => {
       if (role !== 'player' || !room || !player || !room.game) return reply(ack, { error: 'Nie ma gry.' });
-      reply(ack, room.game.placeBet(player.id, data && data.pct));
+      reply(ack, room.game.placeBet(player.id, data && data.amount));
     });
 
     socket.on('player:steal', (data, ack) => {

@@ -159,7 +159,7 @@
 
   var cats = [], lengths = {}, voiceAvailable = false, roundCounts = { solo: 2, multi: 2 };
   var myAnswer = { qid: null, choice: null };
-  var myBet = { key: null, pct: null };
+  var myBet = { key: null, amount: null };
   var buzzedFor = null;   // wibracja po odsłonięciu tylko raz na pytanie
   var stealBuzz = null, bombBuzz = null, introSnd = null, finalSnd = false;
   function sfxOn(s) { return !!(window.Sfx && s.settings && s.settings.sfx !== false); }
@@ -177,7 +177,7 @@
     setSession({ code: res.code, token: res.token });
     var g = res.state.game;
     if (g && g.question && res.myChoice !== null && res.myChoice !== undefined) myAnswer = { qid: g.question.id, choice: res.myChoice };
-    if (g && g.bet && res.myBet !== null && res.myBet !== undefined) myBet = { key: betKey(g), pct: res.myBet };
+    if (g && g.bet && res.myBet !== null && res.myBet !== undefined) myBet = { key: betKey(g), amount: res.myBet };
     renderState(res.state);
   }
 
@@ -391,16 +391,23 @@
     } else if (g.phase === 'bet') {
       var bt = g.bet;
       var mine = bt.done.indexOf(me.playerId) >= 0;
-      var myPct = myBet.key === betKey(g) ? myBet.pct : null;
-      if (mine || myPct !== null) {
-        setMsg('🎲', 'Obstawione' + (myPct !== null ? ': ' + myPct + '%' : '!'),
-          (myPct !== null ? 'Stawka: ' + fmt(Math.min(g.bet.maxStake || 1e9, Math.round(p.score * myPct / 100))) + ' pkt. ' : '') + 'Czekaj na pytanie… ' + look);
+      var myAmt = myBet.key === betKey(g) ? myBet.amount : null;
+      var have = Math.max(0, p.score);
+      if (mine || myAmt !== null) {
+        setMsg('🎲', 'Obstawione!',
+          (myAmt !== null ? 'Stawka: ' + fmt(Math.min(myAmt, have)) + ' pkt. ' : '') + 'Czekaj na pytanie… ' + look);
       } else {
-        setMsg('🎲', 'Ile ryzykujesz?', 'Następne pytanie: ' + bt.categoryIcon + ' ' + bt.category + '. Masz ' + fmt(p.score) + ' pkt, stawka najwyżej ' + fmt(bt.maxStake || 0) + '.');
-        extra = '<div class="g-bets">' + bt.steps.map(function (pct) {
-          return '<button class="btn g-betbtn" type="button" data-bet="' + pct + '"><b>' + (pct === 100 ? 'Va banque!' : pct + '%') + '</b> · ' +
-            fmt(Math.min(bt.maxStake || 1e9, Math.round(p.score * pct / 100))) + ' pkt</button>';
-        }).join('') + '</div>';
+        setMsg('🎲', 'Ile ryzykujesz?', 'Następne pytanie: ' + bt.categoryIcon + ' ' + bt.category + '. Masz ' + fmt(have) + ' pkt.' +
+          (have ? '' : ' Nie masz punktów do obstawienia.'));
+        // stałe kwoty; gdy masz mniej, ostatni przycisk to „Va banque!” za wszystko, a większe kwoty znikają
+        var html = '';
+        for (var bi = 0; bi < bt.steps.length; bi++) {
+          var amt = bt.steps[bi];
+          if (amt === 0) { html += '<button class="btn g-betbtn" type="button" data-bet="0"><b>0 pkt</b> · bez ryzyka</button>'; if (!have) break; continue; }
+          if (amt >= have) { html += '<button class="btn g-betbtn" type="button" data-bet="' + amt + '"><b>Va banque!</b> · ' + fmt(have) + ' pkt</button>'; break; }
+          html += '<button class="btn g-betbtn" type="button" data-bet="' + amt + '"><b>' + fmt(amt) + ' pkt</b></button>';
+        }
+        extra = '<div class="g-bets">' + html + '</div>';
       }
     } else if (g.phase === 'question') {
       var q = g.question;
@@ -575,11 +582,11 @@
   $('g-extra').addEventListener('click', function (ev) {
     var bb = ev.target.closest ? ev.target.closest('[data-bet]') : null;
     if (bb && lastState && lastState.game && lastState.game.bet) {
-      var pct = parseInt(bb.getAttribute('data-bet'), 10);
-      myBet = { key: betKey(lastState.game), pct: pct };
+      var amount = parseInt(bb.getAttribute('data-bet'), 10);
+      myBet = { key: betKey(lastState.game), amount: amount };
       vibrate(50);
-      socket.emit('player:bet', { pct: pct }, function (res) {
-        if (res && res.error) myBet = { key: null, pct: null };
+      socket.emit('player:bet', { amount: amount }, function (res) {
+        if (res && res.error) myBet = { key: null, amount: null };
         if (lastState) renderState(lastState);
       });
       renderState(lastState);

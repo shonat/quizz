@@ -50,7 +50,7 @@ const ROUND_TYPES = {
   },
   risk: {
     name: 'Ryzyko',
-    desc: 'Przed pytaniem widzisz tylko kategorię i obstawiasz 0–100% swoich punktów (najwyżej 1000). Dobrze: wygrywasz stawkę + 100. Źle: tracisz stawkę!',
+    desc: 'Przed pytaniem widzisz tylko kategorię i obstawiasz 0, 250, 500, 750 albo 1000 pkt (nie więcej, niż masz). Dobrze: wygrywasz stawkę + 100. Źle: tracisz stawkę!',
     icon: '🎲',
     limitMs: 20000,
     bet: true,
@@ -67,7 +67,8 @@ const ROUND_TYPES = {
     score: () => 0          // liczone w meltReveal()
   }
 };
-const BET_STEPS = [0, 25, 50, 75, 100];
+// stawki w „Ryzyku”: stałe kwoty (najwyżej tyle, ile gracz ma); ostatnia = maxStake
+const BET_STEPS = [0, 250, 500, 750, 1000];
 
 const LENGTHS = {
   short: { name: 'Krótka', perRound: 3 },
@@ -448,35 +449,37 @@ class Game {
     this.onChange();
   }
 
-  placeBet(playerId, pct) {
+  placeBet(playerId, amount) {
     const c = this.current;
     if (this.phase !== 'bet') return { error: 'Teraz nie można obstawiać.' };
-    if (BET_STEPS.indexOf(pct) < 0) return { error: 'Zła stawka.' };
+    if (BET_STEPS.indexOf(amount) < 0) return { error: 'Zła stawka.' };
     if (!this.room.findById(playerId)) return { error: 'Nie ma takiego gracza.' };
     if (c.bets[playerId] !== undefined) return { error: 'Już obstawione.' };
-    c.bets[playerId] = pct;
+    c.bets[playerId] = amount;
     this.onChange();
     const active = this.room.players.filter(p => p.connected);
     if (active.length && active.every(p => c.bets[p.id] !== undefined)) this.setTimer(this.timing.allAnsweredDelayMs, () => this.closeBets());
     return { ok: true };
   }
 
-  /** Koniec obstawiania: stawki liczone od punktów w tej chwili, brak wyboru = 0%. */
+  /** Koniec obstawiania: stawka = wybrana kwota, ale nie więcej, niż gracz ma; brak wyboru = 0. */
   closeBets() {
     if (this.phase !== 'bet') return;
     this.clearTimer();
     const c = this.current;
     c.stakes = {};
     this.room.players.forEach(p => {
-      const pct = c.bets[p.id] !== undefined ? c.bets[p.id] : 0;
-      c.stakes[p.id] = { pct, stake: Math.min(this.roundType.maxStake, Math.round(Math.max(0, p.score) * pct / 100)) };
+      const amount = c.bets[p.id] !== undefined ? c.bets[p.id] : 0;
+      const have = Math.max(0, p.score);
+      const stake = Math.min(this.roundType.maxStake, amount, have);
+      c.stakes[p.id] = { amount, stake, allIn: stake > 0 && stake === have };
     });
     this.askQuestion();
   }
 
   riskComment(results) {
     const c = this.current;
-    const allIn = results.filter(r => c.stakes[r.playerId] && c.stakes[r.playerId].pct === 100 && c.stakes[r.playerId].stake > 0);
+    const allIn = results.filter(r => c.stakes[r.playerId] && c.stakes[r.playerId].allIn);
     if (!allIn.length || this.rng() > 0.7) return '';
     const r = allIn[Math.floor(this.rng() * allIn.length)];
     const p = this.room.findById(r.playerId);

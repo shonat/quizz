@@ -273,7 +273,7 @@
       $('q-round').textContent = g.round.icon + ' ' + g.round.name + ' · pytanie ' + g.questionNo + '/' + g.questionsInRound;
       $('q-cat').textContent = '';
       $('q-text').innerHTML = '🎲 Ile ryzykujecie?<div class="bet-cat">Kategoria: ' + esc(b.categoryIcon + ' ' + b.category) + '</div>' +
-        '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów (najwyżej ' + fmt(b.maxStake || 1000) + ')</div>';
+        '<div class="bet-sub">Obstawcie na telefonach 0, 250, 500, 750 albo ' + fmt(b.maxStake || 1000) + ' pkt (nie więcej, niż macie)</div>';
       $('q-text').classList.remove('long');
       $('q-imgbox').classList.add('hidden');
       $('q-body').classList.remove('has-img');

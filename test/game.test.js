@@ -448,33 +448,33 @@ test('ryzyko: obstawianie przed pytaniem, wygrana i przegrana stawki', async () 
   assert.ok(pub.bet && pub.bet.category, 'widać kategorię');
   assert.strictEqual(pub.question, undefined, 'treść pytania jeszcze ukryta');
   assert.ok(game.answer(p0.id, 0).error, 'w obstawianiu nie można odpowiadać');
-  assert.ok(game.placeBet(p0.id, 33).error, 'tylko stawki 0/25/50/75/100');
-  assert.ok(game.placeBet(p0.id, 100).ok);
-  assert.ok(game.placeBet(p0.id, 50).error, 'drugi raz nie');
-  assert.ok(game.placeBet(p1.id, 50).ok);
+  assert.ok(game.placeBet(p0.id, 33).error, 'tylko stawki 0/250/500/750/1000');
+  assert.ok(game.placeBet(p0.id, 1000).ok);
+  assert.ok(game.placeBet(p0.id, 500).error, 'drugi raz nie');
+  assert.ok(game.placeBet(p1.id, 500).ok);
   assert.deepStrictEqual(game.publicState().bet.done.sort(), [p0.id, p1.id].sort());
-  game.next();   // host zamyka obstawianie (p2 bez wyboru = 0%)
+  game.next();   // host zamyka obstawianie (p2 bez wyboru = 0)
   assert.strictEqual(game.phase, 'question');
   const st = game.publicState().question.stakes;
-  assert.deepStrictEqual(st[p0.id], { pct: 100, stake: 1000 });
-  assert.deepStrictEqual(st[p1.id], { pct: 50, stake: 400 });
-  assert.deepStrictEqual(st[p2.id], { pct: 0, stake: 0 });
+  assert.deepStrictEqual(st[p0.id], { amount: 1000, stake: 1000, allIn: true });
+  assert.deepStrictEqual(st[p1.id], { amount: 500, stake: 500, allIn: false });
+  assert.deepStrictEqual(st[p2.id], { amount: 0, stake: 0, allIn: false });
   const ok = game.current.correct;
   game.answer(p0.id, ok);
   game.answer(p1.id, (ok + 1) % 4);
   game.reveal();
   assert.strictEqual(p0.score, 2100, 'dobrze: stawka + 100');
-  assert.strictEqual(p1.score, 400, 'źle: minus stawka');
-  assert.strictEqual(p2.score, 400, '0% i brak odpowiedzi: bez zmian');
+  assert.strictEqual(p1.score, 300, 'źle: minus stawka');
+  assert.strictEqual(p2.score, 400, '0 i brak odpowiedzi: bez zmian');
 });
 
-test('ryzyko: stawka najwyżej 1000 pkt', () => {
+test('ryzyko: stawka najwyżej 1000 pkt i nie więcej, niż gracz ma', () => {
   const { room, game } = setup(2);
   toRound(game, 'risk');
   const [p0, p1] = room.players;
   p0.score = 5000; p1.score = 800;
-  game.placeBet(p0.id, 100);
-  game.placeBet(p1.id, 100);
+  game.placeBet(p0.id, 1000);
+  game.placeBet(p1.id, 1000);
   game.closeBets();
   assert.strictEqual(game.current.stakes[p0.id].stake, 1000);
   assert.strictEqual(game.current.stakes[p1.id].stake, 800);
@@ -490,15 +490,15 @@ test('ryzyko: brak odpowiedzi traci stawkę, wszyscy obstawili = start pytania',
   toRound(game, 'risk');
   const [p0, p1] = room.players;
   p0.score = 600; p1.score = 200;
-  game.placeBet(p0.id, 25);
+  game.placeBet(p0.id, 250);
   game.placeBet(p1.id, 0);
   await wait(30);
   assert.strictEqual(game.phase, 'question', 'wszyscy obstawili → pytanie');
   game.reveal();
-  assert.strictEqual(p0.score, 450);
+  assert.strictEqual(p0.score, 350);
   const r = game.current.results.filter(x => x.playerId === p0.id)[0];
   assert.strictEqual(r.choice, null);
-  assert.strictEqual(r.points, -150);
+  assert.strictEqual(r.points, -250);
 });
 
 test('finał: minimum 500 na start, topnienie do odpowiedzi, bonus za dobrą', async () => {
