@@ -2,7 +2,7 @@
 'use strict';
 // Generuje pytania obrazkowe: flagi wszystkich państw ONZ (+ Watykan) i kontury 40 państw.
 //   node scripts/build-image-questions.js
-// Wynik: public/img/flags/*.svg, public/img/kontury/*.svg, data/questions/flagi.json
+// Wynik: public/img/flags/*.svg, public/img/kontury/*.svg, data/questions/flagi.json, data/questions/kontury.json
 // Źródła: flag-icons (MIT, rysunki flag; same flagi to domena publiczna),
 // Natural Earth przez world-atlas (domena publiczna), polskie nazwy państw z CLDR (i18n-iso-countries).
 // Losowanie błędnych odpowiedzi jest stałe (ziarno), więc ponowne uruchomienie daje ten sam plik.
@@ -149,8 +149,8 @@ async function main() {
     fs.writeFileSync(path.join(konDir, c.toLowerCase() + '.svg'), optimize(svg, { floatPrecision: 1 }).data);
     const a = makeAnswers(c, 'kontur-' + c);
     questions.push({
-      id: 'fla-kontur-' + c.toLowerCase(),
-      category: 'flagi',
+      id: 'kon-' + c.toLowerCase(),
+      category: 'kontury',
       difficulty: CONTOURS[c],
       type: 'image',
       image: 'kontury/' + c.toLowerCase() + '.svg',
@@ -163,8 +163,10 @@ async function main() {
     });
   }
 
-  const file = path.join(ROOT, 'data', 'questions', 'flagi.json');
-  fs.writeFileSync(file, JSON.stringify(questions, null, 2) + '\n');
+  ['flagi', 'kontury'].forEach(cat => {
+    const list = questions.filter(q => q.category === cat);
+    fs.writeFileSync(path.join(ROOT, 'data', 'questions', cat + '.json'), JSON.stringify(list, null, 2) + '\n');
+  });
   console.log('Flagi: ' + all.length + ', kontury: ' + Object.keys(CONTOURS).length + ', pytań: ' + questions.length);
   Object.keys(REGIONS).forEach(r => console.log('  ' + r + ': ' + REGIONS[r].split(' ').length));
 }

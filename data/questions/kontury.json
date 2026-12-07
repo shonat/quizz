@@ -1,0 +1,722 @@
+[
+  {
+    "id": "kon-pl",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/pl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Grecja",
+      "Niemcy",
+      "Mołdawia",
+      "Polska"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-it",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/it.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Albania",
+      "Włochy",
+      "Bośnia i Hercegowina",
+      "Czechy"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-fr",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/fr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "San Marino",
+      "Rumunia",
+      "Francja",
+      "Bułgaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-es",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/es.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Hiszpania",
+      "Serbia",
+      "Niemcy",
+      "Ukraina"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-gb",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/gb.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wielka Brytania",
+      "Malta",
+      "Węgry",
+      "Dania"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-us",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/us.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Saint Kitts i Nevis",
+      "Peru",
+      "Grenada"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-au",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/au.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Samoa",
+      "Wyspy Marshalla",
+      "Papua-Nowa Gwinea",
+      "Australia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-jp",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/jp.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Bhutan",
+      "Wietnam",
+      "Indie",
+      "Japonia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-de",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/de.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Islandia",
+      "Mołdawia",
+      "Niemcy",
+      "Portugalia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-cl",
+    "category": "kontury",
+    "difficulty": 1,
+    "type": "image",
+    "image": "kontury/cl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Bahamy",
+      "Chile",
+      "Saint Kitts i Nevis",
+      "Trynidad i Tobago"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-br",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/br.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Brazylia",
+      "Jamajka",
+      "Dominika",
+      "Honduras"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-is",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/is.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Francja",
+      "Łotwa",
+      "Islandia",
+      "Polska"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-no",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/no.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Rosja",
+      "Norwegia",
+      "Austria",
+      "Polska"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-se",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/se.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irlandia",
+      "Szwecja",
+      "Ukraina",
+      "Litwa"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-fi",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/fi.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Białoruś",
+      "Mołdawia",
+      "Albania",
+      "Finlandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-dk",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/dk.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Czechy",
+      "Macedonia Północna",
+      "Dania",
+      "Monako"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-ie",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ie.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Islandia",
+      "Andora",
+      "Bułgaria",
+      "Irlandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-pt",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/pt.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Portugalia",
+      "Watykan",
+      "Białoruś",
+      "Belgia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-gr",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/gr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Szwecja",
+      "Hiszpania",
+      "Szwajcaria",
+      "Grecja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-hr",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/hr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Litwa",
+      "Watykan",
+      "Chorwacja",
+      "Szwajcaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-cz",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/cz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Portugalia",
+      "Czechy",
+      "Holandia",
+      "Bułgaria"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-at",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/at.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Austria",
+      "Norwegia",
+      "Belgia",
+      "Szwajcaria"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-ch",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ch.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Watykan",
+      "Monako",
+      "Austria",
+      "Szwajcaria"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-hu",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/hu.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irlandia",
+      "Węgry",
+      "Wielka Brytania",
+      "Andora"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-nl",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/nl.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Holandia",
+      "Chorwacja",
+      "Słowenia",
+      "Islandia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-tr",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/tr.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kambodża",
+      "Korea Północna",
+      "Turcja",
+      "Turkmenistan"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-ca",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ca.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wenezuela",
+      "Dominikana",
+      "Kanada",
+      "Peru"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-mx",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/mx.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Honduras",
+      "Meksyk",
+      "Kuba",
+      "Gwatemala"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-cu",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/cu.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kuba",
+      "Barbados",
+      "Saint Vincent i Grenadyny",
+      "Haiti"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-nz",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/nz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Tonga",
+      "Tuvalu",
+      "Fidżi",
+      "Nowa Zelandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-ph",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/ph.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Timor Wschodni",
+      "Filipiny",
+      "Mongolia",
+      "Uzbekistan"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-vn",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/vn.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Wietnam",
+      "Bahrajn",
+      "Turcja",
+      "Cypr"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-mg",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/mg.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Zambia",
+      "Madagaskar",
+      "Sudan",
+      "Malawi"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-lk",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/lk.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Sri Lanka",
+      "Japonia",
+      "Mongolia",
+      "Brunei"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-za",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/za.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Namibia",
+      "Republika Południowej Afryki",
+      "Algieria",
+      "Zambia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-jm",
+    "category": "kontury",
+    "difficulty": 2,
+    "type": "image",
+    "image": "kontury/jm.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Surinam",
+      "Belize",
+      "Barbados",
+      "Jamajka"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-id",
+    "category": "kontury",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/id.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Japonia",
+      "Azerbejdżan",
+      "Timor Wschodni",
+      "Indonezja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-mn",
+    "category": "kontury",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/mn.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Irak",
+      "Mongolia",
+      "Katar",
+      "Nepal"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-kz",
+    "category": "kontury",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/kz.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Kazachstan",
+      "Tajlandia",
+      "Turkmenistan",
+      "Bangladesz"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "kon-pe",
+    "category": "kontury",
+    "difficulty": 3,
+    "type": "image",
+    "image": "kontury/pe.svg",
+    "question": "Jakie państwo ma taki kształt?",
+    "answers": [
+      "Argentyna",
+      "Peru",
+      "Trynidad i Tobago",
+      "Grenada"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  }
+]
