@@ -224,7 +224,10 @@
     $('guest-settings').textContent = host ? '' : 'Kategorie: ' + (names.length ? names.join(', ') : 'wszystkie') +
       ' · pytań na rundę: ' + perOf(st);
     renderWhere($('where-lobby'), p.remote);
-    $('lobby-info').textContent = 'Jesteś w grze! Graczy: ' + s.players.length + '. ' +
+    $('where-lobby-box').classList.toggle('hidden', !!s.solo);
+    $('me-sub').textContent = s.solo ? 'Gra solo na telefonie' + (p.device ? ' · ' + p.device : '') : $('me-sub').textContent;
+    $('lobby-info').textContent = s.solo ? 'Wybierz kategorie i długość, potem naciśnij Start.' :
+      'Jesteś w grze! Graczy: ' + s.players.length + '. ' +
       (host ? 'Gdy wszyscy dołączą, naciśnij Start.' : 'Czekamy, aż host wystartuje grę.');
   }
 
@@ -375,6 +378,7 @@
     $('g-score').textContent = fmt(p.score) + ' pkt';
     $('g-where').textContent = remote ? '🌍 zdalnie' : '📺 przy ekranie';
     $('g-where').classList.toggle('on', remote);
+    $('g-where').classList.toggle('hidden', !!s.solo);
     var answering = false;
     var look = remote ? '' : 'Patrz na ekran. ';
     var extra = '';
@@ -502,7 +506,9 @@
       if (remote) extra = scoreList(s) + (g.awards || []).map(function (a) {
         var ap = null;
         s.players.forEach(function (x) { if (x.id === a.playerId) ap = x; });
-        return ap ? '<p class="g-fact"><b>' + esc(a.title) + ':</b> ' + esc(ap.emoji + ' ' + ap.name) + '</p>' : '';
+        // solo: sam wynik („8 z 10”), przy kilku graczach: kto i wynik
+        var who = s.players.length > 1 ? ap.emoji + ' ' + ap.name + (a.detail ? ' · ' + a.detail : '') : (a.detail || ap.name);
+        return ap ? '<p class="g-fact"><b>' + esc(a.title) + ':</b> ' + esc(who) + '</p>' : '';
       }).join('');
     }
     $('g-extra').innerHTML = extra;
@@ -617,6 +623,20 @@
     $('join-btn').disabled = true;
     socket.emit('player:join', { code: code, name: name, emoji: choice.emoji, color: choice.color, remote: choice.remote, model: model }, function (res) {
       $('join-btn').disabled = false;
+      if (res.error) return showError(res.error);
+      setJSON(localStorage, KEY_PROFILE, { name: name, emoji: choice.emoji, color: choice.color, remote: choice.remote });
+      vibrate(60);
+      enterRoom(res);
+    });
+  });
+
+  $('solo-btn').addEventListener('click', function () {
+    var name = $('name').value.trim();
+    if (!name) return showError('Wpisz swoje imię.');
+    showError('');
+    $('solo-btn').disabled = true;
+    socket.emit('player:solo', { name: name, emoji: choice.emoji, color: choice.color, model: model }, function (res) {
+      $('solo-btn').disabled = false;
       if (res.error) return showError(res.error);
       setJSON(localStorage, KEY_PROFILE, { name: name, emoji: choice.emoji, color: choice.color, remote: choice.remote });
       vibrate(60);

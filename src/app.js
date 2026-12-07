@@ -222,6 +222,7 @@ function createApp(opts) {
       data = data || {};
       const r = rooms.get(data.code);
       if (!r) return ack({ error: 'Nie ma pokoju o takim kodzie. Sprawdź kod na telewizorze.' });
+      if (r.solo) return ack({ error: 'Ten pokój to gra solo na telefonie, nie można do niego dołączyć.' });
       if (player && room) return ack({ error: 'Już jesteś w grze.' });
       const device = describeDevice(ua, data.model);
       const res = r.addPlayer({
@@ -235,10 +236,28 @@ function createApp(opts) {
       ack(playerPayload(r, res.player));
     });
 
+    // Gra solo na telefonie: nowy pokój bez ekranu, jeden gracz w trybie zdalnym (wszystko na telefonie)
+    socket.on('player:solo', (data, ack) => {
+      if (typeof ack !== 'function') return;
+      data = data || {};
+      if (player && room) return ack({ error: 'Już jesteś w grze.' });
+      const r = rooms.create();
+      r.solo = true;
+      const res = r.addPlayer({
+        name: data.name, emoji: data.emoji, color: data.color,
+        remote: true, deviceId, device: describeDevice(ua, data.model), socketId: socket.id
+      });
+      if (res.error) { rooms.rooms.delete(r.code); return ack({ error: res.error }); }
+      attachPlayer(r, res.player);
+      profiles.remember(deviceId, res.player);
+      broadcast(r);
+      ack(playerPayload(r, res.player));
+    });
+
     // Gracz przełącza: przy ekranie ↔ zdalnie (w lobby i w trakcie gry)
     socket.on('player:remote', (data, ack) => {
       if (role !== 'player' || !room || !player) return reply(ack, { error: 'Nie jesteś w grze.' });
-      player.remote = !!(data && data.remote);
+      player.remote = room.solo ? true : !!(data && data.remote);
       room.touch();
       broadcast(room);
       reply(ack);

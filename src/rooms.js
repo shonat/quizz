@@ -18,6 +18,7 @@ class Room {
     this.players = []; // kolejność dołączania
     this.hostId = null;
     this.tvSockets = new Set();
+    this.solo = false; // pokój „solo na telefonie”: bez ekranu, jeden gracz zdalny
     this.createdAt = Date.now();
     this.lastActive = Date.now();
   }
@@ -106,6 +107,7 @@ class Room {
       phase: this.phase,
       hostId: this.hostId,
       maxPlayers: MAX_PLAYERS,
+      solo: this.solo,
       settings: this.settings,
       players: this.players.map(p => ({
         id: p.id, name: p.name, emoji: p.emoji, color: p.color,

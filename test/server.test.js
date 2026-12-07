@@ -225,3 +225,26 @@ test('host offline dłużej niż limit → host przechodzi na innego gracza, pun
   [tv, a2, b].forEach(c => c.close());
   c2.io.close(); c2.server.close();
 });
+
+test('gra solo na telefonie: pokój bez ekranu, gracz zdalny, nikt nie dołączy', async () => {
+  const ph = client(DEV(71));
+  await emit(ph, 'phone:hello', {});
+  const res = await emit(ph, 'player:solo', { name: 'Solo' });
+  assert.ok(!res.error, res.error);
+  const st = res.state;
+  assert.strictEqual(st.solo, true);
+  assert.strictEqual(st.hostId, res.playerId);
+  assert.strictEqual(st.players[0].remote, true);
+  // pokoju solo nie podpowiadamy i nie da się do niego dołączyć
+  const other = client(DEV(72));
+  const hi = await emit(other, 'phone:hello', {});
+  assert.ok(hi.openRooms.indexOf(res.code) < 0);
+  assert.match((await emit(other, 'player:join', { code: res.code, name: 'Obcy' })).error, /solo/);
+  // przełącznik „przy ekranie” nie wyłącza trybu zdalnego
+  await emit(ph, 'player:remote', { remote: false });
+  assert.strictEqual(ctx.rooms.get(res.code).players[0].remote, true);
+  // gra startuje bez ekranu
+  assert.ok((await emit(ph, 'host:start', {})).ok);
+  assert.ok(ctx.rooms.get(res.code).game);
+  ctx.rooms.get(res.code).game.stop();
+});

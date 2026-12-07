@@ -76,6 +76,7 @@ Ekranem gry może być telewizor (TV Bro), **iPad albo komputer** w zwykłej prz
 - Model telefonu (np. „iPhone”, „Samsung SM-S911B”) z User-Agent i Client Hints, pokazywany małym drukiem na TV.
 - Kod pokoju wpisuje się sam z linku QR, a gdy jest tylko jeden otwarty pokój, podpowiada go telefon.
 - **Gra zdalna** (dla gracza spoza pokoju): przy dołączaniu „Skąd grasz?” 📺 Przy ekranie / 🌍 Zdalnie (pamiętane w localStorage, zmiana w lobby i w trakcie gry). Zdalny gracz widzi na telefonie kategorię, treść pytania, pasek czasu i odpowiedzi na przyciskach, a po odsłonięciu komentarz, ciekawostkę i ranking. Lektor gra z jego telefonu. Link „📤 Zaproś kogoś zdalnie” (`/?r=KOD`). Na TV zdalni mają 🌍. Głos rozmowy (np. Messenger, Discord) gracze organizują sami.
+- **Solo na telefonie** (bez ekranu): przycisk „🎮 Graj solo na telefonie” na ekranie dołączania (`player:solo`). Serwer zakłada pokój bez TV (`room.solo`), gracz jest hostem i zawsze gra zdalnie (wszystko na telefonie, też lektor i efekty). Pokoju solo nie podpowiadamy innym i nie da się do niego dołączyć. Na koniec telefon pokazuje „Trafienia X z Y” i najszybszą dobrą odpowiedź.
 
 ### Panel pytań (`/admin`, chroniony hasłem z `.env`)
 - Lista, wyszukiwanie i filtr po kategorii, trudności i pochodzeniu (własne / z repo).
