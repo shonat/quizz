@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "map-dz",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/dz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Malta",
+      "Maroko",
+      "Algieria",
+      "Tunezja"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ao",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ao.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Angola",
+      "Botswana",
+      "Demokratyczna Republika Konga",
+      "Zambia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bj",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bj.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Ghana",
+      "Wybrzeże Kości Słoniowej",
+      "Benin",
+      "Nigeria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bw",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Botswana",
+      "Republika Południowej Afryki",
+      "Namibia",
+      "Eswatini"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bf",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bf.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Benin",
+      "Burkina Faso",
+      "Ghana"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bi",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bi.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Rwanda",
+      "Kenia",
+      "Tanzania",
+      "Burundi"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cv",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cv.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gwinea Bissau",
+      "Republika Zielonego Przylądka",
+      "Senegal",
+      "Sierra Leone"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cm",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gwinea Równikowa",
+      "Kamerun",
+      "Gabon",
+      "Kongo"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cf",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cf.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Sudan Południowy",
+      "Kongo",
+      "Republika Środkowoafrykańska",
+      "Demokratyczna Republika Konga"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-td",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/td.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Niger",
+      "Kamerun",
+      "Libia",
+      "Czad"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-km",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/km.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Madagaskar",
+      "Malawi",
+      "Kenia",
+      "Komory"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cg",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wyspy Świętego Tomasza i Książęca",
+      "Gwinea Równikowa",
+      "Kongo",
+      "Kamerun"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cd",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cd.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Rwanda",
+      "Kongo",
+      "Demokratyczna Republika Konga",
+      "Burundi"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ci",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ci.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Burkina Faso",
+      "Gwinea",
+      "Sierra Leone"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-dj",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/dj.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Dżibuti",
+      "Kenia",
+      "Etiopia",
+      "Jemen"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gq",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gq.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kamerun",
+      "Gwinea Równikowa",
+      "Gabon",
+      "Kongo"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sz",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Zimbabwe",
+      "Eswatini",
+      "Republika Południowej Afryki",
+      "Botswana"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ga",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ga.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gabon",
+      "Nigeria",
+      "Kongo",
+      "Kamerun"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gm",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gwinea",
+      "Gambia",
+      "Gwinea Bissau",
+      "Republika Zielonego Przylądka"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gh",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gh.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Benin",
+      "Ghana",
+      "Burkina Faso",
+      "Liberia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gn",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gwinea",
+      "Gambia",
+      "Sierra Leone",
+      "Liberia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gw",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Liberia",
+      "Senegal",
+      "Gwinea Bissau",
+      "Sierra Leone"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ls",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ls.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Botswana",
+      "Zimbabwe",
+      "Eswatini",
+      "Lesotho"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lr",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Gwinea",
+      "Wybrzeże Kości Słoniowej",
+      "Gwinea Bissau",
+      "Liberia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ly",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ly.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Egipt",
+      "Libia",
+      "Tunezja",
+      "Czad"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mg",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Madagaskar",
+      "Malawi",
+      "Eswatini",
+      "Komory"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mw",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Zambia",
+      "Malawi",
+      "Tanzania",
+      "Zimbabwe"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ml",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ml.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Togo",
+      "Mauretania",
+      "Ghana",
+      "Mali"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mr",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Mauretania",
+      "Gwinea Bissau",
+      "Maroko",
+      "Senegal"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mu",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mu.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Malawi",
+      "Mozambik",
+      "Mauritius",
+      "Madagaskar"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mz",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Mozambik",
+      "Zimbabwe",
+      "Malawi",
+      "Zambia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-na",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/na.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Republika Południowej Afryki",
+      "Angola",
+      "Namibia",
+      "Lesotho"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ne",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ne.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Benin",
+      "Togo",
+      "Nigeria",
+      "Niger"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ng",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ng.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kamerun",
+      "Niger",
+      "Benin",
+      "Nigeria"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-rw",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/rw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Demokratyczna Republika Konga",
+      "Uganda",
+      "Burundi",
+      "Rwanda"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-st",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/st.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Nigeria",
+      "Kamerun",
+      "Kongo",
+      "Wyspy Świętego Tomasza i Książęca"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sn",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Senegal",
+      "Gwinea",
+      "Mauretania",
+      "Gwinea Bissau"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sl",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sl.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Sierra Leone",
+      "Gwinea Bissau",
+      "Gwinea",
+      "Wybrzeże Kości Słoniowej"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-za",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/za.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Namibia",
+      "Republika Południowej Afryki",
+      "Botswana",
+      "Eswatini"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tz",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kenia",
+      "Uganda",
+      "Rwanda",
+      "Tanzania"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tg",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Nigeria",
+      "Ghana",
+      "Togo"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tn",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Algieria",
+      "Watykan",
+      "Tunezja",
+      "Monako"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ug",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ug.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Uganda",
+      "Tanzania",
+      "Rwanda",
+      "Burundi"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-zm",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/zm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tanzania",
+      "Botswana",
+      "Zambia",
+      "Mozambik"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-zw",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/zw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Botswana",
+      "Zimbabwe",
+      "Mozambik",
+      "Zambia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bh",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bh.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Zjednoczone Emiraty Arabskie",
+      "Arabia Saudyjska",
+      "Bahrajn",
+      "Iran"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bd",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bd.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tajlandia",
+      "Bhutan",
+      "Bangladesz",
+      "Nepal"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bn",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Indonezja",
+      "Malezja",
+      "Kambodża",
+      "Brunei"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-id",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/id.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Singapur",
+      "Indonezja",
+      "Brunei",
+      "Kambodża"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ir",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ir.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kuwejt",
+      "Iran",
+      "Turkmenistan",
+      "Bahrajn"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-iq",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/iq.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kuwejt",
+      "Irak",
+      "Jordania",
+      "Armenia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-jo",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/jo.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Liban",
+      "Syria",
+      "Jordania",
+      "Cypr"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-kz",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/kz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Afganistan",
+      "Kazachstan",
+      "Turkmenistan",
+      "Uzbekistan"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-kw",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/kw.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kuwejt",
+      "Bahrajn",
+      "Arabia Saudyjska",
+      "Katar"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-la",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/la.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kambodża",
+      "Mjanma (Birma)",
+      "Laos",
+      "Wietnam"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lb",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lb.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Cypr",
+      "Syria",
+      "Liban",
+      "Turcja"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-my",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/my.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kambodża",
+      "Indonezja",
+      "Singapur",
+      "Malezja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mv",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mv.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Bangladesz",
+      "Malediwy",
+      "Oman",
+      "Seszele"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mn",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Mongolia",
+      "Korea Południowa",
+      "Korea Północna",
+      "Rosja"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mm",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Bhutan",
+      "Bangladesz",
+      "Tajlandia",
+      "Mjanma (Birma)"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-om",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/om.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Zjednoczone Emiraty Arabskie",
+      "Oman",
+      "Katar",
+      "Arabia Saudyjska"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ph",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ph.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Palau",
+      "Kambodża",
+      "Filipiny",
+      "Malezja"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-qa",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/qa.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Katar",
+      "Kuwejt",
+      "Bahrajn",
+      "Arabia Saudyjska"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sa",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sa.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Bahrajn",
+      "Arabia Saudyjska",
+      "Katar",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sg",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Brunei",
+      "Tajlandia",
+      "Malezja",
+      "Singapur"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lk",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lk.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Sri Lanka",
+      "Mjanma (Birma)",
+      "Indie",
+      "Bangladesz"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sy",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sy.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Syria",
+      "Irak",
+      "Liban",
+      "Turcja"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tl",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tl.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Timor Wschodni",
+      "Malezja",
+      "Palau",
+      "Papua-Nowa Gwinea"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tr",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Armenia",
+      "Gruzja",
+      "Turcja",
+      "Syria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tm",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Uzbekistan",
+      "Iran",
+      "Turkmenistan",
+      "Azerbejdżan"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ae",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ae.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Oman",
+      "Kuwejt",
+      "Bahrajn",
+      "Zjednoczone Emiraty Arabskie"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-uz",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/uz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tadżykistan",
+      "Kirgistan",
+      "Uzbekistan",
+      "Afganistan"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-vn",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/vn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tajlandia",
+      "Laos",
+      "Kambodża",
+      "Wietnam"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ye",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ye.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Katar",
+      "Erytrea",
+      "Dżibuti",
+      "Jemen"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-al",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/al.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Macedonia Północna",
+      "Albania",
+      "Serbia",
+      "Czarnogóra"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ad",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ad.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Liechtenstein",
+      "Monako",
+      "Andora",
+      "Szwajcaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-at",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/at.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Czechy",
+      "Słowenia",
+      "Węgry",
+      "Austria"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-by",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/by.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Łotwa",
+      "Ukraina",
+      "Białoruś",
+      "Polska"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-be",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/be.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Luksemburg",
+      "Holandia",
+      "Belgia",
+      "Francja"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ba",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ba.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Bośnia i Hercegowina",
+      "Węgry",
+      "Słowenia",
+      "Czarnogóra"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bg",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Albania",
+      "Grecja",
+      "Bułgaria",
+      "Rumunia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-hr",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/hr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Chorwacja",
+      "Bośnia i Hercegowina",
+      "Austria",
+      "San Marino"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cz",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Słowenia",
+      "Polska",
+      "Czechy",
+      "Austria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-dk",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/dk.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Holandia",
+      "Dania",
+      "Luksemburg",
+      "Niemcy"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ee",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ee.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Łotwa",
+      "Białoruś",
+      "Estonia",
+      "Szwecja"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-fi",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/fi.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Szwecja",
+      "Estonia",
+      "Norwegia",
+      "Finlandia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-fr",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/fr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Francja",
+      "Andora",
+      "Belgia",
+      "Luksemburg"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-de",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/de.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Czechy",
+      "Niemcy",
+      "Luksemburg",
+      "Liechtenstein"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gr",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Grecja",
+      "Serbia",
+      "Albania",
+      "Czarnogóra"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-hu",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/hu.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Słowenia",
+      "Bośnia i Hercegowina",
+      "Chorwacja",
+      "Węgry"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-is",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/is.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Islandia",
+      "Dania",
+      "Norwegia",
+      "Irlandia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ie",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ie.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wielka Brytania",
+      "Irlandia",
+      "Luksemburg",
+      "Belgia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-it",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/it.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Włochy",
+      "Monako",
+      "Chorwacja",
+      "San Marino"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lv",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lv.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Estonia",
+      "Białoruś",
+      "Łotwa",
+      "Litwa"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-li",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/li.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Liechtenstein",
+      "Szwajcaria",
+      "Austria",
+      "Słowenia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lt",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lt.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Estonia",
+      "Polska",
+      "Łotwa",
+      "Litwa"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lu",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lu.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Szwajcaria",
+      "Belgia",
+      "Luksemburg",
+      "Holandia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mt",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mt.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tunezja",
+      "Watykan",
+      "Malta",
+      "Włochy"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mc",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mc.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Watykan",
+      "Szwajcaria",
+      "Liechtenstein",
+      "Monako"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-me",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/me.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Czarnogóra",
+      "Serbia",
+      "Albania",
+      "Chorwacja"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-nl",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/nl.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Holandia",
+      "Wielka Brytania",
+      "Dania",
+      "Niemcy"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mk",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mk.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Czarnogóra",
+      "Grecja",
+      "Macedonia Północna",
+      "Bułgaria"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-no",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/no.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Norwegia",
+      "Dania",
+      "Finlandia",
+      "Łotwa"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-pl",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/pl.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Słowacja",
+      "Białoruś",
+      "Węgry",
+      "Polska"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-pt",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/pt.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Andora",
+      "Monako",
+      "Portugalia",
+      "Maroko"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ro",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ro.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Serbia",
+      "Rumunia",
+      "Bułgaria",
+      "Słowacja"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sm",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "San Marino",
+      "Watykan",
+      "Monako",
+      "Chorwacja"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sk",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sk.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Słowenia",
+      "Słowacja",
+      "Węgry",
+      "Polska"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-si",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/si.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Włochy",
+      "Słowenia",
+      "Bośnia i Hercegowina",
+      "San Marino"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-es",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/es.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Hiszpania",
+      "Andora",
+      "Szwajcaria",
+      "Portugalia"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-se",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/se.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Estonia",
+      "Dania",
+      "Norwegia",
+      "Szwecja"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ch",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ch.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Francja",
+      "Liechtenstein",
+      "Austria",
+      "Szwajcaria"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gb",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gb.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Dania",
+      "Luksemburg",
+      "Wielka Brytania",
+      "Holandia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-va",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/va.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Włochy",
+      "San Marino",
+      "Monako",
+      "Watykan"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ag",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ag.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Dominika",
+      "Saint Kitts i Nevis",
+      "Saint Vincent i Grenadyny",
+      "Antigua i Barbuda"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bs",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bs.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Dominikana",
+      "Bahamy",
+      "Jamajka",
+      "Kuba"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bb",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bb.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Trynidad i Tobago",
+      "Barbados",
+      "Dominika",
+      "Saint Vincent i Grenadyny"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-bo",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/bo.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Urugwaj",
+      "Peru",
+      "Brazylia",
+      "Boliwia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-br",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/br.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Boliwia",
+      "Brazylia",
+      "Peru",
+      "Surinam"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ca",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ca.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kuba",
+      "Bahamy",
+      "Kanada",
+      "Stany Zjednoczone"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cl",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cl.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Peru",
+      "Chile",
+      "Boliwia",
+      "Argentyna"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-co",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/co.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Ekwador",
+      "Kolumbia",
+      "Peru",
+      "Wenezuela"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cr",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Panama",
+      "Kostaryka",
+      "Nikaragua",
+      "Salwador"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-cu",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/cu.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Jamajka",
+      "Dominikana",
+      "Kuba",
+      "Honduras"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-dm",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/dm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Saint Vincent i Grenadyny",
+      "Dominika",
+      "Barbados",
+      "Saint Kitts i Nevis"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-do",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/do.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Saint Kitts i Nevis",
+      "Antigua i Barbuda",
+      "Dominikana",
+      "Haiti"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ec",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ec.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wenezuela",
+      "Panama",
+      "Ekwador",
+      "Kostaryka"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sv",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sv.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Honduras",
+      "Kostaryka",
+      "Gwatemala",
+      "Salwador"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-gd",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/gd.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Trynidad i Tobago",
+      "Dominika",
+      "Barbados",
+      "Grenada"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ht",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ht.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kuba",
+      "Haiti",
+      "Bahamy",
+      "Dominikana"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-hn",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/hn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Honduras",
+      "Kostaryka",
+      "Salwador",
+      "Belize"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-jm",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/jm.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Bahamy",
+      "Dominikana",
+      "Kuba",
+      "Jamajka"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-mx",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/mx.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Honduras",
+      "Salwador",
+      "Meksyk"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-ni",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/ni.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Kostaryka",
+      "Gwatemala",
+      "Belize",
+      "Nikaragua"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-pa",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/pa.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Panama",
+      "Kostaryka",
+      "Nikaragua",
+      "Honduras"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-py",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/py.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Urugwaj",
+      "Chile",
+      "Brazylia",
+      "Paragwaj"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-pe",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/pe.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Panama",
+      "Peru",
+      "Boliwia",
+      "Wenezuela"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-kn",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/kn.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Saint Vincent i Grenadyny",
+      "Saint Lucia",
+      "Barbados",
+      "Saint Kitts i Nevis"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-lc",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/lc.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Saint Lucia",
+      "Dominika",
+      "Barbados",
+      "Saint Vincent i Grenadyny"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-vc",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/vc.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Dominika",
+      "Barbados",
+      "Saint Vincent i Grenadyny",
+      "Saint Lucia"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sr",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sr.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Grenada",
+      "Saint Vincent i Grenadyny",
+      "Surinam",
+      "Gujana"
+    ],
+    "correct": 2,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-tt",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/tt.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Grenada",
+      "Trynidad i Tobago",
+      "Barbados",
+      "Saint Lucia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-us",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/us.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Kuba",
+      "Bahamy",
+      "Meksyk"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-uy",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/uy.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Urugwaj",
+      "Argentyna",
+      "Brazylia",
+      "Chile"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-au",
+    "category": "mapy",
+    "difficulty": 1,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/au.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Vanuatu",
+      "Indonezja",
+      "Timor Wschodni",
+      "Australia"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-fj",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/fj.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Vanuatu",
+      "Wyspy Salomona",
+      "Nauru",
+      "Fidżi"
+    ],
+    "correct": 3,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-nz",
+    "category": "mapy",
+    "difficulty": 2,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/nz.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Fidżi",
+      "Nowa Zelandia",
+      "Australia",
+      "Vanuatu"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-pg",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/pg.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Mikronezja",
+      "Papua-Nowa Gwinea",
+      "Palau",
+      "Australia"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-sb",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/sb.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Wyspy Salomona",
+      "Papua-Nowa Gwinea",
+      "Vanuatu",
+      "Fidżi"
+    ],
+    "correct": 0,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "map-vu",
+    "category": "mapy",
+    "difficulty": 3,
+    "type": "image",
+    "noUncover": true,
+    "image": "mapy/vu.svg",
+    "question": "Jakie państwo zaznaczono na mapie?",
+    "answers": [
+      "Tonga",
+      "Vanuatu",
+      "Samoa",
+      "Nauru"
+    ],
+    "correct": 1,
+    "credit": "Mapa: Natural Earth (domena publiczna)",
+    "source": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/",
+    "verified": "2026-12-07"
+  }
+]

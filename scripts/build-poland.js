@@ -80,7 +80,7 @@ async function main() {
     const r1 = rng(hash('wmap-' + c));
     const o1 = shuffle([c].concat(pick3(codes, c, 'wmap3-' + c)), r1);
     questions.push({
-      id: 'pol-woj-' + id, category: 'polska', difficulty: dMap, type: 'image',
+      id: 'pol-woj-' + id, category: 'polska', difficulty: dMap, type: 'image', noUncover: true,
       image: 'wojewodztwa/' + id + '.svg',
       question: 'Które województwo zaznaczono na mapie?',
       answers: o1.map(o => cap(WOJ[o][0])), correct: o1.indexOf(c),

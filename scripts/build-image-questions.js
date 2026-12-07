@@ -9,7 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const { REGIONS, NAME_FIX, rng, hash, shuffle } = require('./countries');
+const { REGIONS, NAME_FIX, EASY, MEDIUM, rng, hash, shuffle } = require('./countries');
 
 const ROOT = path.join(__dirname, '..');
 const VERIFIED = '2026-12-07';
@@ -24,10 +24,6 @@ const LOOKALIKE = [
   'KW AE JO SD', 'MY US LR', 'TR TN', 'JP BD PW', 'HT LI', 'NE IN'
 ].map(s => s.split(' '));
 
-const EASY = 'PL DE FR IT ES GB US CA JP CN BR AR MX UA CZ GR SE NO FI DK NL BE CH AT PT IE TR IN KR AU RU HR JM'.split(' ');
-const MEDIUM = ('SK SI LT LV EE BY RO BG RS HU IS AL MK BA ME MD LU MT CY EG ZA NG KE MA DZ TN SA IR IQ IL PK TH VN ' +
-  'ID PH MY SG NZ CL CO PE VE CU UY KP VA MC SM LI AD GE AM AZ KZ MN NP LK AE QA KW SY LB JO ET GH SN CM ' +
-  'TZ UG BO EC PY PA CR DO HT BS BB TT FJ').split(' ');
 
 // Kontury: rozpoznawalne kształty, bez państw ze spornymi granicami
 const CONTOURS = {

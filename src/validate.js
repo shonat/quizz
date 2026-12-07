@@ -6,7 +6,7 @@ const { CATEGORIES } = require('./categories');
 
 const PREFIX = {
   ogolna: 'ogo', polska: 'pol', swiat: 'swi', muzyka: 'muz', film: 'fil',
-  sport: 'spo', nauka: 'nau', jedzenie: 'jed', tech: 'tec', dziwne: 'dzi', flagi: 'fla', kontury: 'kon', stolice: 'sto'
+  sport: 'spo', nauka: 'nau', jedzenie: 'jed', tech: 'tec', dziwne: 'dzi', flagi: 'fla', kontury: 'kon', stolice: 'sto', mapy: 'map'
 };
 const CAT_IDS = CATEGORIES.map(c => c.id);
 const RISKY = /\b(obecnie|aktualnie|najnowsz\w*|w tym roku|dzisiaj|teraz)\b/i;
@@ -70,6 +70,7 @@ function validate(items, opts) {
 
     const imgs = [];
     if (q.image) imgs.push(q.image);
+    if (q.noUncover !== undefined && q.noUncover !== true) err('noUncover może być tylko true');
     if (q.answerImages !== undefined) {
       if (!Array.isArray(q.answerImages) || q.answerImages.length !== 4) err('answerImages musi mieć 4 ścieżki');
       else q.answerImages.forEach(x => imgs.push(x));

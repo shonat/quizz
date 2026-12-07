@@ -14,7 +14,7 @@ const SESSION_MS = 30 * 24 * 3600 * 1000;      // 30 dni: Tomasz loguje się z i
 const FAIL_WINDOW_MS = 15 * 60 * 1000;
 const FAIL_MAX = 10;
 const DEFAULT_PASSWORDS = ['', 'zmien-mnie'];
-const FIELDS = ['id', 'category', 'difficulty', 'type', 'question', 'image', 'answers', 'answerImages',
+const FIELDS = ['id', 'category', 'difficulty', 'type', 'question', 'image', 'answers', 'answerImages', 'noUncover',
   'correct', 'fact', 'credit', 'source', 'verified'];
 
 function today() { return new Date().toISOString().slice(0, 10); }

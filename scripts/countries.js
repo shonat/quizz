@@ -10,6 +10,12 @@ const REGIONS = {
   oceania: 'AU FJ KI MH FM NR NZ PW PG WS SB TO TV VU'
 };
 
+// Trudność pytań o państwa (flagi, mapy): EASY = 1, MEDIUM = 2, reszta = 3
+const EASY = 'PL DE FR IT ES GB US CA JP CN BR AR MX UA CZ GR SE NO FI DK NL BE CH AT PT IE TR IN KR AU RU HR JM'.split(' ');
+const MEDIUM = ('SK SI LT LV EE BY RO BG RS HU IS AL MK BA ME MD LU MT CY EG ZA NG KE MA DZ TN SA IR IQ IL PK TH VN ' +
+  'ID PH MY SG NZ CL CO PE VE CU UY KP VA MC SM LI AD GE AM AZ KZ MN NP LK AE QA KW SY LB JO ET GH SN CM ' +
+  'TZ UG BO EC PY PA CR DO HT BS BB TT FJ').split(' ');
+
 // Nazwy bardziej znane niż w CLDR
 const NAME_FIX = { ZA: 'Republika Południowej Afryki', MM: 'Mjanma (Birma)', FM: 'Mikronezja' };
 
@@ -233,4 +239,4 @@ function rng(seed) {
 function hash(str) { let h = 2166136261; for (const ch of str) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; }
 function shuffle(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-module.exports = { REGIONS, NAME_FIX, CAPITALS, SEATS, rng, hash, shuffle };
+module.exports = { REGIONS, NAME_FIX, EASY, MEDIUM, CAPITALS, SEATS, rng, hash, shuffle };

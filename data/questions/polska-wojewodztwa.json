@@ -4,6 +4,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/ds.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -55,6 +56,7 @@
     "category": "polska",
     "difficulty": 3,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/kp.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -91,6 +93,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/lu.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -142,6 +145,7 @@
     "category": "polska",
     "difficulty": 3,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/lb.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -178,6 +182,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/ld.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -229,6 +234,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/ma.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -280,6 +286,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/mz.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -331,6 +338,7 @@
     "category": "polska",
     "difficulty": 3,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/op.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -382,6 +390,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/pk.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -433,6 +442,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/pd.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -484,6 +494,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/pm.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -535,6 +546,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/sl.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -586,6 +598,7 @@
     "category": "polska",
     "difficulty": 3,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/sk.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -637,6 +650,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/wn.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -688,6 +702,7 @@
     "category": "polska",
     "difficulty": 2,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/wp.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [
@@ -739,6 +754,7 @@
     "category": "polska",
     "difficulty": 1,
     "type": "image",
+    "noUncover": true,
     "image": "wojewodztwa/zp.svg",
     "question": "Które województwo zaznaczono na mapie?",
     "answers": [

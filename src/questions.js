@@ -124,6 +124,7 @@ class QuestionBank {
 }
 
 /** Pytanie do rundy „Odsłanianie”: jeden obrazek w treści (bez odpowiedzi-obrazków). */
-function isUncoverable(q) { return !!q.image && !q.answerImages; }
+// noUncover: mapa z zaznaczonym miejscem nie nadaje się do zakrywania kafelkami
+function isUncoverable(q) { return !!q.image && !q.answerImages && !q.noUncover; }
 
 module.exports = { QuestionBank, shuffle, isPlayable, isUncoverable };

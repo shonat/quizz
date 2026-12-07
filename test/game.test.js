@@ -223,6 +223,14 @@ test('odsłanianie: tylko pytania z obrazkiem, bez nich runda odpada', () => {
   game.stop();
 });
 
+test('odsłanianie: pytania z noUncover (mapy) nie są zakrywane', () => {
+  const { isUncoverable } = require('../src/questions');
+  assert.ok(isUncoverable({ image: 'flags/cl.svg' }));
+  assert.ok(!isUncoverable({ image: 'mapy/pl.svg', noUncover: true }));
+  const bank = new QuestionBank([{ id: 'm1', category: 'mapy', image: 'mapy/pl.svg', noUncover: true, question: 'M?', answers: ['a', 'b', 'c', 'd'], correct: 0 }]);
+  assert.strictEqual(bank.categories()[0].images, 0);
+});
+
 test('odsłanianie: kafelki w stanie pytania', async () => {
   const { game } = setup(1);
   game.bank = new QuestionBank([{ id: 'f1', category: 'flagi', image: 'flags/cl.svg', question: 'Flaga?', answers: ['a', 'b', 'c', 'd'], correct: 0 }]);

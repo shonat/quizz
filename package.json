@@ -11,7 +11,8 @@
     "build:images": "node scripts/build-image-questions.js",
     "build:capitals": "node scripts/build-capitals.js",
     "build:poland": "node scripts/build-poland.js",
-    "build:neighbours": "node scripts/build-neighbours.js"
+    "build:neighbours": "node scripts/build-neighbours.js",
+    "build:maps": "node scripts/build-maps.js"
   },
   "engines": {
     "node": ">=18"
