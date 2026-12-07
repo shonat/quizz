@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ort-0001",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "żeka",
+      "rzeca",
+      "żeca",
+      "rzeka"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/rzeka.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0002",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "rzółty",
+      "żułty",
+      "żółty",
+      "rzułty"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/%C5%BC%C3%B3%C5%82ty.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0003",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "cherbata",
+      "herbata",
+      "herpata",
+      "cherpata"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/herbata.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0004",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "grzyb",
+      "gżyb",
+      "grzyp",
+      "gżyp"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/grzyb.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0005",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "ruża",
+      "rórza",
+      "rurza",
+      "róża"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/r%C3%B3%C5%BCa.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0006",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "ogurek",
+      "ogórec",
+      "ogórek",
+      "ogurec"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/og%C3%B3rek.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0007",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "ksionżka",
+      "książka",
+      "ksiąszka",
+      "ksionszka"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/ksi%C4%85%C5%BCka.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0008",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "chór",
+      "hór",
+      "chur",
+      "hur"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/ch%C3%B3r.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0009",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "shody",
+      "schoty",
+      "shoty",
+      "schody"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/schody.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0010",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "skżydło",
+      "skrzytło",
+      "skrzydło",
+      "skżytło"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/skrzyd%C5%82o.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0011",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "rzuraw",
+      "żuraw",
+      "żóraw",
+      "rzóraw"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/%C5%BCuraw.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0012",
+    "category": "ortografia",
+    "difficulty": 1,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "rzodkiewka",
+      "żodkiewka",
+      "rzotkiewka",
+      "żotkiewka"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/rzodkiewka.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0013",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "żeczywiście",
+      "rzeczywiscie",
+      "żeczywiscie",
+      "rzeczywiście"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/rzeczywi%C5%9Bcie.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0014",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "chulajnoga",
+      "hulajnóga",
+      "hulajnoga",
+      "chulajnóga"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/hulajnoga.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0015",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "churagan",
+      "huragan",
+      "hóragan",
+      "chóragan"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/huragan.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0016",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "mżawka",
+      "mrzawka",
+      "mżafka",
+      "mrzafka"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/m%C5%BCawka.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0017",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "gżbiet",
+      "grzbjet",
+      "gżbjet",
+      "grzbiet"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/grzbiet.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0018",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "jażębina",
+      "jarzembina",
+      "jarzębina",
+      "jażembina"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/jarz%C4%99bina.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0019",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "hrzan",
+      "chrzan",
+      "chżan",
+      "hżan"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/chrzan.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0020",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "hipopotam",
+      "chipopotam",
+      "hipopotan",
+      "chipopotan"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/hipopotam.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0021",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "przeciesz",
+      "pszecież",
+      "pszeciesz",
+      "przecież"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/przecie%C5%BC.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0022",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "równierz",
+      "rownież",
+      "również",
+      "równiesz"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/r%C3%B3wnie%C5%BC.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0023",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "puźniej",
+      "później",
+      "póżniej",
+      "pużniej"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/p%C3%B3%C5%BAniej.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0024",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "wewnątrz",
+      "wewnątż",
+      "wewnontrz",
+      "wewnątsz"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/wewn%C4%85trz.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0025",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "bubr",
+      "bópr",
+      "bupr",
+      "bóbr"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/b%C3%B3br.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0026",
+    "category": "ortografia",
+    "difficulty": 2,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "tchóż",
+      "thórz",
+      "tchórz",
+      "tchurz"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/tch%C3%B3rz.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0027",
+    "category": "ortografia",
+    "difficulty": 3,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "grzegrzółka",
+      "gżegżółka",
+      "gżegżułka",
+      "grzegżółka"
+    ],
+    "correct": 1,
+    "source": "https://sjp.pwn.pl/slowniki/g%C5%BCeg%C5%BC%C3%B3%C5%82ka.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0028",
+    "category": "ortografia",
+    "difficulty": 3,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "chrząszcz",
+      "hrząszcz",
+      "chżąszcz",
+      "chrzączsz"
+    ],
+    "correct": 0,
+    "source": "https://sjp.pwn.pl/slowniki/chrz%C4%85szcz.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0029",
+    "category": "ortografia",
+    "difficulty": 3,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "dżdżównica",
+      "drzdrzownica",
+      "dżdźownica",
+      "dżdżownica"
+    ],
+    "correct": 3,
+    "source": "https://sjp.pwn.pl/slowniki/d%C5%BCd%C5%BCownica.html",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "ort-0030",
+    "category": "ortografia",
+    "difficulty": 3,
+    "question": "Która pisownia jest poprawna?",
+    "answers": [
+      "żdźbło",
+      "źdźpło",
+      "źdźbło",
+      "ździbło"
+    ],
+    "correct": 2,
+    "source": "https://sjp.pwn.pl/slowniki/%C5%BAd%C5%BAb%C5%82o.html",
+    "verified": "2026-12-07"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "che-0001",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Jaki jest wzór chemiczny wody?",
+    "answers": [
+      "CO₂",
+      "O₂",
+      "NaCl",
+      "H₂O"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Woda",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0002",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Jaki wzór ma dwutlenek węgla?",
+    "answers": [
+      "CO",
+      "H₂O",
+      "CO₂",
+      "CH₄"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Dwutlenek_w%C4%99gla",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0003",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Czym jest chlorek sodu (NaCl)?",
+    "answers": [
+      "Cukrem",
+      "Solą kuchenną",
+      "Octem",
+      "Sodą oczyszczoną"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Chlorek_sodu",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0004",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Który pierwiastek ma symbol Pb?",
+    "answers": [
+      "Ołów",
+      "Platyna",
+      "Fosfor",
+      "Pallad"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/O%C5%82%C3%B3w",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0005",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Jaki symbol chemiczny ma srebro?",
+    "answers": [
+      "Au",
+      "Si",
+      "Sr",
+      "Ag"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Srebro",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0006",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Jaki symbol chemiczny ma potas?",
+    "answers": [
+      "P",
+      "Po",
+      "K",
+      "Pt"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Potas",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0007",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Który pierwiastek ma symbol C?",
+    "answers": [
+      "Wapń",
+      "Węgiel",
+      "Chlor",
+      "Miedź"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/W%C4%99giel_(pierwiastek)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0008",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Który pierwiastek ma symbol Cu?",
+    "answers": [
+      "Miedź",
+      "Cez",
+      "Cyna",
+      "Wapń"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Mied%C5%BA",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0009",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Jaki gaz z powietrza jest potrzebny do spalania?",
+    "answers": [
+      "Azot",
+      "Hel",
+      "Argon",
+      "Tlen"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Spalanie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0010",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Jakie pH mają roztwory kwasów?",
+    "answers": [
+      "Większe niż 7",
+      "Równe 7",
+      "Mniejsze niż 7",
+      "Zawsze równe 14"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Skala_pH",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0011",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Co barwi niebieski papierek lakmusowy na czerwono?",
+    "answers": [
+      "Zasada",
+      "Kwas",
+      "Woda destylowana",
+      "Cukier rozpuszczony w wodzie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Lakmus",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0012",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Kto stworzył układ okresowy pierwiastków?",
+    "answers": [
+      "Dmitrij Mendelejew",
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Niels Bohr"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Dmitrij_Mendelejew",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0013",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Jaką liczbę atomową ma węgiel?",
+    "answers": [
+      "12",
+      "8",
+      "14",
+      "6"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/W%C4%99giel_(pierwiastek)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0014",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Z czego zbudowane jest jądro atomu?",
+    "answers": [
+      "Z samych elektronów",
+      "Z protonów i elektronów",
+      "Z protonów i neutronów",
+      "Z fotonów"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/J%C4%85dro_atomowe",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0015",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Jaki ładunek elektryczny ma elektron?",
+    "answers": [
+      "Dodatni",
+      "Ujemny",
+      "Obojętny",
+      "Zmienny"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Elektron",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0016",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Który z tych pierwiastków jest gazem szlachetnym?",
+    "answers": [
+      "Argon",
+      "Azot",
+      "Tlen",
+      "Chlor"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Helowce",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0017",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Diament i grafit to odmiany którego pierwiastka?",
+    "answers": [
+      "Krzemu",
+      "Żelaza",
+      "Siarki",
+      "Węgla"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Diament",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0018",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Jaki wzór ma ozon?",
+    "answers": [
+      "O₂",
+      "CO",
+      "O₃",
+      "H₂O₂"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Ozon",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0019",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Który pierwiastek jest najpowszechniejszy we Wszechświecie?",
+    "answers": [
+      "Hel",
+      "Wodór",
+      "Tlen",
+      "Węgiel"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wod%C3%B3r",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0020",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Z czego głównie składa się gaz ziemny?",
+    "answers": [
+      "Z metanu",
+      "Z propanu",
+      "Z tlenu",
+      "Z azotu"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Gaz_ziemny",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0021",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Z którego metalu powstaje rdza?",
+    "answers": [
+      "Z miedzi",
+      "Ze złota",
+      "Z aluminium",
+      "Z żelaza"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Rdza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0022",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Jaki kwas jest w soku żołądkowym?",
+    "answers": [
+      "Siarkowy",
+      "Azotowy",
+      "Solny",
+      "Octowy"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Sok_%C5%BCo%C5%82%C4%85dkowy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0023",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Ocet to wodny roztwór którego kwasu?",
+    "answers": [
+      "Cytrynowego",
+      "Octowego",
+      "Solnego",
+      "Mlekowego"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Ocet",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0024",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Co jest głównym składnikiem kredy?",
+    "answers": [
+      "Węglan wapnia",
+      "Chlorek sodu",
+      "Krzemionka",
+      "Siarczan miedzi"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Kreda_(ska%C5%82a)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0025",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Jak chemicznie nazywa się soda oczyszczona?",
+    "answers": [
+      "Chlorek sodu",
+      "Węglan wapnia",
+      "Wodorotlenek sodu",
+      "Wodorowęglan sodu"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wodorow%C4%99glan_sodu",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0026",
+    "category": "chemia",
+    "difficulty": 1,
+    "question": "Jaki gaz tworzy bąbelki w wodzie gazowanej?",
+    "answers": [
+      "Tlen",
+      "Hel",
+      "Dwutlenek węgla",
+      "Azot"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Woda_gazowana",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0027",
+    "category": "chemia",
+    "difficulty": 3,
+    "question": "Jak nazywa się stop miedzi z cynkiem?",
+    "answers": [
+      "Brąz",
+      "Mosiądz",
+      "Stal",
+      "Amalgamat"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Mosi%C4%85dz",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0028",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Stal to stop żelaza z…",
+    "answers": [
+      "Węglem",
+      "Miedzią",
+      "Złotem",
+      "Ołowiem"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Stal",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0029",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Jaki gaz wydziela się, gdy zmieszamy sodę oczyszczoną z octem?",
+    "answers": [
+      "Tlen",
+      "Wodór",
+      "Chlor",
+      "Dwutlenek węgla"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wodorow%C4%99glan_sodu",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "che-0030",
+    "category": "chemia",
+    "difficulty": 2,
+    "question": "Suchy lód to zestalony…",
+    "answers": [
+      "Azot",
+      "Wodór",
+      "Dwutlenek węgla",
+      "Tlen"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Suchy_l%C3%B3d",
+    "verified": "2026-12-07"
+  }
+]

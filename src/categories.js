@@ -16,7 +16,12 @@ const CATEGORIES = [
   { id: 'stolice', name: 'Stolice państw', icon: '🏛️' },
   { id: 'mapy', name: 'Mapy świata', icon: '📍' },
   { id: 'histpl', name: 'Historia Polski', icon: '📜' },
-  { id: 'histsw', name: 'Historia świata', icon: '🏺' }
+  { id: 'histsw', name: 'Historia świata', icon: '🏺' },
+  { id: 'matematyka', name: 'Podstawy matematyki', icon: '🔢' },
+  { id: 'biologia', name: 'Podstawy biologii', icon: '🧬' },
+  { id: 'fizyka', name: 'Podstawy fizyki', icon: '🧲' },
+  { id: 'chemia', name: 'Podstawy chemii', icon: '🧪' },
+  { id: 'ortografia', name: 'Ortografia', icon: '✏️' }
 ];
 const BY_ID = {};
 CATEGORIES.forEach(c => { BY_ID[c.id] = c; });

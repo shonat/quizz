@@ -1,0 +1,452 @@
+[
+  {
+    "id": "mat-0001",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile wynosi 7 × 8?",
+    "answers": [
+      "54",
+      "48",
+      "64",
+      "56"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Mno%C5%BCenie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0002",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile wynosi 2 + 2 × 2?",
+    "answers": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Kolejno%C5%9B%C4%87_wykonywania_dzia%C5%82a%C5%84",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0003",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile to jest 15% z 200?",
+    "answers": [
+      "15",
+      "30",
+      "20",
+      "35"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Procent",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0004",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile stopni ma kąt prosty?",
+    "answers": [
+      "90°",
+      "45°",
+      "180°",
+      "360°"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/K%C4%85t_prosty",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0005",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile boków ma sześciokąt?",
+    "answers": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Sze%C5%9Bciok%C4%85t",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0006",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Która z tych liczb jest liczbą pierwszą?",
+    "answers": [
+      "21",
+      "27",
+      "17",
+      "15"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Liczby_pierwsze",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0007",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Jaka jest najmniejsza liczba pierwsza?",
+    "answers": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Liczby_pierwsze",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0008",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile wynosi 10 do potęgi 3?",
+    "answers": [
+      "1000",
+      "30",
+      "100",
+      "10 000"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Pot%C4%99gowanie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0009",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile wynosi 2 do potęgi 10?",
+    "answers": [
+      "1000",
+      "512",
+      "2048",
+      "1024"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Pot%C4%99gowanie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0010",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile to jest połowa z 3/4?",
+    "answers": [
+      "3/2",
+      "1/2",
+      "3/8",
+      "1/8"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/U%C5%82amek",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0011",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Jakie pole ma kwadrat o boku 5 cm?",
+    "answers": [
+      "20 cm²",
+      "25 cm²",
+      "10 cm²",
+      "125 cm²"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Kwadrat",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0012",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Jaki obwód ma prostokąt o bokach 3 cm i 4 cm?",
+    "answers": [
+      "14 cm",
+      "12 cm",
+      "7 cm",
+      "24 cm"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Prostok%C4%85t",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0013",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Jakim wzorem oblicza się pole koła o promieniu r?",
+    "answers": [
+      "2·π·r",
+      "π·r",
+      "2·r²",
+      "π·r²"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Ko%C5%82o",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0014",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile w przybliżeniu wynosi liczba π?",
+    "answers": [
+      "2,72",
+      "1,41",
+      "3,14",
+      "1,62"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Pi",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0015",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Przyprostokątne trójkąta prostokątnego mają 3 i 4. Ile ma przeciwprostokątna?",
+    "answers": [
+      "7",
+      "5",
+      "6",
+      "12"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Twierdzenie_Pitagorasa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0016",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile wynosi pierwiastek kwadratowy z 81?",
+    "answers": [
+      "9",
+      "8",
+      "27",
+      "7"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Pierwiastek_kwadratowy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0017",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile wynosi 5! (pięć silnia)?",
+    "answers": [
+      "25",
+      "60",
+      "720",
+      "120"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Silnia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0018",
+    "category": "matematyka",
+    "difficulty": 3,
+    "question": "Ile wynosi 0! (zero silnia)?",
+    "answers": [
+      "0",
+      "Nieskończoność",
+      "1",
+      "Nie istnieje"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Silnia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0019",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile wynosi suma kątów wewnętrznych czworokąta?",
+    "answers": [
+      "180°",
+      "360°",
+      "270°",
+      "540°"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Czworok%C4%85t",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0020",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Jak nazywa się wynik dzielenia?",
+    "answers": [
+      "Iloraz",
+      "Iloczyn",
+      "Suma",
+      "Różnica"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Dzielenie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0021",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile wierzchołków ma sześcian?",
+    "answers": [
+      "6",
+      "12",
+      "4",
+      "8"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Sze%C5%9Bcian_(geometria)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0022",
+    "category": "matematyka",
+    "difficulty": 3,
+    "question": "Ile krawędzi ma sześcian?",
+    "answers": [
+      "8",
+      "6",
+      "12",
+      "24"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Sze%C5%9Bcian_(geometria)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0023",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Jaką liczbę oznacza rzymska cyfra C?",
+    "answers": [
+      "1000",
+      "100",
+      "500",
+      "50"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Rzymski_system_zapisywania_liczb",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0024",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Która z tych liczb jest podzielna przez 3?",
+    "answers": [
+      "111",
+      "101",
+      "211",
+      "121"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Cecha_podzielno%C5%9Bci",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0025",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile wynosi średnia arytmetyczna liczb 2, 4 i 9?",
+    "answers": [
+      "4",
+      "6",
+      "15",
+      "5"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Arednia_arytmetyczna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0026",
+    "category": "matematyka",
+    "difficulty": 1,
+    "question": "Ile zer ma milion zapisany cyframi?",
+    "answers": [
+      "5",
+      "9",
+      "6",
+      "3"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Milion",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0027",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Ile zer ma miliard zapisany cyframi?",
+    "answers": [
+      "6",
+      "9",
+      "12",
+      "10"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Miliard",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0028",
+    "category": "matematyka",
+    "difficulty": 3,
+    "question": "Jak nazywa się trójkąt, którego wszystkie boki mają różne długości?",
+    "answers": [
+      "Różnoboczny",
+      "Równoramienny",
+      "Równoboczny",
+      "Foremny"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Tr%C3%B3jk%C4%85t",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0029",
+    "category": "matematyka",
+    "difficulty": 2,
+    "question": "Jaki jest iloczyn dwóch liczb ujemnych?",
+    "answers": [
+      "Ujemny",
+      "Zawsze równy zero",
+      "Zawsze równy 1",
+      "Dodatni"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Znak_liczby",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "mat-0030",
+    "category": "matematyka",
+    "difficulty": 3,
+    "question": "Jak nazywa się prosta, która przecina okrąg w dwóch punktach?",
+    "answers": [
+      "Styczna",
+      "Średnica",
+      "Sieczna",
+      "Promień"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Sieczna",
+    "verified": "2026-12-07"
+  }
+]

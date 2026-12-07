@@ -1,0 +1,452 @@
+[
+  {
+    "id": "bio-0001",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Jak nazywa się największa tętnica w ciele człowieka?",
+    "answers": [
+      "Żyła główna",
+      "Tętnica szyjna",
+      "Tętnica udowa",
+      "Aorta"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Aorta",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0002",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Który narząd filtruje krew i wytwarza mocz?",
+    "answers": [
+      "Wątroba",
+      "Śledziona",
+      "Nerki",
+      "Trzustka"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Nerka",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0003",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Który zmysł pozwala nam czuć zapachy?",
+    "answers": [
+      "Smak",
+      "Węch",
+      "Dotyk",
+      "Słuch"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/W%C4%99ch",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0004",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Które krwinki przenoszą tlen?",
+    "answers": [
+      "Czerwone",
+      "Białe",
+      "Płytki krwi",
+      "Limfocyty"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Erytrocyt",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0005",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Jaki barwnik w krwinkach czerwonych wiąże tlen?",
+    "answers": [
+      "Chlorofil",
+      "Melanina",
+      "Keratyna",
+      "Hemoglobina"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Hemoglobina",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0006",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Jak nazywa się mięsień, który oddziela klatkę piersiową od jamy brzusznej?",
+    "answers": [
+      "Mięsień dwugłowy",
+      "Mięsień czworogłowy",
+      "Przepona",
+      "Mięsień naramienny"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Przepona_(mi%C4%99sie%C5%84)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0007",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Która kość jest najdłuższa w ciele człowieka?",
+    "answers": [
+      "Piszczelowa",
+      "Udowa",
+      "Ramienna",
+      "Strzałkowa"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Ko%C5%9B%C4%87_udowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0008",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Gdzie w płucach zachodzi wymiana gazowa?",
+    "answers": [
+      "W pęcherzykach płucnych",
+      "W tchawicy",
+      "W oskrzelach",
+      "W krtani"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/P%C4%99cherzyki_p%C5%82ucne",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0009",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jak nazywa się podstawowa jednostka budowy organizmów?",
+    "answers": [
+      "Tkanka",
+      "Narząd",
+      "Atom",
+      "Komórka"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kom%C3%B3rka",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0010",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "W której części komórki roślin i zwierząt znajduje się większość DNA?",
+    "answers": [
+      "W błonie komórkowej",
+      "W wakuoli",
+      "W jądrze komórkowym",
+      "W ścianie komórkowej"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/J%C4%85dro_kom%C3%B3rkowe",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0011",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Co ma komórka roślinna, a czego nie ma komórka zwierzęca?",
+    "answers": [
+      "Jądro komórkowe",
+      "Ścianę komórkową",
+      "Błonę komórkową",
+      "Mitochondria"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Kom%C3%B3rka_ro%C5%9Blinna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0012",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Która z tych roślin jest owadożerna?",
+    "answers": [
+      "Rosiczka",
+      "Pokrzywa",
+      "Koniczyna",
+      "Mniszek"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Rosiczka",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0013",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Do jakiej gromady zwierząt należą żółwie?",
+    "answers": [
+      "Płazów",
+      "Ssaków",
+      "Ryb",
+      "Gadów"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/%C5%BB%C3%B3%C5%82wie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0014",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Do jakiej gromady zwierząt należy żaba?",
+    "answers": [
+      "Gadów",
+      "Ryb",
+      "Płazów",
+      "Ssaków"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/P%C5%82azy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0015",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jak nazywa się zwierzęta, które nie mają kręgosłupa?",
+    "answers": [
+      "Kręgowce",
+      "Bezkręgowce",
+      "Płazy",
+      "Ssaki"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bezkr%C4%99gowce",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0016",
+    "category": "biologia",
+    "difficulty": 3,
+    "question": "Która ryba na tarło wędruje z morza w górę rzek?",
+    "answers": [
+      "Łosoś",
+      "Dorsz",
+      "Śledź",
+      "Makrela"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/%C5%81oso%C5%9B_szlachetny",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0017",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jak nazywa się zimowy sen niektórych zwierząt?",
+    "answers": [
+      "Migracja",
+      "Mimikra",
+      "Fotosynteza",
+      "Hibernacja"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Hibernacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0018",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Które zwierzę lądowe jest najwyższe?",
+    "answers": [
+      "Słoń afrykański",
+      "Struś",
+      "Żyrafa",
+      "Niedźwiedź grizzly"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/%C5%BByrafa_sawannowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0019",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jak nazywa się młode konia?",
+    "answers": [
+      "Cielę",
+      "Źrebię",
+      "Prosię",
+      "Koźlę"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Ko%C5%84_domowy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0020",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Która część rośliny pobiera wodę z gleby?",
+    "answers": [
+      "Korzeń",
+      "Liść",
+      "Kwiat",
+      "Łodyga"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Korze%C5%84",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0021",
+    "category": "biologia",
+    "difficulty": 3,
+    "question": "Przez co liść wymienia gazy z powietrzem?",
+    "answers": [
+      "Przez włośniki",
+      "Przez korzenie",
+      "Przez pąki",
+      "Przez aparaty szparkowe"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Aparat_szparkowy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0022",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jaki gaz rośliny wydzielają w czasie fotosyntezy?",
+    "answers": [
+      "Dwutlenek węgla",
+      "Azot",
+      "Tlen",
+      "Wodór"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Fotosynteza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0023",
+    "category": "biologia",
+    "difficulty": 3,
+    "question": "Jak nazywa się nauka o grzybach?",
+    "answers": [
+      "Ornitologia",
+      "Mykologia",
+      "Entomologia",
+      "Ichtiologia"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Mykologia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0024",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Jak nazywa się nauka o ptakach?",
+    "answers": [
+      "Ornitologia",
+      "Entomologia",
+      "Mykologia",
+      "Herpetologia"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Ornitologia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0025",
+    "category": "biologia",
+    "difficulty": 1,
+    "question": "Jak nazywa się zwierzę, które je i rośliny, i inne zwierzęta?",
+    "answers": [
+      "Roślinożerca",
+      "Mięsożerca",
+      "Padlinożerca",
+      "Wszystkożerca"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wszystko%C5%BCerno%C5%9B%C4%87",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0026",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Z ilu komór składa się żołądek krowy?",
+    "answers": [
+      "Z 1",
+      "Z 2",
+      "Z 4",
+      "Z 6"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Prze%C5%BCuwacze",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0027",
+    "category": "biologia",
+    "difficulty": 3,
+    "question": "Jak nazywa się podział komórki, w którym powstają komórki płciowe?",
+    "answers": [
+      "Mitoza",
+      "Mejoza",
+      "Osmoza",
+      "Fotosynteza"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Mejoza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0028",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Niedobór której witaminy powoduje szkorbut?",
+    "answers": [
+      "C",
+      "D",
+      "A",
+      "B12"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Szkorbut",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0029",
+    "category": "biologia",
+    "difficulty": 2,
+    "question": "Ile mniej więcej litrów krwi ma dorosły człowiek?",
+    "answers": [
+      "1",
+      "12",
+      "20",
+      "5"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Krew",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "bio-0030",
+    "category": "biologia",
+    "difficulty": 3,
+    "question": "Jak nazywają się cieniutkie naczynia, w których krew wymienia gazy z tkankami?",
+    "answers": [
+      "Tętnice",
+      "Żyły",
+      "Naczynia włosowate",
+      "Aorty"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Naczynie_w%C5%82osowate",
+    "verified": "2026-12-07"
+  }
+]

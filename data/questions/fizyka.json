@@ -1,0 +1,452 @@
+[
+  {
+    "id": "fiz-0001",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "W jakich jednostkach mierzy się napięcie elektryczne?",
+    "answers": [
+      "W amperach",
+      "W omach",
+      "W dżulach",
+      "W woltach"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wolt",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0002",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "W jakich jednostkach mierzy się opór elektryczny?",
+    "answers": [
+      "W woltach",
+      "W amperach",
+      "W omach",
+      "W hercach"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Om_(jednostka)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0003",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jak nazywa się zmiana kierunku światła, gdy przechodzi ono z powietrza do wody?",
+    "answers": [
+      "Odbicie",
+      "Załamanie",
+      "Dyfrakcja",
+      "Polaryzacja"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Refrakcja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0004",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "W jakiej temperaturze zamarza czysta woda przy normalnym ciśnieniu?",
+    "answers": [
+      "0 °C",
+      "−10 °C",
+      "4 °C",
+      "32 °C"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Woda",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0005",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jak nazywa się przejście ciała stałego od razu w gaz?",
+    "answers": [
+      "Resublimacja",
+      "Topnienie",
+      "Skraplanie",
+      "Sublimacja"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Sublimacja",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0006",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jak nazywa się przejście gazu w ciecz?",
+    "answers": [
+      "Parowanie",
+      "Krzepnięcie",
+      "Skraplanie",
+      "Topnienie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Skraplanie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0007",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jaka jest jednostka energii i pracy w układzie SI?",
+    "answers": [
+      "Wat",
+      "Dżul",
+      "Niuton",
+      "Paskal"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/D%C5%BCul",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0008",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jaka jest jednostka ciśnienia w układzie SI?",
+    "answers": [
+      "Paskal",
+      "Dżul",
+      "Herc",
+      "Kelwin"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Paskal",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0009",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jaka jest jednostka częstotliwości?",
+    "answers": [
+      "Bel",
+      "Lumen",
+      "Tesla",
+      "Herc"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Herc",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0010",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Jak nazywa się maszyna, która zamienia energię ruchu obrotowego w energię elektryczną?",
+    "answers": [
+      "Transformator",
+      "Akumulator",
+      "Prądnica",
+      "Kondensator"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Pr%C4%85dnica",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0011",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Który z tych wzorów jest słynnym wzorem Einsteina?",
+    "answers": [
+      "F = m·a",
+      "E = mc²",
+      "U = R·I",
+      "p = m·v"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/R%C3%B3wnowa%C5%BCno%C5%9B%C4%87_masy_i_energii",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0012",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Dlaczego najpierw widzimy błyskawicę, a dopiero potem słyszymy grzmot?",
+    "answers": [
+      "Światło jest szybsze od dźwięku",
+      "Dźwięk jest szybszy od światła",
+      "Grzmot powstaje później",
+      "Uszy reagują wolniej niż oczy"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Grzmot",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0013",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Ile w przybliżeniu wynosi prędkość dźwięku w powietrzu?",
+    "answers": [
+      "34 m/s",
+      "3400 m/s",
+      "300 000 km/s",
+      "340 m/s"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Pr%C4%99dko%C5%9B%C4%87_d%C5%BAwi%C4%99ku",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0014",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Ile barw wyróżnia się tradycyjnie w tęczy?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/T%C4%99cza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0015",
+    "category": "fizyka",
+    "difficulty": 3,
+    "question": "Który uczony pokazał, że pryzmat rozszczepia białe światło na barwy?",
+    "answers": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Galileusz",
+      "Mikołaj Kopernik"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Isaac_Newton",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0016",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Co robią jednoimienne bieguny dwóch magnesów?",
+    "answers": [
+      "Odpychają się",
+      "Przyciągają się",
+      "Nic się nie dzieje",
+      "Zamieniają się biegunami"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Biegun_magnetyczny",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0017",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Dzięki czemu igła kompasu wskazuje kierunek północny?",
+    "answers": [
+      "Grawitacji",
+      "Wiatrom",
+      "Promieniom Słońca",
+      "Polu magnetycznemu Ziemi"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kompas_magnetyczny",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0018",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Co mierzy barometr?",
+    "answers": [
+      "Wilgotność powietrza",
+      "Temperaturę",
+      "Ciśnienie atmosferyczne",
+      "Prędkość wiatru"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Barometr",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0019",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Co mierzy amperomierz?",
+    "answers": [
+      "Napięcie",
+      "Natężenie prądu",
+      "Opór",
+      "Moc"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Amperomierz",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0020",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Jak nazywa się dźwięk odbity od przeszkody i słyszany ponownie?",
+    "answers": [
+      "Echo",
+      "Rezonans",
+      "Interferencja",
+      "Dyfrakcja"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Echo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0021",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Jak nazywa się siła, która hamuje sunące sanki?",
+    "answers": [
+      "Wypór",
+      "Sprężystość",
+      "Magnetyzm",
+      "Tarcie"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Tarcie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0022",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Piórko i młotek puszczone w próżni z tej samej wysokości…",
+    "answers": [
+      "Piórko spadnie wolniej",
+      "Młotek spadnie wolniej",
+      "Spadną jednocześnie",
+      "Piórko nie spadnie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Apollo_15",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0023",
+    "category": "fizyka",
+    "difficulty": 2,
+    "question": "Ile w przybliżeniu wynosi przyspieszenie ziemskie?",
+    "answers": [
+      "1 m/s²",
+      "9,81 m/s²",
+      "3,14 m/s²",
+      "300 m/s²"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Przyspieszenie_ziemskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0024",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Który z tych materiałów najlepiej przewodzi prąd?",
+    "answers": [
+      "Miedź",
+      "Szkło",
+      "Guma",
+      "Drewno"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Mied%C5%BA",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0025",
+    "category": "fizyka",
+    "difficulty": 3,
+    "question": "Jakie soczewki w okularach noszą krótkowidze?",
+    "answers": [
+      "Skupiające",
+      "Barwione",
+      "Dwuogniskowe",
+      "Rozpraszające"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kr%C3%B3tkowzroczno%C5%9B%C4%87",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0026",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Ile watów to 1 kilowat?",
+    "answers": [
+      "100",
+      "10",
+      "1000",
+      "1 000 000"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wat",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0027",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Jakich fal używa kuchenka mikrofalowa?",
+    "answers": [
+      "Promieni rentgenowskich",
+      "Mikrofal",
+      "Ultradźwięków",
+      "Promieniowania gamma"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Kuchenka_mikrofalowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0028",
+    "category": "fizyka",
+    "difficulty": 1,
+    "question": "Jakie promieniowanie wykorzystuje się do prześwietlania kości?",
+    "answers": [
+      "Rentgenowskie",
+      "Ultrafiolet",
+      "Mikrofale",
+      "Podczerwień"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Promieniowanie_rentgenowskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0029",
+    "category": "fizyka",
+    "difficulty": 3,
+    "question": "Kto odkrył promieniowanie X, nazwane potem jego imieniem?",
+    "answers": [
+      "Maria Skłodowska-Curie",
+      "Henri Becquerel",
+      "Thomas Edison",
+      "Wilhelm Röntgen"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Promieniowanie_rentgenowskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "fiz-0030",
+    "category": "fizyka",
+    "difficulty": 3,
+    "question": "Jak nazywa się dążenie ciała do zachowania stanu spoczynku lub ruchu?",
+    "answers": [
+      "Tarcie",
+      "Sprężystość",
+      "Bezwładność",
+      "Ciążenie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Bezw%C5%82adno%C5%9B%C4%87",
+    "verified": "2026-12-07"
+  }
+]

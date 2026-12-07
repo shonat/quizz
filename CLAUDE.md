@@ -214,6 +214,11 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 | Mapy świata (pytania obrazkowe) | mapy | 150 („Jakie państwo zaznaczono na mapie?”) |
 | Historia Polski | histpl | 60 (`historia-polski.json`, od chrztu do NATO) |
 | Historia świata (podstawy) | histsw | 60 (`historia-swiata.json`, od piramid do rozpadu ZSRR) |
+| Podstawy matematyki | matematyka | 30 |
+| Podstawy biologii | biologia | 30 |
+| Podstawy fizyki | fizyka | 30 |
+| Podstawy chemii | chemia | 30 |
+| Ortografia | ortografia | 30 („Która pisownia jest poprawna?”, źródło: słownik PWN `sjp.pwn.pl`; tylko pisownia, której nie zmieniła reforma ortografii 2026: ó/u, rz/ż, ch/h, ą/ę) |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
 
