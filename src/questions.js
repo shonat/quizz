@@ -77,7 +77,8 @@ class QuestionBank {
   categories() {
     return CATEGORIES.map(c => ({
       id: c.id, name: c.name, icon: c.icon,
-      count: this.all.filter(q => q.category === c.id).length
+      count: this.all.filter(q => q.category === c.id).length,
+      images: this.all.filter(q => q.category === c.id && isUncoverable(q)).length
     })).filter(c => c.count > 0);
   }
 
@@ -85,9 +86,10 @@ class QuestionBank {
    * Losuje n pytań z podanych kategorii (puste = wszystkie), unikając ostatnio użytych.
    * Kategorie są przeplatane, żeby nie było kilku pytań z jednej pod rząd.
    */
-  pick(n, categories, rng) {
+  pick(n, categories, rng, opts) {
+    opts = opts || {};
     const cats = categories && categories.length ? categories : null;
-    const pool = this.all.filter(q => !cats || cats.indexOf(q.category) >= 0);
+    const pool = this.all.filter(q => (!cats || cats.indexOf(q.category) >= 0) && (!opts.filter || opts.filter(q)));
     // Każda kategoria: najpierw świeże pytania (losowo), potem najdawniej użyte.
     const byCat = {};
     shuffle(pool, rng).forEach(q => { (byCat[q.category] = byCat[q.category] || []).push(q); });
@@ -98,7 +100,7 @@ class QuestionBank {
     const out = [];
     let keys = shuffle(Object.keys(byCat), rng);
     // group: pytania o to samo (np. flaga Chile w obie strony) nie trafiają do jednej gry
-    const groups = {};
+    const groups = opts.groups || {};
     while (out.length < n && keys.length) {
       for (const k of keys) {
         if (out.length >= n) break;
@@ -121,4 +123,7 @@ class QuestionBank {
   }
 }
 
-module.exports = { QuestionBank, shuffle, isPlayable };
+/** Pytanie do rundy „Odsłanianie”: jeden obrazek w treści (bez odpowiedzi-obrazków). */
+function isUncoverable(q) { return !!q.image && !q.answerImages; }
+
+module.exports = { QuestionBank, shuffle, isPlayable, isUncoverable };

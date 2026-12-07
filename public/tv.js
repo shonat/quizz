@@ -192,7 +192,7 @@
     for (i = 0; i < cats.length; i++) if ((st.categories || []).indexOf(cats[i].id) >= 0) catNames.push(cats[i].icon + ' ' + cats[i].name);
     var len = lengths[st.length] || { name: '', perRound: 0 };
     $('settings-line').innerHTML = 'Kategorie: <b>' + (catNames.length ? esc(catNames.join(', ')) : 'wszystkie') + '</b><br>' +
-      'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length) + ' po ' + len.perRound + ' pyt.)' +
+      'Długość: <b>' + esc(len.name) + '</b> (' + roundsText(s.players.length, st.categories) + ' po ' + len.perRound + ' pyt.)' +
       (voiceAvailable ? '<br>Lektor: <b>' + (st.voice ? 'włączony 🔊' : 'wyłączony') + '</b>' : '');
     $('lobby-hint').textContent = s.players.length === 0 ? 'Czekamy na graczy…' :
       'Host (👑) wybiera ustawienia i startuje grę z telefonu.';
@@ -210,6 +210,29 @@
   }
 
   // ----- pytanie i odsłonięcie -----
+  // ---------- runda „Odsłanianie”: kafelki ----------
+  var tilesFor = null;
+  function buildTiles(t, qid) {
+    if (!t) { $('tiles').innerHTML = ''; tilesFor = null; return; }
+    if (tilesFor === qid) return;
+    tilesFor = qid;
+    var html = '';
+    for (var i = 0; i < t.cols * t.rows; i++) {
+      var x = i % t.cols, y = Math.floor(i / t.cols);
+      html += '<div class="tile' + ((x + y) % 2 ? ' alt' : '') + '" id="tile' + i + '" style="left:' + (100 * x / t.cols) + '%;top:' +
+        (100 * y / t.rows) + '%">?</div>';
+    }
+    $('tiles').innerHTML = html;
+  }
+  /** Kafelek order[i] znika po (i+1)·stepMs czasu odpowiadania. */
+  function updateTiles(t, elapsed) {
+    if (!t) return;
+    for (var i = 0; i < t.order.length; i++) {
+      var el = $('tile' + t.order[i]);
+      if (el) el.classList.toggle('off', elapsed >= (i + 1) * t.stepMs);
+    }
+  }
+
   function startTimer(q, paused) {
     var bar = $('timer-bar');
     var frac = q.limitMs ? q.remainingMs / q.limitMs : 0;
@@ -225,6 +248,7 @@
       $('timer-num').textContent = sec;
       if (!paused && left > 0 && sec <= 5 && sec !== lastSec && !(state && state.game && state.game.bombHolderId)) Sfx.play('tick');
       lastSec = sec;
+      updateTiles(q.tiles, q.limitMs - left);
       if (left < 5000) bar.classList.add('low');
       if (!left) clearInterval(countdown);
     }
@@ -249,7 +273,7 @@
       $('q-text').innerHTML = '🎲 Ile ryzykujecie?<div class="bet-cat">Kategoria: ' + esc(b.categoryIcon + ' ' + b.category) + '</div>' +
         '<div class="bet-sub">Obstawcie na telefonach 0–100% swoich punktów (najwyżej ' + fmt(b.maxStake || 1000) + ')</div>';
       $('q-text').classList.remove('long');
-      $('q-img').classList.add('hidden');
+      $('q-imgbox').classList.add('hidden');
       $('q-body').classList.remove('has-img');
       $('question').classList.remove('has-img-q');
       $('question').classList.remove('ans-img-q');
@@ -285,11 +309,13 @@
       $('q-cat').textContent = q.categoryIcon + ' ' + q.category;
       $('q-text').textContent = q.text;
       $('q-text').classList.toggle('long', q.text.length > 90);
-      if (q.image) { $('q-img').src = '/img/' + q.image; $('q-img').classList.remove('hidden'); }
-      else $('q-img').classList.add('hidden');
+      if (q.image) { $('q-img').src = '/img/' + q.image; $('q-imgbox').classList.remove('hidden'); }
+      else $('q-imgbox').classList.add('hidden');
       $('q-body').classList.toggle('has-img', !!q.image);
       $('question').classList.toggle('has-img-q', !!q.image);
       $('question').classList.toggle('ans-img-q', !!q.answerImages);
+      buildTiles(q.tiles, q.id);
+      if (reveal) updateTiles(q.tiles, Infinity);
       var html = '';
       for (i = 0; i < 4 && q.answers; i++) {
         var img = q.answerImages && q.answerImages[i] ? '<img src="/img/' + esc(q.answerImages[i]) + '" alt="">' : '';
@@ -325,8 +351,14 @@
     renderStrip(s, g);
   }
 
-  function roundsText(n) {
+  /** Liczba rund: „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
+  function roundCount(n, selected) {
     var r = n > 1 ? roundCounts.multi : roundCounts.solo;
+    var imgs = cats.some(function (c) { return c.images > 0 && (!selected || !selected.length || selected.indexOf(c.id) >= 0); });
+    return imgs ? r : r - 1;
+  }
+  function roundsText(n, selected) {
+    var r = roundCount(n, selected);
     return r + (r >= 2 && r <= 4 ? ' rundy' : ' rund');
   }
 

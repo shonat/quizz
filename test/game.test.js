@@ -196,7 +196,44 @@ test('solo: bez rundy złodzieja', () => {
   const { game } = setup(1);
   game.start({ length: 'short' });
   assert.deepStrictEqual(game.rounds.map(r => r.type), ['warmup', 'fastest', 'risk', 'final']);
-  assert.deepStrictEqual(require('../src/game').planFor(1), ['warmup', 'fastest', 'risk', 'final']);
+  assert.deepStrictEqual(require('../src/game').planFor(1), ['warmup', 'fastest', 'uncover', 'risk', 'final']);
+});
+
+test('odsłanianie: tylko pytania z obrazkiem, bez nich runda odpada', () => {
+  const { game } = setup(2);
+  const qs = [];
+  for (let i = 0; i < 40; i++) qs.push({ id: 'q' + i, category: 'muzyka', question: 'P' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
+  for (let i = 0; i < 6; i++) {
+    qs.push({ id: 'f' + i, group: 'g' + i, category: 'flagi', image: 'flags/x' + i + '.svg', question: 'Flaga ' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
+    qs.push({ id: 'o' + i, group: 'g' + i, category: 'flagi', answerImages: ['a', 'b', 'c', 'd'], question: 'Wskaż ' + i, answers: ['a', 'b', 'c', 'd'], correct: 0 });
+  }
+  game.bank = new QuestionBank(qs);
+  game.start({ length: 'short', categories: [] });
+  const types = game.rounds.map(r => r.type);
+  assert.deepStrictEqual(types, ['warmup', 'fastest', 'uncover', 'steal', 'bomb', 'risk', 'final']);
+  const unc = game.rounds[2].questions;
+  assert.strictEqual(unc.length, 3);
+  assert.ok(unc.every(q => q.image && !q.answerImages));
+  const groups = new Set(unc.map(q => q.group));
+  const rest = [].concat.apply([], game.rounds.filter(r => r.type !== 'uncover').map(r => r.questions));
+  assert.ok(rest.every(q => !groups.has(q.group)), 'ta sama flaga nie wraca w innej rundzie');
+  game.stop();
+  game.start({ length: 'short', categories: ['muzyka'] });
+  assert.ok(game.rounds.every(r => r.type !== 'uncover'));
+  game.stop();
+});
+
+test('odsłanianie: kafelki w stanie pytania', async () => {
+  const { game } = setup(1);
+  game.bank = new QuestionBank([{ id: 'f1', category: 'flagi', image: 'flags/cl.svg', question: 'Flaga?', answers: ['a', 'b', 'c', 'd'], correct: 0 }]);
+  game.start({ length: 'short', categories: [] });
+  assert.strictEqual(game.round.type, 'uncover');
+  for (let i = 0; i < 50 && game.phase !== 'question'; i++) await wait(10);
+  const t = game.publicState().question.tiles;
+  assert.strictEqual(t.order.length, 12);
+  assert.deepStrictEqual(t.order.slice().sort((a, b) => a - b), [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+  assert.ok(t.stepMs > 0 && t.stepMs * 12 < game.current.limitMs);
+  game.stop();
 });
 
 function toRound(game, type, len) {

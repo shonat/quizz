@@ -229,6 +229,12 @@
   }
 
   // ---------- ustawienia hosta ----------
+  /** Liczba rund: „Odsłanianie” odpada, gdy w wybranych kategoriach nie ma pytań z obrazkiem. */
+  function roundCount(n, selected) {
+    var r = n > 1 ? roundCounts.multi : roundCounts.solo;
+    var imgs = cats.some(function (c) { return c.images > 0 && (!selected || !selected.length || selected.indexOf(c.id) >= 0); });
+    return imgs ? r : r - 1;
+  }
   function renderSettings(st, nPlayers) {
     $('cat-list').innerHTML = cats.map(function (c) {
       return '<button type="button" class="chip' + (st.categories.indexOf(c.id) >= 0 ? ' on' : '') + '" data-cat="' + c.id + '">' +
@@ -237,7 +243,7 @@
     var html = '';
     Object.keys(lengths).forEach(function (k) {
       html += '<button type="button" data-len="' + k + '" class="' + (st.length === k ? 'on' : '') + '">' +
-        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * (nPlayers > 1 ? roundCounts.multi : roundCounts.solo)) + ' pyt.</small></button>';
+        esc(lengths[k].name) + '<br><small>' + (lengths[k].perRound * roundCount(nPlayers, st.categories)) + ' pyt.</small></button>';
     });
     $('len-list').innerHTML = html;
     $('voice-box').classList.toggle('hidden', !voiceAvailable);
@@ -288,6 +294,34 @@
 
   // Pasek czasu na telefonie (tylko zdalnie): CSS transition do zera.
   var timerKey = null;
+
+  // runda „Odsłanianie”: kafelki nad obrazkiem (gracz zdalny)
+  var tilesFor = null, tilesTick = null;
+  function renderTiles(q, reveal, paused) {
+    var t = q.tiles;
+    clearInterval(tilesTick);
+    if (!t) { $('g-tiles').innerHTML = ''; tilesFor = null; return; }
+    if (tilesFor !== q.id) {
+      tilesFor = q.id;
+      var html = '';
+      for (var i = 0; i < t.cols * t.rows; i++) {
+        var x = i % t.cols, y = Math.floor(i / t.cols);
+        html += '<div class="tile' + ((x + y) % 2 ? ' alt' : '') + '" id="gt' + i + '" style="left:' + (100 * x / t.cols) + '%;top:' +
+          (100 * y / t.rows) + '%">?</div>';
+      }
+      $('g-tiles').innerHTML = html;
+    }
+    var start = Date.now() - (q.limitMs - q.remainingMs);
+    function upd() {
+      var el = reveal ? Infinity : (q.reading || paused ? q.limitMs - q.remainingMs : Date.now() - start);
+      for (var j = 0; j < t.order.length; j++) {
+        var d = $('gt' + t.order[j]);
+        if (d) d.classList.toggle('off', el >= (j + 1) * t.stepMs);
+      }
+    }
+    upd();
+    if (!reveal && !paused && !q.reading) tilesTick = setInterval(upd, 250);
+  }
   function renderTimer(q, paused) {
     var bar = $('g-bar');
     var key = q.id + '|' + q.reading + '|' + paused + '|' + q.remainingMs;
@@ -464,10 +498,11 @@
       $('g-qtext').textContent = q2.text;
       var qi = $('g-qimg');
       if (q2.image) { var src = '/img/' + q2.image; if (qi.getAttribute('src') !== src) qi.setAttribute('src', src); }
-      qi.classList.toggle('hidden', !q2.image);
+      $('g-qimgbox').classList.toggle('hidden', !q2.image);
+      renderTiles(q2, g.phase === 'reveal', g.paused);
       $('g-timer').classList.toggle('hidden', g.phase !== 'question');
       if (g.phase === 'question') renderTimer(q2, g.paused);
-    }
+    } else clearInterval(tilesTick);
     var texts = $('g-answer').querySelectorAll('.atext');
     for (var k = 0; k < texts.length; k++) {
       var aimg = remote && q2 && q2.answerImages ? q2.answerImages[k] : '';

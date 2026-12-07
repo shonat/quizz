@@ -149,7 +149,16 @@ input:focus { border-color: #ffd600; }
 }
 .g-where.on { border-color: #ffd600; color: #ffd600; }
 .g-q { padding: 4px 4px 12px; }
-.g-qimg { display: block; max-width: 100%; max-height: 34vh; margin: 8px auto 0; border-radius: 10px; }
+.g-qimgbox { position: relative; display: table; margin: 8px auto 0; border-radius: 10px; overflow: hidden; line-height: 0; }
+.g-qimg { display: block; height: 30vh; width: auto; max-width: 100%; }
+.tiles { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.tile {
+  position: absolute; width: 25%; height: 33.34%; background: #3a3d9c; box-shadow: inset 0 0 0 2px #23256e;
+  color: rgba(255,255,255,0.35); font-size: 22px; font-weight: bold; line-height: normal;
+  display: flex; align-items: center; justify-content: center; transition: opacity 0.5s;
+}
+.tile.alt { background: #4a4db4; }
+.tile.off { opacity: 0; }
 .g-cat { color: #ffd600; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
 .g-qtext { font-size: 23px; font-weight: bold; line-height: 1.3; margin-top: 6px; }
 .g-timer { height: 8px; margin-top: 12px; border-radius: 4px; background: rgba(255,255,255,0.12); overflow: hidden; }

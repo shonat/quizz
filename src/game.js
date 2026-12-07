@@ -1,6 +1,6 @@
 'use strict';
 // Silnik gry: rundy, pytania, odpowiedzi, punkty, odsłonięcie, ranking, finał.
-const { shuffle } = require('./questions');
+const { shuffle, isUncoverable } = require('./questions');
 const { categoryInfo } = require('./categories');
 
 const ROUND_TYPES = {
@@ -16,6 +16,16 @@ const ROUND_TYPES = {
     desc: 'Im szybciej dobrze odpowiesz, tym więcej punktów: od 1000 do 200.',
     icon: '⚡',
     limitMs: 15000,
+    score: (ok, ms, limit) => (ok ? Math.max(200, Math.round(1000 - 800 * Math.min(1, ms / limit))) : 0)
+  },
+  uncover: {
+    name: 'Odsłanianie',
+    desc: 'Obrazek jest zakryty kafelkami, które znikają po kolei. Im szybciej dobrze odpowiesz, tym więcej punktów: od 1000 do 200.',
+    icon: '🧩',
+    limitMs: 20000,
+    uncover: true,           // tylko pytania z obrazkiem; bez nich runda jest pomijana
+    tiles: 12,               // siatka 4×3
+    uncoverShare: 0.75,      // wszystkie kafelki znikają po 75% czasu
     score: (ok, ms, limit) => (ok ? Math.max(200, Math.round(1000 - 800 * Math.min(1, ms / limit))) : 0)
   },
   steal: {
@@ -64,7 +74,7 @@ const LENGTHS = {
   normal: { name: 'Średnia', perRound: 5 },
   long: { name: 'Długa', perRound: 7 }
 };
-const ROUND_PLAN = ['warmup', 'fastest', 'steal', 'bomb', 'risk', 'final'];
+const ROUND_PLAN = ['warmup', 'fastest', 'uncover', 'steal', 'bomb', 'risk', 'final'];
 /** Rundy dla danej liczby graczy (solo bez rund „multi”). */
 function planFor(nPlayers) { return ROUND_PLAN.filter(t => !(nPlayers < 2 && ROUND_TYPES[t].multi)); }
 const FAST_MS = 1500;   // „błyskawiczna” odpowiedź do komentarza
@@ -106,18 +116,30 @@ class Game {
     settings = settings || {};
     const len = LENGTHS[settings.length] || LENGTHS.normal;
     const cats = Array.isArray(settings.categories) ? settings.categories : [];
-    const plan = planFor(this.room.players.length);
-    const total = len.perRound * plan.length;
-    const qs = this.bank.pick(total, cats, this.rng);
-    if (!qs.length) return { error: 'Brak pytań w wybranych kategoriach.' };
-    const perRound = Math.ceil(qs.length / plan.length);
-    this.rounds = plan.map((type, i) => ({ type, questions: qs.slice(i * perRound, (i + 1) * perRound) }))
-      .filter(r => r.questions.length);
+    let plan = planFor(this.room.players.length);
+    // „Odsłanianie”: osobno pytania z obrazkiem; gdy w wybranych kategoriach ich nie ma, runda odpada
+    const groups = {};
+    const imgQs = plan.indexOf('uncover') >= 0 ? this.bank.pick(len.perRound, cats, this.rng, { filter: isUncoverable, groups }) : [];
+    if (!imgQs.length) plan = plan.filter(t => t !== 'uncover');
+    const imgIds = {};
+    imgQs.forEach(q => { imgIds[q.id] = true; });
+    const normal = plan.filter(t => t !== 'uncover');
+    const qs = this.bank.pick(len.perRound * normal.length, cats, this.rng, { filter: q => !imgIds[q.id], groups });
+    if (!qs.length && !imgQs.length) return { error: 'Brak pytań w wybranych kategoriach.' };
+    const perRound = Math.ceil(qs.length / normal.length);
+    let k = 0;
+    this.rounds = plan.map(type => {
+      if (type === 'uncover') return { type, questions: imgQs };
+      const r = { type, questions: qs.slice(k * perRound, (k + 1) * perRound) };
+      k++;
+      return r;
+    }).filter(r => r.questions.length);
+    const allQs = [].concat.apply([], this.rounds.map(r => r.questions));
     this.settings = { length: settings.length || 'normal', categories: cats, voice: settings.voice !== false };
     if (this.voiceOn()) {
       // nagrania pytań po kolei (pierwsze pytanie będzie gotowe w trakcie wstępu rundy)
       // kolejność: 2 pierwsze pytania, stałe komentarze (raz na serwer), reszta pytań
-      this.voice.prefetch(qs.slice(0, 2).map(q => q.question));
+      this.voice.prefetch(allQs.slice(0, 2).map(q => q.question));
       if (!this.voice.linesDone) {
         this.voice.linesDone = true;
         const fixed = [];
@@ -126,7 +148,7 @@ class Game {
         });
         this.voice.prefetch(fixed);
       }
-      this.voice.prefetch(qs.slice(2).map(q => q.question));
+      this.voice.prefetch(allQs.slice(2).map(q => q.question));
     }
     this.room.players.forEach(p => { p.score = 0; p.prevScore = 0; p.stats = { correct: 0, answered: 0, fastestMs: null, stolen: 0, booms: 0 }; });
     this.roundIdx = 0;
@@ -172,7 +194,8 @@ class Game {
       limitMs: this.limitMs(),
       pausedTotal: 0,
       reading: false,
-      readUrl: null
+      readUrl: null,
+      tileOrder: this.roundType.uncover ? shuffle(Array.from({ length: this.roundType.tiles }, (_, i) => i), this.rng) : null
     };
     this.paused = false;
     if (this.roundType.bet) { this.openBets(); return; }
@@ -737,7 +760,10 @@ class Game {
         limitMs: c.limitMs,
         remainingMs: Math.max(0, c.limitMs - this.elapsed()),
         answered: Object.keys(c.answers),
-        stakes: c.stakes || null
+        stakes: c.stakes || null,
+        // kafelki: i-ty w tileOrder znika po (i+1)·stepMs czasu odpowiadania
+        tiles: c.tileOrder ? { order: c.tileOrder, cols: 4, rows: 3,
+          stepMs: Math.round(c.limitMs * this.roundType.uncoverShare / c.tileOrder.length) } : null
       };
       if (this.phase === 'reveal') {
         s.question.correct = c.correct;
