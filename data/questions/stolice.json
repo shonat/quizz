@@ -2814,5 +2814,2821 @@
     "correct": 3,
     "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
     "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-dz",
+    "group": "stolica-dz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Algier?",
+    "answers": [
+      "Komory",
+      "Tanzania",
+      "Algieria",
+      "Botswana"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ao",
+    "group": "stolica-ao",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Luanda?",
+    "answers": [
+      "Komory",
+      "Angola",
+      "Uganda",
+      "Ghana"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bj",
+    "group": "stolica-bj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Porto-Novo?",
+    "answers": [
+      "Kamerun",
+      "Zimbabwe",
+      "Benin",
+      "Kongo"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą władz jest Kotonu."
+  },
+  {
+    "id": "sto-o-bw",
+    "group": "stolica-bw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Gaborone?",
+    "answers": [
+      "Botswana",
+      "Tanzania",
+      "Uganda",
+      "Republika Środkowoafrykańska"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bf",
+    "group": "stolica-bf",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Wagadugu?",
+    "answers": [
+      "Erytrea",
+      "Ghana",
+      "Eswatini",
+      "Burkina Faso"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bi",
+    "group": "stolica-bi",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Gitega?",
+    "answers": [
+      "Burundi",
+      "Liberia",
+      "Republika Zielonego Przylądka",
+      "Kamerun"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Bużumbura."
+  },
+  {
+    "id": "sto-o-cv",
+    "group": "stolica-cv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Praia?",
+    "answers": [
+      "Liberia",
+      "Lesotho",
+      "Republika Zielonego Przylądka",
+      "Mauritius"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cm",
+    "group": "stolica-cm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Jaunde?",
+    "answers": [
+      "Mauretania",
+      "Kamerun",
+      "Senegal",
+      "Sierra Leone"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cf",
+    "group": "stolica-cf",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bangi?",
+    "answers": [
+      "Angola",
+      "Mozambik",
+      "Ghana",
+      "Republika Środkowoafrykańska"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-td",
+    "group": "stolica-td",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Ndżamena?",
+    "answers": [
+      "Etiopia",
+      "Malawi",
+      "Mozambik",
+      "Czad"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-km",
+    "group": "stolica-km",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Moroni?",
+    "answers": [
+      "Mauritius",
+      "Komory",
+      "Demokratyczna Republika Konga",
+      "Libia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cg",
+    "group": "stolica-cg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Brazzaville?",
+    "answers": [
+      "Republika Południowej Afryki",
+      "Gwinea",
+      "Kongo",
+      "Angola"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cd",
+    "group": "stolica-cd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Kinszasa?",
+    "answers": [
+      "Demokratyczna Republika Konga",
+      "Maroko",
+      "Sudan",
+      "Sudan Południowy"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ci",
+    "group": "stolica-ci",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Jamusukro?",
+    "answers": [
+      "Sudan",
+      "Sudan Południowy",
+      "Wybrzeże Kości Słoniowej",
+      "Maroko"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Abidżan."
+  },
+  {
+    "id": "sto-o-eg",
+    "group": "stolica-eg",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Kair?",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Republika Południowej Afryki",
+      "Egipt",
+      "Gwinea Bissau"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-er",
+    "group": "stolica-er",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Asmara?",
+    "answers": [
+      "Maroko",
+      "Togo",
+      "Erytrea",
+      "Etiopia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sz",
+    "group": "stolica-sz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Mbabane?",
+    "answers": [
+      "Gabon",
+      "Eswatini",
+      "Namibia",
+      "Erytrea"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Król i parlament mają siedzibę w Lobambie."
+  },
+  {
+    "id": "sto-o-et",
+    "group": "stolica-et",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Addis Abeba?",
+    "answers": [
+      "Kenia",
+      "Burundi",
+      "Etiopia",
+      "Tunezja"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ga",
+    "group": "stolica-ga",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Libreville?",
+    "answers": [
+      "Nigeria",
+      "Republika Środkowoafrykańska",
+      "Egipt",
+      "Gabon"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gm",
+    "group": "stolica-gm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bandżul?",
+    "answers": [
+      "Etiopia",
+      "Mauritius",
+      "Czad",
+      "Gambia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gh",
+    "group": "stolica-gh",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Akra?",
+    "answers": [
+      "Namibia",
+      "Republika Środkowoafrykańska",
+      "Maroko",
+      "Ghana"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gn",
+    "group": "stolica-gn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Konakry?",
+    "answers": [
+      "Mauretania",
+      "Sierra Leone",
+      "Lesotho",
+      "Gwinea"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gw",
+    "group": "stolica-gw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bissau?",
+    "answers": [
+      "Rwanda",
+      "Republika Południowej Afryki",
+      "Gwinea Bissau",
+      "Liberia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ke",
+    "group": "stolica-ke",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Nairobi?",
+    "answers": [
+      "Lesotho",
+      "Egipt",
+      "Burundi",
+      "Kenia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ls",
+    "group": "stolica-ls",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Maseru?",
+    "answers": [
+      "Gwinea Bissau",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Togo",
+      "Lesotho"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lr",
+    "group": "stolica-lr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Monrovia?",
+    "answers": [
+      "Liberia",
+      "Tunezja",
+      "Ghana",
+      "Malawi"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ly",
+    "group": "stolica-ly",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Trypolis?",
+    "answers": [
+      "Tanzania",
+      "Seszele",
+      "Erytrea",
+      "Libia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mg",
+    "group": "stolica-mg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Antananarywa?",
+    "answers": [
+      "Mali",
+      "Eswatini",
+      "Malawi",
+      "Madagaskar"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mw",
+    "group": "stolica-mw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Lilongwe?",
+    "answers": [
+      "Malawi",
+      "Burkina Faso",
+      "Kamerun",
+      "Niger"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ml",
+    "group": "stolica-ml",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bamako?",
+    "answers": [
+      "Mali",
+      "Malawi",
+      "Algieria",
+      "Maroko"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mr",
+    "group": "stolica-mr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Nawakszut?",
+    "answers": [
+      "Mauretania",
+      "Burundi",
+      "Botswana",
+      "Mauritius"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mu",
+    "group": "stolica-mu",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Port Louis?",
+    "answers": [
+      "Mauritius",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Burkina Faso",
+      "Eswatini"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ma",
+    "group": "stolica-ma",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Rabat?",
+    "answers": [
+      "Maroko",
+      "Tanzania",
+      "Gwinea",
+      "Angola"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mz",
+    "group": "stolica-mz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Maputo?",
+    "answers": [
+      "Zambia",
+      "Madagaskar",
+      "Tanzania",
+      "Mozambik"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-na",
+    "group": "stolica-na",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Windhuk?",
+    "answers": [
+      "Liberia",
+      "Senegal",
+      "Namibia",
+      "Republika Zielonego Przylądka"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ne",
+    "group": "stolica-ne",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Niamey?",
+    "answers": [
+      "Niger",
+      "Rwanda",
+      "Somalia",
+      "Benin"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ng",
+    "group": "stolica-ng",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Abudża?",
+    "answers": [
+      "Republika Zielonego Przylądka",
+      "Mozambik",
+      "Gwinea Bissau",
+      "Nigeria"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-rw",
+    "group": "stolica-rw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Kigali?",
+    "answers": [
+      "Rwanda",
+      "Kamerun",
+      "Seszele",
+      "Republika Środkowoafrykańska"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-st",
+    "group": "stolica-st",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest São Tomé?",
+    "answers": [
+      "Kongo",
+      "Ghana",
+      "Wyspy Świętego Tomasza i Książęca",
+      "Angola"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sn",
+    "group": "stolica-sn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Dakar?",
+    "answers": [
+      "Wybrzeże Kości Słoniowej",
+      "Etiopia",
+      "Burkina Faso",
+      "Senegal"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sc",
+    "group": "stolica-sc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Victoria?",
+    "answers": [
+      "Maroko",
+      "Seszele",
+      "Algieria",
+      "Zimbabwe"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sl",
+    "group": "stolica-sl",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Freetown?",
+    "answers": [
+      "Mozambik",
+      "Benin",
+      "Sierra Leone",
+      "Komory"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-so",
+    "group": "stolica-so",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Mogadiszu?",
+    "answers": [
+      "Somalia",
+      "Czad",
+      "Republika Zielonego Przylądka",
+      "Gabon"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-za",
+    "group": "stolica-za",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Pretoria?",
+    "answers": [
+      "Rwanda",
+      "Republika Południowej Afryki",
+      "Tanzania",
+      "Demokratyczna Republika Konga"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ss",
+    "group": "stolica-ss",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Dżuba?",
+    "answers": [
+      "Mauritius",
+      "Sudan Południowy",
+      "Mozambik",
+      "Gambia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sd",
+    "group": "stolica-sd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Chartum?",
+    "answers": [
+      "Etiopia",
+      "Sierra Leone",
+      "Komory",
+      "Sudan"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tz",
+    "group": "stolica-tz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Dodoma?",
+    "answers": [
+      "Gwinea Bissau",
+      "Liberia",
+      "Tanzania",
+      "Burundi"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Dar es Salaam."
+  },
+  {
+    "id": "sto-o-tg",
+    "group": "stolica-tg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Lomé?",
+    "answers": [
+      "Mali",
+      "Libia",
+      "Togo",
+      "Burkina Faso"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tn",
+    "group": "stolica-tn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Tunis?",
+    "answers": [
+      "Zimbabwe",
+      "Somalia",
+      "Gabon",
+      "Tunezja"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ug",
+    "group": "stolica-ug",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Kampala?",
+    "answers": [
+      "Gwinea",
+      "Senegal",
+      "Liberia",
+      "Uganda"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-zm",
+    "group": "stolica-zm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Lusaka?",
+    "answers": [
+      "Kenia",
+      "Zambia",
+      "Gwinea Bissau",
+      "Gwinea"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-zw",
+    "group": "stolica-zw",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Harare?",
+    "answers": [
+      "Zimbabwe",
+      "Rwanda",
+      "Togo",
+      "Kongo"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-af",
+    "group": "stolica-af",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Kabul?",
+    "answers": [
+      "Tajlandia",
+      "Afganistan",
+      "Cypr",
+      "Kirgistan"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-am",
+    "group": "stolica-am",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Erywań?",
+    "answers": [
+      "Korea Północna",
+      "Armenia",
+      "Arabia Saudyjska",
+      "Liban"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-az",
+    "group": "stolica-az",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Baku?",
+    "answers": [
+      "Afganistan",
+      "Malediwy",
+      "Nepal",
+      "Azerbejdżan"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bh",
+    "group": "stolica-bh",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Manama?",
+    "answers": [
+      "Bahrajn",
+      "Korea Północna",
+      "Tajlandia",
+      "Mongolia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bd",
+    "group": "stolica-bd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Dhaka?",
+    "answers": [
+      "Bangladesz",
+      "Zjednoczone Emiraty Arabskie",
+      "Japonia",
+      "Bhutan"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bt",
+    "group": "stolica-bt",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Thimphu?",
+    "answers": [
+      "Bhutan",
+      "Sri Lanka",
+      "Syria",
+      "Uzbekistan"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bn",
+    "group": "stolica-bn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bandar Seri Begawan?",
+    "answers": [
+      "Uzbekistan",
+      "Gruzja",
+      "Brunei",
+      "Iran"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kh",
+    "group": "stolica-kh",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Phnom Penh?",
+    "answers": [
+      "Kambodża",
+      "Filipiny",
+      "Bahrajn",
+      "Katar"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cn",
+    "group": "stolica-cn",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Pekin?",
+    "answers": [
+      "Wietnam",
+      "Korea Południowa",
+      "Tadżykistan",
+      "Chiny"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cy",
+    "group": "stolica-cy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Nikozja?",
+    "answers": [
+      "Cypr",
+      "Indie",
+      "Oman",
+      "Bahrajn"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ge",
+    "group": "stolica-ge",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Tbilisi?",
+    "answers": [
+      "Bangladesz",
+      "Nepal",
+      "Gruzja",
+      "Irak"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-in",
+    "group": "stolica-in",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Nowe Delhi?",
+    "answers": [
+      "Bangladesz",
+      "Mongolia",
+      "Wietnam",
+      "Indie"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Wcześniej stolicą Indii Brytyjskich była Kalkuta."
+  },
+  {
+    "id": "sto-o-ir",
+    "group": "stolica-ir",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Teheran?",
+    "answers": [
+      "Korea Północna",
+      "Iran",
+      "Sri Lanka",
+      "Cypr"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-iq",
+    "group": "stolica-iq",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Bagdad?",
+    "answers": [
+      "Katar",
+      "Jemen",
+      "Irak",
+      "Korea Południowa"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-jp",
+    "group": "stolica-jp",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Tokio?",
+    "answers": [
+      "Jemen",
+      "Tadżykistan",
+      "Japonia",
+      "Mongolia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-jo",
+    "group": "stolica-jo",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Amman?",
+    "answers": [
+      "Mongolia",
+      "Jordania",
+      "Kirgistan",
+      "Iran"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kz",
+    "group": "stolica-kz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Astana?",
+    "answers": [
+      "Japonia",
+      "Kazachstan",
+      "Laos",
+      "Syria"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kg",
+    "group": "stolica-kg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Biszkek?",
+    "answers": [
+      "Turcja",
+      "Kirgistan",
+      "Liban",
+      "Bahrajn"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-la",
+    "group": "stolica-la",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Wientian?",
+    "answers": [
+      "Indie",
+      "Mongolia",
+      "Chiny",
+      "Laos"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lb",
+    "group": "stolica-lb",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Bejrut?",
+    "answers": [
+      "Liban",
+      "Mjanma (Birma)",
+      "Oman",
+      "Gruzja"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-my",
+    "group": "stolica-my",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Kuala Lumpur?",
+    "answers": [
+      "Malezja",
+      "Filipiny",
+      "Katar",
+      "Mjanma (Birma)"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Putrajaya."
+  },
+  {
+    "id": "sto-o-mv",
+    "group": "stolica-mv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Male?",
+    "answers": [
+      "Jemen",
+      "Cypr",
+      "Bhutan",
+      "Malediwy"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mn",
+    "group": "stolica-mn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Ułan Bator?",
+    "answers": [
+      "Tajlandia",
+      "Mongolia",
+      "Chiny",
+      "Bhutan"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mm",
+    "group": "stolica-mm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Naypyidaw?",
+    "answers": [
+      "Mjanma (Birma)",
+      "Jordania",
+      "Arabia Saudyjska",
+      "Japonia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-np",
+    "group": "stolica-np",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Katmandu?",
+    "answers": [
+      "Nepal",
+      "Filipiny",
+      "Azerbejdżan",
+      "Iran"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kp",
+    "group": "stolica-kp",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Pjongjang?",
+    "answers": [
+      "Laos",
+      "Afganistan",
+      "Bahrajn",
+      "Korea Północna"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-om",
+    "group": "stolica-om",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Maskat?",
+    "answers": [
+      "Tadżykistan",
+      "Irak",
+      "Malezja",
+      "Oman"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-pk",
+    "group": "stolica-pk",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Islamabad?",
+    "answers": [
+      "Pakistan",
+      "Irak",
+      "Turcja",
+      "Syria"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ph",
+    "group": "stolica-ph",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Manila?",
+    "answers": [
+      "Bangladesz",
+      "Tadżykistan",
+      "Jemen",
+      "Filipiny"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-qa",
+    "group": "stolica-qa",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Doha?",
+    "answers": [
+      "Armenia",
+      "Gruzja",
+      "Katar",
+      "Cypr"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sa",
+    "group": "stolica-sa",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Rijad?",
+    "answers": [
+      "Syria",
+      "Azerbejdżan",
+      "Arabia Saudyjska",
+      "Iran"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kr",
+    "group": "stolica-kr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Seul?",
+    "answers": [
+      "Brunei",
+      "Cypr",
+      "Korea Południowa",
+      "Armenia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lk",
+    "group": "stolica-lk",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Sri Dźajawardanapura Kotte?",
+    "answers": [
+      "Syria",
+      "Filipiny",
+      "Sri Lanka",
+      "Tadżykistan"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Siedzibą rządu jest Kolombo."
+  },
+  {
+    "id": "sto-o-sy",
+    "group": "stolica-sy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Damaszek?",
+    "answers": [
+      "Chiny",
+      "Oman",
+      "Wietnam",
+      "Syria"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tj",
+    "group": "stolica-tj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Duszanbe?",
+    "answers": [
+      "Kirgistan",
+      "Timor Wschodni",
+      "Tadżykistan",
+      "Malediwy"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-th",
+    "group": "stolica-th",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Bangkok?",
+    "answers": [
+      "Timor Wschodni",
+      "Tadżykistan",
+      "Liban",
+      "Tajlandia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tl",
+    "group": "stolica-tl",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Dili?",
+    "answers": [
+      "Timor Wschodni",
+      "Bhutan",
+      "Turcja",
+      "Chiny"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tr",
+    "group": "stolica-tr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Ankara?",
+    "answers": [
+      "Korea Południowa",
+      "Turcja",
+      "Liban",
+      "Malezja"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Stolicę przeniesiono ze Stambułu do Ankary w 1923 roku."
+  },
+  {
+    "id": "sto-o-tm",
+    "group": "stolica-tm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Aszchabad?",
+    "answers": [
+      "Laos",
+      "Kambodża",
+      "Sri Lanka",
+      "Turkmenistan"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ae",
+    "group": "stolica-ae",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Abu Zabi?",
+    "answers": [
+      "Turkmenistan",
+      "Mongolia",
+      "Zjednoczone Emiraty Arabskie",
+      "Tajlandia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-uz",
+    "group": "stolica-uz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Taszkent?",
+    "answers": [
+      "Malediwy",
+      "Kazachstan",
+      "Irak",
+      "Uzbekistan"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-vn",
+    "group": "stolica-vn",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Hanoi?",
+    "answers": [
+      "Wietnam",
+      "Jordania",
+      "Katar",
+      "Tajlandia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ye",
+    "group": "stolica-ye",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Sana?",
+    "answers": [
+      "Jemen",
+      "Timor Wschodni",
+      "Japonia",
+      "Chiny"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-al",
+    "group": "stolica-al",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Tirana?",
+    "answers": [
+      "Francja",
+      "Dania",
+      "Albania",
+      "Estonia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-at",
+    "group": "stolica-at",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Wiedeń?",
+    "answers": [
+      "Liechtenstein",
+      "Niemcy",
+      "Rosja",
+      "Austria"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-by",
+    "group": "stolica-by",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Mińsk?",
+    "answers": [
+      "Czechy",
+      "Białoruś",
+      "Portugalia",
+      "Węgry"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-be",
+    "group": "stolica-be",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Bruksela?",
+    "answers": [
+      "Szwajcaria",
+      "Belgia",
+      "Austria",
+      "Hiszpania"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ba",
+    "group": "stolica-ba",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Sarajewo?",
+    "answers": [
+      "Bośnia i Hercegowina",
+      "Szwajcaria",
+      "Irlandia",
+      "Dania"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bg",
+    "group": "stolica-bg",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Sofia?",
+    "answers": [
+      "Bułgaria",
+      "Czarnogóra",
+      "Islandia",
+      "Słowacja"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-hr",
+    "group": "stolica-hr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Zagrzeb?",
+    "answers": [
+      "Wielka Brytania",
+      "Chorwacja",
+      "Francja",
+      "Czechy"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cz",
+    "group": "stolica-cz",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Praga?",
+    "answers": [
+      "Czechy",
+      "Austria",
+      "Serbia",
+      "Bośnia i Hercegowina"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-dk",
+    "group": "stolica-dk",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Kopenhaga?",
+    "answers": [
+      "Szwecja",
+      "Dania",
+      "Finlandia",
+      "Portugalia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ee",
+    "group": "stolica-ee",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Tallinn?",
+    "answers": [
+      "Estonia",
+      "Albania",
+      "Ukraina",
+      "Austria"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-fi",
+    "group": "stolica-fi",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Helsinki?",
+    "answers": [
+      "Polska",
+      "Szwajcaria",
+      "Finlandia",
+      "Portugalia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-fr",
+    "group": "stolica-fr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Paryż?",
+    "answers": [
+      "Łotwa",
+      "Francja",
+      "Norwegia",
+      "Chorwacja"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-de",
+    "group": "stolica-de",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Berlin?",
+    "answers": [
+      "Holandia",
+      "Niemcy",
+      "Malta",
+      "Austria"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gr",
+    "group": "stolica-gr",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Ateny?",
+    "answers": [
+      "Liechtenstein",
+      "Grecja",
+      "Rosja",
+      "Ukraina"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-hu",
+    "group": "stolica-hu",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Budapeszt?",
+    "answers": [
+      "Czechy",
+      "Irlandia",
+      "Albania",
+      "Węgry"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-is",
+    "group": "stolica-is",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Reykjavík?",
+    "answers": [
+      "Ukraina",
+      "Estonia",
+      "Serbia",
+      "Islandia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ie",
+    "group": "stolica-ie",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Dublin?",
+    "answers": [
+      "Irlandia",
+      "Malta",
+      "Włochy",
+      "Austria"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-it",
+    "group": "stolica-it",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Rzym?",
+    "answers": [
+      "Bułgaria",
+      "Słowenia",
+      "Włochy",
+      "Irlandia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lv",
+    "group": "stolica-lv",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Ryga?",
+    "answers": [
+      "Norwegia",
+      "Łotwa",
+      "Portugalia",
+      "Słowacja"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-li",
+    "group": "stolica-li",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Vaduz?",
+    "answers": [
+      "Czechy",
+      "Islandia",
+      "Belgia",
+      "Liechtenstein"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lt",
+    "group": "stolica-lt",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Wilno?",
+    "answers": [
+      "Litwa",
+      "Wielka Brytania",
+      "Holandia",
+      "Malta"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-mt",
+    "group": "stolica-mt",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Valletta?",
+    "answers": [
+      "Malta",
+      "Łotwa",
+      "Rosja",
+      "Serbia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Miasto zbudowali joannici po wielkim oblężeniu w 1565 roku."
+  },
+  {
+    "id": "sto-o-md",
+    "group": "stolica-md",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Kiszyniów?",
+    "answers": [
+      "Macedonia Północna",
+      "Norwegia",
+      "Węgry",
+      "Mołdawia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-me",
+    "group": "stolica-me",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Podgorica?",
+    "answers": [
+      "Węgry",
+      "Ukraina",
+      "Czarnogóra",
+      "Mołdawia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-nl",
+    "group": "stolica-nl",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Amsterdam?",
+    "answers": [
+      "Austria",
+      "Holandia",
+      "Liechtenstein",
+      "Niemcy"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Rząd ma siedzibę w Hadze."
+  },
+  {
+    "id": "sto-o-mk",
+    "group": "stolica-mk",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Skopje?",
+    "answers": [
+      "Serbia",
+      "Macedonia Północna",
+      "Rosja",
+      "Czarnogóra"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-no",
+    "group": "stolica-no",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Oslo?",
+    "answers": [
+      "Czechy",
+      "Albania",
+      "Serbia",
+      "Norwegia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-pl",
+    "group": "stolica-pl",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Warszawa?",
+    "answers": [
+      "Polska",
+      "Słowacja",
+      "Finlandia",
+      "Portugalia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-pt",
+    "group": "stolica-pt",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Lizbona?",
+    "answers": [
+      "Grecja",
+      "Portugalia",
+      "Łotwa",
+      "Irlandia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ro",
+    "group": "stolica-ro",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Bukareszt?",
+    "answers": [
+      "Rumunia",
+      "Wielka Brytania",
+      "Dania",
+      "Macedonia Północna"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ru",
+    "group": "stolica-ru",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Moskwa?",
+    "answers": [
+      "Szwecja",
+      "Bułgaria",
+      "Łotwa",
+      "Rosja"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-rs",
+    "group": "stolica-rs",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Belgrad?",
+    "answers": [
+      "Portugalia",
+      "Czarnogóra",
+      "Liechtenstein",
+      "Serbia"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sk",
+    "group": "stolica-sk",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Bratysława?",
+    "answers": [
+      "Słowacja",
+      "Belgia",
+      "Czechy",
+      "Dania"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-si",
+    "group": "stolica-si",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Lublana?",
+    "answers": [
+      "Serbia",
+      "Słowenia",
+      "Niemcy",
+      "Malta"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-es",
+    "group": "stolica-es",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Madryt?",
+    "answers": [
+      "Chorwacja",
+      "Słowenia",
+      "Włochy",
+      "Hiszpania"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-se",
+    "group": "stolica-se",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Sztokholm?",
+    "answers": [
+      "Słowenia",
+      "Szwecja",
+      "Hiszpania",
+      "Islandia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ch",
+    "group": "stolica-ch",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Berno?",
+    "answers": [
+      "Bułgaria",
+      "Hiszpania",
+      "Szwajcaria",
+      "Ukraina"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ua",
+    "group": "stolica-ua",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Kijów?",
+    "answers": [
+      "Słowenia",
+      "Holandia",
+      "Ukraina",
+      "Szwajcaria"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gb",
+    "group": "stolica-gb",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Londyn?",
+    "answers": [
+      "Wielka Brytania",
+      "Czechy",
+      "Francja",
+      "Irlandia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ag",
+    "group": "stolica-ag",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Saint John’s?",
+    "answers": [
+      "Bahamy",
+      "Antigua i Barbuda",
+      "Dominikana",
+      "Dominika"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ar",
+    "group": "stolica-ar",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Buenos Aires?",
+    "answers": [
+      "Wenezuela",
+      "Argentyna",
+      "Gujana",
+      "Surinam"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bs",
+    "group": "stolica-bs",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Nassau?",
+    "answers": [
+      "Bahamy",
+      "Argentyna",
+      "Barbados",
+      "Saint Lucia"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bb",
+    "group": "stolica-bb",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Bridgetown?",
+    "answers": [
+      "Peru",
+      "Barbados",
+      "Gujana",
+      "Antigua i Barbuda"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bz",
+    "group": "stolica-bz",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Belmopan?",
+    "answers": [
+      "Barbados",
+      "Belize",
+      "Paragwaj",
+      "Salwador"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-bo",
+    "group": "stolica-bo",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Sucre?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Kuba",
+      "Boliwia",
+      "Dominika"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Rząd i parlament mają siedzibę w La Paz."
+  },
+  {
+    "id": "sto-o-br",
+    "group": "stolica-br",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Brasília?",
+    "answers": [
+      "Dominikana",
+      "Brazylia",
+      "Grenada",
+      "Argentyna"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Zbudowano ją od podstaw, stolicą jest od 1960 roku."
+  },
+  {
+    "id": "sto-o-ca",
+    "group": "stolica-ca",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Ottawa?",
+    "answers": [
+      "Surinam",
+      "Barbados",
+      "Saint Lucia",
+      "Kanada"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Największym miastem Kanady jest Toronto."
+  },
+  {
+    "id": "sto-o-cl",
+    "group": "stolica-cl",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Santiago?",
+    "answers": [
+      "Nikaragua",
+      "Haiti",
+      "Boliwia",
+      "Chile"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-co",
+    "group": "stolica-co",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Bogota?",
+    "answers": [
+      "Bahamy",
+      "Kolumbia",
+      "Haiti",
+      "Stany Zjednoczone"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cr",
+    "group": "stolica-cr",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest San José?",
+    "answers": [
+      "Salwador",
+      "Kostaryka",
+      "Grenada",
+      "Bahamy"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-cu",
+    "group": "stolica-cu",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Hawana?",
+    "answers": [
+      "Boliwia",
+      "Kuba",
+      "Chile",
+      "Saint Vincent i Grenadyny"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-dm",
+    "group": "stolica-dm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Roseau?",
+    "answers": [
+      "Argentyna",
+      "Dominika",
+      "Grenada",
+      "Chile"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-do",
+    "group": "stolica-do",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Santo Domingo?",
+    "answers": [
+      "Dominikana",
+      "Saint Kitts i Nevis",
+      "Chile",
+      "Surinam"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ec",
+    "group": "stolica-ec",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Quito?",
+    "answers": [
+      "Brazylia",
+      "Jamajka",
+      "Dominikana",
+      "Ekwador"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sv",
+    "group": "stolica-sv",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest San Salvador?",
+    "answers": [
+      "Ekwador",
+      "Salwador",
+      "Surinam",
+      "Argentyna"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gd",
+    "group": "stolica-gd",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Saint George’s?",
+    "answers": [
+      "Saint Lucia",
+      "Honduras",
+      "Paragwaj",
+      "Grenada"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-gy",
+    "group": "stolica-gy",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Georgetown?",
+    "answers": [
+      "Gujana",
+      "Wenezuela",
+      "Kanada",
+      "Argentyna"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ht",
+    "group": "stolica-ht",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Port-au-Prince?",
+    "answers": [
+      "Haiti",
+      "Dominika",
+      "Kostaryka",
+      "Kuba"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-hn",
+    "group": "stolica-hn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Tegucigalpa?",
+    "answers": [
+      "Honduras",
+      "Urugwaj",
+      "Kanada",
+      "Dominika"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-jm",
+    "group": "stolica-jm",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Kingston?",
+    "answers": [
+      "Saint Kitts i Nevis",
+      "Dominikana",
+      "Jamajka",
+      "Kolumbia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ni",
+    "group": "stolica-ni",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Managua?",
+    "answers": [
+      "Argentyna",
+      "Nikaragua",
+      "Kanada",
+      "Kostaryka"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-py",
+    "group": "stolica-py",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Asunción?",
+    "answers": [
+      "Paragwaj",
+      "Saint Vincent i Grenadyny",
+      "Chile",
+      "Antigua i Barbuda"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-pe",
+    "group": "stolica-pe",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Lima?",
+    "answers": [
+      "Dominika",
+      "Peru",
+      "Dominikana",
+      "Wenezuela"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-kn",
+    "group": "stolica-kn",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Basseterre?",
+    "answers": [
+      "Grenada",
+      "Saint Kitts i Nevis",
+      "Haiti",
+      "Honduras"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-lc",
+    "group": "stolica-lc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Castries?",
+    "answers": [
+      "Saint Lucia",
+      "Barbados",
+      "Kuba",
+      "Belize"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-vc",
+    "group": "stolica-vc",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Kingstown?",
+    "answers": [
+      "Stany Zjednoczone",
+      "Peru",
+      "Saint Vincent i Grenadyny",
+      "Kolumbia"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sr",
+    "group": "stolica-sr",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Paramaribo?",
+    "answers": [
+      "Saint Kitts i Nevis",
+      "Haiti",
+      "Surinam",
+      "Kostaryka"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-tt",
+    "group": "stolica-tt",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Port-of-Spain?",
+    "answers": [
+      "Saint Kitts i Nevis",
+      "Boliwia",
+      "Chile",
+      "Trynidad i Tobago"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-us",
+    "group": "stolica-us",
+    "category": "stolice",
+    "difficulty": 1,
+    "question": "Stolicą którego państwa jest Waszyngton?",
+    "answers": [
+      "Peru",
+      "Wenezuela",
+      "Argentyna",
+      "Stany Zjednoczone"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-uy",
+    "group": "stolica-uy",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Montevideo?",
+    "answers": [
+      "Urugwaj",
+      "Stany Zjednoczone",
+      "Trynidad i Tobago",
+      "Salwador"
+    ],
+    "correct": 0,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ve",
+    "group": "stolica-ve",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Caracas?",
+    "answers": [
+      "Argentyna",
+      "Kolumbia",
+      "Brazylia",
+      "Wenezuela"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-au",
+    "group": "stolica-au",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Canberra?",
+    "answers": [
+      "Nowa Zelandia",
+      "Wyspy Salomona",
+      "Australia",
+      "Mikronezja"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Wybrano ją w 1909 roku jako kompromis między Sydney a Melbourne."
+  },
+  {
+    "id": "sto-o-fj",
+    "group": "stolica-fj",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Suva?",
+    "answers": [
+      "Wyspy Salomona",
+      "Fidżi",
+      "Papua-Nowa Gwinea",
+      "Australia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-fm",
+    "group": "stolica-fm",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Palikir?",
+    "answers": [
+      "Australia",
+      "Mikronezja",
+      "Samoa",
+      "Tonga"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-nz",
+    "group": "stolica-nz",
+    "category": "stolice",
+    "difficulty": 2,
+    "question": "Stolicą którego państwa jest Wellington?",
+    "answers": [
+      "Mikronezja",
+      "Australia",
+      "Nowa Zelandia",
+      "Samoa"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07",
+    "fact": "Największym miastem kraju jest Auckland."
+  },
+  {
+    "id": "sto-o-pg",
+    "group": "stolica-pg",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Port Moresby?",
+    "answers": [
+      "Vanuatu",
+      "Nowa Zelandia",
+      "Papua-Nowa Gwinea",
+      "Wyspy Salomona"
+    ],
+    "correct": 2,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-ws",
+    "group": "stolica-ws",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Apia?",
+    "answers": [
+      "Wyspy Salomona",
+      "Samoa",
+      "Nowa Zelandia",
+      "Mikronezja"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-sb",
+    "group": "stolica-sb",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Honiara?",
+    "answers": [
+      "Nowa Zelandia",
+      "Wyspy Salomona",
+      "Mikronezja",
+      "Papua-Nowa Gwinea"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-to",
+    "group": "stolica-to",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Nuku’alofa?",
+    "answers": [
+      "Samoa",
+      "Wyspy Salomona",
+      "Vanuatu",
+      "Tonga"
+    ],
+    "correct": 3,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "sto-o-vu",
+    "group": "stolica-vu",
+    "category": "stolice",
+    "difficulty": 3,
+    "question": "Stolicą którego państwa jest Port Vila?",
+    "answers": [
+      "Australia",
+      "Vanuatu",
+      "Papua-Nowa Gwinea",
+      "Nowa Zelandia"
+    ],
+    "correct": 1,
+    "source": "https://www.gov.pl/attachment/b21b1ef9-aa8b-4a4f-bdc1-fbe0f0e1943e",
+    "verified": "2026-12-07"
   }
 ]

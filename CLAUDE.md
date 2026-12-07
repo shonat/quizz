@@ -207,7 +207,7 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 | Prawda czy fałsz? (dziwne, ale prawdziwe) | dziwne | 20 |
 | Flagi (pytania obrazkowe) | flagi | 388 (194 „Jakiego państwa to flaga?” + 194 „Wskaż flagę: …”) |
 | Kontury państw (pytania obrazkowe) | kontury | 40 |
-| Stolice państw | stolice | 175 |
+| Stolice państw | stolice | 350 (175 „Jakie miasto jest stolicą…?” + 175 „Stolicą którego państwa jest…?”) |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
 
