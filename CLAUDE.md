@@ -212,6 +212,8 @@ Pytanie może mieć obrazek w treści albo obrazki zamiast tekstowych odpowiedzi
 | Kontury państw (pytania obrazkowe) | kontury | 40 |
 | Stolice państw | stolice | 350 (175 „Jakie miasto jest stolicą…?” + 175 „Stolicą którego państwa jest…?”) |
 | Mapy świata (pytania obrazkowe) | mapy | 150 („Jakie państwo zaznaczono na mapie?”) |
+| Historia Polski | histpl | 60 (`historia-polski.json`, od chrztu do NATO) |
+| Historia świata (podstawy) | histsw | 60 (`historia-swiata.json`, od piramid do rozpadu ZSRR) |
 
 Dla każdej kategorii mieszanka trudności: ok. 40% łatwe, 40% średnie, 20% trudne.
 

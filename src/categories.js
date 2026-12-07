@@ -14,7 +14,9 @@ const CATEGORIES = [
   { id: 'flagi', name: 'Flagi', icon: '🚩' },
   { id: 'kontury', name: 'Kontury państw', icon: '🗺️' },
   { id: 'stolice', name: 'Stolice państw', icon: '🏛️' },
-  { id: 'mapy', name: 'Mapy świata', icon: '📍' }
+  { id: 'mapy', name: 'Mapy świata', icon: '📍' },
+  { id: 'histpl', name: 'Historia Polski', icon: '📜' },
+  { id: 'histsw', name: 'Historia świata', icon: '🏺' }
 ];
 const BY_ID = {};
 CATEGORIES.forEach(c => { BY_ID[c.id] = c; });

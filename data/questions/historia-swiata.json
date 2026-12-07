@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hsw-0001",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Dla którego faraona zbudowano Wielką Piramidę w Gizie?",
+    "answers": [
+      "Tutanchamona",
+      "Ramzesa II",
+      "Kleopatry",
+      "Cheopsa"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Piramida_Cheopsa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0002",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Grobowiec którego faraona odkrył Howard Carter w 1922 roku?",
+    "answers": [
+      "Cheopsa",
+      "Ramzesa II",
+      "Tutanchamona",
+      "Echnatona"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Tutanchamon",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0003",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jakim pismem posługiwali się starożytni Egipcjanie?",
+    "answers": [
+      "Pismem klinowym",
+      "Hieroglifami",
+      "Runami",
+      "Cyrylicą"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Hieroglify",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0004",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Kto odczytał egipskie hieroglify dzięki kamieniowi z Rosetty?",
+    "answers": [
+      "Jean-François Champollion",
+      "Howard Carter",
+      "Heinrich Schliemann",
+      "Napoleon Bonaparte"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Kamie%C5%84_z_Rosetty",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0005",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jak miała na imię ostatnia królowa starożytnego Egiptu, związana z Cezarem i Markiem Antoniuszem?",
+    "answers": [
+      "Nefertiti",
+      "Hatszepsut",
+      "Semiramida",
+      "Kleopatra"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kleopatra",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0006",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "W jakim państwie spisano słynny kodeks praw Hammurabiego?",
+    "answers": [
+      "W Egipcie",
+      "W Rzymie",
+      "W Babilonii",
+      "W Grecji"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Kodeks_Hammurabiego",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0007",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Które greckie miasto-państwo słynęło z surowego wychowania wojowników?",
+    "answers": [
+      "Ateny",
+      "Sparta",
+      "Troja",
+      "Kartagina"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Sparta",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0008",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Na jakim wzgórzu w Atenach stoi Partenon?",
+    "answers": [
+      "Na Akropolu",
+      "Na Palatynie",
+      "Na Kapitolu",
+      "Na Olimpie"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Partenon",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0009",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Kto był nauczycielem Aleksandra Wielkiego?",
+    "answers": [
+      "Platon",
+      "Sokrates",
+      "Pitagoras",
+      "Arystoteles"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Aleksander_Macedo%C5%84ski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0010",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Z jakiego królestwa pochodził Aleksander Wielki?",
+    "answers": [
+      "Ze Sparty",
+      "Z Persji",
+      "Z Macedonii",
+      "Z Kartaginy"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Aleksander_Macedo%C5%84ski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0011",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jak według legendy nazywali się bracia, założyciele Rzymu?",
+    "answers": [
+      "Kastor i Polluks",
+      "Romulus i Remus",
+      "Ozyrys i Set",
+      "Achilles i Patroklos"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Romulus_i_Remus",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0012",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Który kartagiński wódz przeszedł przez Alpy ze słoniami?",
+    "answers": [
+      "Hannibal",
+      "Juliusz Cezar",
+      "Aleksander Wielki",
+      "Attyla"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Hannibal",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0013",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Który rzymski wódz przekroczył rzekę Rubikon w 49 roku p.n.e.?",
+    "answers": [
+      "Hannibal",
+      "Spartakus",
+      "Neron",
+      "Juliusz Cezar"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Rubikon",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0014",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Kto był pierwszym cesarzem rzymskim?",
+    "answers": [
+      "Juliusz Cezar",
+      "Neron",
+      "Oktawian August",
+      "Kaligula"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Oktawian_August",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0015",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Które miasto zasypał wybuch Wezuwiusza w 79 roku?",
+    "answers": [
+      "Rzym",
+      "Pompeje",
+      "Ateny",
+      "Kartaginę"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Pompeje_(stanowisko_archeologiczne)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0016",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "W której rzymskiej prowincji zbudowano Wał Hadriana?",
+    "answers": [
+      "W Brytanii",
+      "W Galii",
+      "W Egipcie",
+      "W Hiszpanii"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Wa%C5%82_Hadriana",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0017",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W którym roku upadło Cesarstwo Zachodniorzymskie?",
+    "answers": [
+      "1453",
+      "966",
+      "1066",
+      "476"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Cesarstwo_zachodniorzymskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0018",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Jak nazywał się wódz Hunów, zwany „biczem Bożym”?",
+    "answers": [
+      "Czyngis-chan",
+      "Alaryk",
+      "Attyla",
+      "Hannibal"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Attyla",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0019",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jak nazywa się epoka w dziejach Europy między starożytnością a nowożytnością?",
+    "answers": [
+      "Renesans",
+      "Średniowiecze",
+      "Oświecenie",
+      "Barok"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/%C5%9Aredniowiecze",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0020",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Kto koronował się na cesarza w Rzymie w 800 roku?",
+    "answers": [
+      "Karol Wielki",
+      "Otto I",
+      "Fryderyk Barbarossa",
+      "Napoleon"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Karol_Wielki",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0021",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Skąd pochodzili wikingowie?",
+    "answers": [
+      "Z Hiszpanii",
+      "Z Grecji",
+      "Z Afryki Północnej",
+      "Ze Skandynawii"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wikingowie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0022",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Który wiking dotarł do Ameryki Północnej około 1000 roku?",
+    "answers": [
+      "Eryk Rudy",
+      "Ragnar Lodbrok",
+      "Leif Eriksson",
+      "Harald Sinozęby"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Leif_Eriksson",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0023",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Kto podbił Anglię po bitwie pod Hastings w 1066 roku?",
+    "answers": [
+      "Ryszard Lwie Serce",
+      "Wilhelm Zdobywca",
+      "Henryk VIII",
+      "Alfred Wielki"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Hastings",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0024",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Kto założył imperium mongolskie?",
+    "answers": [
+      "Czyngis-chan",
+      "Attyla",
+      "Timur",
+      "Kubilaj-chan"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Czyngis-chan",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0025",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Który wenecki kupiec opisał swoją podróż do Chin?",
+    "answers": [
+      "Vasco da Gama",
+      "Amerigo Vespucci",
+      "Ferdynand Magellan",
+      "Marco Polo"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Marco_Polo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0026",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jak nazywał się dawny szlak handlowy łączący Chiny z Europą?",
+    "answers": [
+      "Bursztynowy szlak",
+      "Szlak solny",
+      "Jedwabny szlak",
+      "Szlak przypraw"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Jedwabny_Szlak",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0027",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Za kogo walczyła Joanna d’Arc w wojnie stuletniej?",
+    "answers": [
+      "Za Anglię",
+      "Za Francję",
+      "Za Hiszpanię",
+      "Za Szkocję"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Joanna_d%E2%80%99Arc",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0028",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Jaka choroba wywołała w XIV wieku epidemię zwaną czarną śmiercią?",
+    "answers": [
+      "Dżuma",
+      "Ospa",
+      "Cholera",
+      "Grypa"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Czarna_%C5%9Bmier%C4%87",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0029",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "W którym roku Turcy zdobyli Konstantynopol?",
+    "answers": [
+      "1492",
+      "1410",
+      "1683",
+      "1453"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Upadek_Konstantynopola",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0030",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W jakim kraju narodził się renesans?",
+    "answers": [
+      "We Francji",
+      "W Anglii",
+      "We Włoszech",
+      "W Niemczech"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Renesans",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0031",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Który żeglarz jako pierwszy dopłynął morzem z Europy do Indii, w 1498 roku?",
+    "answers": [
+      "Krzysztof Kolumb",
+      "Vasco da Gama",
+      "Ferdynand Magellan",
+      "James Cook"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Vasco_da_Gama",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0032",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Wyprawa którego żeglarza jako pierwsza opłynęła Ziemię w latach 1519–1522?",
+    "answers": [
+      "Ferdynanda Magellana",
+      "Krzysztofa Kolumba",
+      "Vasco da Gamy",
+      "Jamesa Cooka"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Ferdynand_Magellan",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0033",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Od imienia którego żeglarza pochodzi nazwa Ameryki?",
+    "answers": [
+      "Krzysztofa Kolumba",
+      "Jana Cabota",
+      "Hernána Cortésa",
+      "Ameriga Vespucciego"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Amerigo_Vespucci",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0034",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Który konkwistador podbił państwo Azteków?",
+    "answers": [
+      "Francisco Pizarro",
+      "Krzysztof Kolumb",
+      "Hernán Cortés",
+      "Ferdynand Magellan"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0035",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Za panowania której królowej Anglia pokonała hiszpańską Wielką Armadę w 1588 roku?",
+    "answers": [
+      "Wiktorii",
+      "Elżbiety I",
+      "Marii Stuart",
+      "Anny"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wielka_Armada",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0036",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Ile żon miał angielski król Henryk VIII?",
+    "answers": [
+      "6",
+      "3",
+      "8",
+      "4"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Henryk_VIII_Tudor",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0037",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Który król Francji był nazywany Królem Słońce?",
+    "answers": [
+      "Ludwik XVI",
+      "Karol Wielki",
+      "Franciszek I",
+      "Ludwik XIV"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Ludwik_XIV",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0038",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W którym roku Stany Zjednoczone ogłosiły Deklarację niepodległości?",
+    "answers": [
+      "1789",
+      "1812",
+      "1776",
+      "1492"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Deklaracja_niepodleg%C5%82o%C5%9Bci_Stan%C3%B3w_Zjednoczonych",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0039",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Zdobycie której twierdzy 14 lipca 1789 roku rozpoczęło rewolucję francuską?",
+    "answers": [
+      "Luwru",
+      "Bastylii",
+      "Wersalu",
+      "Tower"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bastylia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0040",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Kto w 1804 roku koronował się na cesarza Francuzów?",
+    "answers": [
+      "Napoleon Bonaparte",
+      "Ludwik XIV",
+      "Karol Wielki",
+      "Ludwik XVI"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Napoleon_Bonaparte",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0041",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W której bitwie Napoleon poniósł ostateczną klęskę w 1815 roku?",
+    "answers": [
+      "Pod Austerlitz",
+      "Pod Lipskiem",
+      "Pod Borodino",
+      "Pod Waterloo"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Waterloo",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0042",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Na której wyspie zmarł Napoleon na wygnaniu?",
+    "answers": [
+      "Na Elbie",
+      "Na Korsyce",
+      "Na Wyspie Świętej Heleny",
+      "Na Malcie"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Napoleon_Bonaparte",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0043",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W którym kraju zaczęła się rewolucja przemysłowa?",
+    "answers": [
+      "We Francji",
+      "W Wielkiej Brytanii",
+      "W Niemczech",
+      "W USA"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Rewolucja_przemys%C5%82owa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0044",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Jaką maszynę udoskonalił James Watt?",
+    "answers": [
+      "Maszynę parową",
+      "Żarówkę",
+      "Telegraf",
+      "Silnik elektryczny"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/James_Watt",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0045",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W którym kraju toczyła się wojna secesyjna w latach 1861–1865?",
+    "answers": [
+      "W Hiszpanii",
+      "W Meksyku",
+      "W Wielkiej Brytanii",
+      "W USA"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Wojna_secesyjna",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0046",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Który prezydent USA ogłosił w 1863 roku Proklamację emancypacji, uwalniającą niewolników?",
+    "answers": [
+      "George Washington",
+      "Theodore Roosevelt",
+      "Abraham Lincoln",
+      "Thomas Jefferson"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Abraham_Lincoln",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0047",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W którym roku bracia Wright odbyli pierwszy lot samolotem?",
+    "answers": [
+      "1869",
+      "1903",
+      "1927",
+      "1914"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bracia_Wright",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0048",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "Kto w 1927 roku jako pierwszy przeleciał samotnie nad Atlantykiem bez lądowania?",
+    "answers": [
+      "Charles Lindbergh",
+      "Amelia Earhart",
+      "Orville Wright",
+      "Louis Blériot"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Charles_Lindbergh",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0049",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W którym mieście zamach na arcyksięcia Franciszka Ferdynanda dał początek I wojnie światowej?",
+    "answers": [
+      "W Wiedniu",
+      "W Belgradzie",
+      "W Berlinie",
+      "W Sarajewie"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Zamach_w_Sarajewie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0050",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W którym roku zakończyła się I wojna światowa?",
+    "answers": [
+      "1914",
+      "1920",
+      "1918",
+      "1939"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/I_wojna_%C5%9Bwiatowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0051",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W którym roku wybuchła II wojna światowa?",
+    "answers": [
+      "1914",
+      "1939",
+      "1941",
+      "1945"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/II_wojna_%C5%9Bwiatowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0052",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "W którym roku zakończyła się II wojna światowa?",
+    "answers": [
+      "1945",
+      "1944",
+      "1949",
+      "1939"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/II_wojna_%C5%9Bwiatowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0053",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Które państwo zaatakowało amerykańską bazę Pearl Harbor w 1941 roku?",
+    "answers": [
+      "Niemcy",
+      "Włochy",
+      "ZSRR",
+      "Japonia"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Atak_na_Pearl_Harbor",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0054",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Gdzie wylądowali alianci 6 czerwca 1944 roku, w tak zwanym D-Day?",
+    "answers": [
+      "W Bretanii",
+      "Na Sycylii",
+      "W Normandii",
+      "W Holandii"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Operacja_Overlord",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0055",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Kto był premierem Wielkiej Brytanii przez większość II wojny światowej?",
+    "answers": [
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Margaret Thatcher",
+      "Clement Attlee"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Winston_Churchill",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0056",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Jaką organizację powołano w 1945 roku, by strzec pokoju na świecie?",
+    "answers": [
+      "ONZ",
+      "NATO",
+      "Unię Europejską",
+      "Ligę Narodów"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Organizacja_Narod%C3%B3w_Zjednoczonych",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0057",
+    "category": "histsw",
+    "difficulty": 3,
+    "question": "W którym roku zbudowano mur berliński?",
+    "answers": [
+      "1945",
+      "1989",
+      "1953",
+      "1961"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Mur_Berli%C5%84ski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0058",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "W którym roku rozpadł się Związek Radziecki?",
+    "answers": [
+      "1989",
+      "1985",
+      "1991",
+      "1999"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Rozpad_ZSRR",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0059",
+    "category": "histsw",
+    "difficulty": 1,
+    "question": "Którego państwa pierwszym czarnoskórym prezydentem był Nelson Mandela?",
+    "answers": [
+      "Kenii",
+      "RPA",
+      "Nigerii",
+      "Egiptu"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Nelson_Mandela",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hsw-0060",
+    "category": "histsw",
+    "difficulty": 2,
+    "question": "Kto wygłosił w 1963 roku słynne przemówienie „I Have a Dream” („Mam marzenie”)?",
+    "answers": [
+      "Martin Luther King",
+      "Malcolm X",
+      "John F. Kennedy",
+      "Nelson Mandela"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Martin_Luther_King",
+    "verified": "2026-12-07"
+  }
+]

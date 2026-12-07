@@ -6,7 +6,7 @@ const { CATEGORIES } = require('./categories');
 
 const PREFIX = {
   ogolna: 'ogo', polska: 'pol', swiat: 'swi', muzyka: 'muz', film: 'fil',
-  sport: 'spo', nauka: 'nau', jedzenie: 'jed', tech: 'tec', dziwne: 'dzi', flagi: 'fla', kontury: 'kon', stolice: 'sto', mapy: 'map'
+  sport: 'spo', nauka: 'nau', jedzenie: 'jed', tech: 'tec', dziwne: 'dzi', flagi: 'fla', kontury: 'kon', stolice: 'sto', mapy: 'map', histpl: 'hpl', histsw: 'hsw'
 };
 const CAT_IDS = CATEGORIES.map(c => c.id);
 const RISKY = /\b(obecnie|aktualnie|najnowsz\w*|w tym roku|dzisiaj|teraz)\b/i;

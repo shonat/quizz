@@ -1,0 +1,902 @@
+[
+  {
+    "id": "hpl-0001",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "W którym roku Polska przyjęła chrzest?",
+    "answers": [
+      "1000",
+      "1025",
+      "1138",
+      "966"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Chrzest_Polski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0002",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jak miała na imię czeska księżniczka, żona Mieszka I?",
+    "answers": [
+      "Rycheza",
+      "Bona",
+      "Dobrawa",
+      "Elżbieta"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Dobrawa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0003",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jak nazywa się spotkanie Bolesława Chrobrego z cesarzem Ottonem III w 1000 roku?",
+    "answers": [
+      "Hołd pruski",
+      "Zjazd gnieźnieński",
+      "Pokój toruński",
+      "Unia w Krewie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Zjazd_gnie%C5%BAnie%C5%84ski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0004",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Który władca Polski wygrał bitwę pod Cedynią w 972 roku?",
+    "answers": [
+      "Mieszko I",
+      "Bolesław Chrobry",
+      "Kazimierz Wielki",
+      "Władysław Łokietek"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Cedyni%C4%85",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0005",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "W jakiej księdze zapisano najstarsze zapisane zdanie po polsku?",
+    "answers": [
+      "Kazaniach świętokrzyskich",
+      "Psałterzu floriańskim",
+      "Kronice Galla Anonima",
+      "Księdze henrykowskiej"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Ksi%C4%99ga_henrykowska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0006",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Który książę sprowadził do Polski Krzyżaków?",
+    "answers": [
+      "Bolesław Chrobry",
+      "Kazimierz Wielki",
+      "Konrad Mazowiecki",
+      "Władysław Jagiełło"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Konrad_I_mazowiecki",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0007",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jaki przydomek nosił Władysław I, ojciec Kazimierza Wielkiego?",
+    "answers": [
+      "Laskonogi",
+      "Łokietek",
+      "Śmiały",
+      "Hermanowic"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82adys%C5%82aw_I_%C5%81okietek",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0008",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Który król był ostatnim władcą Polski z dynastii Piastów?",
+    "answers": [
+      "Kazimierz Wielki",
+      "Bolesław Chrobry",
+      "Władysław Łokietek",
+      "Mieszko II"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Kazimierz_III_Wielki",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0009",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Która władczyni Polski poślubiła Władysława Jagiełłę w 1386 roku?",
+    "answers": [
+      "Bona Sforza",
+      "Dobrawa",
+      "Barbara Radziwiłłówna",
+      "Jadwiga Andegaweńska"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Jadwiga_Andegawe%C5%84ska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0010",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Z którym państwem związała Polskę unia w Krewie z 1385 roku?",
+    "answers": [
+      "Z Węgrami",
+      "Z Czechami",
+      "Z Litwą",
+      "Ze Szwecją"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Unia_w_Krewie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0011",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Kto był pierwszym królem Polski z dynastii Jagiellonów?",
+    "answers": [
+      "Kazimierz Wielki",
+      "Władysław Jagiełło",
+      "Ludwik Węgierski",
+      "Zygmunt Stary"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Jagiellonowie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0012",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Z jakim zakonem walczyło wojsko polsko-litewskie pod Grunwaldem?",
+    "answers": [
+      "Z krzyżackim",
+      "Z templariuszami",
+      "Z joannitami",
+      "Z mieczowym"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Grunwaldem",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0013",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Który wielki mistrz krzyżacki zginął w bitwie pod Grunwaldem?",
+    "answers": [
+      "Albrecht Hohenzollern",
+      "Konrad von Wallenrode",
+      "Hermann von Salza",
+      "Ulrich von Jungingen"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Ulrich_von_Jungingen",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0014",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Który król Polski zginął w bitwie pod Warną w 1444 roku?",
+    "answers": [
+      "Ludwik Węgierski",
+      "Jan Olbracht",
+      "Władysław Warneńczyk",
+      "Aleksander Jagiellończyk"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/W%C5%82adys%C5%82aw_III_Warne%C5%84czyk",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0015",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Którą wojnę z Krzyżakami zakończył drugi pokój toruński w 1466 roku?",
+    "answers": [
+      "Wojnę stuletnią",
+      "Wojnę trzynastoletnią",
+      "Wojnę północną",
+      "Wojnę trzydziestoletnią"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Wojna_trzynastoletnia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0016",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Kto złożył hołd pruski królowi Zygmuntowi Staremu w 1525 roku?",
+    "answers": [
+      "Albrecht Hohenzollern",
+      "Ulrich von Jungingen",
+      "Iwan Groźny",
+      "Gustaw Adolf"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Ho%C5%82d_pruski_1525",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0017",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jak nazywała się włoska żona króla Zygmunta Starego?",
+    "answers": [
+      "Barbara Radziwiłłówna",
+      "Maria Kazimiera",
+      "Jadwiga",
+      "Bona Sforza"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Bona_Sforza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0018",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jak nazywał się słynny błazen z czasów Zygmunta Starego, uwieczniony przez Matejkę?",
+    "answers": [
+      "Pan Twardowski",
+      "Zagłoba",
+      "Stańczyk",
+      "Wernyhora"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Sta%C5%84czyk",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0019",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Mikołaj Kopernik opisał budowę Układu Słonecznego w dziele…",
+    "answers": [
+      "„Kronika polska”",
+      "„O obrotach sfer niebieskich”",
+      "„Pan Tadeusz”",
+      "„Dialog o dwóch układach”"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Miko%C5%82aj_Kopernik",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0020",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Kto był ostatnim królem Polski z dynastii Jagiellonów?",
+    "answers": [
+      "Zygmunt II August",
+      "Zygmunt III Waza",
+      "Stefan Batory",
+      "Henryk Walezy"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Zygmunt_II_August",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0021",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Który król elekcyjny po kilku miesiącach uciekł z Polski, by objąć tron Francji?",
+    "answers": [
+      "Stefan Batory",
+      "Jan Kazimierz",
+      "August II Mocny",
+      "Henryk Walezy"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Henryk_III_Walezy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0022",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Z jakiego kraju przybył do Polski król Stefan Batory?",
+    "answers": [
+      "Ze Szwecji",
+      "Z Francji",
+      "Z Siedmiogrodu",
+      "Z Saksonii"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Stefan_Batory",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0023",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Z jakiej dynastii pochodził król Zygmunt III?",
+    "answers": [
+      "Jagiellonów",
+      "Wazów",
+      "Piastów",
+      "Wettynów"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Zygmunt_III_Waza",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0024",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak nazywano słynną polską jazdę, której żołnierze nosili skrzydła?",
+    "answers": [
+      "Husaria",
+      "Ułani",
+      "Dragoni",
+      "Kirasjerzy"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Husaria",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0025",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak nazywa się najazd Szwecji na Polskę w latach 1655–1660?",
+    "answers": [
+      "Burza szwedzka",
+      "Lawina szwedzka",
+      "Powódź północna",
+      "Potop szwedzki"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Potop_szwedzki",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0026",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak nazywano Marię Kazimierę, żonę Jana III Sobieskiego?",
+    "answers": [
+      "Królewna Śnieżka",
+      "Kasieńka",
+      "Marysieńka",
+      "Bona"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Maria_Kazimiera_d%E2%80%99Arquien",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0027",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Gdzie pod Warszawą była ulubiona rezydencja króla Jana III Sobieskiego?",
+    "answers": [
+      "W Łazienkach",
+      "W Wilanowie",
+      "W Nieborowie",
+      "W Łańcucie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Wilanowie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0028",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Jak nazywała się najstarsza zachowana polska gazeta, wydawana od 1661 roku?",
+    "answers": [
+      "„Merkuriusz Polski”",
+      "„Monitor Polski”",
+      "„Kurier Warszawski”",
+      "„Gazeta Krakowska”"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Merkuriusz_Polski_Ordynaryjny",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0029",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Jak nazywał się urząd do spraw szkół powołany w Polsce w 1773 roku?",
+    "answers": [
+      "Szkoła Rycerska",
+      "Collegium Nobilium",
+      "Akademia Krakowska",
+      "Komisja Edukacji Narodowej"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Komisja_Edukacji_Narodowej",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0030",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Kto był ostatnim królem Polski przed rozbiorami?",
+    "answers": [
+      "August III Sas",
+      "Jan III Sobieski",
+      "Stanisław August Poniatowski",
+      "Stanisław Leszczyński"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_August_Poniatowski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0031",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Ile było rozbiorów Polski w XVIII wieku?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Rozbiory_Polski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0032",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Które państwo NIE brało udziału w rozbiorach Polski?",
+    "answers": [
+      "Szwecja",
+      "Rosja",
+      "Prusy",
+      "Austria"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Rozbiory_Polski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0033",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym roku nastąpił pierwszy rozbiór Polski?",
+    "answers": [
+      "1793",
+      "1795",
+      "1815",
+      "1772"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/I_rozbi%C3%B3r_Polski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0034",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Przez ile lat Polski nie było na mapie Europy, od 1795 do 1918 roku?",
+    "answers": [
+      "100",
+      "150",
+      "123",
+      "50"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Rozbiory_Polski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0035",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Kto dowodził insurekcją, czyli powstaniem z 1794 roku?",
+    "answers": [
+      "Kazimierz Pułaski",
+      "Tadeusz Kościuszko",
+      "Józef Poniatowski",
+      "Jan Henryk Dąbrowski"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Insurekcja_ko%C5%9Bciuszkowska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0036",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Czym walczyli chłopscy kosynierzy pod Racławicami?",
+    "answers": [
+      "Kosami osadzonymi na sztorc",
+      "Łukami",
+      "Halabardami",
+      "Widłami i grabiami"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Kosynierzy",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0037",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Którego Polaka nazywa się „ojcem amerykańskiej kawalerii”?",
+    "answers": [
+      "Tadeusza Kościuszkę",
+      "Józefa Bema",
+      "Józefa Poniatowskiego",
+      "Kazimierza Pułaskiego"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Kazimierz_Pu%C5%82aski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0038",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Kto utworzył Legiony Polskie we Włoszech w 1797 roku?",
+    "answers": [
+      "Józef Poniatowski",
+      "Tadeusz Kościuszko",
+      "Jan Henryk Dąbrowski",
+      "Józef Piłsudski"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Legiony_Polskie_we_W%C5%82oszech",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0039",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Jakie państwo utworzył Napoleon z ziem polskich w 1807 roku?",
+    "answers": [
+      "Królestwo Kongresowe",
+      "Księstwo Warszawskie",
+      "Wielkie Księstwo Poznańskie",
+      "Rzeczpospolitą Krakowską"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Ksi%C4%99stwo_Warszawskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0040",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym roku wybuchło powstanie listopadowe?",
+    "answers": [
+      "1830",
+      "1863",
+      "1794",
+      "1848"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Powstanie_listopadowe",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0041",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym roku wybuchło powstanie styczniowe?",
+    "answers": [
+      "1830",
+      "1846",
+      "1905",
+      "1863"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Powstanie_styczniowe",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0042",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Kto był ostatnim dyktatorem powstania styczniowego?",
+    "answers": [
+      "Ludwik Mierosławski",
+      "Marian Langiewicz",
+      "Romuald Traugutt",
+      "Józef Bem"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Romuald_Traugutt",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0043",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Kto w latach 1918–1922 był Naczelnikiem Państwa?",
+    "answers": [
+      "Roman Dmowski",
+      "Józef Piłsudski",
+      "Ignacy Paderewski",
+      "Wojciech Korfanty"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0044",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Który słynny pianista był premierem Polski w 1919 roku?",
+    "answers": [
+      "Ignacy Jan Paderewski",
+      "Fryderyk Chopin",
+      "Karol Szymanowski",
+      "Artur Rubinstein"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Ignacy_Jan_Paderewski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0045",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym mieście wybuchło powstanie wielkopolskie w grudniu 1918 roku?",
+    "answers": [
+      "W Kaliszu",
+      "W Gnieźnie",
+      "W Lesznie",
+      "W Poznaniu"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Powstanie_wielkopolskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0046",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Ile było powstań śląskich?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Powstania_%C5%9Bl%C4%85skie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0047",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak nazywa się zwycięską Bitwę Warszawską z 1920 roku?",
+    "answers": [
+      "Cud nad Odrą",
+      "Cud nad Wisłą",
+      "Cud nad Wartą",
+      "Cud nad Bugiem"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_Warszawska",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0048",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Które miasto z portem zbudowano w II RP prawie od podstaw?",
+    "answers": [
+      "Gdynię",
+      "Gdańsk",
+      "Szczecin",
+      "Kołobrzeg"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Gdynia",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0049",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Który minister kojarzy się z budową Centralnego Okręgu Przemysłowego?",
+    "answers": [
+      "Władysław Grabski",
+      "Józef Beck",
+      "Gabriel Narutowicz",
+      "Eugeniusz Kwiatkowski"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Eugeniusz_Kwiatkowski",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0050",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "W którym roku wybuchło powstanie warszawskie?",
+    "answers": [
+      "1943",
+      "1939",
+      "1944",
+      "1945"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Powstanie_warszawskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0051",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "Ile dni trwało powstanie warszawskie?",
+    "answers": [
+      "13",
+      "63",
+      "100",
+      "30"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Powstanie_warszawskie",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0052",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "W którym kraju Polacy walczyli w 1944 roku w bitwie o Monte Cassino?",
+    "answers": [
+      "We Włoszech",
+      "We Francji",
+      "W Grecji",
+      "W Hiszpanii"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_o_Monte_Cassino",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0053",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Który polski dywizjon myśliwski wsławił się w bitwie o Anglię?",
+    "answers": [
+      "101",
+      "777",
+      "404",
+      "303"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Dywizjon_303",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0054",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jakie zwierzę o imieniu Wojtek służyło w armii generała Andersa?",
+    "answers": [
+      "Pies",
+      "Koń",
+      "Niedźwiedź",
+      "Kozioł"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Wojtek_(nied%C5%BAwied%C5%BA)",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0055",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak brzmiała oficjalna nazwa Polski w latach 1952–1989?",
+    "answers": [
+      "Rzeczpospolita Obojga Narodów",
+      "Polska Rzeczpospolita Ludowa",
+      "Królestwo Polskie",
+      "Księstwo Warszawskie"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Polska_Rzeczpospolita_Ludowa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0056",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym roku powstał Niezależny Samorządny Związek Zawodowy „Solidarność”?",
+    "answers": [
+      "1980",
+      "1970",
+      "1989",
+      "1976"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Niezale%C5%BCny_Samorz%C4%85dny_Zwi%C4%85zek_Zawodowy_%E2%80%9ESolidarno%C5%9B%C4%87%E2%80%9D",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0057",
+    "category": "histpl",
+    "difficulty": 3,
+    "question": "Który hetman wygrał bitwę ze Szwedami pod Kircholmem w 1605 roku?",
+    "answers": [
+      "Stanisław Żółkiewski",
+      "Stefan Czarniecki",
+      "Jan Zamoyski",
+      "Jan Karol Chodkiewicz"
+    ],
+    "correct": 3,
+    "source": "https://pl.wikipedia.org/wiki/Bitwa_pod_Kircholmem",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0058",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Który Polak dostał Pokojową Nagrodę Nobla w 1983 roku?",
+    "answers": [
+      "Jan Paweł II",
+      "Tadeusz Mazowiecki",
+      "Lech Wałęsa",
+      "Czesław Miłosz"
+    ],
+    "correct": 2,
+    "source": "https://pl.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0059",
+    "category": "histpl",
+    "difficulty": 1,
+    "question": "Jak nazywały się rozmowy władz z opozycją w 1989 roku?",
+    "answers": [
+      "Kwadratowy Stół",
+      "Okrągły Stół",
+      "Wielka Ława",
+      "Długi Stół"
+    ],
+    "correct": 1,
+    "source": "https://pl.wikipedia.org/wiki/Okr%C4%85g%C5%82y_St%C3%B3%C5%82",
+    "verified": "2026-12-07"
+  },
+  {
+    "id": "hpl-0060",
+    "category": "histpl",
+    "difficulty": 2,
+    "question": "W którym roku Polska wstąpiła do NATO?",
+    "answers": [
+      "1999",
+      "2004",
+      "1989",
+      "1995"
+    ],
+    "correct": 0,
+    "source": "https://pl.wikipedia.org/wiki/Polska_w_NATO",
+    "verified": "2026-12-07"
+  }
+]
