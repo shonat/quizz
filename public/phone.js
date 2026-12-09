@@ -436,7 +436,8 @@
       var minus = r && r.points < 0 ? ' −' + fmt(-r.points) : '';
       if (r && r.out) setMsg('💀', 'Odpadasz z finału!', 'Twoje punkty się roztopiły. ' + place);
       else if (g.melt && g.melt.out.indexOf(me.playerId) >= 0) setMsg('💀', 'Poza finałem', place);
-      else if (r && g.melt) setMsg(r.correct ? '✅' : r.choice === null ? '⌛' : '❌', (r.correct ? 'Dobrze! ' : r.choice === null ? 'Brak odpowiedzi ' : 'Źle! ') + (r.points >= 0 ? '+' : '−') + fmt(Math.abs(r.points)), place);
+      else if (r && g.melt) setMsg(r.correct ? '✅' : r.choice === null ? '⌛' : '❌', (r.correct ? 'Dobrze! ' : r.choice === null ? 'Brak odpowiedzi ' : 'Źle! ') + (r.points >= 0 ? '+' : '−') + fmt(Math.abs(r.points)) +
+        (r.melted !== undefined ? ' (⏱ −' + fmt(r.melted) + (r.bonus ? ', ✅ +' + fmt(r.bonus) : '') + ')' : ''), place);
       else if (!r && g.question.bomb && g.question.bomb.fromId !== me.playerId) setMsg('👀', fmt(p.score) + ' pkt', place);
       else if (!r || r.choice === null) setMsg('⌛', 'Brak odpowiedzi' + minus, 'Czas minął. ' + place);
       else if (r.correct) setMsg('✅', 'Dobrze! +' + fmt(r.points), place);
@@ -717,6 +718,12 @@
   socket.on('connect', function () { $('offline').classList.add('hidden'); hello(); });
   socket.on('disconnect', function () { $('offline').classList.remove('hidden'); });
   socket.on('room:state', renderState);
+  // nowa wersja na serwerze (po wdrożeniu) → wczytaj świeży kod strony
+  var bootVersion = null;
+  socket.on('version', function (v) {
+    if (bootVersion && v && v !== bootVersion) location.reload();
+    else bootVersion = v;
+  });
 
   // Model telefonu (Chrome na Androidzie podaje go przez Client Hints), potem łączymy.
   function boot() {

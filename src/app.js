@@ -158,6 +158,8 @@ function createApp(opts) {
     let role = null;       // 'tv' | 'player'
     let room = null;
     let player = null;
+    // wersja kodu: klient po restarcie serwera z nową wersją sam się przeładuje
+    socket.emit('version', (opts && opts.version) || VERSION);
 
     function attachPlayer(r, p) {
       room = r; player = p; role = 'player';

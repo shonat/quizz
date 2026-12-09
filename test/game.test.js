@@ -525,6 +525,28 @@ test('finał: minimum 500 na start, topnienie do odpowiedzi, bonus za dobrą', a
     assert.strictEqual(p1.score, 0);
     assert.ok(game.publicState().melt.out.indexOf(p1.id) >= 0);
   } else assert.strictEqual(p1.score, expectP1);
+  const r0 = game.current.results.filter(x => x.playerId === p0.id)[0];
+  assert.strictEqual(r0.melted, m.rate);
+  assert.strictEqual(r0.bonus, m.bonus);
+});
+
+test('finał: wolna dobra odpowiedź nie daje minusa', () => {
+  const { room, game } = setup(2);
+  const [p0, p1] = room.players;
+  game.start({ length: 'short' });
+  p0.score = 3000; p1.score = 3000;
+  game.roundIdx = game.rounds.findIndex(r => r.type === 'final');
+  game.startRound();
+  const m = game.melt;
+  game.next();
+  // dobrze po 8 s (stopiło się więcej niż 5 s bonusu), źle po 8 s
+  game.current.answers[p0.id] = { choice: game.current.correct, ms: 8000 };
+  game.current.answers[p1.id] = { choice: (game.current.correct + 1) % 4, ms: 8000 };
+  game.reveal();
+  assert.strictEqual(p0.score, 3000, 'dobra odpowiedź: najwyżej zero');
+  assert.strictEqual(p1.score, 3000 - 8 * m.rate);
+  const r0 = game.current.results.filter(x => x.playerId === p0.id)[0];
+  assert.deepStrictEqual([r0.points, r0.melted, r0.bonus], [0, 8 * m.rate, 8 * m.rate]);
 });
 
 test('finał: kto spadnie do zera, odpada; ostatni gracz kończy finał', () => {

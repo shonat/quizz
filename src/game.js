@@ -59,7 +59,7 @@ const ROUND_TYPES = {
   },
   final: {
     name: 'Finał na czas',
-    desc: 'Punkty topnieją co sekundę, dopóki nie odpowiesz. Dobra odpowiedź dodaje punkty. Kto spadnie do zera, odpada!',
+    desc: 'Punkty topnieją co sekundę, dopóki nie odpowiesz. Dobra odpowiedź dodaje bonus i nigdy nie daje minusa. Kto spadnie do zera, odpada!',
     icon: '⏱',
     limitMs: 15000,
     melt: true,
@@ -415,12 +415,18 @@ class Game {
           if (p.stats.fastestMs === null || a.ms < p.stats.fastestMs) p.stats.fastestMs = a.ms;
         }
       }
+      let bonus = 0;
       if (left <= 0) {
         p.score = 0;
         m.out[p.id] = true;
         m.outOrder.push(p.id);
-      } else p.score = left + (ok ? m.bonus : 0);
-      results.push({ playerId: p.id, choice: a ? a.choice : null, correct: ok, ms: a ? a.ms : null, points: p.score - before, out: !!m.out[p.id] });
+      } else {
+        // dobra odpowiedź nigdy nie daje minusa: bonus odrabia co najmniej całe topnienie
+        if (ok) bonus = Math.max(m.bonus, before - left);
+        p.score = left + bonus;
+      }
+      results.push({ playerId: p.id, choice: a ? a.choice : null, correct: ok, ms: a ? a.ms : null, points: p.score - before,
+        melted: before - Math.max(0, left), bonus, out: !!m.out[p.id] });
     });
     const alive = this.room.players.filter(p => !m.out[p.id]);
     c.finalOver = this.room.players.length > 1 ? alive.length <= 1 : alive.length === 0;

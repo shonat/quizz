@@ -413,7 +413,9 @@
       html += '<li class="chip' + (p.connected ? '' : ' offline') + (isOut ? ' out' : '') + (g.bombHolderId === p.id ? ' has-bomb' : '') + '" style="border-bottom-color:' + esc(p.color) + '">' + mark +
         '<div class="e">' + esc(p.emoji) + '</div><div class="n">' + (p.remote ? '🌍' : '') + esc(p.name) + '</div><div class="sc"' +
         (melting ? ' data-melt="' + p.score + '"' : '') + '>' + fmt(p.score) +
-        (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + fmt(q.stakes[p.id].stake) + '</span>' : '') + '</div></li>';
+        (q.stakes && q.stakes[p.id] ? ' <span class="stake">🎲' + fmt(q.stakes[p.id].stake) + '</span>' : '') + '</div>' +
+        (reveal && g.melt && res[p.id] && !res[p.id].out && res[p.id].melted !== undefined ? '<div class="br">⏱ −' + fmt(res[p.id].melted) +
+          (res[p.id].bonus ? '<br>✅ +' + fmt(res[p.id].bonus) : '') + '</div>' : '') + '</li>';
     }
     $('strip').innerHTML = html;
     meltTick(g);
@@ -567,5 +569,11 @@
   socket.on('disconnect', function () { $('offline').classList.remove('hidden'); });
   socket.on('room:state', render);
   watchConnecting();
+  // nowa wersja na serwerze (po wdrożeniu) → wczytaj świeży kod strony
+  var bootVersion = null;
+  socket.on('version', function (v) {
+    if (bootVersion && v && v !== bootVersion) location.reload();
+    else bootVersion = v;
+  });
   socket.connect();
 })();
